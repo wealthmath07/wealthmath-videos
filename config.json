@@ -9,9 +9,9 @@
     "20:30"
   ],
   "beats": [
-    "lux_trap",
-    "lofi",
-    "hype"
+    "house_deep",
+    "house_piano",
+    "house_funky"
   ],
   "voices": [
     {
@@ -108,5 +108,6 @@
     "inflation eats cash",
     "car payments vs paying cash",
     "lifestyle creep"
-  ]
+  ],
+  "music_volume": 0.32
 }

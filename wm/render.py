@@ -292,9 +292,9 @@ def render(spec_path, vdir, out_path, preview_dir=None):
     n = len(scenes)
     mix = ''.join(f'[a{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad,atrim=0:{total}[out]'
     run(['ffmpeg', '-y', '-loglevel', 'error', *ins, '-filter_complex', ';'.join(fl) + ';' + mix, '-map', '[out]', f'{work}/voice.wav'])
-    beat = spec.get('beat', 'lux_trap')
+    beat = spec.get('beat', 'house_piano')
     run([sys.executable, '-I', os.path.join(HERE, 'music.py'), beat, str(total), f'{work}/music.wav', str(spec.get('seed', 0))])
-    vol = spec.get('music_volume', 0.20)
+    vol = spec.get('music_volume', 0.32)
     fc = (f'[0:a]asplit=2[v1][v2];[1:a]loudnorm=I=-16:TP=-2,volume={vol}[m];'
           '[m][v1]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=350[md];'
           '[v2][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')

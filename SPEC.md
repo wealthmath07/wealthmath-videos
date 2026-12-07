@@ -4,9 +4,9 @@
 {
   "title": "Why Rich People Rent",
   "topic": "why rich people rent",
-  "beat": "lux_trap",          // from today's plan
+  "beat": "house_piano",          // from today's plan
   "seed": 10,                  // from today's plan
-  "music_volume": 0.20,
+  "music_volume": 0.32,
   "caption": "Renting isn't the flex. Investing is. 💸 Would you rent or buy? 👇 #money ...",
   "scenes": [
     {

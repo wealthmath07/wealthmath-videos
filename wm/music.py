@@ -233,7 +233,93 @@ def hype(seconds, rng):
     return 0.95 * drums + 0.85 * bass + 0.6 * keys
 
 
-STYLES = {'lux_trap': lux_trap, 'lofi': lofi, 'hype': hype}
+def house_kick():
+    n = int(0.3 * SR)
+    t = np.arange(n) / SR
+    fr = 48 + 140 * np.exp(-t / 0.025)
+    s = np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-t / 0.16)
+    click = hp(np.random.default_rng(1).standard_normal(n), 3000) * np.exp(-t / 0.002) * 0.3
+    return np.tanh(2.5 * s) + click
+
+
+def stab(freqs, dur, cutoff=2200, d=0.22):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    s = np.zeros(n)
+    for f in freqs:
+        for det in (-0.08, 0.08):
+            s += 2 * ((t * f * 2 ** (det / 12)) % 1) - 1
+    return lp(s / (len(freqs) * 2), cutoff) * decay(n, d, 0.003)
+
+
+def piano(freqs, dur, d=0.7):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    s = np.zeros(n)
+    for f in freqs:
+        s += (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(4 * np.pi * f * t) * np.exp(-t / 0.2)
+              + 0.25 * np.sin(6 * np.pi * f * t) * np.exp(-t / 0.08))
+    return s / len(freqs) * decay(n, d, 0.002)
+
+
+def house(seconds, rng, variant):
+    """Upbeat 'rich' house: four-on-the-floor kick, offbeat open hats, claps on 2 & 4,
+    offbeat bass, and chords that change by variant (deep / piano / funky)."""
+    bpm = 124
+    beat = 60 / bpm
+    bar = beat * 4
+    n = int((seconds + 2) * SR)
+    drums, bass, keys = np.zeros(n), np.zeros(n), np.zeros(n)
+    if variant == 'deep':      # Am9 - Fmaj9 - Cmaj9 - G6  (smooth, luxurious)
+        prog = [[57, 60, 64, 67, 71], [53, 57, 60, 64, 67], [48, 52, 55, 59, 62], [55, 59, 62, 64, 67]]
+        roots = [45, 41, 48, 43]
+    elif variant == 'piano':   # C - G/B - Am - F  (bright, uplifting piano house)
+        prog = [[60, 64, 67, 72], [59, 62, 67, 71], [57, 60, 64, 69], [53, 57, 60, 65]]
+        roots = [48, 47, 45, 41]
+    else:                      # funky: Dm7 - G7 - Cmaj7 - A7 (disco/funk house)
+        prog = [[62, 65, 69, 72], [55, 59, 62, 65], [60, 64, 67, 71], [57, 61, 64, 67]]
+        roots = [38, 43, 36, 45]
+    k = house_kick()
+    for b in range(int(seconds / bar) + 2):
+        t0, ch = b * bar, prog[b % 4]
+        fr = [midi(x) for x in ch]
+        if variant == 'piano':
+            for pos in (0, 1.5, 2.5, 3.0):
+                add(keys, piano(fr, beat * 1.2), t0 + pos * beat, 0.5)
+        elif variant == 'deep':
+            add(keys, pad(fr, bar, 1100), t0, 0.35)
+            for pos in (0.5, 1.75, 2.5, 3.5):
+                add(keys, stab(fr, beat * 0.6, 1800, 0.18), t0 + pos * beat, 0.45)
+        else:
+            for pos in (0.5, 1.5, 2.25, 2.5, 3.5):
+                add(keys, stab(fr, beat * 0.4, 3000, 0.12), t0 + pos * beat, 0.45)
+        intro = b == 0
+        r = midi(roots[b % 4])
+        for q in range(4):
+            if not intro:
+                add(drums, k, t0 + q * beat, 0.95)
+                add(drums, hat(rng, True), t0 + (q + 0.5) * beat, 0.22)
+                bl = saw_pluck(r, beat * 0.45, 0.12) if variant == 'funky' else lp(bass808(r, beat * 0.45, 1.5), 600)
+                add(bass, bl, t0 + (q + 0.5) * beat, 0.75)
+                if variant == 'funky':
+                    add(bass, saw_pluck(r * 2, beat * 0.2, 0.06), t0 + (q + 0.75) * beat, 0.4)
+            for s16 in range(4):
+                if s16 != 2:
+                    add(drums, hat(rng), t0 + q * beat + s16 * beat / 4, 0.12 if s16 else 0.16)
+        if not intro:
+            add(drums, clap(rng), t0 + beat, 0.75)
+            add(drums, clap(rng), t0 + 3 * beat, 0.75)
+    keys = keys + 0.3 * reverb(keys, rng, 1.6, 0.45)
+    # sidechain-style pump on keys/bass from the kick (the classic house 'breathing')
+    t = (np.arange(n) / SR) % beat
+    pump = 0.55 + 0.45 * np.clip(t / (beat * 0.6), 0, 1)
+    return 0.95 * drums + 0.8 * bass * pump + 0.75 * keys * pump
+
+
+STYLES = {'lux_trap': lux_trap, 'lofi': lofi, 'hype': hype,
+          'house_deep': lambda s, r: house(s, r, 'deep'),
+          'house_piano': lambda s, r: house(s, r, 'piano'),
+          'house_funky': lambda s, r: house(s, r, 'funky')}
 
 
 def make(style, seconds, seed=0):
