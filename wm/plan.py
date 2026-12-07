@@ -32,7 +32,7 @@ def write(rs):
 
 def nxt():
     n = len(rows())
-    v = CFG['voices'][n % len(CFG['voices'])]
+    v = CFG['voices'][(n - 1) % len(CFG['voices'])]
     tz = ZoneInfo(CFG['timezone'])
     now = datetime.datetime.now(tz)
     slot = CFG['post_times'][n % len(CFG['post_times'])]
@@ -43,7 +43,7 @@ def nxt():
     plan = {'n': n, 'date': now.date().isoformat(), 'voice': v['name'], 'voice_id': v['id'],
             'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
             'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
-            'used_topics': [r['topic'] for r in rows()]}
+            'used_topics': CFG.get('manual_topics', []) + [r['topic'] for r in rows()]}
     print(json.dumps(plan, indent=2))
 
 

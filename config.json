@@ -1,21 +1,85 @@
 {
   "timezone": "America/Denver",
-  "post_times": ["07:00", "12:00", "17:00", "20:00"],
-  "beats": ["lux_trap", "lofi", "hype"],
-  "voices": [
-    {"name": "Tessa", "gender": "female", "id": "6ccbfb76-1fc6-48f7-b71d-91ac6298247b"},
-    {"name": "Jameson", "gender": "male", "id": "a5136bf9-224c-4d76-b823-52bd5efcffcc"},
-    {"name": "Skylar", "gender": "female", "id": "db6b0ed5-d5d3-463d-ae85-518a07d3c2b4"},
-    {"name": "Carson", "gender": "male", "id": "4df027cb-2920-4a1f-8c34-f21529d5c3fe"},
-    {"name": "Clementine", "gender": "female", "id": "4111bc29-d7ff-4a15-90db-819f7b4f7706"},
-    {"name": "Edric", "gender": "male", "id": "921034a2-aace-4ef7-87b1-b9bc455c9a15"},
-    {"name": "Claudia", "gender": "female", "id": "f80e7298-93f5-46d0-86f2-b8f29cfc88bd"},
-    {"name": "Kyle", "gender": "male", "id": "c961b81c-a935-4c17-bfb3-ba2239de8c2f"},
-    {"name": "Marian", "gender": "female", "id": "26403c37-80c1-4a1a-8692-540551ca2ae5"},
-    {"name": "Jacqueline", "gender": "female", "id": "9626c31c-bec5-4cca-baa8-f8ba9e84c8bc"}
+  "post_times": [
+    "07:00",
+    "12:00",
+    "17:00",
+    "20:00"
   ],
-  "speko": {"provider": "cartesia", "language": "en-US"},
-  "buffer": {"organization_id": "6b172753736e7d93004db20c", "tiktok_channel_id": "6b172ae75ead0a865d4c6d5b"},
+  "beats": [
+    "lux_trap",
+    "lofi",
+    "hype"
+  ],
+  "voices": [
+    {
+      "name": "Tessa",
+      "gender": "female",
+      "id": "6ccbfb76-1fc6-48f7-b71d-91ac6298247b"
+    },
+    {
+      "name": "Jameson",
+      "gender": "male",
+      "id": "a5136bf9-224c-4d76-b823-52bd5efcffcc"
+    },
+    {
+      "name": "Skylar",
+      "gender": "female",
+      "id": "db6b0ed5-d5d3-463d-ae85-518a07d3c2b4"
+    },
+    {
+      "name": "Carson",
+      "gender": "male",
+      "id": "4df027cb-2920-4a1f-8c34-f21529d5c3fe"
+    },
+    {
+      "name": "Clementine",
+      "gender": "female",
+      "id": "4111bc29-d7ff-4a15-90db-819f7b4f7706"
+    },
+    {
+      "name": "Edric",
+      "gender": "male",
+      "id": "921034a2-aace-4ef7-87b1-b9bc455c9a15"
+    },
+    {
+      "name": "Claudia",
+      "gender": "female",
+      "id": "f80e7298-93f5-46d0-86f2-b8f29cfc88bd"
+    },
+    {
+      "name": "Kyle",
+      "gender": "male",
+      "id": "c961b81c-a935-4c17-bfb3-ba2239de8c2f"
+    },
+    {
+      "name": "Marian",
+      "gender": "female",
+      "id": "26403c37-80c1-4a1a-8692-540551ca2ae5"
+    },
+    {
+      "name": "Jacqueline",
+      "gender": "female",
+      "id": "9626c31c-bec5-4cca-baa8-f8ba9e84c8bc"
+    }
+  ],
+  "speko": {
+    "provider": "cartesia",
+    "language": "en-US"
+  },
+  "buffer": {
+    "organization_id": "6b172753736e7d93004db20c",
+    "tiktok_channel_id": "6b172ae75ead0a865d4c6d5b"
+  },
   "github_raw_base": "https://raw.githubusercontent.com/wealthmath07/wealthmath-videos/main/videos/",
-  "hashtags_always": ["#wealthmath", "#financetok", "#personalfinance"]
+  "hashtags_always": [
+    "#wealthmath",
+    "#financetok",
+    "#personalfinance"
+  ],
+  "manual_topics": [
+    "why rich people rent",
+    "$5/day for 40 years",
+    "build credit the right way"
+  ]
 }
