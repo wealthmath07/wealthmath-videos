@@ -38,6 +38,7 @@ def nxt():
     sets = CFG['slot_sets']
     day_set = sets[now.date().toordinal() % len(sets)]
     used = CFG.get('manual_topics', []) + [r['topic'] for r in rows()]
+    queue = [t for t in CFG.get('topic_queue', []) if t not in used]
     plans = []
     for k in range(CFG.get('posts_per_day', 1)):
         n = base + k
@@ -49,7 +50,8 @@ def nxt():
             due += datetime.timedelta(days=1)
         plans.append({'n': n, 'date': now.date().isoformat(), 'voice': v['name'], 'voice_id': v['id'],
                       'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
-                      'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3})
+                      'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
+                      'suggested_topic': queue[k] if k < len(queue) else None})
     print(json.dumps({'posts': plans, 'used_topics': used}, indent=2))
 
 

@@ -17,7 +17,8 @@ Run all Python with `python3 -I`.
    **Do steps 2-9 once for EACH post in `posts`** (3 per day), each with a different topic
    and a different format (e.g. one list, one math/growth video, one myth-buster).
    Finish and schedule each video before starting the next, so one failure doesn't block the rest.
-2. **Pick a topic** not in `used_topics` (see Topic bank below; you may invent new ones in
+2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
+   that lineup). Otherwise pick one not in `used_topics` (see Topic bank below; you may invent new ones in
    the same spirit). Audience: 16-25 year olds starting out with money.
 3. **Write the script** as `specs/<date>-<slug>.json` following `SPEC.md`:
    - 6-9 scenes, 50-75 s total (≈ 140-200 spoken words). Strong hook in scene 1
@@ -45,7 +46,7 @@ Run all Python with `python3 -I`.
    "automatic"`, `mode: "customScheduled"`, `dueAt` = plan `due_at`, `text` = caption,
    `assets: [{"video": {"url": <github_raw_base + filename>}}]`,
    `metadata: {"tiktok": {"isAiGenerated": true}}`. Check the response has no `error`.
-9. **Log:** `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
+9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
    then commit + push log.csv.
 10. **Metrics:** for every log row older than 2 days whose `metrics_updated` is empty or
     older than 3 days, call Buffer `get_post` with `includeMetrics: true` and record views,
