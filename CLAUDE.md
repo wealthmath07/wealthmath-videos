@@ -1,0 +1,70 @@
+# Wealth Math — daily video runbook
+
+This repo makes and auto-posts one short money/finance video per day for the TikTok
+account **@wealthmath.daily** (owner: Alfonso). Videos are faceless: animated text on a
+dark background, an AI voiceover (Speko), an original synthesized beat, and a faint
+`@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
+from this repo's public raw URL.
+
+Tools a daily run needs: Speko connector (`audio_synthesize`), Buffer connector
+(`create_post`, `get_post`), and push access to `wealthmath07/wealthmath-videos`.
+Run all Python with `python3 -I`.
+
+## DAILY RUN (do every step, in order)
+
+1. **Plan:** `python3 -I wm/plan.py next` → gives `n`, voice (+ id), beat, seed,
+   post time / `due_at`, and the topics already used.
+2. **Pick a topic** not in `used_topics` (see Topic bank below; you may invent new ones in
+   the same spirit). Audience: 16-25 year olds starting out with money.
+3. **Write the script** as `specs/<date>-<slug>.json` following `SPEC.md`:
+   - 6-9 scenes, 50-75 s total (≈ 140-200 spoken words). Strong hook in scene 1
+     (curiosity, a surprising number, or "most people get this wrong").
+   - Plain, punchy spoken lines. Numbers written as words in `line` (voice reads them),
+     as digits on screen.
+   - **Facts must be accurate.** Check any number you aren't sure of with a web search.
+     No individual stock/crypto picks, no promises of returns, no "get rich quick". When a
+     scene assumes a return, add a `note` like "Assumes ~7%/yr. Not guaranteed."
+     When the topic is tax/retirement accounts, add "Rules & limits apply. Not financial advice."
+   - Last scene: short punchline + "Follow for more money moves".
+   - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
+     comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
+4. **Voice:** for each scene, in order, call Speko `audio_synthesize` with
+   `{"text": <line>, "intent": {"language": "en-US"}, "voice": <voice_id>,
+   "constraints": {"allowedProviders": {"tts": ["cartesia"]}}}`. Each result says where the
+   WAV was saved; copy it to `work/<slug>/vo/l<i>.wav` (`work/` is git-ignored).
+   Do NOT use ElevenLabs (paid). If a voice errors, use the next voice in `config.json` and log that one.
+5. **Preview + check:** `python3 -I wm/render.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`
+   then Read `work/<slug>/pv/montage.png`. Fix overlapping/cut-off text, then re-preview.
+6. **Render:** same command without `--preview`.
+7. **Publish file:** `git add specs videos log.csv && git commit` (end the message with the
+   session's attribution lines) and `git -c push.negotiate=true push`.
+8. **Schedule post:** Buffer `create_post` with `channelId` from config, `schedulingType:
+   "automatic"`, `mode: "customScheduled"`, `dueAt` = plan `due_at`, `text` = caption,
+   `assets: [{"video": {"url": <github_raw_base + filename>}}]`,
+   `metadata: {"tiktok": {"isAiGenerated": true}}`. Check the response has no `error`.
+9. **Log:** `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
+   then commit + push log.csv.
+10. **Metrics:** for every log row older than 2 days whose `metrics_updated` is empty or
+    older than 3 days, call Buffer `get_post` with `includeMetrics: true` and record views,
+    likes, comments, shares with `wm/plan.py metrics '<json>'`. Commit + push.
+11. **Cleanup:** delete MP4s in `videos/` older than 10 days (Buffer has already posted them).
+12. **Report to Alfonso** (final message, short, casual): topic, voice, beat, post time,
+    and the video's caption. Every 7th run (n % 7 == 0) also include
+    `python3 -I wm/plan.py report` results in plain words: best post time, voice,
+    male vs female, and beat so far, and say how confident (sample size) that is.
+
+If something fails (Buffer error, push refused, Speko credit out), still finish what you
+can, and say plainly in the final message what failed and what Alfonso needs to do.
+
+## Topic bank (pick unused; rephrase freely)
+why rich people rent · $5/day for 40 years · build credit the right way · 5 money moves before 20 ·
+the 50/30/20 budget · emergency fund first · high-yield savings vs big banks · Roth IRA vs 401(k) ·
+employer 401(k) match is free money · index funds vs picking stocks · how compound interest works ·
+rule of 72 · inflation eats cash · minimum payments trap on credit cards · credit utilization ·
+buy now pay later trap · car payments vs paying cash · new vs used car depreciation ·
+lifestyle creep · pay yourself first · sinking funds · side hustle math · how taxes on tips work ·
+what a W-2 vs 1099 means · why your first paycheck is smaller · how a credit score is calculated ·
+renting vs buying a house · what a down payment really costs · net worth explained ·
+assets vs liabilities · dollar-cost averaging · why timing the market fails · expense ratios ·
+student loans basics · scholarships vs loans · the latte factor myth · millionaire next door habits ·
+saving your first $1,000 · $100/month at 18 vs 30 · good debt vs bad debt

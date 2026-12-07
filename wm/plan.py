@@ -1,0 +1,84 @@
+"""Experiment rotation + post log.
+
+  python3 -I wm/plan.py next              -> prints today's plan (voice, beat, post time) as JSON
+  python3 -I wm/plan.py log '<json row>'  -> appends a row to log.csv
+  python3 -I wm/plan.py metrics '<json {"buffer_post_id":..., "views":..., ...}>' -> fills metrics
+  python3 -I wm/plan.py report            -> averages by post_time / voice / gender / beat
+"""
+import sys, os, csv, json, datetime
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CFG = json.load(open(os.path.join(ROOT, 'config.json')))
+LOG = os.path.join(ROOT, 'log.csv')
+COLS = ['n', 'date', 'post_time', 'voice', 'gender', 'beat', 'topic', 'length_sec', 'video_file',
+        'buffer_post_id', 'views', 'likes', 'comments', 'shares', 'metrics_updated']
+
+
+def rows():
+    if not os.path.exists(LOG):
+        return []
+    with open(LOG) as f:
+        return list(csv.DictReader(f))
+
+
+def write(rs):
+    with open(LOG, 'w', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=COLS)
+        w.writeheader()
+        for r in rs:
+            w.writerow({k: r.get(k, '') for k in COLS})
+
+
+def nxt():
+    n = len(rows())
+    v = CFG['voices'][n % len(CFG['voices'])]
+    tz = ZoneInfo(CFG['timezone'])
+    now = datetime.datetime.now(tz)
+    slot = CFG['post_times'][n % len(CFG['post_times'])]
+    hh, mm = map(int, slot.split(':'))
+    due = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+    if due <= now + datetime.timedelta(minutes=30):
+        due += datetime.timedelta(days=1)
+    plan = {'n': n, 'date': now.date().isoformat(), 'voice': v['name'], 'voice_id': v['id'],
+            'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
+            'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
+            'used_topics': [r['topic'] for r in rows()]}
+    print(json.dumps(plan, indent=2))
+
+
+def report():
+    rs = [r for r in rows() if r.get('views')]
+    if not rs:
+        print('No metrics yet.')
+        return
+    for key in ('post_time', 'voice', 'gender', 'beat'):
+        agg = {}
+        for r in rs:
+            agg.setdefault(r[key], []).append(float(r['views'] or 0))
+        print(f'\n== avg views by {key} ==')
+        for k, v in sorted(agg.items(), key=lambda kv: -sum(kv[1]) / len(kv[1])):
+            print(f'  {k:12s} {sum(v) / len(v):10.0f}  (n={len(v)})')
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1]
+    if cmd == 'next':
+        nxt()
+    elif cmd == 'log':
+        rs = rows()
+        r = json.loads(sys.argv[2])
+        r.setdefault('n', len(rs))
+        rs.append(r)
+        write(rs)
+        print('logged', r['n'])
+    elif cmd == 'metrics':
+        m = json.loads(sys.argv[2])
+        rs = rows()
+        for r in rs:
+            if r['buffer_post_id'] == m['buffer_post_id']:
+                r.update({k: m[k] for k in m if k in COLS})
+                r['metrics_updated'] = datetime.date.today().isoformat()
+        write(rs)
+    elif cmd == 'report':
+        report()
