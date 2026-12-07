@@ -2,9 +2,11 @@
   "timezone": "America/Denver",
   "post_times": [
     "07:00",
-    "12:00",
-    "17:00",
-    "20:00"
+    "10:00",
+    "12:30",
+    "15:30",
+    "18:00",
+    "20:30"
   ],
   "beats": [
     "lux_trap",
@@ -81,5 +83,18 @@
     "why rich people rent",
     "$5/day for 40 years",
     "build credit the right way"
+  ],
+  "posts_per_day": 3,
+  "slot_sets": [
+    [
+      "07:00",
+      "12:30",
+      "18:00"
+    ],
+    [
+      "10:00",
+      "15:30",
+      "20:30"
+    ]
   ]
 }

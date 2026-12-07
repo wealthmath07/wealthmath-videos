@@ -1,6 +1,6 @@
 """Experiment rotation + post log.
 
-  python3 -I wm/plan.py next              -> prints today's plan (voice, beat, post time) as JSON
+  python3 -I wm/plan.py next              -> prints today's plans (one per post: voice, beat, post time) as JSON
   python3 -I wm/plan.py log '<json row>'  -> appends a row to log.csv
   python3 -I wm/plan.py metrics '<json {"buffer_post_id":..., "views":..., ...}>' -> fills metrics
   python3 -I wm/plan.py report            -> averages by post_time / voice / gender / beat
@@ -31,20 +31,26 @@ def write(rs):
 
 
 def nxt():
-    n = len(rows())
-    v = CFG['voices'][(n - 1) % len(CFG['voices'])]
+    """Plans today's posts: posts_per_day videos, slots alternate between the two slot sets daily."""
+    base = len(rows())
     tz = ZoneInfo(CFG['timezone'])
     now = datetime.datetime.now(tz)
-    slot = CFG['post_times'][n % len(CFG['post_times'])]
-    hh, mm = map(int, slot.split(':'))
-    due = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
-    if due <= now + datetime.timedelta(minutes=30):
-        due += datetime.timedelta(days=1)
-    plan = {'n': n, 'date': now.date().isoformat(), 'voice': v['name'], 'voice_id': v['id'],
-            'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
-            'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
-            'used_topics': CFG.get('manual_topics', []) + [r['topic'] for r in rows()]}
-    print(json.dumps(plan, indent=2))
+    sets = CFG['slot_sets']
+    day_set = sets[now.date().toordinal() % len(sets)]
+    used = CFG.get('manual_topics', []) + [r['topic'] for r in rows()]
+    plans = []
+    for k in range(CFG.get('posts_per_day', 1)):
+        n = base + k
+        v = CFG['voices'][(n - 1) % len(CFG['voices'])]
+        slot = day_set[k % len(day_set)]
+        hh, mm = map(int, slot.split(':'))
+        due = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+        if due <= now + datetime.timedelta(minutes=30):
+            due += datetime.timedelta(days=1)
+        plans.append({'n': n, 'date': now.date().isoformat(), 'voice': v['name'], 'voice_id': v['id'],
+                      'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
+                      'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3})
+    print(json.dumps({'posts': plans, 'used_topics': used}, indent=2))
 
 
 def report():

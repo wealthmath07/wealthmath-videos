@@ -1,6 +1,6 @@
 # Wealth Math — daily video runbook
 
-This repo makes and auto-posts one short money/finance video per day for the TikTok
+This repo makes and auto-posts three short money/finance videos per day for the TikTok
 account **@wealthmath.daily** (owner: Alfonso). Videos are faceless: animated text on a
 dark background, an AI voiceover (Speko), an original synthesized beat, and a faint
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
@@ -12,8 +12,11 @@ Run all Python with `python3 -I`.
 
 ## DAILY RUN (do every step, in order)
 
-1. **Plan:** `python3 -I wm/plan.py next` → gives `n`, voice (+ id), beat, seed,
-   post time / `due_at`, and the topics already used.
+1. **Plan:** `python3 -I wm/plan.py next` → gives `posts` (one plan per video for today:
+   `n`, voice (+ id), beat, seed, post time / `due_at`) and the topics already used.
+   **Do steps 2-9 once for EACH post in `posts`** (3 per day), each with a different topic
+   and a different format (e.g. one list, one math/growth video, one myth-buster).
+   Finish and schedule each video before starting the next, so one failure doesn't block the rest.
 2. **Pick a topic** not in `used_topics` (see Topic bank below; you may invent new ones in
    the same spirit). Audience: 16-25 year olds starting out with money.
 3. **Write the script** as `specs/<date>-<slug>.json` following `SPEC.md`:
@@ -48,8 +51,8 @@ Run all Python with `python3 -I`.
     older than 3 days, call Buffer `get_post` with `includeMetrics: true` and record views,
     likes, comments, shares with `wm/plan.py metrics '<json>'`. Commit + push.
 11. **Cleanup:** delete MP4s in `videos/` older than 10 days (Buffer has already posted them).
-12. **Report to Alfonso** (final message, short, casual): topic, voice, beat, post time,
-    and the video's caption. Every 7th run (n % 7 == 0) also include
+12. **Report to Alfonso** (final message, short, casual): for each of today's videos, the
+    topic, voice, beat, post time and caption. Every 7th day (when any of today's `n` values is a multiple of 21) also include
     `python3 -I wm/plan.py report` results in plain words: best post time, voice,
     male vs female, and beat so far, and say how confident (sample size) that is.
 
