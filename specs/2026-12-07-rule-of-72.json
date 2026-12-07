@@ -1,0 +1,48 @@
+{
+  "title": "The Rule of 72",
+  "topic": "rule of 72",
+  "beat": "hype",
+  "seed": 3,
+  "music_volume": 0.20,
+  "caption": "The Rule of 72: when will YOUR money double? 🤯 How long would yours take? 👇\n#ruleof72 #compoundinterest #investing #moneytips #wealthmath #financetok #personalfinance",
+  "scenes": [
+    {"line": "There's a simple math trick that tells you exactly when your money will double. It's called the rule of seventy-two.",
+     "elements": [
+       {"type": "text", "text": "When will your", "y": 700, "size": 100},
+       {"type": "text", "text": "money double?", "y": 815, "size": 100, "at": 0.3},
+       {"type": "text", "text": "The Rule of 72", "y": 1010, "size": 130, "color": "gold", "fx": "pop", "at": 3.9}]},
+    {"line": "Take seventy-two and divide it by your yearly interest rate. That's roughly how many years it takes your money to double.",
+     "elements": [
+       {"type": "text", "text": "72 ÷ interest rate", "y": 780, "size": 110, "color": "green", "fx": "pop", "at": 0.3},
+       {"type": "text", "text": "= years to double", "y": 930, "size": 90, "at": 3.2}]},
+    {"line": "A savings account paying half a percent? Seventy-two divided by half a percent is a hundred and forty-four years.",
+     "elements": [
+       {"type": "text", "text": "Savings account", "y": 600, "size": 96},
+       {"type": "text", "text": "at 0.5%", "y": 710, "size": 96, "color": "muted", "at": 0.3},
+       {"type": "card", "text": "72 ÷ 0.5 = 144 years", "y": 920, "color": "red", "at": 2.4},
+       {"type": "text", "text": "to double.", "y": 1100, "size": 90, "color": "red", "fx": "pop", "at": 5.6}]},
+    {"line": "But invested at around seven point two percent, it doubles about every ten years. Ten thousand dollars at twenty becomes twenty, then forty, then eighty, then a hundred and sixty thousand by sixty.",
+     "elements": [
+       {"type": "text", "text": "Invested at ~7.2%", "y": 450, "size": 84},
+       {"type": "card", "text": "Age 20:  $10K", "y": 640, "color": "white", "at": 4.6},
+       {"type": "card", "text": "Age 30:  $20K", "y": 790, "color": "green", "at": 7.2},
+       {"type": "card", "text": "Age 40:  $40K", "y": 940, "color": "green", "at": 8.2},
+       {"type": "card", "text": "Age 50:  $80K", "y": 1090, "color": "green", "at": 9.1},
+       {"type": "card", "text": "Age 60:  $160K", "y": 1240, "color": "gold", "at": 10.2},
+       {"type": "note", "text": "Assumes ~7.2%/yr. Not guaranteed.", "y": 1400, "at": 4.6}]},
+    {"line": "That's the power of starting early. Every ten years you wait is one less double.",
+     "elements": [
+       {"type": "text", "text": "Every 10 years you wait", "y": 780, "size": 84},
+       {"type": "text", "text": "= one less double", "y": 920, "size": 110, "color": "gold", "fx": "pop", "at": 2.6}]},
+    {"line": "But it works against you too. Credit card debt at twenty-four percent doubles in about three years.",
+     "elements": [
+       {"type": "pill", "text": "WARNING", "y": 560, "color": "red"},
+       {"type": "text", "text": "Credit card debt", "y": 760, "size": 96, "at": 1.6},
+       {"type": "card", "text": "72 ÷ 24% = 3 years to double", "y": 960, "color": "red", "at": 3.2}]},
+    {"line": "So make your money double, not your debt. Follow for more money moves.",
+     "elements": [
+       {"type": "text", "text": "Double your money,", "y": 790, "size": 90},
+       {"type": "text", "text": "not your debt.", "y": 950, "size": 120, "color": "green", "fx": "pop", "at": 1.2},
+       {"type": "text", "text": "Follow for more money moves", "y": 1150, "size": 52, "color": "muted", "w": "SemiBold", "at": 2.4}]}
+  ]
+}
