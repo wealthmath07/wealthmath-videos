@@ -1,0 +1,256 @@
+{
+ "style": "cinematic",
+ "title": "Your First 10K",
+ "topic": "Your first $10K is the hardest money you'll ever make",
+ "beat": "cinematic_piano",
+ "seed": 23,
+ "music_volume": 0.42,
+ "caption": "Your first $10K is the hardest money you'll ever make. After that, it gets help. How close are you to your first 10K? \ud83d\udc47\n#wealthmath #financetok #personalfinance #moneytips #investing101 #genz",
+ "scenes": [
+  {
+   "line": "Your first ten thousand dollars is the hardest money you will ever make.",
+   "caption": "Your first **$10K** is the *hardest* money you will ever make.",
+   "elements": [
+    {
+     "type": "you",
+     "x": 380,
+     "at": 0.2,
+     "span": 1
+    },
+    {
+     "type": "icon",
+     "name": "box",
+     "text": "10K",
+     "x": 720,
+     "y": 1400,
+     "scale": 1.15,
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "line": "At the start, every dollar comes from you. Your hours. Your shifts. Your time.",
+   "caption": "At the start, every dollar comes from *you.* Your hours. Your shifts. Your time.",
+   "floor": false,
+   "elements": [
+    {
+     "type": "hours_grid",
+     "cols": 25,
+     "rows": 25,
+     "cell": 30,
+     "x": 168,
+     "y": 640,
+     "at": 0.4,
+     "dur": 9.0,
+     "fill": 1.0,
+     "span": 2
+    }
+   ]
+  },
+  {
+   "line": "At sixteen dollars an hour, ten thousand dollars is six hundred and twenty five hours of work.",
+   "caption": "At $16 an hour, $10K is **625 hours** of work.",
+   "floor": false,
+   "elements": [
+    {
+     "type": "pill",
+     "text": "625 HOURS",
+     "y": 1490,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "line": "And that's before taxes. Before rent. Before you spend a single dollar of it.",
+   "caption": "And that's before taxes. Before rent. Before you spend a *single* dollar of it.",
+   "elements": [
+    {
+     "type": "you",
+     "x": 540,
+     "at": 0.1,
+     "alpha": 0.55
+    },
+    {
+     "type": "icon",
+     "name": "bill",
+     "x": 540,
+     "y": 900,
+     "scale": 1.0,
+     "at": 0.3,
+     "cross_at": 2.6
+    }
+   ]
+  },
+  {
+   "line": "But here's what nobody tells you about the first ten K.",
+   "caption": "But here's what *nobody* tells you about the first 10K.",
+   "elements": [
+    {
+     "type": "you",
+     "x": 540,
+     "at": 0.1
+    },
+    {
+     "type": "icon",
+     "name": "magnifier",
+     "x": 540,
+     "y": 900,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "line": "Once it's invested, that money starts working too.",
+   "caption": "Once it's invested, that money starts *working* too.",
+   "floor": false,
+   "elements": [
+    {
+     "type": "curve",
+     "kind": "exp",
+     "x0": 110,
+     "x1": 970,
+     "y": 1330,
+     "h": 620,
+     "at": 0.2,
+     "draw_dur": 2.2,
+     "span": 5,
+     "rider": {
+      "from": 0.03,
+      "to": 0.9,
+      "at": 2.6,
+      "dur": 26,
+      "scale": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "line": "At around seven percent a year, ten thousand dollars can earn about seven hundred dollars a year. Without you lifting a finger.",
+   "caption": "At around 7% a year, $10K can earn about **$700** a year. Without you lifting a *finger.*",
+   "floor": false,
+   "elements": [
+    {
+     "type": "counter",
+     "value": 700,
+     "from": 0,
+     "prefix": "$",
+     "label": "per year",
+     "x": 330,
+     "y": 820,
+     "size": 100,
+     "at": 2.6
+    },
+    {
+     "type": "label",
+     "text": "Assumes ~7%/yr. Not guaranteed.",
+     "x": 540,
+     "y": 1440,
+     "size": 22,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "line": "At a hundred thousand, that same rate is about seven thousand dollars a year.",
+   "caption": "At $100K, that same rate is about **$7,000** a year.",
+   "floor": false,
+   "elements": [
+    {
+     "type": "counter",
+     "value": 7000,
+     "from": 700,
+     "prefix": "$",
+     "label": "per year",
+     "x": 330,
+     "y": 820,
+     "size": 100,
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "line": "That's your money making money. Without asking for your hours.",
+   "caption": "That's your money making *money.* Without asking for your hours.",
+   "floor": false,
+   "elements": [
+    {
+     "type": "pill",
+     "text": "Money making money",
+     "x": 540,
+     "y": 1450,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "line": "So the first ten K feels impossible, because you're the only engine.",
+   "caption": "So the first 10K feels **impossible,** because you're the *only* engine.",
+   "floor": false,
+   "elements": []
+  },
+  {
+   "line": "Every ten K after that comes faster. Because now, you're not working alone.",
+   "caption": "Every 10K after that comes *faster.* Because now, you're not working **alone.**",
+   "elements": [
+    {
+     "type": "bars",
+     "y": 760,
+     "at": 0.4,
+     "items": [
+      {
+       "label": "1st $10K",
+       "fill": 1.0
+      },
+      {
+       "label": "2nd $10K",
+       "fill": 0.7
+      },
+      {
+       "label": "3rd $10K",
+       "fill": 0.5
+      },
+      {
+       "label": "4th $10K",
+       "fill": 0.38
+      }
+     ]
+    },
+    {
+     "type": "label",
+     "text": "time it takes",
+     "x": 540,
+     "y": 1300,
+     "size": 22,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "line": "So stop asking how to get rich. Ask how to get your first ten K. Follow for more money moves.",
+   "caption": "So stop asking how to get *rich.* Ask how to get your **first 10K.** Follow for more money moves.",
+   "elements": [
+    {
+     "type": "you",
+     "x": 540,
+     "at": 0.1,
+     "prop": "crown"
+    },
+    {
+     "type": "icon",
+     "name": "box",
+     "text": "10K",
+     "x": 540,
+     "y": 1120,
+     "scale": 0.8,
+     "at": 0.8
+    },
+    {
+     "type": "pill",
+     "text": "Follow for more",
+     "y": 1500,
+     "at": 3.5
+    }
+   ]
+  }
+ ]
+}

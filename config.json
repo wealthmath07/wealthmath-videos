@@ -1,184 +1,225 @@
 {
-  "timezone": "America/Denver",
-  "post_times": [
-    "07:00",
-    "08:00",
-    "09:30",
-    "10:30",
-    "12:00",
-    "13:00",
-    "14:30",
-    "15:30",
-    "17:00",
-    "18:00",
-    "19:30",
-    "21:00"
-  ],
-  "beats": [
-    "house_deep",
-    "house_piano",
-    "house_funky"
-  ],
-  "voices": [
-    {
-      "name": "Tessa",
-      "gender": "female",
-      "id": "6ccbfb76-1fc6-48f7-b71d-91ac6298247b"
-    },
-    {
-      "name": "Jameson",
-      "gender": "male",
-      "id": "a5136bf9-224c-4d76-b823-52bd5efcffcc"
-    },
-    {
-      "name": "Skylar",
-      "gender": "female",
-      "id": "db6b0ed5-d5d3-463d-ae85-518a07d3c2b4"
-    },
-    {
-      "name": "Carson",
-      "gender": "male",
-      "id": "4df027cb-2920-4a1f-8c34-f21529d5c3fe"
-    },
-    {
-      "name": "Clementine",
-      "gender": "female",
-      "id": "4111bc29-d7ff-4a15-90db-819f7b4f7706"
-    },
-    {
-      "name": "Edric",
-      "gender": "male",
-      "id": "921034a2-aace-4ef7-87b1-b9bc455c9a15"
-    },
-    {
-      "name": "Claudia",
-      "gender": "female",
-      "id": "f80e7298-93f5-46d0-86f2-b8f29cfc88bd"
-    },
-    {
-      "name": "Kyle",
-      "gender": "male",
-      "id": "c961b81c-a935-4c17-bfb3-ba2239de8c2f"
-    },
-    {
-      "name": "Marian",
-      "gender": "female",
-      "id": "26403c37-80c1-4a1a-8692-540551ca2ae5"
-    },
-    {
-      "name": "Jacqueline",
-      "gender": "female",
-      "id": "9626c31c-bec5-4cca-baa8-f8ba9e84c8bc"
-    }
-  ],
-  "speko": {
-    "provider": "cartesia",
-    "language": "en-US"
+ "timezone": "America/Denver",
+ "post_times": [
+  "07:00",
+  "08:00",
+  "09:30",
+  "10:30",
+  "12:00",
+  "13:00",
+  "14:30",
+  "15:30",
+  "17:00",
+  "18:00",
+  "19:30",
+  "21:00"
+ ],
+ "beats": [
+  "cinematic_piano",
+  "cinematic_dark"
+ ],
+ "voices": [
+  {
+   "name": "Onyx",
+   "gender": "male",
+   "id": "onyx"
   },
-  "buffer": {
-    "organization_id": "6b172753736e7d93004db20c",
-    "tiktok_channel_id": "6b172ae75ead0a865d4c6d5b"
+  {
+   "name": "Ash",
+   "gender": "male",
+   "id": "ash"
   },
-  "github_raw_base": "https://raw.githubusercontent.com/wealthmath07/wealthmath-videos/main/videos/",
-  "hashtags_always": [
-    "#wealthmath",
-    "#financetok",
-    "#personalfinance"
+  {
+   "name": "Sage",
+   "gender": "female",
+   "id": "sage"
+  },
+  {
+   "name": "Echo",
+   "gender": "male",
+   "id": "echo"
+  },
+  {
+   "name": "Ballad",
+   "gender": "male",
+   "id": "ballad"
+  },
+  {
+   "name": "Coral",
+   "gender": "female",
+   "id": "coral"
+  }
+ ],
+ "speko": {
+  "provider": "cartesia",
+  "language": "en-US"
+ },
+ "buffer": {
+  "organization_id": "6b172753736e7d93004db20c",
+  "tiktok_channel_id": "6b172ae75ead0a865d4c6d5b"
+ },
+ "github_raw_base": "https://raw.githubusercontent.com/wealthmath07/wealthmath-videos/main/videos/",
+ "hashtags_always": [
+  "#wealthmath",
+  "#financetok",
+  "#personalfinance"
+ ],
+ "manual_topics": [
+  "why rich people rent",
+  "$5/day for 40 years",
+  "build credit the right way",
+  "5 money moves before 20"
+ ],
+ "posts_per_day": 6,
+ "slot_sets": [
+  [
+   "07:00",
+   "09:30",
+   "12:00",
+   "14:30",
+   "17:00",
+   "19:30"
   ],
-  "manual_topics": [
-    "why rich people rent",
-    "$5/day for 40 years",
-    "build credit the right way",
-    "5 money moves before 20"
-  ],
-  "posts_per_day": 6,
-  "slot_sets": [
-    [
-      "07:00",
-      "09:30",
-      "12:00",
-      "14:30",
-      "17:00",
-      "19:30"
-    ],
-    [
-      "08:00",
-      "10:30",
-      "13:00",
-      "15:30",
-      "18:00",
-      "21:00"
-    ]
-  ],
-  "topic_queue": [
-    "why your first paycheck is smaller than you think",
-    "employer 401(k) match is free money",
-    "the buy now pay later trap",
-    "how a million dollars actually breaks down (1,000 customers x $1,000)",
-    "hourly pay vs getting paid for results",
-    "revenue is not profit (what businesses actually keep)",
-    "the $25 an hour illusion (gross vs take-home) | hook: Making $25 an hour doesn't mean you can afford a $25-an-hour lifestyle.",
-    "the 50/30/20 budget",
-    "the subscription leak | hook: You're not broke because of Netflix. You're broke because nothing gets audited.",
-    "the minimum payment trap on credit cards",
-    "the fake $10,000 month (revenue vs profit vs taxes) | hook: Someone making $10,000 a month can still be one bad month away from panic.",
-    "index funds vs picking stocks",
-    "the raise that disappears (lifestyle creep math) | hook: Getting a raise won't make you richer if your lifestyle gets promoted too.",
-    "inflation eats cash",
-    "the weekend side hustle experiment | hook: You don't need to quit your job to find out if your side hustle can make money.",
-    "car payments vs paying cash",
-    "the car payment trap ($700 vs $300 payment) | hook: That $700 car payment isn't costing you $700. It's costing you options.",
-    "lifestyle creep",
-    "the price of staying underpaid ($18 vs $22/hr) | hook: Staying underpaid for three years can cost more than the vacation you're saving for.",
-    "why your boss makes more off your hour than you do",
-    "the flat tire test (emergency fund math) | hook: One flat tire can expose a financial plan that's been pretending to work.",
-    "turning one skill into $1,000 a month"
-  ],
-  "music_volume": 0.32,
-  "tones": [
-    "hook-serious",
-    "edu-math",
-    "hook-funny",
-    "edu-serious",
-    "hook-serious",
-    "edu-funny"
-  ],
-  "hook_queue": [
-    "The kid everyone called a larper in high school is probably the richest one now.",
-    "If you and your bro competed to see who could make the most money in 2027, you'd actually see some fucking results.",
-    "The kid who cheated on every test is going to be richer than you. Not because cheating is good, but because he figured out what you never did.",
-    "The first person in your friend group to look rich might be the brokest.",
-    "Your friend who doesn't go out anymore isn't boring. He's building.",
-    "The kid who disappeared after graduation might be the one you end up working for.",
-    "If your group chat talked about money as much as it talks about girls, y'all would be rich.",
-    "Bro bought a $900 hoodie to look successful while his bank account is fighting for its life.",
-    "The guy flexing the leased BMW and the guy driving the 2009 Corolla. Guess who actually has money.",
-    "Every night you waste scrolling, someone your age is learning how to replace your paycheck.",
-    "Everyone wants to be rich at 30. Nobody wants to be boring at 20.",
-    "The guy with 100,000 followers might be making less than the guy with 100 customers.",
-    "Nobody's checking on the guy who skipped the party to work a double. They will be in five years.",
-    "Bro calls himself a future CEO but hasn't finished a single task this week.",
-    "Your 9 to 5 isn't the problem. What you do from 5 to 9 is.",
-    "The smartest person in your class can still get out-earned by the person who learns to sell.",
-    "Somebody your age just bought their first rental property. You just bought another hoodie.",
-    "He's watched 400 motivational videos and is still waiting to feel motivated.",
-    "The kid who worked every weekend in high school while you were out is about to lap everyone.",
-    "You don't need another video about getting rich. You need to finish something.",
-    "The most dangerous person in your class is the one quietly saving 30% of every paycheck.",
-    "Bro wants passive income but gets exhausted watching a 12-minute video about it.",
-    "The teacher who said you'd never amount to anything never heard of compound interest.",
-    "Every birthday he says this is his year, then spends the first paycheck celebrating.",
-    "Your ex is going to see you in 5 years and wonder what happened. Here's what happened.",
-    "Bro has made $47 trading and is already shopping for a Lamborghini."
-  ],
-  "cuss_slot_sets": [
-    [
-      2,
-      5
-    ],
-    [
-      0,
-      3
-    ]
+  [
+   "08:00",
+   "10:30",
+   "13:00",
+   "15:30",
+   "18:00",
+   "21:00"
   ]
+ ],
+ "topic_queue": [
+  "why your first paycheck is smaller than you think",
+  "employer 401(k) match is free money",
+  "the buy now pay later trap",
+  "how a million dollars actually breaks down (1,000 customers x $1,000)",
+  "hourly pay vs getting paid for results",
+  "revenue is not profit (what businesses actually keep)",
+  "the $25 an hour illusion (gross vs take-home) | hook: Making $25 an hour doesn't mean you can afford a $25-an-hour lifestyle.",
+  "the 50/30/20 budget",
+  "the subscription leak | hook: You're not broke because of Netflix. You're broke because nothing gets audited.",
+  "the minimum payment trap on credit cards",
+  "the fake $10,000 month (revenue vs profit vs taxes) | hook: Someone making $10,000 a month can still be one bad month away from panic.",
+  "index funds vs picking stocks",
+  "the raise that disappears (lifestyle creep math) | hook: Getting a raise won't make you richer if your lifestyle gets promoted too.",
+  "inflation eats cash",
+  "the weekend side hustle experiment | hook: You don't need to quit your job to find out if your side hustle can make money.",
+  "car payments vs paying cash",
+  "the car payment trap ($700 vs $300 payment) | hook: That $700 car payment isn't costing you $700. It's costing you options.",
+  "lifestyle creep",
+  "the price of staying underpaid ($18 vs $22/hr) | hook: Staying underpaid for three years can cost more than the vacation you're saving for.",
+  "why your boss makes more off your hour than you do",
+  "the flat tire test (emergency fund math) | hook: One flat tire can expose a financial plan that's been pretending to work.",
+  "turning one skill into $1,000 a month"
+ ],
+ "music_volume": 0.42,
+ "tones": [
+  "hook-serious",
+  "edu-math",
+  "hook-funny",
+  "edu-serious",
+  "hook-serious",
+  "edu-funny"
+ ],
+ "hook_queue": [
+  "The kid everyone called a larper in high school is probably the richest one now.",
+  "If you and your bro competed to see who could make the most money in 2027, you'd actually see some fucking results.",
+  "The kid who cheated on every test is going to be richer than you. Not because cheating is good, but because he figured out what you never did.",
+  "The first person in your friend group to look rich might be the brokest.",
+  "Your friend who doesn't go out anymore isn't boring. He's building.",
+  "The kid who disappeared after graduation might be the one you end up working for.",
+  "If your group chat talked about money as much as it talks about girls, y'all would be rich.",
+  "Bro bought a $900 hoodie to look successful while his bank account is fighting for its life.",
+  "The guy flexing the leased BMW and the guy driving the 2009 Corolla. Guess who actually has money.",
+  "Every night you waste scrolling, someone your age is learning how to replace your paycheck.",
+  "Everyone wants to be rich at 30. Nobody wants to be boring at 20.",
+  "The guy with 100,000 followers might be making less than the guy with 100 customers.",
+  "Nobody's checking on the guy who skipped the party to work a double. They will be in five years.",
+  "Bro calls himself a future CEO but hasn't finished a single task this week.",
+  "Your 9 to 5 isn't the problem. What you do from 5 to 9 is.",
+  "The smartest person in your class can still get out-earned by the person who learns to sell.",
+  "Somebody your age just bought their first rental property. You just bought another hoodie.",
+  "He's watched 400 motivational videos and is still waiting to feel motivated.",
+  "The kid who worked every weekend in high school while you were out is about to lap everyone.",
+  "You don't need another video about getting rich. You need to finish something.",
+  "The most dangerous person in your class is the one quietly saving 30% of every paycheck.",
+  "Bro wants passive income but gets exhausted watching a 12-minute video about it.",
+  "The teacher who said you'd never amount to anything never heard of compound interest.",
+  "Every birthday he says this is his year, then spends the first paycheck celebrating.",
+  "Your ex is going to see you in 5 years and wonder what happened. Here's what happened.",
+  "Bro has made $47 trading and is already shopping for a Lamborghini."
+ ],
+ "cuss_slot_sets": [
+  [
+   2,
+   5
+  ],
+  [
+   0,
+   3
+  ]
+ ],
+ "voices_old_cartesia": [
+  {
+   "name": "Tessa",
+   "gender": "female",
+   "id": "6ccbfb76-1fc6-48f7-b71d-91ac6298247b"
+  },
+  {
+   "name": "Jameson",
+   "gender": "male",
+   "id": "a5136bf9-224c-4d76-b823-52bd5efcffcc"
+  },
+  {
+   "name": "Skylar",
+   "gender": "female",
+   "id": "db6b0ed5-d5d3-463d-ae85-518a07d3c2b4"
+  },
+  {
+   "name": "Carson",
+   "gender": "male",
+   "id": "4df027cb-2920-4a1f-8c34-f21529d5c3fe"
+  },
+  {
+   "name": "Clementine",
+   "gender": "female",
+   "id": "4111bc29-d7ff-4a15-90db-819f7b4f7706"
+  },
+  {
+   "name": "Edric",
+   "gender": "male",
+   "id": "921034a2-aace-4ef7-87b1-b9bc455c9a15"
+  },
+  {
+   "name": "Claudia",
+   "gender": "female",
+   "id": "f80e7298-93f5-46d0-86f2-b8f29cfc88bd"
+  },
+  {
+   "name": "Kyle",
+   "gender": "male",
+   "id": "c961b81c-a935-4c17-bfb3-ba2239de8c2f"
+  },
+  {
+   "name": "Marian",
+   "gender": "female",
+   "id": "26403c37-80c1-4a1a-8692-540551ca2ae5"
+  },
+  {
+   "name": "Jacqueline",
+   "gender": "female",
+   "id": "9626c31c-bec5-4cca-baa8-f8ba9e84c8bc"
+  }
+ ],
+ "tts": {
+  "model": "gpt-4o-mini-tts",
+  "provider": "openai",
+  "speed": 0.95,
+  "instructions": {
+   "default": "Calm, deep, intimate late-night documentary narrator. Slow, deliberate pace. Short dramatic pauses between phrases. Quietly confident, never salesy or excited.",
+   "funny": "Calm, dry, deadpan late-night narrator. Slow, deliberate pace with short pauses before the punchline. Understated and quietly amused, never loud, salesy or excited."
+  }
+ },
+ "renderer": "wm/story2.py"
 }

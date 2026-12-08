@@ -316,10 +316,42 @@ def house(seconds, rng, variant):
     return 0.95 * drums + 0.8 * bass * pump + 0.75 * keys * pump
 
 
+def cinematic(seconds, rng, variant):
+    """Soft cinematic bed like the viral explainer refs: slow felt-piano arpeggios over warm pads,
+    a sub swell each bar, light ticking hats (from bar 3), lots of reverb. ~80 BPM."""
+    beat = 60 / 80
+    bar = beat * 4
+    n = int((seconds + 3) * SR)
+    keys, pads, low, perc = np.zeros(n), np.zeros(n), np.zeros(n), np.zeros(n)
+    if variant == 'piano':      # Am - F - C - G  (hopeful, reflective)
+        prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]
+    else:                       # dark: Dm - Bb - F - C/E  (tense, moody)
+        prog = [[50, 53, 57], [46, 50, 53], [53, 57, 60], [52, 55, 60]]
+    for b in range(int(seconds / bar) + 2):
+        t0, ch = b * bar, prog[b % 4]
+        fr = [midi(x) for x in ch]
+        add(pads, pad([f / 2 for f in fr] + [fr[0]], bar + 0.4, 700), t0, 0.5)
+        add(low, np.sin(2 * np.pi * midi(ch[0] - 24) * np.arange(int(bar * SR)) / SR) * decay(int(bar * SR), 2.2, 0.3), t0, 0.35)
+        arp = [fr[0] * 2, fr[1] * 2, fr[2] * 2, fr[1] * 2, fr[0] * 4, fr[2] * 2, fr[1] * 2, fr[2] * 2]
+        for q, f in enumerate(arp):
+            g = 0.32 if q % 2 == 0 else 0.22
+            add(keys, piano([f], beat * 1.6, 0.9), t0 + q * beat / 2 + rng.uniform(0, 0.012), g)
+        if b >= 2:
+            for q in range(8):
+                add(perc, hat(rng), t0 + q * beat / 2, 0.05 if q % 2 else 0.08)
+            add(perc, lp(kick(True), 160), t0, 0.35)
+            add(perc, lp(kick(True), 160), t0 + 2.5 * beat, 0.25)
+    keys = lp(keys, 3200) + 0.55 * reverb(keys, rng, 3.0, 0.9)
+    pads = pads + 0.4 * reverb(pads, rng, 3.0, 1.2)
+    return 0.8 * keys + 0.6 * pads + 0.7 * low + perc
+
+
 STYLES = {'lux_trap': lux_trap, 'lofi': lofi, 'hype': hype,
           'house_deep': lambda s, r: house(s, r, 'deep'),
           'house_piano': lambda s, r: house(s, r, 'piano'),
-          'house_funky': lambda s, r: house(s, r, 'funky')}
+          'house_funky': lambda s, r: house(s, r, 'funky'),
+          'cinematic_piano': lambda s, r: cinematic(s, r, 'piano'),
+          'cinematic_dark': lambda s, r: cinematic(s, r, 'dark')}
 
 
 def make(style, seconds, seed=0):
