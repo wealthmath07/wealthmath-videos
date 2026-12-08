@@ -46,6 +46,14 @@ common myths, a surprising stat), and pick an angle that's different from the la
 log.csv. Never repeat the same structure twice in a row (rotate between a story, a myth vs. fact,
 a "3 mistakes" list, a math reveal, and a before/after).
 
+## Beat sheet (every video)
+0-2 s hook (no intro) → 2-12 s setup (who + what they want) → 12-35 s contrast (two paths / the math)
+→ 35-55 s turning point (the consequence or the number that changes everything) → 55-68 s lesson
+(true, no guaranteed wealth) → final line: one short command, said after a beat of silence.
+If a `suggested_topic` contains "| hook:", use that hook as the first line (rewording is OK).
+Recurring series labels for the first scene's `title`: mindset stories "YOU VS EVERYONE", money math
+"THE REAL COST", funny roasts "BRO THINKS…". This helps viewers recognize the series.
+
 ## Tone mix
 1. **Serious/mindset story** — quiet, cinematic: lane, solo + rain, stickers ("THE QUIET LEAD").
 2. **Money math** — stage + networth chart, counters, real numbers.
