@@ -123,11 +123,27 @@
   ],
   "music_volume": 0.32,
   "tones": [
-    "serious",
-    "math",
-    "funny",
-    "serious",
-    "math",
-    "funny"
+    "hook-serious",
+    "edu-math",
+    "hook-funny",
+    "edu-serious",
+    "hook-serious",
+    "edu-funny"
+  ],
+  "hook_queue": [
+    "The kid everyone called a larper in high school is probably the richest one now.",
+    "If you and your bro competed to see who could make the most money in 2027, you'd actually see some fucking results.",
+    "The kid who cheated on every test is going to be richer than you. Not because cheating is good, but because he figured out what you never did.",
+    "Your friend who doesn't go out anymore isn't boring. He's building.",
+    "If your group chat talked about money as much as it talks about girls, y'all would be rich.",
+    "The guy flexing the leased BMW and the guy driving the 2009 Corolla. Guess who actually has money.",
+    "Everyone wants to be rich at 30. Nobody wants to be boring at 20.",
+    "Nobody's checking on the guy who skipped the party to work a double. They will be in five years.",
+    "Your 9 to 5 isn't the problem. What you do from 5 to 9 is.",
+    "Somebody your age just bought their first rental property. You just bought another hoodie.",
+    "The kid who worked every weekend in high school while you were out is about to lap everyone.",
+    "The most dangerous person in your class is the one quietly saving 30% of every paycheck.",
+    "The teacher who said you'd never amount to anything never heard of compound interest.",
+    "Your ex is going to see you in 5 years and wonder what happened. Here's what happened."
   ]
 }

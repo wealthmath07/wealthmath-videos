@@ -31,7 +31,20 @@ appear word-by-word in sync with the voice. Example: `specs/2026-12-08-let-them-
   scene with `"caption_mode": "word"` or for the whole video at the top level. Use it for
   fast, funny, or hype videos.
 
-## Tone mix (rotate across the 3 daily videos)
+## Two video types (the plan's `tone` says which: `hook-…` or `edu-…`)
+**Hook videos (`hook-serious`, `hook-funny`):** start from a provocative, relatable hook line, which is
+the `suggested_topic`. Use it (almost) word for word as the first 3 seconds, with BIG punch words.
+Then tell the story behind it (why the "larper"/"cheater"/"quiet kid" wins), and land on a
+real money lesson (saving rate, investing early, skills, side income, avoiding payments).
+Voice: Gen-Z, a little savage, confident, never preachy. Roast habits, not people. Swearing is OK
+only when it's in Alfonso's hook (TikTok may show it to fewer people). Facts still have to be true.
+**Edu videos (`edu-math`, `edu-serious`, `edu-funny`):** teach one concrete money topic. RESEARCH
+FIRST: do 2-4 web searches on the topic (current numbers and limits for this year, recent news,
+common myths, a surprising stat), and pick an angle that's different from the last 20 topics in
+log.csv. Never repeat the same structure twice in a row (rotate between a story, a myth vs. fact,
+a "3 mistakes" list, a math reveal, and a before/after).
+
+## Tone mix
 1. **Serious/mindset story** — quiet, cinematic: lane, solo + rain, stickers ("THE QUIET LEAD").
 2. **Money math** — stage + networth chart, counters, real numbers.
 3. **Funny** — self-aware, relatable roast of bad money habits: word captions + moon/stage,

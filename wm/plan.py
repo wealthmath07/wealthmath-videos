@@ -39,6 +39,7 @@ def nxt():
     day_set = sets[now.date().toordinal() % len(sets)]
     used = CFG.get('manual_topics', []) + [r['topic'] for r in rows()]
     queue = [t for t in CFG.get('topic_queue', []) if t not in used]
+    hooks = [t for t in CFG.get('hook_queue', []) if t not in used]
     plans = []
     for k in range(CFG.get('posts_per_day', 1)):
         n = base + k
@@ -52,7 +53,10 @@ def nxt():
                       'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
                       'tone': CFG.get('tones', ['any'])[k % len(CFG.get('tones', ['any']))],
                       'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
-                      'suggested_topic': queue[k] if k < len(queue) else None})
+                      'suggested_topic': None})
+    for p in plans:
+        q = hooks if p['tone'].startswith('hook') else queue
+        p['suggested_topic'] = q.pop(0) if q else None
     print(json.dumps({'posts': plans, 'used_topics': used}, indent=2))
 
 

@@ -15,7 +15,8 @@ Run all Python with `python3 -I`.
 1. **Plan:** `python3 -I wm/plan.py next` → gives `posts` (one plan per video for today:
    `n`, voice (+ id), beat, seed, post time / `due_at`) and the topics already used.
    **Do steps 2-9 once for EACH post in `posts`** (6 per day), each with a different topic.
-   Each post has a `tone` (serious / math / funny), so write it in that tone (see "Tone mix" in STORY_SPEC.md)
+   Each post has a `tone` (hook-serious / hook-funny / edu-math / edu-serious / edu-funny), so write it
+   that way (see "Two video types" + "Tone mix" in STORY_SPEC.md); edu videos need web research first
    and log it. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
    Finish and schedule each video before starting the next, so one failure doesn't block the rest.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
@@ -25,7 +26,7 @@ Run all Python with `python3 -I`.
    (story style is the default; `SPEC.md` is the old text-card style, only if Alfonso asks):
    - 9-13 scenes, 55-75 s total (≈ 150-200 spoken words). Strong hook in scene 1
      (curiosity, a surprising number, or "most people get this wrong"). Second-person
-     story framing, the viewer is the white figure.
+     story framing, the viewer is the white figure. For hook videos, the hook IS the first line.
    - Plain, punchy spoken lines. Numbers written as words in `line` (voice reads them),
      as digits on screen.
    - **Facts must be accurate.** Check any number you aren't sure of with a web search.
