@@ -1,0 +1,317 @@
+{
+ "style": "story",
+ "title": "The Larper Wins",
+ "topic": "The kid everyone called a larper in high school is probably the richest one now.",
+ "beat": "house_funky",
+ "seed": 17,
+ "music_volume": 0.7,
+ "accent": "blue",
+ "caption": "The kid everyone called a larper is probably winning now. Who was the 'weird kid' at your school, and what are they doing now? 👇\n#wealthmath #financetok #personalfinance #moneymindset #sidehustle #genz",
+ "scenes": [
+  {
+   "title": "YOU VS EVERYONE",
+   "line": "The kid everyone called a larper in high school? He's probably the richest one now.",
+   "caption": "The kid everyone called a **larper** in high school? He's probably the *richest* one now.",
+   "visual": {
+    "kind": "crowd",
+    "count": 11
+   },
+   "extras": [
+    {
+     "type": "bubble",
+     "text": "larper lmao",
+     "x": 300,
+     "y": 860,
+     "at": 1.4
+    },
+    {
+     "type": "bubble",
+     "text": "bro is cringe",
+     "x": 790,
+     "y": 930,
+     "at": 2.3
+    }
+   ]
+  },
+  {
+   "title": "THE WEIRD KID",
+   "line": "Because while everyone else was trying to look cool, he was busy being weird on purpose.",
+   "caption": "Because while everyone else was trying to look *cool,* he was busy being **weird** on purpose.",
+   "visual": {
+    "kind": "crowd",
+    "count": 11,
+    "crowd_fade_at": 1.2,
+    "you_ahead": 0.3
+   },
+   "extras": [
+    {
+     "type": "tag",
+     "text": "Not cool. On purpose.",
+     "dy": -220,
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "title": "HIS SIDE QUESTS",
+   "line": "He sold stuff at lunch. He fixed people's phones. He started a channel nobody watched.",
+   "visual": {
+    "kind": "strings",
+    "labels": [
+     "Lunch sales",
+     "Phone repair",
+     "0 views"
+    ],
+    "ats": [
+     0.4,
+     1.9,
+     3.4
+    ]
+   }
+  },
+  {
+   "title": "THE CROWD",
+   "line": "Everyone laughed. Bro thinks he's a businessman.",
+   "caption": "Everyone laughed. *Bro thinks* he's a **businessman.**",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 540,
+    "spotlight": true,
+    "groups": [
+     {
+      "x": 220,
+      "n": 3,
+      "label": "the cool kids",
+      "at": 0.2
+     },
+     {
+      "x": 860,
+      "n": 3,
+      "label": "also them",
+      "at": 0.5
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "bubble",
+     "text": "haha",
+     "x": 220,
+     "y": 900,
+     "at": 0.6
+    },
+    {
+     "type": "bubble",
+     "text": "ceo of nothing",
+     "x": 840,
+     "y": 860,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "title": "WHAT HE LEARNED",
+   "line": "But every time they laughed, he learned something they didn't. How to sell. How to talk to strangers. How to finish.",
+   "caption": "But every time they laughed, he *learned* something they didn't. How to sell. How to talk to strangers. **How to finish.**",
+   "visual": {
+    "kind": "lane",
+    "trail": true,
+    "you_ahead": 0.5,
+    "scroll": 70
+   },
+   "extras": [
+    {
+     "type": "stairs",
+     "n": 3,
+     "x": 540,
+     "y": 1300,
+     "at": 3.2,
+     "stagger": 1.0
+    }
+   ]
+  },
+  {
+   "title": "LOOKING RICH",
+   "line": "Meanwhile, the cool kids spent their first paychecks trying to look rich. Shoes. A car payment. Bottle service.",
+   "caption": "Meanwhile, the cool kids spent their first paychecks trying to *look* rich. Shoes. A car payment. **Bottle service.**",
+   "visual": {
+    "kind": "strings",
+    "labels": [
+     "Shoes",
+     "Car note",
+     "Bottles"
+    ],
+    "ats": [
+     3.4,
+     4.2,
+     5.0
+    ]
+   }
+  },
+  {
+   "title": "THE DIFFERENCE",
+   "line": "Looking rich and being rich are opposites. One spends money. The other keeps it.",
+   "caption": "Looking rich and being rich are **opposites.** One *spends* money. The other *keeps* it.",
+   "visual": {
+    "kind": "solo",
+    "rings": true,
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "LOOKING RICH",
+       "value": "OUT",
+       "sub": "spends it"
+      },
+      {
+       "label": "BEING RICH",
+       "value": "IN",
+       "highlight": true,
+       "sub": "keeps it"
+      }
+     ],
+     "symbol": "≠",
+     "y": 1050,
+     "at": 2.6,
+     "stagger": 1.2
+    }
+   ]
+  },
+  {
+   "title": "5 YEARS LATER",
+   "line": "Fast forward five years.",
+   "caption": "Fast forward **five years.**",
+   "visual": {
+    "kind": "lane",
+    "trail": true,
+    "scroll": 160
+   },
+   "extras": [
+    {
+     "type": "counter",
+     "label": "Age",
+     "from": 17,
+     "value": 22,
+     "x": 270,
+     "y": 900,
+     "at": 0.2,
+     "count_dur": 1.6
+    }
+   ]
+  },
+  {
+   "title": "MEANWHILE",
+   "line": "The cool kids have a car note and a credit card balance. The larper has skills people pay for, and savings that keep growing.",
+   "caption": "The cool kids have a *car note* and a credit card balance. The larper has **skills** people pay for, and savings that keep growing.",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 760,
+    "spotlight": true,
+    "groups": [
+     {
+      "x": 260,
+      "n": 3,
+      "label": "car note + card debt",
+      "at": 0.3
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "tag",
+     "text": "Skills + savings",
+     "x": 760,
+     "y": 1000,
+     "at": 4.4,
+     "money": true
+    }
+   ]
+  },
+  {
+   "title": "THE CRINGE TAX",
+   "line": "He didn't get lucky. He just paid the cringe tax early, when it was cheap.",
+   "caption": "He didn't get *lucky.* He just paid the **cringe tax** early, when it was cheap.",
+   "visual": {
+    "kind": "solo",
+    "rings": true,
+    "money": true
+   },
+   "extras": [
+    {
+     "type": "sticker",
+     "text": "The cringe\ntax",
+     "y": 1420,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "title": "WHY EARLY WINS",
+   "line": "Looking dumb at sixteen costs you nothing. Waiting until thirty to start costs you years.",
+   "caption": "Looking dumb at *16* costs you **nothing.** Waiting until 30 to start costs you *years.*",
+   "visual": {
+    "kind": "solo",
+    "rain": true,
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "START AT 16",
+       "value": "$0",
+       "sub": "a little cringe"
+      },
+      {
+       "label": "START AT 30",
+       "value": "YRS",
+       "sub": "lost"
+      }
+     ],
+     "symbol": "vs",
+     "y": 1080,
+     "at": 1.0,
+     "stagger": 2.2
+    }
+   ]
+  },
+  {
+   "title": "YOUR MOVE",
+   "line": "So start the weird thing. Sell the thing. Post the thing. Save what you make.",
+   "caption": "So start the *weird* thing. Sell the thing. Post the thing. **Save what you make.**",
+   "visual": {
+    "kind": "lane",
+    "trail": true,
+    "you_ahead": 0.7,
+    "scroll": 90
+   },
+   "extras": [
+    {
+     "type": "calendar",
+     "days": 30,
+     "checked": 30,
+     "label": "Day 1 → Day 30",
+     "y": 1150,
+     "at": 0.6,
+     "stagger": 0.1
+    }
+   ]
+  },
+  {
+   "title": "LET THEM LAUGH",
+   "line": "Let them laugh. Follow for more money moves.",
+   "caption": "**Let them laugh.** Follow for more money moves.",
+   "visual": {
+    "kind": "solo",
+    "crowd_below": true,
+    "money": true
+   }
+  }
+ ]
+}
