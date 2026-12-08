@@ -1,0 +1,310 @@
+{
+ "style": "story",
+ "title": "The Free Money Match",
+ "topic": "employer 401(k) match is free money",
+ "beat": "house_funky",
+ "seed": 38,
+ "music_volume": 0.38,
+ "accent": "blue",
+ "caption": "Skipping your 401(k) match is turning down a raise. 💰 Does your job offer a match? Do you know what it is? 👇\n#wealthmath #financetok #personalfinance #401k #retirement #firstjob #moneytips",
+ "scenes": [
+  {
+   "title": "FREE MONEY",
+   "line": "Imagine your boss offered you a raise, and you said no thanks. That's what skipping your four-oh-one-k match is.",
+   "caption": "Imagine your boss offered you a **raise,** and you said *no thanks.* That's what skipping your 401(k) match is.",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 360,
+    "spotlight": true,
+    "groups": [
+     {
+      "x": 760,
+      "n": 1,
+      "label": "your boss",
+      "at": 0.3
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "bubble",
+     "text": "here's a raise",
+     "x": 760,
+     "y": 980,
+     "at": 1.4
+    },
+    {
+     "type": "bubble",
+     "text": "nah i'm good",
+     "x": 360,
+     "y": 980,
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "title": "HOW IT WORKS",
+   "line": "Here's how a match works. You put part of your paycheck into your four-oh-one-k, and your employer adds money on top.",
+   "caption": "Here's how a match works. You put part of your paycheck into your 401(k), and your employer adds **money on top.**",
+   "visual": {
+    "kind": "solo",
+    "rings": true
+   },
+   "extras": [
+    {
+     "type": "tag",
+     "text": "Your money",
+     "x": 300,
+     "y": 1320,
+     "at": 1.8
+    },
+    {
+     "type": "tag",
+     "text": "+ Their money",
+     "x": 780,
+     "y": 1320,
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "title": "A COMMON MATCH",
+   "line": "A common setup: they add fifty cents for every dollar you put in, up to six percent of your pay.",
+   "caption": "A common setup: they add **50¢** for every dollar you put in, up to *6%* of your pay.",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "YOU PUT IN",
+       "value": "$1"
+      },
+      {
+       "label": "THEY ADD",
+       "value": "50¢",
+       "highlight": true
+      }
+     ],
+     "symbol": "→",
+     "y": 950,
+     "at": 1.4,
+     "stagger": 1.2
+    },
+    {
+     "type": "progress",
+     "label": "Matched up to",
+     "from": 0,
+     "to": 6,
+     "y": 1350,
+     "at": 4.0,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "title": "YOUR PART",
+   "line": "Say you make forty thousand a year. You put in six percent. That's twenty-four hundred dollars.",
+   "caption": "Say you make **$40,000** a year. You put in 6%. That's *$2,400.*",
+   "visual": {
+    "kind": "lane",
+    "trail": true,
+    "you_ahead": 0.4,
+    "scroll": 70
+   },
+   "extras": [
+    {
+     "type": "counter",
+     "label": "You put in",
+     "prefix": "$",
+     "from": 0,
+     "value": 2400,
+     "x": 540,
+     "y": 1350,
+     "at": 3.6,
+     "count_dur": 1.4
+    }
+   ]
+  },
+  {
+   "title": "THEIR PART",
+   "line": "Your employer adds twelve hundred. That's an instant fifty percent return, before the market does anything.",
+   "caption": "Your employer adds **$1,200.** That's an instant *50%* return, before the market does anything.",
+   "visual": {
+    "kind": "solo",
+    "rings": true,
+    "money": true
+   },
+   "extras": [
+    {
+     "type": "counter",
+     "label": "Free money",
+     "prefix": "+$",
+     "from": 0,
+     "value": 1200,
+     "x": 540,
+     "y": 1360,
+     "at": 0.8,
+     "count_dur": 1.4
+    }
+   ]
+  },
+  {
+   "title": "MISTAKE #1",
+   "line": "Mistake one: contributing less than the match. Put in three percent, and you only get half the free money.",
+   "caption": "Mistake one: contributing **less** than the match. Put in 3%, and you only get *half* the free money.",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "progress",
+     "label": "Match captured",
+     "from": 0,
+     "to": 50,
+     "y": 950,
+     "at": 3.0,
+     "dur": 1.6
+    },
+    {
+     "type": "box",
+     "text": "-$600/yr",
+     "x": 540,
+     "y": 1250,
+     "size": 80,
+     "at": 4.8
+    }
+   ]
+  },
+  {
+   "title": "MISTAKE #2",
+   "line": "Mistake two: never signing up. Some jobs don't enroll you automatically. Check your benefits portal.",
+   "caption": "Mistake two: never **signing up.** Some jobs don't enroll you automatically. Check your *benefits portal.*",
+   "visual": {
+    "kind": "crowd",
+    "count": 10,
+    "crowd_fade_at": 2.5
+   },
+   "extras": [
+    {
+     "type": "mark",
+     "kind": "cross",
+     "x": 540,
+     "y": 860,
+     "size": 110,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "title": "MISTAKE #3",
+   "line": "Mistake three: quitting before you're vested. Some matches take a few years to fully become yours. Your own contributions always are.",
+   "caption": "Mistake three: quitting before you're **vested.** Some matches take a few years to fully become yours. Your own contributions *always* are.",
+   "visual": {
+    "kind": "solo",
+    "rain": true
+   },
+   "extras": [
+    {
+     "type": "stairs",
+     "n": 4,
+     "x": 540,
+     "y": 1380,
+     "at": 3.0,
+     "stagger": 0.6
+    },
+    {
+     "type": "tag",
+     "text": "Vesting rules vary",
+     "x": 540,
+     "y": 1500,
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "title": "THE LONG GAME",
+   "line": "Now the long game. Twelve hundred a year in free money, invested for forty years at seven percent, is about two hundred forty thousand dollars.",
+   "caption": "Now the long game. $1,200 a year in free money, invested for 40 years at 7%, is about **$240,000.**",
+   "visual": {
+    "kind": "stage",
+    "you": false,
+    "stars": true
+   },
+   "extras": [
+    {
+     "type": "curve",
+     "kind": "exp",
+     "labels": [
+      "year 1",
+      "year 40"
+     ],
+     "y": 1000,
+     "h": 380,
+     "at": 0.6
+    },
+    {
+     "type": "counter",
+     "label": "Just the match",
+     "prefix": "$",
+     "from": 0,
+     "value": 239556,
+     "x": 540,
+     "y": 1330,
+     "at": 5.0,
+     "count_dur": 2.0
+    },
+    {
+     "type": "tag",
+     "text": "Assumes ~7%/yr. Not guaranteed.",
+     "x": 540,
+     "y": 1500,
+     "at": 5.4
+    }
+   ]
+  },
+  {
+   "title": "YOUR MOVE",
+   "line": "This week, ask HR one question. What's the match, and am I getting all of it?",
+   "caption": "This week, ask HR one question. What's the **match,** and am I getting *all of it?*",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 540,
+    "spotlight": true
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "ASK HR",
+     "x": 540,
+     "y": 900,
+     "size": 80,
+     "at": 1.0
+    },
+    {
+     "type": "tag",
+     "text": "Rules & limits apply. Not financial advice.",
+     "x": 540,
+     "y": 1500,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "title": "NEVER SAY NO",
+   "line": "Never turn down free money. Follow for more money moves.",
+   "caption": "Never turn down **free money.** Follow for more money moves.",
+   "visual": {
+    "kind": "solo",
+    "crowd_below": true,
+    "money": true
+   }
+  }
+ ]
+}
