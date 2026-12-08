@@ -281,6 +281,11 @@ def render(spec_path, vdir, out_path, preview_dir=None):
             sys.exit(f'scene {i} failed')
         os.rename(tmp, fin)
         files.append(os.path.abspath(fin))
+    mix_and_mux(spec, vdir, starts, total, files, work, out_path)
+
+
+def mix_and_mux(spec, vdir, starts, total, files, work, out_path):
+    n = len(starts)
     with open(f'{work}/list.txt', 'w') as f:
         f.writelines(f"file '{x}'\n" for x in files)
     run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{work}/list.txt', '-c', 'copy', f'{work}/joined.mp4'])
@@ -289,7 +294,6 @@ def render(spec_path, vdir, out_path, preview_dir=None):
         ins += ['-i', f'{vdir}/l{i}.wav']
         ms = int((s + 0.15) * 1000)
         fl.append(f'[{i}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms}[a{i}]')
-    n = len(scenes)
     mix = ''.join(f'[a{i}]' for i in range(n)) + f'amix=inputs={n}:normalize=0,apad,atrim=0:{total}[out]'
     run(['ffmpeg', '-y', '-loglevel', 'error', *ins, '-filter_complex', ';'.join(fl) + ';' + mix, '-map', '[out]', f'{work}/voice.wav'])
     beat = spec.get('beat', 'house_piano')

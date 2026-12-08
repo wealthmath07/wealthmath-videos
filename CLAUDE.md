@@ -1,8 +1,8 @@
 # Wealth Math — daily video runbook
 
 This repo makes and auto-posts three short money/finance videos per day for the TikTok
-account **@wealthmath.daily** (owner: Alfonso). Videos are faceless: animated text on a
-dark background, an AI voiceover (Speko), an original synthesized beat, and a faint
+account **@wealthmath.daily** (owner: Alfonso). Videos are faceless, in the black-and-white "story" style (pictogram people, a glowing
+white "you", word-by-word captions — see STORY_SPEC.md), an AI voiceover (Speko), an original synthesized beat, and a faint
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
 from this repo's public raw URL.
 
@@ -20,14 +20,16 @@ Run all Python with `python3 -I`.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
    that lineup). Otherwise pick one not in `used_topics` (see Topic bank below; you may invent new ones in
    the same spirit). Audience: 16-25 year olds starting out with money.
-3. **Write the script** as `specs/<date>-<slug>.json` following `SPEC.md`:
-   - 6-9 scenes, 50-75 s total (≈ 140-200 spoken words). Strong hook in scene 1
-     (curiosity, a surprising number, or "most people get this wrong").
+3. **Write the script** as `specs/<date>-<slug>.json` following `STORY_SPEC.md`
+   (story style is the default; `SPEC.md` is the old text-card style, only if Alfonso asks):
+   - 9-13 scenes, 55-75 s total (≈ 150-200 spoken words). Strong hook in scene 1
+     (curiosity, a surprising number, or "most people get this wrong"). Second-person
+     story framing, the viewer is the white figure.
    - Plain, punchy spoken lines. Numbers written as words in `line` (voice reads them),
      as digits on screen.
    - **Facts must be accurate.** Check any number you aren't sure of with a web search.
      No individual stock/crypto picks, no promises of returns, no "get rich quick". When a
-     scene assumes a return, add a `note` like "Assumes ~7%/yr. Not guaranteed."
+     scene assumes a return, say so in the line or a `tag` like "Assumes ~7%/yr. Not guaranteed."
      When the topic is tax/retirement accounts, add "Rules & limits apply. Not financial advice."
    - Last scene: short punchline + "Follow for more money moves".
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
@@ -37,7 +39,7 @@ Run all Python with `python3 -I`.
    "constraints": {"allowedProviders": {"tts": ["cartesia"]}}}`. Each result says where the
    WAV was saved; copy it to `work/<slug>/vo/l<i>.wav` (`work/` is git-ignored).
    Do NOT use ElevenLabs (paid). If a voice errors, use the next voice in `config.json` and log that one.
-5. **Preview + check:** `python3 -I wm/render.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`
+5. **Preview + check:** `python3 -I wm/story.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`
    then Read `work/<slug>/pv/montage.png`. Fix overlapping/cut-off text, then re-preview.
 6. **Render:** same command without `--preview`.
 7. **Publish file:** `git add specs videos log.csv && git commit` (end the message with the
