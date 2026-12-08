@@ -457,6 +457,8 @@ def _prop_img(name, size):
 
 
 def _comp(img, im, pos):
+    if pos[0] >= img.width or pos[1] >= img.height or pos[0] + im.width <= 0 or pos[1] + im.height <= 0:
+        return
     if img.mode == 'RGBA':
         img.alpha_composite(im, (max(pos[0], 0), max(pos[1], 0)), (max(-pos[0], 0), max(-pos[1], 0)))
     else:
