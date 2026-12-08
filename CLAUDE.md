@@ -16,7 +16,8 @@ Run all Python with `python3 -I`.
    `n`, voice (+ id), beat, seed, post time / `due_at`) and the topics already used.
    **Do steps 2-9 once for EACH post in `posts`** (6 per day), each with a different topic.
    Each post has a `tone` (hook-serious / hook-funny / edu-math / edu-serious / edu-funny), so write it
-   that way (see "Two video types" + "Tone mix" in STORY_SPEC.md); edu videos need web research first
+   that way (see "Two video types" + "Tone mix" in STORY_SPEC.md); edu videos need web research first,
+   and follow the plan's `cussing` yes/no exactly (it's an A/B test)
    and log it. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
    Finish and schedule each video before starting the next, so one failure doesn't block the rest.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
@@ -51,7 +52,7 @@ Run all Python with `python3 -I`.
    `assets: [{"video": {"url": <github_raw_base + filename>}}]`,
    `metadata: {"tiktok": {"isAiGenerated": true}}`. Check the response has no `error`.
    If `due_at` is less than 15 minutes away (or past), schedule for now + 20 minutes instead and log that time.
-9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
+9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"cussing":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
    then commit + push log.csv.
 10. **Metrics:** for every log row older than 2 days whose `metrics_updated` is empty or
     older than 3 days, call Buffer `get_post` with `includeMetrics: true` and record views,
@@ -63,7 +64,7 @@ Run all Python with `python3 -I`.
     commit + push `reports/results.png`, send it to Alfonso with SendUserFile if that tool exists
     (otherwise link https://github.com/wealthmath07/wealthmath-videos/blob/main/reports/results.png),
     and summarize `python3 -I wm/plan.py report` in plain words: best post time, voice, male vs
-    female, beat and tone so far, and how confident that is given the sample sizes (n).
+    female, beat, tone and cussing vs clean so far, and how confident that is given the sample sizes (n).
 
 If something fails (Buffer error, push refused, Speko credit out), still finish what you
 can, and say plainly in the final message what failed and what Alfonso needs to do.

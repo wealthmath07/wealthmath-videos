@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'reports', 'results.png')
 rows = [r for r in csv.DictReader(open(os.path.join(ROOT, 'log.csv'))) if r.get('views')]
-keys = [('post_time', 'Post time'), ('voice', 'Voice'), ('gender', 'Voice gender'), ('beat', 'Beat'), ('tone', 'Video tone')]
+keys = [('post_time', 'Post time'), ('voice', 'Voice'), ('gender', 'Voice gender'), ('beat', 'Beat'), ('tone', 'Video tone'), ('cussing', 'Cussing')]
 plt.rcParams.update({'font.size': 11, 'axes.spines.top': False, 'axes.spines.right': False})
 fig, axes = plt.subplots(len(keys), 1, figsize=(8, 3.1 * len(keys)))
 fig.patch.set_facecolor('white')

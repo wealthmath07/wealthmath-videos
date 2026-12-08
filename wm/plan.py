@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
 LOG = os.path.join(ROOT, 'log.csv')
-COLS = ['n', 'date', 'post_time', 'voice', 'gender', 'beat', 'tone', 'topic', 'length_sec', 'video_file',
+COLS = ['n', 'date', 'post_time', 'voice', 'gender', 'beat', 'tone', 'cussing', 'topic', 'length_sec', 'video_file',
         'buffer_post_id', 'views', 'likes', 'comments', 'shares', 'metrics_updated']
 
 
@@ -37,6 +37,8 @@ def nxt():
     now = datetime.datetime.now(tz)
     sets = CFG['slot_sets']
     day_set = sets[now.date().toordinal() % len(sets)]
+    cs = CFG.get('cuss_slot_sets', [[]])
+    cuss = cs[now.date().toordinal() % len(cs)]
     used = CFG.get('manual_topics', []) + [r['topic'] for r in rows()]
     queue = [t for t in CFG.get('topic_queue', []) if t not in used]
     hooks = [t for t in CFG.get('hook_queue', []) if t not in used]
@@ -52,6 +54,7 @@ def nxt():
         plans.append({'n': n, 'date': now.date().isoformat(), 'voice': v['name'], 'voice_id': v['id'],
                       'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
                       'tone': CFG.get('tones', ['any'])[k % len(CFG.get('tones', ['any']))],
+                      'cussing': 'yes' if k in cuss else 'no',
                       'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
                       'suggested_topic': None})
     for p in plans:
@@ -65,7 +68,7 @@ def report():
     if not rs:
         print('No metrics yet.')
         return
-    for key in ('post_time', 'voice', 'gender', 'beat', 'tone'):
+    for key in ('post_time', 'voice', 'gender', 'beat', 'tone', 'cussing'):
         agg = {}
         for r in rs:
             agg.setdefault(r[key], []).append(float(r['views'] or 0))

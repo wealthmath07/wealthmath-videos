@@ -145,5 +145,15 @@
     "The most dangerous person in your class is the one quietly saving 30% of every paycheck.",
     "The teacher who said you'd never amount to anything never heard of compound interest.",
     "Your ex is going to see you in 5 years and wonder what happened. Here's what happened."
+  ],
+  "cuss_slot_sets": [
+    [
+      2,
+      5
+    ],
+    [
+      0,
+      3
+    ]
   ]
 }

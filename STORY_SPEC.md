@@ -36,8 +36,10 @@ appear word-by-word in sync with the voice. Example: `specs/2026-12-08-let-them-
 the `suggested_topic`. Use it (almost) word for word as the first 3 seconds, with BIG punch words.
 Then tell the story behind it (why the "larper"/"cheater"/"quiet kid" wins), and land on a
 real money lesson (saving rate, investing early, skills, side income, avoiding payments).
-Voice: Gen-Z, a little savage, confident, never preachy. Roast habits, not people. Swearing is OK
-only when it's in Alfonso's hook (TikTok may show it to fewer people). Facts still have to be true.
+Voice: Gen-Z, a little savage, confident, never preachy. Roast habits, not people. **Cussing is an experiment:** each plan says `cussing: yes/no`.
+- `yes`: use natural, casual swearing (2-4 times, e.g. "fucking", "shit", "damn") in the voice AND captions,
+  like a friend talking. Never slurs, never aimed at a group of people.
+- `no`: completely clean. If the suggested hook has a swear word, clean it ("you'd actually see results"). Facts still have to be true.
 **Edu videos (`edu-math`, `edu-serious`, `edu-funny`):** teach one concrete money topic. RESEARCH
 FIRST: do 2-4 web searches on the topic (current numbers and limits for this year, recent news,
 common myths, a surprising stat), and pick an angle that's different from the last 20 topics in
