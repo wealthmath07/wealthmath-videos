@@ -1,0 +1,332 @@
+{
+ "style": "story",
+ "title": "The BNPL Trap",
+ "topic": "the buy now pay later trap",
+ "beat": "house_piano",
+ "seed": 52,
+ "music_volume": 0.38,
+ "caption_mode": "word",
+ "accent": "blue",
+ "caption": "\"4 easy payments\" is doing a LOT of work. 😭 How many buy now pay later plans do you have open right now? Be honest 👇\n#wealthmath #financetok #personalfinance #buynowpaylater #debt #moneytips #genz",
+ "scenes": [
+  {
+   "title": "BRO THINKS IT'S FREE",
+   "line": "Buy now, pay later is the only payment plan that turns one pair of sneakers into four little bosses.",
+   "caption": "Buy now, pay later is the only payment plan that turns one pair of sneakers into **four** little *bosses.*",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 540,
+    "spotlight": true,
+    "groups": [
+     {
+      "x": 200,
+      "n": 2,
+      "label": "boss 1 & 2",
+      "at": 3.6
+     },
+     {
+      "x": 880,
+      "n": 2,
+      "label": "boss 3 & 4",
+      "at": 4.2
+     }
+    ]
+   }
+  },
+  {
+   "title": "AT CHECKOUT",
+   "line": "It's checkout. You see a hundred-sixty dollar hoodie. Or four easy payments of forty. Your brain only hears forty.",
+   "caption": "It's checkout. You see a **$160** hoodie. Or four easy payments of $40. Your brain only hears **forty.**",
+   "visual": {
+    "kind": "stage",
+    "you": false,
+    "stars": true
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "HOODIE",
+       "value": "$160"
+      },
+      {
+       "label": "PAY IN 4",
+       "value": "4×$40",
+       "highlight": true
+      }
+     ],
+     "symbol": "=",
+     "y": 1050,
+     "at": 1.4,
+     "stagger": 1.6
+    }
+   ]
+  },
+  {
+   "title": "A LOAN IN DISGUISE",
+   "line": "So you tap it. No interest. Feels like free money. It's not. It's a loan with a cute fucking font.",
+   "caption": "So you tap it. No interest. Feels like *free money.* It's not. It's a **loan** with a cute fucking font.",
+   "visual": {
+    "kind": "solo",
+    "rings": true
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "LOAN",
+     "x": 540,
+     "y": 1350,
+     "size": 90,
+     "at": 4.4
+    },
+    {
+     "type": "bubble",
+     "text": "it's basically free",
+     "dx": 230,
+     "dy": -160,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "title": "AND AGAIN",
+   "line": "Then you do it again. Shoes. Concert tickets. A damn air fryer.",
+   "caption": "Then you do it **again.** Shoes. Concert tickets. A damn *air fryer.*",
+   "visual": {
+    "kind": "strings",
+    "labels": [
+     "Hoodie",
+     "Shoes",
+     "Concert",
+     "Air fryer"
+    ],
+    "ats": [
+     0.4,
+     1.6,
+     2.4,
+     3.4
+    ]
+   }
+  },
+  {
+   "title": "FOUR DUE DATES",
+   "line": "Now you've got four plans, all due on different days, and you can't remember any of them.",
+   "caption": "Now you've got **four plans,** all due on different days, and you can't remember *any* of them.",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "calendar",
+     "days": 30,
+     "checked": 16,
+     "label": "Payment due",
+     "y": 960,
+     "at": 0.6,
+     "stagger": 0.15
+    },
+    {
+     "type": "bubble",
+     "text": "wait which app was that",
+     "x": 540,
+     "y": 1450,
+     "at": 3.8
+    }
+   ]
+  },
+  {
+   "title": "THE FEES",
+   "line": "Miss one, and the late fees show up. Some apps can even report missed payments to the credit bureaus.",
+   "caption": "Miss one, and the **late fees** show up. Some apps can even report missed payments to the *credit bureaus.*",
+   "visual": {
+    "kind": "solo",
+    "rain": true
+   },
+   "extras": [
+    {
+     "type": "mark",
+     "kind": "cross",
+     "x": 540,
+     "y": 860,
+     "size": 110,
+     "at": 0.6
+    },
+    {
+     "type": "tag",
+     "text": "Late fee",
+     "x": 300,
+     "y": 1300,
+     "at": 1.8
+    },
+    {
+     "type": "tag",
+     "text": "Credit score hit",
+     "x": 780,
+     "y": 1380,
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "title": "YOU'RE NOT ALONE",
+   "line": "And you're not alone. In a LendingTree survey, nearly half of BNPL users paid late at least once in the past year.",
+   "caption": "And you're not alone. In a LendingTree survey, nearly **half** of BNPL users paid late at least once in the past year.",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "grid",
+     "n": 100,
+     "x": 240,
+     "y": 760,
+     "w": 600,
+     "h": 440,
+     "at": 2.0,
+     "dur": 1.5,
+     "label": "Nearly half paid late"
+    },
+    {
+     "type": "tag",
+     "text": "LendingTree survey",
+     "x": 540,
+     "y": 1480,
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "title": "THE REAL TRAP",
+   "line": "Here's the real trap. It doesn't make stuff cheaper. It makes you feel richer than you are.",
+   "caption": "Here's the real trap. It doesn't make stuff *cheaper.* It makes you **feel richer** than you are.",
+   "visual": {
+    "kind": "solo",
+    "moon": true,
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "scale",
+     "left": "FEELS",
+     "right": "REALITY",
+     "tilt": -0.6,
+     "y": 1400,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "title": "THE MATH",
+   "line": "Forty dollars feels small. Four plans like that is six hundred forty bucks of shit you already wore.",
+   "caption": "$40 feels small. Four plans like that is **$640** of shit you *already wore.*",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "PER PLAN",
+       "value": "$160"
+      },
+      {
+       "label": "PLANS",
+       "value": "4"
+      }
+     ],
+     "symbol": "×",
+     "y": 900,
+     "at": 1.0,
+     "stagger": 0.9
+    },
+    {
+     "type": "counter",
+     "label": "You owe",
+     "prefix": "$",
+     "from": 0,
+     "value": 640,
+     "x": 540,
+     "y": 1300,
+     "at": 3.0,
+     "count_dur": 1.5
+    }
+   ]
+  },
+  {
+   "title": "THE RULE",
+   "line": "The rule: if you can't buy it today in cash, you can't afford it in four payments either.",
+   "caption": "The rule: if you can't buy it **today** in cash, you can't afford it in *four payments* either.",
+   "visual": {
+    "kind": "fork",
+    "labels": [
+     "Cash today",
+     "Pay in 4"
+    ],
+    "count": 2
+   },
+   "extras": [
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 300,
+     "y": 1250,
+     "size": 90,
+     "at": 2.6
+    },
+    {
+     "type": "mark",
+     "kind": "cross",
+     "x": 780,
+     "y": 1250,
+     "size": 90,
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "title": "FEEL IT ONCE",
+   "line": "Use your debit card. Feel the pain once. Your future self will thank you.",
+   "caption": "Use your **debit card.** Feel the pain *once.* Your future self will thank you.",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 360,
+    "spotlight": true
+   },
+   "extras": [
+    {
+     "type": "figure",
+     "x": 760,
+     "y": 1400,
+     "scale": 1.0,
+     "bright": true,
+     "label": "future you",
+     "at": 2.8
+    },
+    {
+     "type": "bubble",
+     "text": "thank you",
+     "x": 760,
+     "y": 1000,
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "title": "PAY NOW",
+   "line": "Pay now. Sleep better. Follow for more money moves.",
+   "caption": "**Pay now.** Sleep *better.* Follow for more money moves.",
+   "visual": {
+    "kind": "solo",
+    "moon": true,
+    "money": true
+   }
+  }
+ ]
+}
