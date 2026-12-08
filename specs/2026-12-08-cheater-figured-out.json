@@ -1,0 +1,274 @@
+{
+ "style": "story",
+ "title": "Study The System",
+ "topic": "The kid who cheated on every test is going to be richer than you. Not because cheating is good, but because he figured out what you never did.",
+ "beat": "house_deep",
+ "seed": 45,
+ "music_volume": 0.7,
+ "caption": "He didn't win because he cheated. He won because he studied the system. 🧠 What money rule do you wish school taught you? 👇\n#wealthmath #financetok #personalfinance #moneymindset #compoundinterest #genz",
+ "scenes": [
+  {
+   "title": "YOU VS EVERYONE",
+   "line": "The kid who cheated on every test is going to be richer than you. Not because cheating is good, but because he figured out what you never did.",
+   "caption": "The kid who **cheated** on every test is going to be *richer* than you. Not because cheating is good, but because he figured out what you **never did.**",
+   "visual": {
+    "kind": "crowd",
+    "count": 11
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "A+",
+     "x": 820,
+     "y": 820,
+     "size": 80,
+     "at": 1.4
+    },
+    {
+     "type": "tag",
+     "text": "the quiet one",
+     "x": 300,
+     "y": 860,
+     "at": 4.4
+    }
+   ]
+  },
+  {
+   "title": "WHAT YOU WERE TAUGHT",
+   "line": "You were taught to work hard and wait to be rewarded.",
+   "caption": "You were taught to work **hard** and *wait* to be rewarded.",
+   "visual": {
+    "kind": "solo",
+    "rain": true
+   },
+   "extras": [
+    {
+     "type": "timer",
+     "text": "WAIT",
+     "sub": "for the reward",
+     "x": 540,
+     "y": 1440,
+     "r": 140,
+     "at": 1.4,
+     "fill": 0.3
+    }
+   ]
+  },
+  {
+   "title": "HIS QUESTION",
+   "line": "He asked a different question. What's actually being scored, and what's the shortest path to it?",
+   "caption": "He asked a different question. What's actually being **scored,** and what's the *shortest path* to it?",
+   "visual": {
+    "kind": "fork",
+    "labels": [
+     "Long way",
+     "Smart way"
+    ],
+    "count": 2
+   }
+  },
+  {
+   "title": "SAME BRAIN, LEGAL",
+   "line": "In school, that's cheating. In money, that's called leverage. And it's completely legal.",
+   "caption": "In school, that's *cheating.* In money, that's called **leverage.** And it's completely legal.",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "IN SCHOOL",
+       "value": "CHEAT"
+      },
+      {
+       "label": "IN MONEY",
+       "value": "LEVER",
+       "sub": "leverage",
+       "highlight": true
+      }
+     ],
+     "symbol": "≠",
+     "y": 1050,
+     "at": 0.4,
+     "stagger": 1.8
+    }
+   ]
+  },
+  {
+   "title": "THE HOURS TRAP",
+   "line": "Most people trade hours for dollars their whole life. More effort, a little more pay.",
+   "caption": "Most people trade **hours** for dollars their whole life. More effort, a *little* more pay.",
+   "visual": {
+    "kind": "crowd",
+    "count": 10,
+    "crowd_drift": 0.3
+   },
+   "extras": [
+    {
+     "type": "timer",
+     "text": "40h",
+     "sub": "every week",
+     "x": 830,
+     "y": 1450,
+     "r": 110,
+     "at": 1.4,
+     "fill": 0.9
+    }
+   ]
+  },
+  {
+   "title": "RULES THAT PAY",
+   "line": "He looks for the rules that pay without extra hours. The employer match. Compound interest. A skill people pay for by the result.",
+   "caption": "He looks for the rules that pay without **extra hours.** The employer match. Compound interest. A skill people pay for by the *result.*",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "network",
+     "n": 18,
+     "center": "$",
+     "x": 540,
+     "y": 1080,
+     "r": 300,
+     "at": 0.6,
+     "stagger": 0.1
+    },
+    {
+     "type": "tag",
+     "text": "401(k) match",
+     "x": 260,
+     "y": 820,
+     "at": 3.6
+    },
+    {
+     "type": "tag",
+     "text": "Compounding",
+     "x": 820,
+     "y": 900,
+     "at": 4.8
+    },
+    {
+     "type": "tag",
+     "text": "Paid per result",
+     "x": 540,
+     "y": 1450,
+     "at": 6.2
+    }
+   ]
+  },
+  {
+   "title": "MEANWHILE",
+   "line": "Meanwhile, you're still grinding the hardest way possible, and calling it discipline.",
+   "caption": "Meanwhile, you're still grinding the **hardest way** possible, and calling it *discipline.*",
+   "visual": {
+    "kind": "lane",
+    "trail": false,
+    "scroll": 30
+   },
+   "extras": [
+    {
+     "type": "stairs",
+     "n": 2,
+     "x": 800,
+     "y": 1350,
+     "at": 1.0,
+     "stagger": 1.5
+    }
+   ]
+  },
+  {
+   "title": "WRONG SCOREBOARD",
+   "line": "Hard work matters. But hard work on the wrong scoreboard just makes you tired.",
+   "caption": "Hard work matters. But hard work on the **wrong scoreboard** just makes you *tired.*",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "scale",
+     "left": "EFFORT",
+     "right": "RESULTS",
+     "tilt": 0.7,
+     "y": 1050,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "title": "NOT A SECRET",
+   "line": "Here's the thing. The rules of money aren't secret. They're just not taught in class.",
+   "caption": "Here's the thing. The rules of money aren't **secret.** They're just *not taught* in class.",
+   "visual": {
+    "kind": "solo",
+    "rings": true
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "THE RULES",
+     "x": 540,
+     "y": 1350,
+     "size": 70,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "title": "STUDY THE SYSTEM",
+   "line": "So be the one who studies the system, not just the subject.",
+   "caption": "So be the one who studies the **system,** not just the *subject.*",
+   "visual": {
+    "kind": "lane",
+    "trail": true,
+    "you_ahead": 0.8,
+    "scroll": 90
+   },
+   "extras": [
+    {
+     "type": "sticker",
+     "text": "Study the\nsystem",
+     "y": 1380,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "title": "UNDERSTAND THE GAME",
+   "line": "Same effort. Way better results. That's not cheating. That's understanding the game.",
+   "caption": "Same effort. Way better *results.* That's not cheating. That's **understanding the game.**",
+   "visual": {
+    "kind": "crowd",
+    "count": 10,
+    "you_ahead": 1.0,
+    "crowd_drift": 1.2
+   },
+   "extras": [
+    {
+     "type": "figure",
+     "x": 820,
+     "y": 1400,
+     "scale": 1.0,
+     "bright": true,
+     "label": "future you",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "title": "STOP GRINDING BLIND",
+   "line": "Stop grinding blind. Follow for more money moves.",
+   "caption": "**Stop grinding blind.** Follow for more money moves.",
+   "visual": {
+    "kind": "solo",
+    "crowd_below": true,
+    "money": true
+   }
+  }
+ ]
+}
