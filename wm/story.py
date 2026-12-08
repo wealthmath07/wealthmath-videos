@@ -142,7 +142,33 @@ def word_times(words, start, end):
     return out
 
 
+def draw_captions_word(d, sc, t):
+    words, times = sc['_words'], sc['_times']
+    cur = None
+    for i, ti in enumerate(times):
+        if t >= ti:
+            cur = i
+    if cur is None:
+        return
+    nxt = times[cur + 1] if cur + 1 < len(times) else 1e9
+    if t > nxt + 0.05 and cur + 1 >= len(times) and t > times[cur] + 1.2:
+        return
+    w, st = words[cur]
+    w = w.upper().strip(',.')
+    p = prog(t, times[cur], 0.12)
+    size = 150 if len(w) <= 7 else max(90, int(150 * 7 / len(w)))
+    f = F(size * (0.9 + 0.1 * eo(p)), 'Black')
+    if st in ('big', 'ital'):   # inverted highlight box
+        tw = f.getlength(w)
+        d.rectangle([W / 2 - tw / 2 - 22, 430 - size * 0.62, W / 2 + tw / 2 + 22, 430 + size * 0.5], fill=RGBA(WHITE, 1))
+        d.text((W / 2, 430), w, font=f, fill=(0, 0, 0, 255), anchor='mm')
+    else:
+        d.text((W / 2, 430), w, font=f, fill=RGBA(WHITE, 1), anchor='mm')
+
+
 def draw_captions(d, sc, t):
+    if sc.get('_mode') == 'word':
+        return draw_captions_word(d, sc, t)
     words, pages, times, layouts = sc['_words'], sc['_pages'], sc['_times'], sc['_layouts']
     for pi, idxs in enumerate(pages):
         p_start = times[idxs[0]]
@@ -217,6 +243,39 @@ class Lane:
             v += step
 
 
+def moon(d, T):
+    cx, cy, r = W / 2, 960, 400
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(58, 58, 62, 255))
+    rng = np.random.default_rng(3)
+    for k in range(14):
+        a, rr = rng.uniform(0, 2 * math.pi), math.sqrt(rng.uniform(0.02, 1)) * r * 0.82
+        cr = rng.uniform(18, 60)
+        x, y = cx + rr * math.cos(a), cy + rr * math.sin(a)
+        d.ellipse([x - cr, y - cr, x + cr, y + cr], outline=(40, 40, 44, 255), width=4)
+    d.line([(0, 1380), (W, 1380)], fill=RGBA(WHITE, 0.7), width=3)
+    for k in range(9):
+        x0, y0, rw = rng.uniform(0, W), rng.uniform(1430, 1800), rng.uniform(120, 260)
+        d.ellipse([x0 - rw, y0 - rw * 0.16, x0 + rw, y0 + rw * 0.16], outline=RGBA(WHITE, 0.22), width=2)
+
+
+def stars(d, T):
+    rng = np.random.default_rng(11)
+    for k in range(60):
+        x, y = rng.uniform(0, W), rng.uniform(250, 1350)
+        a = 0.25 + 0.2 * math.sin(T * 2 + k)
+        d.ellipse([x - 2, y - 2, x + 2, y + 2], fill=RGBA(WHITE, a))
+
+
+def spotlight(img, x, floor_y, a=1.0):
+    top_w, bot_w = 120, 420
+    layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    ld.polygon([(x - top_w / 2, 0), (x + top_w / 2, 0), (x + bot_w / 2, floor_y), (x - bot_w / 2, floor_y)],
+               fill=(255, 255, 255, int(30 * a)))
+    ld.ellipse([x - bot_w / 2, floor_y - 30, x + bot_w / 2, floor_y + 30], fill=(255, 255, 255, int(28 * a)))
+    img.alpha_composite(layer)
+
+
 def scene_rng(sc_i):
     return np.random.default_rng(1000 + sc_i)
 
@@ -231,6 +290,10 @@ def draw_world(img, d, sc, t, T):
         return cx + (x - cx) * zoom, cy + (y - cy) * zoom
 
     you_xy = None
+    if v.get('stars') or v.get('moon'):
+        stars(d, T)
+    if v.get('moon'):
+        moon(d, T)
     if kind in ('crowd', 'lane'):
         lane = Lane(v.get('lane_x', 250), 2050, v.get('lane_angle', 16))
         lane.draw(d, T, 1.0, scroll=v.get('scroll', 45), z=z)
@@ -257,19 +320,19 @@ def draw_world(img, d, sc, t, T):
             if v.get('trail'):
                 d.line([z(*lane.pt(0, 1000 + ahead - 600)), you_xy], fill=RGBA(WHITE, 0.7), width=3)
     elif kind == 'fork':
-        left = Lane(540, 2050, -22, 170)
-        right = Lane(540, 2050, 22, 170)
+        left = Lane(540, 2050, -14, 150)
+        right = Lane(540, 2050, 14, 150)
         left.draw(d, T, 0.8, z=z)
         right.draw(d, T, 0.8, z=z)
         lab = v.get('labels', ['', ''])
         rng = scene_rng(sc['_i'])
         for k in range(v.get('count', 6)):
-            u, vv = rng.uniform(-0.7, 0.7), 820 + k * 70
+            u, vv = rng.uniform(-0.6, 0.6), 700 + k * 95
             x, y = z(*left.pt(u, vv))
             person(d, x, y, zoom * 0.85, GREY, 0.85)
-        ahead = eo(t / max(sc['_dur'], 0.1)) * 300
-        you_xy = z(*right.pt(0, 900 + ahead))
-        for (lx, ly), txtl in ((z(*left.pt(0, 1450)), lab[0]), (z(*right.pt(0, 1450)), lab[1])):
+        ahead = eo(t / max(sc['_dur'], 0.1)) * 180
+        you_xy = z(*right.pt(0, 880 + ahead))
+        for (lx, ly), txtl in ((z(*left.pt(0, 1400)), lab[0]), (z(*right.pt(0, 1400)), lab[1])):
             if txtl:
                 pill(d, lx, ly, txtl, 1.0)
     elif kind == 'strings':
@@ -288,9 +351,40 @@ def draw_world(img, d, sc, t, T):
             d.ellipse([nx - 20, ny - 20, nx + 20, ny + 20], outline=RGBA(WHITE, 0.85 * p), width=4)
             d.text((nx, ny + 62), lab.upper(), font=F(34, 'Bold'), fill=RGBA((190, 190, 195), p), anchor='mm')
         _ = shown
+    elif kind == 'stage':
+        floor = v.get('floor_y', 1400)
+        x = 0
+        while x < W:
+            d.line([(x, floor), (x + 18, floor)], fill=RGBA(WHITE, 0.45), width=3)
+            x += 32
+        yx = v.get('you_x', W / 2)
+        if v.get('you', True) and v.get('spotlight', True):
+            spotlight(img, yx, floor)
+            d = ImageDraw.Draw(img)
+        for g in v.get('groups', []):
+            gp = eo(prog(t, g.get('at', 0), 0.5))
+            if gp <= 0:
+                continue
+            n, gx = g.get('n', 3), g['x']
+            sp = 120
+            x0 = gx - sp * (n - 1) / 2
+            if g.get('spotlight'):
+                spotlight(img, gx, floor, gp)
+                d = ImageDraw.Draw(img)
+            lift = 0
+            if g.get('platform'):
+                lift = 50
+                d.rounded_rectangle([x0 - 80, floor - 50, x0 + sp * (n - 1) + 80, floor], radius=8, outline=RGBA(WHITE, 0.8 * gp), width=4)
+            col = WHITE if g.get('bright') else GREY
+            for k in range(n):
+                person(d, x0 + k * sp, floor - lift - 8, 1.2, col, gp * (1 if g.get('bright') else 0.85))
+            if g.get('label'):
+                pill(d, gx, floor - lift - 270, g['label'], gp)
+        you_xy = (yx, floor - 8) if v.get('you', True) else None
+        sc['_floor'] = floor
     else:  # solo
-        you_xy = (cx, 1110)
-        if v.get('rings', True):
+        you_xy = (v.get('you_x', cx), 1372 if v.get('moon') else 1110)
+        if v.get('rings', not v.get('moon')):
             for k, r in enumerate((150, 230, 320)):
                 rr = r * (1 + 0.03 * math.sin(T * 1.3 + k)) * zoom
                 d.ellipse([cx - rr, 1060 - rr, cx + rr, 1060 + rr], outline=RGBA(WHITE, 0.10), width=2)
@@ -298,6 +392,8 @@ def draw_world(img, d, sc, t, T):
             for k in range(6):
                 x = 220 + k * 128 + (60 if k >= 3 else 0)
                 person(d, x, 1500, 0.7, GREY, 0.5)
+    if v.get('moon'):
+        pass
     if v.get('rain'):
         rng = np.random.default_rng(7)
         for k in range(70):
@@ -306,7 +402,7 @@ def draw_world(img, d, sc, t, T):
             y0 = (rng.uniform(0, H) + T * sp) % (H + 200) - 100
             d.line([(x0, y0), (x0, y0 + 46)], fill=RGBA(WHITE, 0.09), width=2)
     if you_xy and v.get('you', True):
-        s = v.get('you_scale', 1.4 if kind in ('solo', 'strings') else 1.2) * zoom
+        s = v.get('you_scale', 1.4 if kind in ('solo', 'strings', 'stage') else 1.2) * zoom
         img.alpha_composite(GLOW, (int(you_xy[0] - 210), int(you_xy[1] - 40 * s - 210)))
         person(d, you_xy[0], you_xy[1], s, WHITE, 1.0)
     return you_xy
@@ -358,6 +454,52 @@ def draw_extras(img, d, sc, t, you_xy):
                 s = str(v1)
             d.text((x, y - 105), ' '.join(e.get('label', '').upper()), font=F(34, 'SemiBold'), fill=RGBA(GREY, p), anchor='mm')
             d.text((x, y), s, font=F(e.get('size', 150), 'Black'), fill=RGBA(WHITE, p), anchor='mm')
+        elif k == 'bubble':
+            x, y = e.get('x'), e.get('y')
+            if x is None and you_xy:
+                x, y = you_xy[0] + e.get('dx', 0), you_xy[1] + e.get('dy', -230)
+            f = F(32, 'SemiBold')
+            tw = f.getlength(e['text']) + 46
+            yy = y + (1 - p) * 12
+            d.rounded_rectangle([x - tw / 2, yy - 30, x + tw / 2, yy + 30], radius=30, fill=RGBA((15, 15, 18), p), outline=RGBA(WHITE, p), width=3)
+            d.polygon([(x - 12, yy + 28), (x + 8, yy + 28), (x - 6, yy + 48)], fill=RGBA(WHITE, p))
+            d.text((x, yy + 1), e['text'], font=f, fill=RGBA(WHITE, p), anchor='mm')
+        elif k == 'box':
+            x, y = e.get('x', W / 2), e.get('y', 900)
+            f = F(e.get('size', 56), 'Black')
+            lines = e['text'].upper().split('\n')
+            tw = max(f.getlength(l) for l in lines) + 70
+            th = len(lines) * e.get('size', 56) * 1.15 + 50
+            sc2 = 0.85 + 0.15 * eo(p)
+            d.rectangle([x - tw / 2 * sc2, y - th / 2 * sc2, x + tw / 2 * sc2, y + th / 2 * sc2], fill=RGBA((0, 0, 0), p), outline=RGBA(WHITE, p), width=5)
+            for j, l in enumerate(lines):
+                d.text((x, y - th / 2 + 25 + (j + 0.5) * e.get('size', 56) * 1.15), l, font=f, fill=RGBA(WHITE, p), anchor='mm')
+        elif k == 'networth':
+            x0, x1, yt, yb = 140, 940, e.get('top', 760), e.get('bottom', 1300)
+            rate, years = e.get('rate', 0.07), e.get('years', 40)
+            lump, monthly = e.get('lump', 0), e.get('monthly', 0)
+            r = rate / 12
+            fv = lambda yr: lump * (1 + r) ** (yr * 12) + (monthly * ((1 + r) ** (yr * 12) - 1) / r if monthly else 0)
+            top = fv(years) * 1.05
+            gp2 = prog(t, at, e.get('dur', 4.0))
+            gp2 = gp2 * gp2 * (3 - 2 * gp2)
+            yr = years * gp2
+            d.rectangle([x0, yt, x1, yb], outline=RGBA(WHITE, 0.25 * p), width=2)
+            for gy in np.linspace(yt, yb, 5)[1:-1]:
+                d.line([(x0, gy), (x1, gy)], fill=RGBA(WHITE, 0.08 * p), width=1)
+            n_ = max(int(yr * 6), 1)
+            pts = [(x0 + (x1 - x0) * (yr * q / n_) / years, yb - (yb - yt) * fv(yr * q / n_) / top) for q in range(n_ + 1)]
+            if len(pts) > 1:
+                d.line(pts, fill=RGBA(WHITE, p), width=6, joint='curve')
+            ex, ey = pts[-1]
+            img.alpha_composite(GLOW.resize((200, 200)), (int(ex - 100), int(ey - 100)))
+            d = ImageDraw.Draw(img)
+            d.ellipse([ex - 12, ey - 12, ex + 12, ey + 12], fill=RGBA(WHITE, p))
+            d.text((x0 + 10, yt - 125), ' '.join(e.get('label', 'Net worth').upper()), font=F(30, 'SemiBold'), fill=RGBA(GREY, p), anchor='ls')
+            d.text((x0 + 10, yt - 20), f"${fv(yr):,.0f}", font=F(96, 'Black'), fill=RGBA(WHITE, p), anchor='ls')
+            labs = e.get('labels', ['', ''])
+            d.text((x0, yb + 40), labs[0].upper(), font=F(28, 'SemiBold'), fill=RGBA(GREY, p), anchor='lm')
+            d.text((x1, yb + 40), labs[1].upper(), font=F(28, 'SemiBold'), fill=RGBA(GREY, p), anchor='rm')
         elif k == 'sticker':
             pp = prog(t, at, 0.35)
             if pp <= 0:
@@ -388,11 +530,26 @@ def frame(sc, t, T):
     return img.convert('RGB')
 
 
+EMOJI = re.compile('[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F]')
+
+
+def _clean(o):
+    if isinstance(o, str):
+        return EMOJI.sub('', o).strip()
+    if isinstance(o, list):
+        return [_clean(x) for x in o]
+    if isinstance(o, dict):
+        return {k: (_clean(v) if k not in ('line',) else v) for k, v in o.items()}
+    return o
+
+
 def prepare(spec, vdir):
+    spec['scenes'] = [_clean(sc) for sc in spec['scenes']]
     scenes = spec['scenes']
     for i, sc in enumerate(scenes):
         wav = f'{vdir}/l{i}.wav'
         sc['_i'] = i
+        sc['_mode'] = sc.get('caption_mode', spec.get('caption_mode', 'lines'))
         sc['_dur'] = round(max(R.dur(wav) + 0.6, 2.8) * FPS) / FPS
         s0, s1 = speech_span(wav)
         words = parse_caption(sc.get('caption', sc['line']))

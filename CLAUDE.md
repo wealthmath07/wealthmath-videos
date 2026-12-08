@@ -15,7 +15,7 @@ Run all Python with `python3 -I`.
 1. **Plan:** `python3 -I wm/plan.py next` → gives `posts` (one plan per video for today:
    `n`, voice (+ id), beat, seed, post time / `due_at`) and the topics already used.
    **Do steps 2-9 once for EACH post in `posts`** (3 per day), each with a different topic
-   and a different format (e.g. one list, one math/growth video, one myth-buster).
+   and a different tone: one serious/mindset story, one money-math, one FUNNY (see "Tone mix" in STORY_SPEC.md).
    Finish and schedule each video before starting the next, so one failure doesn't block the rest.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
    that lineup). Otherwise pick one not in `used_topics` (see Topic bank below; you may invent new ones in
