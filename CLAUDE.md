@@ -39,8 +39,6 @@ Run all Python with `python3 -I`.
      glowing white bust = you, one persistent object across scenes (`span`), calm narrator, cinematic piano.
      `music_volume` 0.42 for every tone. STORY_SPEC.md is still the guide for hook vs edu writing, tone mix
      and series ideas, but ignore its visuals/extras tables (old renderer). Read STYLE_NOTES.md once per run.
-   - **Every scene must SHOW the thing its line talks about** with `prop`/`props` from the props library, with
-     meme SFX (vzyee, record scratch, bonk, slide whistle). See "Show what the line says" in CINEMATIC_SPEC.md.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
 4. **Voice:** for each scene, in order, call Speko `audio_synthesize` with the plan's `speko_body`,

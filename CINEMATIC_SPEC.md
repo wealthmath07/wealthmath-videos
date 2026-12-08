@@ -54,17 +54,6 @@ Every element takes `at` (seconds into its scene) and optional `span`.
 | vs | text, x, y |
 | line | from [x,y], to [x,y], dur |
 
-## Show what the line says + meme sounds (Alfonso, Dec 8)
-- **Every scene shows the actual thing the line is about** with a `prop`/`props` (hoodie, car, paycheck,
-  credit card, phone, air fryer, 401(k) piggy bank…). Don't fall back to the same bust/curve/beam layout
-  scene after scene. Never use the same layout in two consecutive scenes, and no prop more than twice per video.
-  `icon` also accepts any prop name. Words → objects: "car payment" = car + card, "taxes" = tax + paycheck,
-  "scrolling" = phone, "grind" = dumbbell/clock, "stuck" = chain/lock, "win" = trophy/crown (glow).
-- **Meme SFX (synthesized, automatic):** props enter with the "vzyee" zap, rows with swishes, `cross_at` with a
-  record scratch, BIG words with the boom. Override per element with `"sfx"` or per scene with
-  `"sfx": [[sec, kind], ...]`. Kinds: vzyee, record, bonk (fail/dumb move), slideup / slidedown (number goes up/down),
-  bling (win/money), swish, boom, ching, ding, pop, riser, whoosh. Aim for a sound every 1-2 s.
-
 ## Writing rules (unchanged)
 10-14 scenes, 62-80 s, MUST be over 60 s. Hook in the first line. Accurate facts (search when unsure),
 "Assumes ~7%/yr. Not guaranteed." label on return math, "Rules & limits apply. Not financial advice." on
