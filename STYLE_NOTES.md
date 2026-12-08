@@ -37,3 +37,50 @@ Do not copy their scripts, scenes or names; use the *style* only.
   a figure getting slimmer over "DAY 30 → DAY 238", a T-shirt changing size ("3XL" → "XXL").
 - Figures in the refs have a slight 3D look: soft shading and a rounded "backpack" body. Ours are flat, so a small upgrade would add that.
 - The refs are mostly 16:9 landscape crops. We stay vertical 9:16, because that's better for TikTok.
+
+---
+
+# Round 2: viral references from Alfonso's For You page (12/7/2026, 11 PM)
+Accounts: @imersignal (the "$1,000,000 = 1,000 people × $1,000" math explainer, 70 s),
+@itsbro.exe ("stop being scared of failing", 42 s), @hush.run ("$25/hr time ceiling → charge for results", 69 s).
+Again, style only. Never copy their scripts.
+
+## Biggest gap vs ours: SOUND EFFECTS
+- All three have heavy sound design: about 80-136 sharp hits per minute (measured). There's a whoosh,
+  pop, tick or ding every time something appears, moves or changes. Ours has none.
+- Build an SFX layer (synthesized, no samples): whoosh on scene change, soft pop when a tag or box
+  appears, typewriter ticks while a counter counts up, a cash-register/coin "ching" on $ numbers,
+  a low boom/impact on the BIG punch word, a riser before the payoff, a pen/scribble on cross-outs (✗), and a ding on check marks (✓).
+
+## Mix (measured)
+- @imersignal and @hush.run: music sits about 14-15 dB under the voice. The voice is clearly on top,
+  and the music is just a texture. Ours is about 12 dB under, which is close. Don't make the music louder
+  than that for explainer videos.
+- @itsbro.exe (motivational): music only about 6 dB under the voice. A loud, emotional bed works for hype/motivation.
+- Rule: explainers = quiet bed (about -15 dB), motivational/hook = louder bed (about -7 dB).
+
+## Illustration and transition style
+- Minimal black (or WHITE: @itsbro.exe is inverted, black figures on a white background with soft grey
+  moons) with thin white line art, a floor line, and one figure pointing at the idea.
+- **Continuous morphing, almost no hard cuts**: the same object transforms into the next idea
+  ($1,000,000 box → grid of 1,000 people → globe of 8 billion → zoom into one dot), and boxes
+  slide, split, stack and multiply. The camera zooms into a detail to start the next point.
+- **Numbers broken down visually**: "$1,000 × 1,000 people" as a dot grid; 10,000 and 100,000
+  people as denser grids; revenue bars stacked by year ($200K × 5 = $1M); "REVENUE ≠ PROFIT"
+  with a TAXES tag sliding in; "$4.17 vs $54.52" value cards; a "TIME CEILING · LOCKED" bar; a scale
+  ("time rewarded ≠ value created"); a timer ring "23h", and a rising curve to "$26,013".
+- Small pill title at the top of every scene (@hush.run): "THE TIME CEILING", "WHAT IT TRAINS YOUR BRAIN".
+- Spotlight cone from the top on a glowing figure in a suit, with dollar bills floating and drifting around.
+- @itsbro.exe: one BIG word at a time, censored swears ("F*CK"), counters "FAILS 98 / TRIES 2",
+  arrow "MISTAKE → LESSON", staircase growing step by step, a crown + money raining at the win,
+  and a crossed-out "QUIT" box. The figure gets knocked down/falls and stands back up.
+
+## Topics and how they explain
+- They're less "personal finance basics" and more **income/business mindset**: how $1M actually
+  breaks down, hourly pay vs value-based pay, why failing fast wins, and selling outcomes instead of hours.
+- Structure: a surprising claim, then break it into simple math one step per scene, then flip the viewer's
+  belief ("safe" = invisible trap), then a short command as the payoff ("CHARGE FOR RESULTS." / "GO F*CK UP").
+- Each scene has exactly one idea and one visual, usually a comparison (A vs B, A ≠ B, before → after).
+- Censoring swears on screen (F*CK) while the voice says it fully lets them keep the reach and the edge.
+  Use that for our cussing A/B test.
+- @hush.run is labeled "AI generated" by TikTok and still went viral, so our AI label is fine.
