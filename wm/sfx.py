@@ -87,8 +87,73 @@ def scratch():
     return s * np.sin(np.pi * t) * 0.7
 
 
+def vzyee(dur=0.32):
+    """The meme 'vzyee/vwoop' zap: fast upward pitch sweep, buzzy, with a wobble."""
+    n = int(dur * SR)
+    t = np.linspace(0, 1, n)
+    f = 180 * (2 ** (5.2 * t ** 0.8)) * (1 + 0.06 * np.sin(2 * np.pi * 34 * t * dur))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    s = np.tanh(2.5 * (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)))
+    s += 0.25 * _bp(_rng.standard_normal(n), 2000, 8000) * t
+    env = np.minimum(1, t * 25) * (1 - t) ** 0.6
+    return s * env * 0.55
+
+
+def record():
+    """Record-scratch stop: two quick noisy pitch swipes down."""
+    out = []
+    for dur, a in ((0.11, 1.0), (0.16, 0.8)):
+        n = int(dur * SR)
+        t = np.linspace(0, 1, n)
+        f = 2600 * (1 - 0.8 * t) + 200
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        s = np.sign(np.sin(ph)) * 0.3 + _bp(_rng.standard_normal(n), 900, 5000)
+        out.append(s * np.sin(np.pi * t) * a)
+        out.append(np.zeros(int(0.02 * SR)))
+    return np.concatenate(out) * 0.6
+
+
+def bonk():
+    """Cartoon 'bonk': hollow wood hit with a falling pitch."""
+    n = int(0.35 * SR)
+    t = np.arange(n) / SR
+    f = 520 * np.exp(-t / 0.08) + 160
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.5 * np.sin(2 * np.pi * np.cumsum(f * 2.7) / SR) * np.exp(-t / 0.03)
+    return np.tanh(2 * s) * np.exp(-t / 0.09) * 0.7
+
+
+def slide(up=True, dur=0.45):
+    """Slide whistle (up = rising, used for 'number goes up'; down for fails)."""
+    n = int(dur * SR)
+    t = np.linspace(0, 1, n)
+    f = (500 + 1300 * t) if up else (1800 - 1400 * t)
+    f = f * (1 + 0.015 * np.sin(2 * np.pi * 6 * t * dur))
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.2 * _bp(_rng.standard_normal(n), 800, 3000)
+    return s * np.sin(np.pi * t) ** 0.5 * 0.45
+
+
+def bling():
+    """Sparkle 'bling' for wins/money: fast rising arpeggio of bell tones."""
+    n = int(0.8 * SR)
+    t = np.arange(n) / SR
+    s = np.zeros(n)
+    for k, hz in enumerate((1319, 1568, 2093, 2637, 3136)):
+        i = int(k * 0.045 * SR)
+        tt = t[:n - i]
+        s[i:] += np.sin(2 * np.pi * hz * tt) * np.exp(-tt / 0.22)
+    return s * 0.28
+
+
+def swish():
+    n = int(0.16 * SR)
+    t = np.linspace(0, 1, n)
+    return _bp(_rng.standard_normal(n), 2500, 9000) * np.sin(np.pi * t) ** 2 * 0.9
+
+
 SOUNDS = {'whoosh': whoosh, 'pop': pop, 'tick': tick, 'ching': ching, 'boom': boom,
-          'riser': riser, 'ding': ding, 'scratch': scratch}
+          'riser': riser, 'ding': ding, 'scratch': scratch, 'vzyee': vzyee, 'record': record,
+          'bonk': bonk, 'slideup': lambda: slide(True), 'slidedown': lambda: slide(False),
+          'bling': bling, 'swish': swish}
 
 
 def build(events, total, path):

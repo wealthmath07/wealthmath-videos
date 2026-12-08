@@ -441,6 +441,72 @@ def sticker_img(text):
     return im.rotate(6, resample=Image.BICUBIC, expand=True)
 
 
+import props as PROPS  # noqa: E402
+
+_prop_cache = {}
+
+
+def _prop_img(name, size):
+    k = (name, int(size))
+    if k not in _prop_cache:
+        pad = int(size * 0.3)
+        im = Image.new('RGBA', (int(size) + 2 * pad, int(size) + 2 * pad), (0, 0, 0, 0))
+        PROPS.draw(ImageDraw.Draw(im), name, im.width / 2, im.height / 2, size)
+        _prop_cache[k] = im
+    return _prop_cache[k]
+
+
+def draw_prop(img, name, x, y, size, t, at, anim='pop', a=1.0, label=None, cross_at=None, glow=False):
+    """One topic prop with a meme-style entrance. Returns nothing; composites onto img."""
+    if name not in PROPS.ICONS:
+        return
+    q = prog(t, at, 0.45)
+    if q <= 0:
+        return
+    sc, rot, dx, dy = 1.0, 0.0, 0.0, 0.0
+    if anim == 'pop':
+        sc = max(0.01, eback(q))
+    elif anim == 'drop':
+        b = q
+        dy = -520 * (1 - b) ** 2 if b < 1 else 0
+        if b >= 1:
+            k2 = prog(t, at + 0.45, 0.35)
+            dy = -40 * math.sin(math.pi * k2) * (1 - k2)
+    elif anim == 'slide':
+        dx = (1 - eo(q)) * (W * 0.8) * (1 if x > W / 2 else -1)
+    elif anim == 'spin':
+        sc = max(0.01, eo(q)); rot = (1 - eo(q)) * 360
+    if anim == 'shake':
+        sc = max(0.01, eback(q))
+        rot += 9 * math.sin((t - at) * 34) * math.exp(-max(0, t - at - 0.3) * 2.2)
+    if anim == 'float' or anim == 'pop':
+        dy += 10 * math.sin((t - at) * 2.4)
+    if glow:
+        g = glow_for('white')
+        img.alpha_composite(g, (int(x + dx - g.width / 2), int(y + dy - g.height / 2)))
+    im = _prop_img(name, size)
+    if sc != 1.0 or rot:
+        im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.BILINEAR)
+        if rot:
+            im = im.rotate(rot, resample=Image.BICUBIC, expand=True)
+    if a < 1 or q < 1:
+        al = im.getchannel('A').point(lambda v: int(v * clamp(a) * clamp(q * 2.5)))
+        im = im.copy(); im.putalpha(al)
+    img.alpha_composite(im, (int(x + dx - im.width / 2), int(y + dy - im.height / 2)))
+    d = ImageDraw.Draw(img)
+    if label:
+        d.text((x + dx, y + dy + size * 0.62), label.upper(), font=F(34, 'Bold'), fill=RGBA(WHITE, clamp(q * 2)), anchor='mm')
+    if cross_at is not None:
+        c = eo(prog(t, cross_at, 0.3))
+        if c > 0:
+            r = size * 0.55
+            d.line([(x - r, y - r), (x - r + 2 * r * c, y - r + 2 * r * c)], fill=RGBA(WHITE, 1), width=14)
+            if c > 0.4:
+                c2 = (c - 0.4) / 0.6
+                d.line([(x + r, y - r), (x + r - 2 * r * c2, y - r + 2 * r * c2)], fill=RGBA(WHITE, 1), width=14)
+
+
+
 def draw_extras(img, d, sc, t, you_xy):
     for e in sc.get('extras', []):
         at = e.get('at', 0)
@@ -448,6 +514,26 @@ def draw_extras(img, d, sc, t, you_xy):
         if p <= 0:
             continue
         k = e['type']
+        if k == 'prop':
+            x, y = e.get('x'), e.get('y')
+            if x is None and you_xy:
+                x, y = you_xy[0] + e.get('dx', 0), you_xy[1] + e.get('dy', -300)
+            draw_prop(img, e['name'], x if x is not None else W / 2, y if y is not None else 1050, e.get('size', 240), t, at,
+                      e.get('anim', 'pop'), 1.0, e.get('label'), e.get('cross_at'), e.get('glow', False))
+            d = ImageDraw.Draw(img)
+            continue
+        if k == 'props':
+            items = e['items']
+            n_ = len(items)
+            gap = e.get('gap', min(300, 900 / max(n_, 1)))
+            size = e.get('size', min(200, gap * 0.8))
+            x0 = W / 2 - gap * (n_ - 1) / 2
+            for q_, it in enumerate(items):
+                it = it if isinstance(it, dict) else {'name': it}
+                draw_prop(img, it['name'], x0 + q_ * gap, e.get('y', 1050), size, t, at + q_ * e.get('stagger', 0.5),
+                          it.get('anim', e.get('anim', 'pop')), 1.0, it.get('label'), it.get('cross_at'), it.get('glow', False))
+            d = ImageDraw.Draw(img)
+            continue
         if k == 'tag':
             x, y = e.get('x'), e.get('y')
             if x is None and you_xy:
@@ -839,6 +925,8 @@ def sfx_events(scenes, starts):
                 ev.append((s0 + sc['_times'][wi], 'tick', 0.25))
         if '$' in sc.get('caption', sc['line']):
             pass
+        for a_, kind_ in sc.get('sfx', []):
+            ev.append((s0 + a_, kind_, 0.6))
         v = sc.get('visual', {})
         for a in v.get('ats', []):
             ev.append((s0 + a, 'pop', 0.5))
@@ -847,6 +935,21 @@ def sfx_events(scenes, starts):
         for e in sc.get('extras', []):
             at = s0 + e.get('at', 0)
             k = e['type']
+            if e.get('sfx'):
+                ev.append((at, e['sfx'], 0.6))
+                continue
+            if k == 'prop':
+                ev.append((at, 'vzyee', 0.55))
+                if e.get('cross_at') is not None:
+                    ev.append((s0 + e['cross_at'], 'record', 0.55))
+                continue
+            if k == 'props':
+                for q in range(len(e['items'])):
+                    it = e['items'][q]
+                    ev.append((at + q * e.get('stagger', 0.5), 'vzyee' if q == 0 else 'swish', 0.5))
+                    if isinstance(it, dict) and it.get('cross_at') is not None:
+                        ev.append((s0 + it['cross_at'], 'record', 0.5))
+                continue
             txt_ = str(e.get('text', '')) + str(e.get('value', '')) + str(e.get('prefix', ''))
             if k in ('tag', 'bubble', 'box', 'pill'):
                 ev.append((at, 'ching' if '$' in txt_ else 'pop', 0.5))
@@ -873,7 +976,7 @@ def sfx_events(scenes, starts):
                 for q in range(e.get('n', 6)):
                     ev.append((at + q * e.get('stagger', 0.35), 'pop', 0.35))
             elif k == 'mark':
-                ev.append((at, 'ding' if e.get('kind', 'check') == 'check' else 'scratch', 0.5))
+                ev.append((at, 'ding' if e.get('kind', 'check') == 'check' else 'record', 0.5))
             elif k == 'scale':
                 ev.append((at + 0.4, 'whoosh', 0.35))
             elif k == 'figure':
