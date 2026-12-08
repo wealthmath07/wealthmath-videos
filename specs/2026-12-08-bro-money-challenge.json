@@ -1,0 +1,390 @@
+{
+ "style": "story",
+ "title": "The Bro Money Challenge",
+ "topic": "If you and your bro competed to see who could make the most money in 2027, you'd actually see some fucking results.",
+ "beat": "house_piano",
+ "seed": 31,
+ "music_volume": 0.7,
+ "theme": "light",
+ "caption_mode": "word",
+ "caption": "You and your bro. 2027. Most money wins. 🏆 Tag the bro you'd beat (be honest) 👇\n#wealthmath #financetok #personalfinance #moneychallenge #savingmoney #sidehustle #2027goals",
+ "scenes": [
+  {
+   "title": "BRO THINKS…",
+   "line": "If you and your bro competed to see who could make the most money in twenty twenty-seven, you'd actually see some fucking results.",
+   "caption": "If you and your **bro** competed to see who could make the most money in **2027,** you'd actually see some fucking *results.*",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 380,
+    "spotlight": true,
+    "groups": [
+     {
+      "x": 700,
+      "n": 1,
+      "label": "your bro",
+      "bright": true,
+      "at": 0.8
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "2027",
+     "x": 540,
+     "y": 900,
+     "size": 110,
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "title": "EVERYTHING IS A COMPETITION",
+   "line": "Think about it. You two already compete at everything. FIFA. The gym. Who can eat forty wings.",
+   "caption": "Think about it. You two already compete at **everything.** FIFA. The gym. Who can eat **40 wings.**",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 380,
+    "groups": [
+     {
+      "x": 700,
+      "n": 1,
+      "label": "your bro"
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "FIFA",
+     "x": 220,
+     "y": 860,
+     "size": 60,
+     "at": 3.0
+    },
+    {
+     "type": "box",
+     "text": "GYM",
+     "x": 540,
+     "y": 800,
+     "size": 60,
+     "at": 3.8
+    },
+    {
+     "type": "box",
+     "text": "40 WINGS",
+     "x": 850,
+     "y": 860,
+     "size": 60,
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "title": "THE PRIZE",
+   "line": "And what does the winner get? Bragging rights. And zero dollars.",
+   "caption": "And what does the winner get? Bragging rights. And **zero dollars.**",
+   "visual": {
+    "kind": "solo",
+    "moon": true
+   },
+   "extras": [
+    {
+     "type": "counter",
+     "label": "Prize money",
+     "prefix": "$",
+     "value": 0,
+     "x": 540,
+     "y": 1530,
+     "at": 2.4,
+     "count_dur": 0.6
+    },
+    {
+     "type": "bubble",
+     "text": "gg",
+     "dx": 200,
+     "dy": -150,
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "title": "NEW SCOREBOARD",
+   "line": "Now make the scoreboard money. January first, you both start at zero.",
+   "caption": "Now make the scoreboard **money.** January 1st, you both start at zero.",
+   "visual": {
+    "kind": "solo",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "YOU",
+       "value": "$0",
+       "highlight": true
+      },
+      {
+       "label": "YOUR BRO",
+       "value": "$0"
+      }
+     ],
+     "symbol": "vs",
+     "y": 1050,
+     "at": 1.4,
+     "stagger": 0.8
+    },
+    {
+     "type": "tag",
+     "text": "Jan 1, 2027",
+     "x": 540,
+     "y": 1330,
+     "at": 3.2
+    }
+   ]
+  },
+  {
+   "title": "RULE 1: EARN",
+   "line": "Rule one: every dollar you earn on the side counts. Mowing lawns, flipping shoes, freelancing, extra shifts.",
+   "caption": "Rule one: every dollar you **earn** on the side counts. Mowing lawns, flipping shoes, freelancing, extra shifts.",
+   "visual": {
+    "kind": "strings",
+    "labels": [
+     "Lawns",
+     "Shoe flips",
+     "Freelance",
+     "Extra shifts"
+    ],
+    "ats": [
+     3.4,
+     4.2,
+     5.0,
+     5.8
+    ]
+   }
+  },
+  {
+   "title": "RULE 2: KEEP",
+   "line": "Rule two: every dollar you save counts double. Spending it on a hoodie? That's a point for him.",
+   "caption": "Rule two: every dollar you **save** counts double. Spending it on a hoodie? That's a point for *him.*",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 380,
+    "groups": [
+     {
+      "x": 700,
+      "n": 1,
+      "label": "your bro",
+      "bright": true
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "HOODIE",
+     "x": 380,
+     "y": 950,
+     "size": 60,
+     "at": 3.4
+    },
+    {
+     "type": "mark",
+     "kind": "cross",
+     "x": 380,
+     "y": 950,
+     "size": 110,
+     "at": 4.0
+    },
+    {
+     "type": "bubble",
+     "text": "+1 me lol",
+     "x": 720,
+     "y": 980,
+     "at": 4.8
+    }
+   ]
+  },
+  {
+   "title": "RULE 3: RECEIPTS",
+   "line": "Rule three: Sunday night, screenshots in the group chat. No lying.",
+   "caption": "Rule three: Sunday night, **screenshots** in the group chat. No *lying.*",
+   "visual": {
+    "kind": "solo",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "calendar",
+     "days": 7,
+     "checked": 7,
+     "label": "Every Sunday",
+     "y": 1050,
+     "at": 1.0,
+     "stagger": 0.3
+    },
+    {
+     "type": "bubble",
+     "text": "post the balance bro",
+     "x": 540,
+     "y": 1350,
+     "at": 3.0
+    }
+   ]
+  },
+  {
+   "title": "THE DOORDASH TEST",
+   "line": "Watch what happens. Suddenly you're not buying the fifteen dollar DoorDash, because your bro will see that shit.",
+   "caption": "Watch what happens. Suddenly you're not buying the **$15 DoorDash,** because your bro will see that shit.",
+   "visual": {
+    "kind": "solo",
+    "moon": true,
+    "you_x": 540
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "$15",
+     "x": 540,
+     "y": 860,
+     "size": 80,
+     "at": 3.0
+    },
+    {
+     "type": "mark",
+     "kind": "cross",
+     "x": 540,
+     "y": 860,
+     "size": 120,
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "title": "THE TRICK",
+   "line": "That's the whole trick. Competition does what motivation never could.",
+   "caption": "That's the whole trick. **Competition** does what *motivation* never could.",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 380,
+    "spotlight": true,
+    "groups": [
+     {
+      "x": 700,
+      "n": 1,
+      "label": "your bro",
+      "bright": true,
+      "spotlight": true
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "sticker",
+     "text": "Bro\naccountability",
+     "y": 900,
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "title": "THE MATH",
+   "line": "Even if you both just save an extra fifty bucks a week, that's twenty-six hundred dollars each by December.",
+   "caption": "Even if you both just save an extra **$50 a week,** that's **$2,600** each by December.",
+   "visual": {
+    "kind": "solo",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "PER WEEK",
+       "value": "$50"
+      },
+      {
+       "label": "WEEKS",
+       "value": "52"
+      }
+     ],
+     "symbol": "×",
+     "y": 900,
+     "at": 1.6,
+     "stagger": 0.9
+    },
+    {
+     "type": "counter",
+     "label": "Each by December",
+     "prefix": "$",
+     "from": 0,
+     "value": 2600,
+     "x": 540,
+     "y": 1320,
+     "at": 4.0,
+     "count_dur": 1.6
+    }
+   ]
+  },
+  {
+   "title": "NOBODY LOSES",
+   "line": "Lose the challenge, and you still have more money than last year. That's the only damn game where losing still pays.",
+   "caption": "Lose the challenge, and you *still* have more money than last year. That's the only damn game where **losing** still pays.",
+   "visual": {
+    "kind": "stage",
+    "you": true,
+    "you_x": 380,
+    "groups": [
+     {
+      "x": 700,
+      "n": 1,
+      "label": "your bro",
+      "bright": true
+     }
+    ]
+   },
+   "extras": [
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 380,
+     "y": 900,
+     "size": 100,
+     "at": 3.0
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 700,
+     "y": 900,
+     "size": 100,
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "title": "SEND IT",
+   "line": "So send this to your bro. Loser buys dinner. Follow for more money moves.",
+   "caption": "So **send this** to your bro. Loser buys *dinner.* Follow for more money moves.",
+   "visual": {
+    "kind": "solo",
+    "moon": true,
+    "money": true
+   },
+   "extras": [
+    {
+     "type": "bubble",
+     "text": "bet.",
+     "dx": 220,
+     "dy": -160,
+     "at": 2.0
+    }
+   ]
+  }
+ ]
+}
