@@ -36,7 +36,7 @@ Run all Python with `python3 -I`.
      When the topic is tax/retirement accounts, add "Rules & limits apply. Not financial advice."
    - Last scene: short punchline + "Follow for more money moves".
    - Follow "Every video (non-negotiable quality bar)" in STORY_SPEC.md: a scene `title` on every scene,
-     visual math breakdowns, something new every 1-2 s, `music_volume` 0.55 for hook-* / 0.22 for edu-*,
+     visual math breakdowns, something new every 1-2 s, `music_volume` 0.7 for hook-* / 0.38 for edu-*,
      `theme: light` for hook-funny. Also read STYLE_NOTES.md once per run for inspiration.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).

@@ -85,7 +85,7 @@ def paginate(words):
     return pages
 
 
-def layout(words, idxs):
+def layout(words, idxs, top=None):
     """Wrap a page of words into centered lines. Returns {idx: (x, baseline_y, font)}."""
     lines, cur, curw = [], [], 0
     sp = F(60).getlength(' ')
@@ -100,7 +100,7 @@ def layout(words, idxs):
         curw += (sp if len(cur) > 1 else 0) + ww
     if cur:
         lines.append((cur, curw))
-    pos, y = {}, CAP_TOP
+    pos, y = {}, (top or CAP_TOP)
     for items, lw in lines:
         asc = max(it[1].getmetrics()[0] for it in items)
         y += asc
@@ -205,6 +205,14 @@ def _glow(size, peak, color=(255, 255, 255)):
 
 
 GLOW = _glow(420, 85)
+ACCENTS = {'white': (245, 245, 245), 'blue': (90, 190, 255), 'gold': (255, 205, 90), 'green': (80, 230, 150)}
+_GLOWS = {}
+
+
+def glow_for(c):
+    if c not in _GLOWS:
+        _GLOWS[c] = _glow(420, 95, ACCENTS.get(c, WHITE))
+    return _GLOWS[c]
 VIG = R._vignette()
 
 
@@ -403,8 +411,11 @@ def draw_world(img, d, sc, t, T):
             d.line([(x0, y0), (x0, y0 + 46)], fill=RGBA(WHITE, 0.09), width=2)
     if you_xy and v.get('you', True):
         s = v.get('you_scale', 1.4 if kind in ('solo', 'strings', 'stage') else 1.2) * zoom
-        img.alpha_composite(GLOW, (int(you_xy[0] - 210), int(you_xy[1] - 40 * s - 210)))
-        person(d, you_xy[0], you_xy[1], s, WHITE, 1.0)
+        acc = sc.get('_accent', 'white')
+        img.alpha_composite(glow_for(acc), (int(you_xy[0] - 210), int(you_xy[1] - 40 * s - 210)))
+        person(d, you_xy[0], you_xy[1], s, ACCENTS.get(acc, WHITE), 1.0)
+        if v.get('you_label'):
+            d.text((you_xy[0], you_xy[1] + 45), v['you_label'].upper(), font=F(26, 'SemiBold'), fill=RGBA(GREY, 1), anchor='mm')
     return you_xy
 
 
@@ -609,6 +620,105 @@ def draw_extras(img, d, sc, t, you_xy):
                 if p > 0.4:
                     q2 = (p - 0.4) / 0.6
                     d.line([(x + sz, y - sz), (x + sz - 2 * sz * q2, y - sz + 2 * sz * q2)], fill=RGBA(WHITE, 1), width=12)
+        elif k == 'figure':
+            x, y = e.get('x', 700), e.get('y', 1400)
+            sc_ = e.get('scale', 1.2)
+            if e.get('bright'):
+                img.alpha_composite(glow_for(e.get('color', 'white')), (int(x - 210), int(y - 40 * sc_ - 210)))
+                d = ImageDraw.Draw(img)
+            col = ACCENTS.get(e.get('color', 'white'), WHITE) if e.get('bright') else GREY
+            person(d, x, y + (1 - p) * 30, sc_, col, p * (1 if e.get('bright') else 0.8))
+            if e.get('label'):
+                d.text((x, y + 45), e['label'].upper(), font=F(26, 'SemiBold'), fill=RGBA(GREY, p), anchor='mm')
+            if e.get('ghost'):
+                person(d, x, y, sc_, WHITE, 0.25 * p)
+        elif k == 'building':
+            x, base = e.get('x', W / 2), e.get('y', 1400)
+            nF = e.get('floors', 6)
+            fw, fh = e.get('w', 340), e.get('floor_h', 70)
+            built = 0
+            for q in range(nF):
+                pq = eo(prog(t, at + q * e.get('stagger', 0.4), 0.3))
+                if pq <= 0:
+                    break
+                built = q + 1
+                y1 = base - q * fh
+                d.rectangle([x - fw / 2, y1 - fh * pq, x + fw / 2, y1], outline=RGBA(WHITE, pq), width=3)
+                d.text((x - fw / 2 + 16, y1 - fh / 2), str(q + 1), font=F(20, 'SemiBold'), fill=RGBA(GREY, pq), anchor='lm')
+            if built and e.get('sign'):
+                top = base - built * fh
+                f = F(34, 'Black')
+                sw_ = f.getlength(e['sign'].upper()) + 40
+                d.rectangle([x - sw_ / 2, top - 70, x + sw_ / 2, top - 20], outline=RGBA(WHITE, 1), width=4)
+                d.text((x, top - 45), e['sign'].upper(), font=f, fill=RGBA(WHITE, 1), anchor='mm')
+            if built and e.get('you', True):
+                top = base - built * fh
+                fx_, fy_ = (x - fw / 2 - 90, base) if e.get('sign') else (x, top)
+                img.alpha_composite(glow_for(sc.get('_accent', 'white')), (int(fx_ - 210), int(fy_ - 260)))
+                d = ImageDraw.Draw(img)
+                person(d, fx_, fy_, 1.1, ACCENTS.get(sc.get('_accent', 'white'), WHITE), 1)
+        elif k == 'network':
+            cx_, cy_ = e.get('x', W / 2), e.get('y', 1050)
+            nN = e.get('n', 24)
+            rr = e.get('r', 360)
+            for q in range(nN):
+                pq = eo(prog(t, at + q * e.get('stagger', 0.06), 0.35))
+                if pq <= 0:
+                    continue
+                ang = 2 * math.pi * q / nN + 0.3
+                ex_, ey_ = cx_ + rr * math.cos(ang) * pq, cy_ + rr * 0.8 * math.sin(ang) * pq
+                d.line([(cx_, cy_), (ex_, ey_)], fill=RGBA(WHITE, 0.35 * pq), width=2)
+                d.rectangle([ex_ - 12, ey_ - 12, ex_ + 12, ey_ + 12], outline=RGBA(WHITE, pq), width=2)
+                if e.get('node_label'):
+                    d.text((ex_, ey_ + 1), e['node_label'], font=F(16, 'Bold'), fill=RGBA(WHITE, pq), anchor='mm')
+            img.alpha_composite(GLOW.resize((260, 260)), (int(cx_ - 130), int(cy_ - 130)))
+            d = ImageDraw.Draw(img)
+            d.rounded_rectangle([cx_ - 50, cy_ - 50, cx_ + 50, cy_ + 50], radius=10, fill=RGBA((20, 20, 22), p), outline=RGBA(WHITE, p), width=4)
+            d.text((cx_, cy_), e.get('center', '$'), font=F(48, 'Black'), fill=RGBA(WHITE, p), anchor='mm')
+        elif k == 'calendar':
+            nD = e.get('days', 30)
+            cols = 7
+            cell = 100
+            gx0 = W / 2 - cols * cell / 2
+            gy0 = e.get('y', 820)
+            checked = e.get('checked', nD)
+            if e.get('label'):
+                d.text((W / 2, gy0 - 40), ' '.join(e['label'].upper()), font=F(28, 'SemiBold'), fill=RGBA(GREY, p), anchor='mm')
+            for q in range(nD):
+                cx0, cy0 = gx0 + (q % cols) * cell, gy0 + (q // cols) * cell
+                d.rectangle([cx0 + 6, cy0 + 6, cx0 + cell - 6, cy0 + cell - 6], outline=RGBA(WHITE, 0.35 * p), width=2)
+                d.text((cx0 + 16, cy0 + 18), str(q + 1), font=F(18, 'SemiBold'), fill=RGBA(GREY, p), anchor='lm')
+                if q < checked:
+                    pq = eo(prog(t, at + q * e.get('stagger', 0.08), 0.2))
+                    if pq > 0:
+                        m_ = cx0 + cell / 2
+                        d.line([(m_ - 22, cy0 + 55), (m_ - 6, cy0 + 70 * min(pq * 1.4, 1) + 0)], fill=RGBA(WHITE, pq), width=6)
+                        d.line([(m_ - 6, cy0 + 70), (m_ + 24, cy0 + 36)], fill=RGBA(WHITE, pq), width=6)
+        elif k == 'curve':
+            x0, x1, yb = 120, 960, e.get('y', 1300)
+            hgt = e.get('h', 420)
+            kind_ = e.get('kind', 'bell')
+            fp = eo(prog(t, at, e.get('dur', 1.5)))
+            pts = []
+            N = 80
+            for q in range(int(N * fp) + 1):
+                u = q / N
+                if kind_ == 'bell':
+                    yv = math.exp(-((u - 0.5) ** 2) / 0.02)
+                else:
+                    yv = (math.exp(3.2 * u) - 1) / (math.exp(3.2) - 1)
+                pts.append((x0 + (x1 - x0) * u, yb - hgt * yv))
+            d.line([(x0, yb), (x1, yb)], fill=RGBA(WHITE, 0.4 * p), width=2)
+            if len(pts) > 1:
+                d.line(pts, fill=RGBA(WHITE, p), width=5, joint='curve')
+            labs = e.get('labels', [])
+            for q, lab in enumerate(labs):
+                d.text((x0 + (x1 - x0) * (q + 0.5) / len(labs), yb + 40), lab.upper(), font=F(24, 'SemiBold'), fill=RGBA(GREY, p), anchor='mm')
+            if e.get('marker') is not None and fp >= 1:
+                u = e['marker']
+                yv = math.exp(-((u - 0.5) ** 2) / 0.02) if kind_ == 'bell' else (math.exp(3.2 * u) - 1) / (math.exp(3.2) - 1)
+                mx, my = x0 + (x1 - x0) * u, yb - hgt * yv
+                person(d, mx, my - 4, 0.8, ACCENTS.get(sc.get('_accent', 'white'), WHITE), 1)
         elif k == 'sticker':
             pp = prog(t, at, 0.35)
             if pp <= 0:
@@ -704,13 +814,15 @@ def prepare(spec, vdir):
         sc['_i'] = i
         sc['_mode'] = sc.get('caption_mode', spec.get('caption_mode', 'lines'))
         sc['_theme'] = spec.get('theme', 'dark')
+        sc['_accent'] = spec.get('accent', 'white')
         sc['_dur'] = round(max(R.dur(wav) + 0.6, 2.8) * FPS) / FPS
         s0, s1 = speech_span(wav)
         words = parse_caption(censor(sc.get('caption', sc['line'])))
         sc['_words'] = words
         sc['_pages'] = paginate(words)
         sc['_times'] = word_times(words, 0.15 + s0, 0.15 + s1)
-        sc['_layouts'] = [layout(words, p) for p in sc['_pages']]
+        top = 1560 if sc.get('caption_pos', spec.get('caption_pos')) == 'bottom' else None
+        sc['_layouts'] = [layout(words, p, top) for p in sc['_pages']]
     return scenes
 
 
@@ -764,6 +876,19 @@ def sfx_events(scenes, starts):
                 ev.append((at, 'ding' if e.get('kind', 'check') == 'check' else 'scratch', 0.5))
             elif k == 'scale':
                 ev.append((at + 0.4, 'whoosh', 0.35))
+            elif k == 'figure':
+                ev.append((at, 'pop', 0.4))
+            elif k == 'building':
+                for q in range(e.get('floors', 6)):
+                    ev.append((at + q * e.get('stagger', 0.4), 'pop', 0.35))
+            elif k == 'network':
+                ev.append((at, 'riser', 0.35))
+                ev.append((at + e.get('n', 24) * e.get('stagger', 0.06), 'ching', 0.5))
+            elif k == 'calendar':
+                for q in range(min(e.get('checked', e.get('days', 30)), 40)):
+                    ev.append((at + q * e.get('stagger', 0.08), 'tick', 0.3))
+            elif k == 'curve':
+                ev.append((at, 'riser', 0.3))
     return ev
 
 

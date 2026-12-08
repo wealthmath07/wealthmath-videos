@@ -58,8 +58,8 @@ No emoji in on-screen text (they're stripped); emoji are fine in the post captio
 - **Sound effects are automatic** (whoosh on scene changes, pops on tags/boxes, ticks on counters, ching on $,
   boom on BIG words, riser before charts, ding on check marks), so use those elements on purpose to create the rhythm:
   something new should appear every 1-2 seconds.
-- **Music volume by type** (set `music_volume` at the top of the spec): `hook-*` videos `0.55` (loud,
-  emotional bed), `edu-*` videos `0.22` (quiet texture, voice clearly on top).
+- **Music volume by type** (set `music_volume` at the top of the spec): `hook-*` videos `0.7` (loud,
+  emotional bed, about 5 dB under the voice like the viral motivational refs), `edu-*` videos `0.38` (about 10 dB under).
 - **Give every scene a `title`**: a 2-5 word pill label ("THE TIME CEILING", "WHERE IT GOES").
 - **Break every number down visually**: grids of people/dots for "X people × $Y", value `cards` with
   `≠`/`=`/`vs`, `scale` for "A vs B", `progress` bars, `timer` rings, `stairs` for growth, `mark` ✓/✗ for verdicts.
@@ -68,6 +68,10 @@ No emoji in on-screen text (they're stripped); emoji are fine in the post captio
 - Scenes push in from the previous one automatically. To make it feel continuous, reuse the same object
   across 2-3 scenes as it transforms (box → grid → bigger grid; one stair → six stairs).
 - `money: true` on a scene's `visual` adds floating dollar bills (use on wins/payoffs).
+- Top-level `"accent": "blue"` (or gold/green) colors YOU + its glow, like the motivemob refs. Use blue on about half the videos.
+- `you_label` on a visual puts "YOU" under the figure. Pair it with a bright `figure` labeled "FUTURE YOU".
+- `caption_pos: "bottom"` (per scene or top level) puts captions under the floor line, for a cinematic feel.
+- Time-skip labels: a `counter` with a string value: label "6 months later" / value "FAILED"; label "Age" / value 26.
 - Top-level `"theme": "light"` = inverted white background with black figures. Use it for `hook-funny` videos.
 - Swears are censored on screen automatically (F*CK) while the voice says them, for cussing=yes videos.
 
@@ -98,6 +102,11 @@ No emoji in on-screen text (they're stripped); emoji are fine in the post captio
 | `scale` | balance: `left`, `right`, `tilt` (-1..1, + = left side heavier), `y`, `at` |
 | `stairs` | growing steps with you climbing: `n`, `x`,`y`, `at`, `stagger` |
 | `mark` | animated ✓ / ✗: `kind` "check"/"cross", `x`,`y`,`size`, `at` (put a ✗ over a `box` to cross it out) |
+| `figure` | extra person: `x`,`y` (floor 1400), `scale`, `bright` (glowing), `color`, `label` ("future you", "his friends"), `ghost`, `at` |
+| `building` | floors stacking one by one (one per attempt/failure/year): `floors`, `x`,`y`, `stagger`, `sign` ("OPEN"/"CLOSED"), you stands on top / beside it |
+| `network` | system radiating to many nodes (clients, customers, income streams): `n`, `center` ("$"), `x`,`y`,`r`, `at`, `stagger` |
+| `calendar` | 30-day grid that fills with ✓: `days`, `checked`, `label`, `y`, `at`, `stagger` |
+| `curve` | `kind` "bell" (average vs. above average, with `marker` 0-1 placing you on it) or "exp" (scalability/compounding), `labels`, `y`, `h`, `at` |
 | `sticker` | tilted black/white title card that pops in: `text` (use \n for 2 lines), `y`, `at` — use once per video for the "name" of the idea |
 
 Keep visuals between y=650 and y=1550; captions own y=330-650. Use a different `kind`

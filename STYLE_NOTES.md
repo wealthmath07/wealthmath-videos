@@ -84,3 +84,33 @@ Again, style only. Never copy their scripts.
 - Censoring swears on screen (F*CK) while the voice says it fully lets them keep the reach and the edge.
   Use that for our cussing A/B test.
 - @hush.run is labeled "AI generated" by TikTok and still went viral, so our AI label is fine.
+
+
+---
+
+# Round 3: 5 more viral refs (12/8/2026, 1 AM): what ALL the viral ones share
+Accounts: @1percentdaily12, @motivemob, a failure → success building story, @theeidosmethod (automation business),
+@disciplined.mind. Combined with rounds 1-2, these are the patterns every one of them has:
+
+1. **Black canvas + thin white line art + one floor line**, and ONE hero figure that glows (white or
+   an accent color, often blue). Everyone else is grey. The viewer = the hero.
+2. **A character arc over time**: "AGE 20 → 26 → 30", "ATTEMPT #1 … ATTEMPT 9", "6 MONTHS LATER",
+   "MEANWHILE, HIS FRIENDS", "5:09 AM", "YOU vs FUTURE YOU". The video is a mini-story, not a lecture.
+3. **Contrast is the engine**: you vs. everyone, flexing vs. building ("beach trips" vs. "the quiet one"),
+   average vs. above (bell curve), friends' cars/promotions vs. your failed store, hourly vs. results.
+4. **Something grows on screen**: building floors per failure, stairs, a network radiating to 37 clients,
+   a calendar filling with ✓, an exponential "scalability" curve, a $ counter climbing.
+5. **Big single punch words** (FAILED / SUCCESS / LUCK / A LESSON), small-caps labels above them,
+   and a pill label at the top of each scene (AVERAGE / REALITY CHECK / NOBODY'S WATCHING).
+6. **Hooks hit in 1 second**, often a "you" challenge or a profane line: "If someone else trained the
+   way you do…", "Then why the f*ck…", "More than the CEO.", "On social media…".
+7. **Endings are a short command or reframe**: "You've got some work to do." / "Part of the process." /
+   "Stop waiting for a raise." / "Go find out what the world will pay you."
+8. **Audio**: the music is LOUD in motivational ones (only 4-8 dB under the voice), with constant SFX
+   (42-113 hits/min). Calm, deep male narrator, with short sentences and pauses.
+9. **Length 38-77 s.** Most are about 60-75 s (matches our 62-80 s rule).
+10. Topics: discipline, comparison, failure → success, average vs. extraordinary, quiet work, automation
+    and scalability, raises vs. building your own thing. Money is the scoreboard; mindset is the story.
+
+Not built yet (future): stick-figure poses (running, lifting, lying down), lifting/gym props, phone
+mockups with likes, store fronts with awnings, a funnel of customers, a magnifying glass.
