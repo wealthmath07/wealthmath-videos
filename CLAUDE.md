@@ -25,7 +25,7 @@ Run all Python with `python3 -I`.
    the same spirit). Audience: 16-25 year olds starting out with money.
 3. **Write the script** as `specs/<date>-<slug>.json` following `STORY_SPEC.md`
    (story style is the default; `SPEC.md` is the old text-card style, only if Alfonso asks):
-   - 9-13 scenes, 55-75 s total (≈ 150-200 spoken words). Strong hook in scene 1
+   - 10-14 scenes, 62-80 s total (≈ 170-210 spoken words). MUST be over 60 s (TikTok only pays for videos ≥1 min); check the preview total and add a scene if it is under 62 s. Strong hook in scene 1
      (curiosity, a surprising number, or "most people get this wrong"). Second-person
      story framing, the viewer is the white figure. For hook videos, the hook IS the first line.
    - Plain, punchy spoken lines. Numbers written as words in `line` (voice reads them),

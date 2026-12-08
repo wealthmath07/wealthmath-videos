@@ -19,7 +19,7 @@ appear word-by-word in sync with the voice. Example: `specs/2026-12-08-let-them-
 ## Writing (most important)
 - Second person, story/mindset framing about money: "Right now, everyone your age is…",
   "At nineteen, nobody expects anything from you…". Make the viewer the white figure.
-- 9-13 scenes, 1-2 short sentences each, 55-75 s total. One idea per scene.
+- 10-14 scenes, 1-2 short sentences each, 62-80 s total (must be over 1 minute). One idea per scene.
 - `caption` = the same words as `line` (digits allowed: line "nineteen" → caption "19"),
   plus emphasis markup: `**WORDS**` = huge bold caps punch-in (max ~2 words, once per scene),
   `*words*` = elegant serif italic (1-2 words). Keep captions under ~22 words per scene.
