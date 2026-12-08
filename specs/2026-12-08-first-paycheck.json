@@ -1,0 +1,322 @@
+{
+ "style": "story",
+ "title": "The First Paycheck",
+ "topic": "why your first paycheck is smaller than you think",
+ "beat": "house_deep",
+ "seed": 24,
+ "music_volume": 0.38,
+ "caption": "Your first paycheck isn't broken. It's just been taxed. 💸 What was the first thing you noticed on your first pay stub? 👇\n#wealthmath #financetok #personalfinance #firstjob #paycheck #taxes #moneytips",
+ "scenes": [
+  {
+   "title": "THE REAL COST",
+   "line": "Your first job pays sixteen dollars an hour. Then your first paycheck hits, and it's way smaller than you expected.",
+   "caption": "Your first job pays **$16** an hour. Then your first paycheck hits, and it's way *smaller* than you expected.",
+   "visual": {
+    "kind": "solo",
+    "rings": true
+   },
+   "extras": [
+    {
+     "type": "tag",
+     "text": "$16/hr",
+     "dy": -220,
+     "at": 1.0
+    },
+    {
+     "type": "bubble",
+     "text": "wait... that's it?",
+     "dx": 250,
+     "dy": -120,
+     "at": 4.4
+    }
+   ]
+  },
+  {
+   "title": "THE MATH YOU DID",
+   "line": "Here's the math you did. Sixteen bucks, times eighty hours. Twelve hundred eighty dollars.",
+   "caption": "Here's the math you did. $16 × 80 hours. **$1,280.**",
+   "visual": {
+    "kind": "solo",
+    "you": false,
+    "stars": true
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "PER HOUR",
+       "value": "$16"
+      },
+      {
+       "label": "2 WEEKS",
+       "value": "80h"
+      }
+     ],
+     "symbol": "×",
+     "y": 900,
+     "at": 0.8,
+     "stagger": 1.0
+    },
+    {
+     "type": "counter",
+     "label": "Gross pay",
+     "prefix": "$",
+     "from": 0,
+     "value": 1280,
+     "x": 540,
+     "y": 1300,
+     "at": 3.0,
+     "count_dur": 1.6
+    }
+   ]
+  },
+  {
+   "title": "GROSS ≠ NET",
+   "line": "That's gross pay. Not what actually lands in your account.",
+   "caption": "That's **gross** pay. Not what actually lands in your *account.*",
+   "visual": {
+    "kind": "solo",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "GROSS",
+       "value": "$1,280",
+       "sub": "what you earned"
+      },
+      {
+       "label": "NET",
+       "value": "?",
+       "sub": "what you get",
+       "highlight": true
+      }
+     ],
+     "symbol": "≠",
+     "y": 1050,
+     "at": 0.4,
+     "stagger": 1.4
+    }
+   ]
+  },
+  {
+   "title": "CUT #1: FICA",
+   "line": "Cut one: FICA. Social Security and Medicare. Seven point six five percent. About ninety-eight dollars.",
+   "caption": "Cut one: **FICA.** Social Security and Medicare. 7.65%. About *$98.*",
+   "visual": {
+    "kind": "strings",
+    "labels": [
+     "Social Security 6.2%",
+     "Medicare 1.45%"
+    ],
+    "ats": [
+     1.4,
+     2.6
+    ]
+   },
+   "extras": [
+    {
+     "type": "counter",
+     "label": "Taken",
+     "prefix": "-$",
+     "from": 0,
+     "value": 98,
+     "x": 540,
+     "y": 1530,
+     "at": 4.4,
+     "count_dur": 1.2
+    }
+   ]
+  },
+  {
+   "title": "CUT #2: FEDERAL",
+   "line": "Cut two: federal income tax. At this pay, single, it's roughly seventy dollars a check.",
+   "caption": "Cut two: **federal** income tax. At this pay, single, it's roughly *$70* a check.",
+   "visual": {
+    "kind": "solo",
+    "rings": true
+   },
+   "extras": [
+    {
+     "type": "box",
+     "text": "-$70",
+     "x": 540,
+     "y": 1330,
+     "size": 90,
+     "at": 3.6
+    },
+    {
+     "type": "tag",
+     "text": "Est. 2026, single, standard W-4",
+     "x": 540,
+     "y": 1490,
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "title": "CUT #3: STATE",
+   "line": "Cut three: state tax. Most states take one. A few, like Texas and Florida, don't.",
+   "caption": "Cut three: **state tax.** Most states take one. A few, like *Texas* and *Florida,* don't.",
+   "visual": {
+    "kind": "stage",
+    "you": false,
+    "groups": [
+     {
+      "x": 300,
+      "n": 4,
+      "label": "most states: tax",
+      "at": 1.6
+     },
+     {
+      "x": 800,
+      "n": 2,
+      "label": "TX, FL: no tax",
+      "bright": true,
+      "spotlight": true,
+      "at": 3.2
+     }
+    ]
+   }
+  },
+  {
+   "title": "WHAT'S LEFT",
+   "line": "So twelve eighty becomes about eleven hundred and twelve. And that's before state tax, insurance, or a 401k.",
+   "caption": "So $1,280 becomes about **$1,112.** And that's *before* state tax, insurance, or a 401(k).",
+   "visual": {
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "progress",
+     "label": "Take-home (before state)",
+     "from": 100,
+     "to": 87,
+     "y": 900,
+     "at": 0.4,
+     "dur": 2.0
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "label": "YOU EXPECTED",
+       "value": "$1,280"
+      },
+      {
+       "label": "YOU GET",
+       "value": "~$1,112",
+       "highlight": true
+      }
+     ],
+     "symbol": "→",
+     "y": 1250,
+     "at": 2.6,
+     "stagger": 1.0
+    }
+   ]
+  },
+  {
+   "title": "THE FIRST-CHECK TWIST",
+   "line": "And your very first check can be even smaller. Start mid pay period, and you only get paid for the days you worked.",
+   "caption": "And your very first check can be *even smaller.* Start mid pay period, and you only get paid for the **days you worked.**",
+   "visual": {
+    "kind": "lane",
+    "trail": true,
+    "you_ahead": 0.3,
+    "scroll": 60
+   },
+   "extras": [
+    {
+     "type": "calendar",
+     "days": 14,
+     "checked": 6,
+     "label": "Pay period",
+     "y": 1180,
+     "at": 3.6,
+     "stagger": 0.2
+    }
+   ]
+  },
+  {
+   "title": "THE GOOD PART",
+   "line": "Here's the good part. If too much federal tax was taken out, you can get some back when you file.",
+   "caption": "Here's the *good part.* If too much federal tax was taken out, you can get some **back** when you file.",
+   "visual": {
+    "kind": "solo",
+    "rings": true,
+    "money": true
+   },
+   "extras": [
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 760,
+     "y": 900,
+     "size": 120,
+     "at": 4.2
+    },
+    {
+     "type": "tag",
+     "text": "Tax refund",
+     "x": 540,
+     "y": 1330,
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "title": "THE MOVE",
+   "line": "So budget off your take-home, not your hourly rate. Read your first pay stub line by line.",
+   "caption": "So budget off your **take-home,** not your hourly rate. Read your first pay stub *line by line.*",
+   "visual": {
+    "kind": "fork",
+    "labels": [
+     "Hourly rate",
+     "Take-home"
+    ],
+    "count": 2
+   },
+   "extras": [
+    {
+     "type": "mark",
+     "kind": "cross",
+     "x": 300,
+     "y": 1250,
+     "size": 90,
+     "at": 1.6
+    },
+    {
+     "type": "mark",
+     "kind": "check",
+     "x": 780,
+     "y": 1250,
+     "size": 90,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "title": "HEADLINE VS TRUTH",
+   "line": "Your hourly rate is the headline. Your take-home is the truth. Follow for more money moves.",
+   "caption": "Your hourly rate is the headline. Your take-home is **the truth.** Follow for more money moves.",
+   "visual": {
+    "kind": "solo",
+    "crowd_below": true,
+    "money": true
+   },
+   "extras": [
+    {
+     "type": "sticker",
+     "text": "Gross ≠ net",
+     "y": 1420,
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}
