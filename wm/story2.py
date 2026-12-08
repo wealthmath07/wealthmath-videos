@@ -329,6 +329,10 @@ def curve_pts(kind, x0, x1, yb, h, n=120):
     return pts
 
 
+ICON_NAMES = {'clock', 'box', 'bill', 'coin', 'gauge', 'magnifier', 'laptop', 'phone', 'house', 'car', 'trophy',
+              'lock', 'check', 'cross', 'store'}
+
+
 def draw_el(img, d, e, t, sc_dur):
     """t = seconds since the element's scene started (continues across spanned scenes)."""
     k = e['type']
@@ -416,6 +420,32 @@ def draw_el(img, d, e, t, sc_dur):
         big_text(d, e.get('x', W / 2), e.get('y', 820), e['text'], p, e.get('size', 120))
         if e.get('sub'):
             label(d, e.get('x', W / 2), e.get('y', 820) - e.get('size', 120) * 0.7, e['sub'], p)
+    elif k == 'prop' or (k == 'icon' and e['name'] not in ICON_NAMES):
+        # topic props from wm/props.py (50+ line-art objects) with meme entrances: pop/drop/slide/shake/spin/float
+        x, y = e.get('x', W / 2), e.get('y', 1000)
+        size = e.get('size', 180 * e.get('scale', 1.0) if k == 'icon' else 240)
+        S1.draw_prop(img, e['name'], X(x), Y(y), L(size), t, at, e.get('anim', 'pop'), 1.0, None, None, e.get('glow', False))
+        d = ImageDraw.Draw(img, 'RGBA')
+        if e.get('label') or e.get('text'):
+            label(d, x, y + size * 0.62, e.get('label') or e.get('text'), p, 26, WHITE)
+        if e.get('cross_at') is not None and t >= e['cross_at']:
+            cp = eo(prog(t, e['cross_at'], 0.3))
+            r = size * 0.55
+            d.line([(X(x - r), Y(y - r)), (X(x - r + 2 * r * cp), Y(y - r + 2 * r * cp))], fill=A(WHITE, 1), width=LW(8))
+            if cp > 0.4:
+                c2 = (cp - 0.4) / 0.6
+                d.line([(X(x + r), Y(y - r)), (X(x + r - 2 * r * c2), Y(y - r + 2 * r * c2))], fill=A(WHITE, 1), width=LW(8))
+    elif k == 'props':
+        items = e['items']
+        gap = e.get('gap', min(300, 900 / max(len(items), 1)))
+        size = e.get('size', min(200, gap * 0.8))
+        x0 = W / 2 - gap * (len(items) - 1) / 2
+        for q_, it in enumerate(items):
+            it = it if isinstance(it, dict) else {'name': it}
+            sub = dict(it, type='prop', x=x0 + q_ * gap, y=e.get('y', 1050), size=size, at=at + q_ * e.get('stagger', 0.5),
+                       anim=it.get('anim', e.get('anim', 'pop')))
+            draw_el(img, d, sub, t, sc_dur)
+            d = ImageDraw.Draw(img, 'RGBA')
     elif k == 'icon':
         sc_ = e.get('scale', 1.0) * (0.85 + 0.15 * eback(prog(t, at, 0.4)))
         icon(img, d, e['name'], e.get('x', W / 2), e.get('y', 1000), sc_, p, t - at, e.get('text', ''))
@@ -582,8 +612,24 @@ def sfx_events(scenes):
         for wi, (w, st) in enumerate(sc['_words']):
             if st == 'big' and (wi == 0 or sc['_words'][wi - 1][1] != 'big'):
                 ev.append((s0 + sc['_times'][wi], 'boom', 0.55))
+        for a_, kind_ in sc.get('sfx', []):
+            ev.append((s0 + a_, kind_, 0.5))
         for e in sc.get('elements', []):
             at, k = s0 + e.get('at', 0), e['type']
+            if e.get('sfx'):
+                ev.append((at, e['sfx'], 0.5))
+                continue
+            if k == 'prop' or (k == 'icon' and e.get('name') not in ICON_NAMES):
+                ev.append((at, 'vzyee', 0.45))
+                if e.get('cross_at') is not None:
+                    ev.append((s0 + e['cross_at'], 'record', 0.45))
+                continue
+            if k == 'props':
+                for q, it in enumerate(e['items']):
+                    ev.append((at + q * e.get('stagger', 0.5), 'vzyee' if q == 0 else 'swish', 0.4))
+                    if isinstance(it, dict) and it.get('cross_at') is not None:
+                        ev.append((s0 + it['cross_at'], 'record', 0.4))
+                continue
             txt = str(e.get('text', '')) + str(e.get('value', '')) + str(e.get('prefix', ''))
             if k in ('pill', 'label', 'icon', 'figure', 'you', 'big'):
                 ev.append((at, 'ching' if '$' in txt or e.get('name') in ('bill', 'coin') else 'pop', 0.35))
@@ -599,7 +645,7 @@ def sfx_events(scenes):
             elif k in ('crowd', 'people_grid', 'hours_grid', 'bars'):
                 ev.append((at, 'riser', 0.22))
             if e.get('cross_at') is not None:
-                ev.append((s0 + e['cross_at'], 'scratch', 0.4))
+                ev.append((s0 + e['cross_at'], 'record', 0.4))
     return ev
 
 

@@ -456,6 +456,13 @@ def _prop_img(name, size):
     return _prop_cache[k]
 
 
+def _comp(img, im, pos):
+    if img.mode == 'RGBA':
+        img.alpha_composite(im, (max(pos[0], 0), max(pos[1], 0)), (max(-pos[0], 0), max(-pos[1], 0)))
+    else:
+        img.paste(im, pos, im)
+
+
 def draw_prop(img, name, x, y, size, t, at, anim='pop', a=1.0, label=None, cross_at=None, glow=False):
     """One topic prop with a meme-style entrance. Returns nothing; composites onto img."""
     if name not in PROPS.ICONS:
@@ -483,7 +490,7 @@ def draw_prop(img, name, x, y, size, t, at, anim='pop', a=1.0, label=None, cross
         dy += 10 * math.sin((t - at) * 2.4)
     if glow:
         g = glow_for('white')
-        img.alpha_composite(g, (int(x + dx - g.width / 2), int(y + dy - g.height / 2)))
+        _comp(img, g, (int(x + dx - g.width / 2), int(y + dy - g.height / 2)))
     im = _prop_img(name, size)
     if sc != 1.0 or rot:
         im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.BILINEAR)
@@ -492,8 +499,8 @@ def draw_prop(img, name, x, y, size, t, at, anim='pop', a=1.0, label=None, cross
     if a < 1 or q < 1:
         al = im.getchannel('A').point(lambda v: int(v * clamp(a) * clamp(q * 2.5)))
         im = im.copy(); im.putalpha(al)
-    img.alpha_composite(im, (int(x + dx - im.width / 2), int(y + dy - im.height / 2)))
-    d = ImageDraw.Draw(img)
+    _comp(img, im, (int(x + dx - im.width / 2), int(y + dy - im.height / 2)))
+    d = ImageDraw.Draw(img, 'RGBA')
     if label:
         d.text((x + dx, y + dy + size * 0.62), label.upper(), font=F(34, 'Bold'), fill=RGBA(WHITE, clamp(q * 2)), anchor='mm')
     if cross_at is not None:

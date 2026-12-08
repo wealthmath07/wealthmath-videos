@@ -32,7 +32,18 @@
       "at": 4.2
      }
     ]
-   }
+   },
+   "extras": [
+    {
+     "type": "prop",
+     "name": "shoe",
+     "x": 540,
+     "y": 1000,
+     "size": 220,
+     "at": 1.6,
+     "anim": "drop"
+    }
+   ]
   },
   {
    "title": "AT CHECKOUT",
@@ -45,22 +56,38 @@
    },
    "extras": [
     {
-     "type": "cards",
-     "items": [
-      {
-       "label": "HOODIE",
-       "value": "$160"
-      },
-      {
-       "label": "PAY IN 4",
-       "value": "4×$40",
-       "highlight": true
-      }
-     ],
-     "symbol": "=",
+     "type": "prop",
+     "name": "hoodie",
+     "x": 300,
      "y": 1050,
-     "at": 1.4,
-     "stagger": 1.6
+     "size": 230,
+     "at": 0.8,
+     "anim": "drop",
+     "label": "$160"
+    },
+    {
+     "type": "props",
+     "items": [
+      "coin",
+      "coin",
+      "coin",
+      "coin"
+     ],
+     "y": 1350,
+     "size": 110,
+     "gap": 130,
+     "at": 3.0,
+     "stagger": 0.3
+    },
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 800,
+     "y": 1030,
+     "size": 170,
+     "at": 4.6,
+     "anim": "shake",
+     "label": "hears $40"
     }
    ]
   },
@@ -69,24 +96,40 @@
    "line": "So you tap it. No interest. Feels like free money. It's not. It's a loan with a cute fucking font.",
    "caption": "So you tap it. No interest. Feels like *free money.* It's not. It's a **loan** with a cute fucking font.",
    "visual": {
-    "kind": "solo",
-    "rings": true
+    "kind": "stage",
+    "you": true,
+    "you_x": 540,
+    "spotlight": true
    },
    "extras": [
+    {
+     "type": "prop",
+     "name": "phone",
+     "x": 280,
+     "y": 1050,
+     "size": 220,
+     "at": 0.3,
+     "anim": "slide",
+     "label": "tap"
+    },
+    {
+     "type": "prop",
+     "name": "gift",
+     "x": 800,
+     "y": 1050,
+     "size": 190,
+     "at": 1.6,
+     "anim": "pop",
+     "label": "free?",
+     "cross_at": 2.8
+    },
     {
      "type": "box",
      "text": "LOAN",
      "x": 540,
-     "y": 1350,
-     "size": 90,
-     "at": 4.4
-    },
-    {
-     "type": "bubble",
-     "text": "it's basically free",
-     "dx": 230,
-     "dy": -160,
-     "at": 1.6
+     "y": 880,
+     "size": 80,
+     "at": 3.6
     }
    ]
   },
@@ -95,20 +138,31 @@
    "line": "Then you do it again. Shoes. Concert tickets. A damn air fryer.",
    "caption": "Then you do it **again.** Shoes. Concert tickets. A damn *air fryer.*",
    "visual": {
-    "kind": "strings",
-    "labels": [
-     "Hoodie",
-     "Shoes",
-     "Concert",
-     "Air fryer"
-    ],
-    "ats": [
-     0.4,
-     1.6,
-     2.4,
-     3.4
-    ]
-   }
+    "kind": "stage",
+    "you": false
+   },
+   "extras": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "name": "shoe"
+      },
+      {
+       "name": "ticket"
+      },
+      {
+       "name": "airfryer",
+       "anim": "shake"
+      }
+     ],
+     "y": 1080,
+     "size": 210,
+     "gap": 320,
+     "at": 1.0,
+     "stagger": 0.9
+    }
+   ]
   },
   {
    "title": "FOUR DUE DATES",
@@ -119,6 +173,16 @@
     "you": false
    },
    "extras": [
+    {
+     "type": "prop",
+     "name": "bell",
+     "x": 860,
+     "y": 860,
+     "size": 130,
+     "at": 2.0,
+     "anim": "shake",
+     "sfx": "bonk"
+    },
     {
      "type": "calendar",
      "days": 30,
@@ -142,31 +206,30 @@
    "line": "Miss one, and the late fees show up. Some apps can even report missed payments to the credit bureaus.",
    "caption": "Miss one, and the **late fees** show up. Some apps can even report missed payments to the *credit bureaus.*",
    "visual": {
-    "kind": "solo",
-    "rain": true
+    "kind": "stage",
+    "you": false
    },
    "extras": [
     {
-     "type": "mark",
-     "kind": "cross",
-     "x": 540,
-     "y": 860,
-     "size": 110,
-     "at": 0.6
-    },
-    {
-     "type": "tag",
-     "text": "Late fee",
+     "type": "prop",
+     "name": "receipt",
      "x": 300,
-     "y": 1300,
-     "at": 1.8
+     "y": 1100,
+     "size": 220,
+     "at": 0.6,
+     "anim": "drop",
+     "label": "late fee"
     },
     {
-     "type": "tag",
-     "text": "Credit score hit",
+     "type": "prop",
+     "name": "chartdown",
      "x": 780,
-     "y": 1380,
-     "at": 4.0
+     "y": 1100,
+     "size": 210,
+     "at": 3.6,
+     "anim": "pop",
+     "label": "credit score",
+     "sfx": "slidedown"
     }
    ]
   },
@@ -210,12 +273,25 @@
    },
    "extras": [
     {
-     "type": "scale",
-     "left": "FEELS",
-     "right": "REALITY",
-     "tilt": -0.6,
-     "y": 1400,
-     "at": 2.0
+     "type": "prop",
+     "name": "crown",
+     "x": 540,
+     "y": 960,
+     "size": 180,
+     "at": 2.8,
+     "anim": "float",
+     "glow": true,
+     "label": "feels rich"
+    },
+    {
+     "type": "prop",
+     "name": "wallet",
+     "x": 540,
+     "y": 1330,
+     "size": 150,
+     "at": 4.0,
+     "anim": "shake",
+     "sfx": "bonk"
     }
    ]
   },
@@ -229,6 +305,16 @@
    },
    "extras": [
     {
+     "type": "prop",
+     "name": "hoodie",
+     "x": 180,
+     "y": 1330,
+     "size": 120,
+     "at": 4.2,
+     "anim": "pop",
+     "sfx": "bonk"
+    },
+    {
      "type": "cards",
      "items": [
       {
@@ -241,7 +327,7 @@
       }
      ],
      "symbol": "×",
-     "y": 900,
+     "y": 880,
      "at": 1.0,
      "stagger": 0.9
     },
@@ -263,29 +349,29 @@
    "line": "The rule: if you can't buy it today in cash, you can't afford it in four payments either.",
    "caption": "The rule: if you can't buy it **today** in cash, you can't afford it in *four payments* either.",
    "visual": {
-    "kind": "fork",
-    "labels": [
-     "Cash today",
-     "Pay in 4"
-    ],
-    "count": 2
+    "kind": "stage",
+    "you": false
    },
    "extras": [
     {
-     "type": "mark",
-     "kind": "check",
-     "x": 300,
-     "y": 1250,
-     "size": 90,
-     "at": 2.6
-    },
-    {
-     "type": "mark",
-     "kind": "cross",
-     "x": 780,
-     "y": 1250,
-     "size": 90,
-     "at": 4.0
+     "type": "props",
+     "items": [
+      {
+       "name": "cash",
+       "label": "cash today",
+       "glow": true
+      },
+      {
+       "name": "card",
+       "label": "pay in 4",
+       "cross_at": 4.0
+      }
+     ],
+     "y": 1080,
+     "size": 230,
+     "gap": 440,
+     "at": 1.0,
+     "stagger": 1.6
     }
    ]
   },
@@ -300,6 +386,16 @@
     "spotlight": true
    },
    "extras": [
+    {
+     "type": "prop",
+     "name": "card",
+     "x": 360,
+     "y": 1000,
+     "size": 170,
+     "at": 0.4,
+     "anim": "slide",
+     "label": "debit"
+    },
     {
      "type": "figure",
      "x": 760,
@@ -326,7 +422,20 @@
     "kind": "solo",
     "moon": true,
     "money": true
-   }
+   },
+   "extras": [
+    {
+     "type": "prop",
+     "name": "moneybag",
+     "dx": 0,
+     "dy": -330,
+     "size": 170,
+     "at": 0.4,
+     "anim": "drop",
+     "glow": true,
+     "sfx": "bling"
+    }
+   ]
   }
  ]
 }
