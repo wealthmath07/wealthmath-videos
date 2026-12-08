@@ -302,8 +302,431 @@ def icon(img, d, name, x, y, s=1.0, a=1.0, t=0.0, text=''):
             tw = f.getlength(text) / SS / Cam.z + 36
             d.rectangle([X(x - tw / 2), Y(y - h_ - 70 * s), X(x + tw / 2), Y(y - h_ - 20 * s)], fill=A((8, 8, 10), a), outline=c, width=LW(4))
             d.text((X(x), Y(y - h_ - 45 * s)), text.upper(), font=f, fill=c, anchor='mm')
-    if text and name not in ('box', 'phone', 'gauge', 'store'):
+    elif name == 'credit_card':
+        w_, h_ = 250 * s, 155 * s
+        d.rounded_rectangle([X(x - w_ / 2), Y(y - h_ / 2), X(x + w_ / 2), Y(y + h_ / 2)], radius=int(L(16 * s)), fill=A((8, 8, 10), a), outline=c, width=LW(4))
+        d.rectangle([X(x - w_ / 2), Y(y - h_ / 2 + 30 * s), X(x + w_ / 2), Y(y - h_ / 2 + 55 * s)], fill=c)
+        d.rounded_rectangle([X(x - w_ / 2 + 25 * s), Y(y + 5 * s), X(x - w_ / 2 + 70 * s), Y(y + 38 * s)], radius=int(L(5)), outline=c, width=LW(3))
+    elif name == 'bank':
+        w_ = 260 * s
+        d.polygon([(X(x - w_ / 2 - 15 * s), Y(y - 170 * s)), (X(x), Y(y - 240 * s)), (X(x + w_ / 2 + 15 * s), Y(y - 170 * s))], outline=c, width=LW(4))
+        for k in range(5):
+            cx_ = x - w_ / 2 + 25 * s + k * (w_ - 50 * s) / 4
+            d.line([(X(cx_), Y(y - 160 * s)), (X(cx_), Y(y - 20 * s))], fill=c, width=LW(8))
+        d.line([(X(x - w_ / 2 - 15 * s), Y(y)), (X(x + w_ / 2 + 15 * s), Y(y))], fill=c, width=LW(6))
+        d.text((X(x), Y(y - 195 * s)), '$', font=F(40 * s * SS * Cam.z, 'Black'), fill=c, anchor='mm')
+    elif name == 'scale':
+        tilt = float(text or 0) if text and text.replace('-', '').replace('.', '').isdigit() else 0.0
+        d.line([(X(x), Y(y)), (X(x), Y(y - 200 * s))], fill=c, width=LW(5))
+        d.line([(X(x - 80 * s), Y(y)), (X(x + 80 * s), Y(y))], fill=c, width=LW(5))
+        dy = 40 * s * tilt
+        lx, ly, rx, ry = x - 140 * s, y - 200 * s + dy, x + 140 * s, y - 200 * s - dy
+        d.line([(X(lx), Y(ly)), (X(rx), Y(ry))], fill=c, width=LW(5))
+        for px, py in ((lx, ly), (rx, ry)):
+            d.line([(X(px), Y(py)), (X(px - 40 * s), Y(py + 70 * s))], fill=c, width=LW(2))
+            d.line([(X(px), Y(py)), (X(px + 40 * s), Y(py + 70 * s))], fill=c, width=LW(2))
+            d.arc([X(px - 50 * s), Y(py + 40 * s), X(px + 50 * s), Y(py + 100 * s)], 0, 180, fill=c, width=LW(4))
+    elif name == 'calendar':
+        w_, h_ = 230 * s, 210 * s
+        d.rounded_rectangle([X(x - w_ / 2), Y(y - h_ / 2), X(x + w_ / 2), Y(y + h_ / 2)], radius=int(L(14 * s)), fill=A((8, 8, 10), a), outline=c, width=LW(4))
+        d.rectangle([X(x - w_ / 2), Y(y - h_ / 2), X(x + w_ / 2), Y(y - h_ / 2 + 45 * s)], fill=c)
+        filled = int(float(text or 0) * 20 * eo(t / 1.5)) if text else 0
+        for q in range(20):
+            cx_, cy_ = x - w_ / 2 + 28 * s + (q % 5) * 43 * s, y - h_ / 2 + 72 * s + (q // 5) * 34 * s
+            if q < filled:
+                d.line([(X(cx_ - 9 * s), Y(cy_)), (X(cx_ - 2 * s), Y(cy_ + 8 * s)), (X(cx_ + 11 * s), Y(cy_ - 9 * s))], fill=c, width=LW(4))
+            else:
+                d.ellipse([X(cx_ - 4 * s), Y(cy_ - 4 * s), X(cx_ + 4 * s), Y(cy_ + 4 * s)], fill=A(WHITE, 0.35 * a))
+    elif name == 'funnel':
+        d.polygon([(X(x - 160 * s), Y(y - 220 * s)), (X(x + 160 * s), Y(y - 220 * s)), (X(x + 30 * s), Y(y - 70 * s)),
+                   (X(x + 30 * s), Y(y)), (X(x - 30 * s), Y(y)), (X(x - 30 * s), Y(y - 70 * s))], outline=c, width=LW(4))
+    elif name == 'ladder':
+        h_ = 420 * s
+        for sx in (-55, 55):
+            d.line([(X(x + sx * s), Y(y)), (X(x + sx * s), Y(y - h_))], fill=c, width=LW(5))
+        for q in range(8):
+            yy = y - 30 * s - q * (h_ - 40 * s) / 7
+            d.line([(X(x - 55 * s), Y(yy)), (X(x + 55 * s), Y(yy))], fill=c, width=LW(4))
+        d.line([(X(x + 55 * s), Y(y - h_)), (X(x + 55 * s), Y(y - h_ - 90 * s))], fill=c, width=LW(4))
+        d.polygon([(X(x + 55 * s), Y(y - h_ - 90 * s)), (X(x + 125 * s), Y(y - h_ - 70 * s)), (X(x + 55 * s), Y(y - h_ - 50 * s))], fill=c)
+    elif name == 'star':
+        pts = []
+        for q in range(10):
+            r = (70 if q % 2 == 0 else 30) * s
+            an = -math.pi / 2 + q * math.pi / 5
+            pts.append((X(x + r * math.cos(an)), Y(y + r * math.sin(an))))
+        glow_at(img, x, y, 260 * s, 0.5 * a)
+        d.polygon(pts, fill=c)
+    elif name == 'doc':
+        w_, h_ = 150 * s, 195 * s
+        d.polygon([(X(x - w_ / 2), Y(y - h_ / 2)), (X(x + w_ / 2 - 35 * s), Y(y - h_ / 2)), (X(x + w_ / 2), Y(y - h_ / 2 + 35 * s)),
+                   (X(x + w_ / 2), Y(y + h_ / 2)), (X(x - w_ / 2), Y(y + h_ / 2))], fill=A((8, 8, 10), a), outline=c, width=LW(4))
+        for q in range(4):
+            d.line([(X(x - w_ / 2 + 25 * s), Y(y - 30 * s + q * 30 * s)), (X(x + w_ / 2 - 25 * s - (q == 3) * 40 * s), Y(y - 30 * s + q * 30 * s))], fill=A(WHITE, 0.7 * a), width=LW(3))
+    elif name == 'dumbbell':
+        d.line([(X(x - 90 * s), Y(y)), (X(x + 90 * s), Y(y))], fill=c, width=LW(10))
+        for sx in (-1, 1):
+            d.rounded_rectangle([X(x + sx * 90 * s - 22 * s), Y(y - 55 * s), X(x + sx * 90 * s + 22 * s), Y(y + 55 * s)], radius=int(L(8)), fill=c)
+    elif name == 'briefcase':
+        d.rounded_rectangle([X(x - 120 * s), Y(y - 140 * s), X(x + 120 * s), Y(y)], radius=int(L(14 * s)), fill=A((8, 8, 10), a), outline=c, width=LW(4))
+        d.rounded_rectangle([X(x - 40 * s), Y(y - 175 * s), X(x + 40 * s), Y(y - 140 * s)], radius=int(L(8)), outline=c, width=LW(4))
+        d.line([(X(x - 120 * s), Y(y - 85 * s)), (X(x + 120 * s), Y(y - 85 * s))], fill=c, width=LW(3))
+    elif name == 'couch':
+        d.rounded_rectangle([X(x - 160 * s), Y(y - 110 * s), X(x + 160 * s), Y(y - 30 * s)], radius=int(L(20 * s)), fill=A((8, 8, 10), a), outline=c, width=LW(4))
+        d.rounded_rectangle([X(x - 190 * s), Y(y - 80 * s), X(x - 140 * s), Y(y - 10 * s)], radius=int(L(14 * s)), outline=c, width=LW(4))
+        d.rounded_rectangle([X(x + 140 * s), Y(y - 80 * s), X(x + 190 * s), Y(y - 10 * s)], radius=int(L(14 * s)), outline=c, width=LW(4))
+        d.line([(X(x - 130 * s), Y(y - 30 * s)), (X(x - 130 * s), Y(y))], fill=c, width=LW(4))
+        d.line([(X(x + 130 * s), Y(y - 30 * s)), (X(x + 130 * s), Y(y))], fill=c, width=LW(4))
+    elif name == 'gears':
+        for gx, gy, gr, sp in ((x - 50 * s, y, 70 * s, 1), (x + 55 * s, y - 60 * s, 48 * s, -1.5)):
+            d.ellipse([X(gx - gr * 0.75), Y(gy - gr * 0.75), X(gx + gr * 0.75), Y(gy + gr * 0.75)], outline=c, width=LW(5))
+            d.ellipse([X(gx - gr * 0.25), Y(gy - gr * 0.25), X(gx + gr * 0.25), Y(gy + gr * 0.25)], outline=c, width=LW(4))
+            for q in range(8):
+                an = q * math.pi / 4 + t * sp
+                d.line([(X(gx + gr * 0.75 * math.cos(an)), Y(gy + gr * 0.75 * math.sin(an))), (X(gx + gr * math.cos(an)), Y(gy + gr * math.sin(an)))], fill=c, width=LW(9))
+    if text and name not in ('box', 'phone', 'gauge', 'store', 'scale', 'calendar'):
         label(d, x, y + 95 * s if name not in ('bill',) else y + 105 * s, text, a)
+
+
+
+# ---------------- v2.1 library: stick figures, worlds, props, free drawing ----------------
+def _limb(x, y, ang, ln):
+    r = math.radians(ang)
+    return x + ln * math.sin(r), y + ln * math.cos(r)
+
+
+POSES = {   # angles in degrees from straight down: (armL, armR, legL, legR, lean)
+    'stand': (-18, 18, -8, 8, 0), 'point': (-18, 95, -8, 8, 0), 'cheer': (-150, 150, -12, 12, 0),
+    'think': (-18, 160, -8, 8, 0), 'sad': (-8, 8, -5, 5, 8), 'shrug': (-120, 120, -8, 8, 0),
+}
+
+
+def stick(img, d, x, y, s=1.0, pose='stand', a=1.0, t=0.0, glow=False, color=WHITE, flip=False):
+    if a <= 0:
+        return
+    if glow:
+        glow_at(img, x, y - 60 * s, 260 * s, 0.7 * a)
+    c, lw = A(color, a), LW(4 * s)
+    leg, body, arm, hr = 40 * s, 46 * s, 34 * s, 13 * s
+    fx = -1 if flip else 1
+    if pose == 'lying':
+        d.line([(X(x - 50 * s), Y(y - 6 * s)), (X(x + 40 * s), Y(y - 6 * s))], fill=c, width=lw)
+        d.ellipse([X(x + 40 * s), Y(y - 20 * s), X(x + 66 * s), Y(y + 6 * s)], outline=c, width=lw)
+        return
+    if pose in ('walk', 'run', 'climb'):
+        amp = 38 if pose == 'run' else 24
+        ph = math.sin(t * (11 if pose == 'run' else 7))
+        aL, aR, lL, lR, lean = -amp * ph, amp * ph, amp * ph, -amp * ph, (14 if pose == 'run' else 5)
+        if pose == 'climb':
+            lL, lR = -35 * max(ph, 0) - 5, -35 * max(-ph, 0) - 5
+    else:
+        aL, aR, lL, lR, lean = POSES.get(pose, POSES['stand'])
+    hip = (x, y - leg)
+    neck = (x + fx * math.sin(math.radians(lean)) * body, hip[1] - body * math.cos(math.radians(lean)))
+    for ang in (lL, lR):
+        ex, ey = _limb(hip[0], hip[1], fx * ang, leg)
+        d.line([(X(hip[0]), Y(hip[1])), (X(ex), Y(min(ey, y)))], fill=c, width=lw)
+    d.line([(X(hip[0]), Y(hip[1])), (X(neck[0]), Y(neck[1]))], fill=c, width=lw)
+    sh = (neck[0] + (hip[0] - neck[0]) * 0.12, neck[1] + (hip[1] - neck[1]) * 0.12)
+    for ang in (aL, aR):
+        ex, ey = _limb(sh[0], sh[1], fx * ang, arm)
+        d.line([(X(sh[0]), Y(sh[1])), (X(ex), Y(ey))], fill=c, width=lw)
+    hx, hy = neck[0] + fx * math.sin(math.radians(lean)) * hr, neck[1] - hr - 2 * s
+    d.ellipse([X(hx - hr), Y(hy - hr), X(hx + hr), Y(hy + hr)], outline=c, width=lw,
+              fill=A((8, 8, 10), a) if not glow else A(color, a))
+    if pose == 'cheer':   # little rays
+        for k in range(5):
+            an = math.radians(-60 + k * 30)
+            d.line([(X(hx + 30 * s * math.sin(an)), Y(hy - 30 * s * math.cos(an))),
+                    (X(hx + 44 * s * math.sin(an)), Y(hy - 44 * s * math.cos(an)))], fill=c, width=LW(3))
+
+
+def stairs_geom(e):
+    n, sw, sh = e.get('steps', 14), e.get('step_w', 48), e.get('step_h', 34)
+    x0, y0 = e.get('x', 150), e.get('y', 1450)
+    return n, sw, sh, x0, y0
+
+
+def stair_pos(e, k):
+    """k = 0: floor before the stairs; k = 1..n: standing on step k; k = n + 1: on the landing."""
+    n, sw, sh, x0, y0 = stairs_geom(e)
+    k = clamp(k, 0, n + 1)
+    def at(j):
+        if j <= 0:
+            return x0 + 30, y0
+        if j > n:
+            return x0 + 70 + n * sw + 28, y0 - n * sh
+        return x0 + 70 + (j - 0.5) * sw, y0 - j * sh
+    j0 = int(k)
+    fr = k - j0
+    ax, ay = at(j0)
+    bx, by = at(j0 + 1)
+    return ax + (bx - ax) * fr, (ay if fr < 0.5 else by)
+
+
+SCENE_STARTS, SCENE_DURS = [], []
+
+
+def draw_stairs(img, d, e, t, p):
+    n, sw, sh, x0, y0 = stairs_geom(e)
+    c = A(WHITE, 0.9 * p)
+    dp = ss(prog(t, e.get('at', 0), e.get('draw_dur', 1.2)))
+    pts = [(x0, y0), (x0 + 70, y0)]
+    for k in range(n):
+        xx, yy = x0 + 70 + k * sw, y0 - k * sh
+        pts += [(xx, yy - sh), (xx + sw, yy - sh)]
+    top = pts[-1]
+    pts.append((top[0] + e.get('landing', 140), top[1]))
+    m = max(2, int(len(pts) * dp))
+    d.line([(X(px), Y(py)) for px, py in pts[:m]], fill=c, width=LW(3))
+    if dp >= 1:     # underside + base box
+        d.line([(X(x0), Y(y0 + 24)), (X(x0 + 70), Y(y0 + 24)), (X(top[0]), Y(top[1] + 24)),
+                (X(top[0] + e.get('landing', 140)), Y(top[1] + 24)), (X(top[0] + e.get('landing', 140)), Y(top[1]))], fill=c, width=LW(3))
+        d.line([(X(x0), Y(y0)), (X(x0), Y(y0 + 24))], fill=c, width=LW(3))
+        if e.get('house', True):
+            hx = top[0] + e.get('landing', 140) * 0.72
+            hp = eo(prog(t, e.get('house_at', e.get('at', 0) + 1.2), 0.5))
+            if hp > 0:
+                icon(img, d, 'house', hx, top[1], 0.42, hp)
+                if e.get('house_glow'):
+                    for k in range(5):
+                        an = math.radians(-50 + k * 25)
+                        d.line([(X(hx + 70 * math.sin(an)), Y(top[1] - 95 - 70 * math.cos(an))),
+                                (X(hx + 95 * math.sin(an)), Y(top[1] - 95 - 95 * math.cos(an)))], fill=A(WHITE, hp), width=LW(3))
+        for f_ in e.get('figures', []):
+            off = SCENE_STARTS[f_['scene']] - e.get('_t0', 0) if 'scene' in f_ else 0
+            if 'scene' in f_ and f_.get('only', True) and not (off <= t < off + SCENE_DURS[f_['scene']] + 0.01):
+                continue
+            t_save, t = t, t - off
+            fp = eo(prog(t, f_.get('at', 0), 0.4)) if not ('scene' in f_ and f_.get('at', 0) == 0) else 1.0
+            k0, k1 = f_.get('from', f_.get('step', 0)), f_.get('to', f_.get('step', 0))
+            mp = clamp((t - f_.get('move_at', f_.get('at', 0))) / max(f_.get('dur', 3.0), 0.01))
+            k = k0 + (k1 - k0) * mp
+            fx, fy = stair_pos(e, k)
+            moving = 0 < mp < 1 and k1 != k0
+            pose = f_.get('pose', 'walk' if moving else 'stand')
+            if not moving and pose in ('walk', 'run', 'climb'):
+                pose = 'stand'
+            stick(img, d, fx + f_.get('dx', 0), fy, f_.get('scale', 0.85), pose, fp * f_.get('alpha', 1), t,
+                  f_.get('glow', False))
+            t = t_save
+        if e.get('trail'):
+            tr = e['trail']
+            k = tr['from'] + (tr['to'] - tr['from']) * clamp((t - tr.get('at', 0)) / tr.get('dur', 3.0))
+            a0, a1 = stair_pos(e, tr['from']), stair_pos(e, k)
+            d.line([(X(a0[0]), Y(a0[1] + 40)), (X(a1[0]), Y(a1[1] + 40))], fill=A(WHITE, 0.8), width=LW(3))
+            d.ellipse([X(a1[0] - 6), Y(a1[1] + 34), X(a1[0] + 6), Y(a1[1] + 46)], fill=A(WHITE, 1))
+
+
+def bubble(d, x, y, text, a=1.0, kind='speech', size=24):
+    c = A(WHITE, a)
+    if kind == 'thought':
+        r = e_r = 80
+        for dx, dy, rr in ((0, 0, 1), (-60, 10, 0.75), (60, 10, 0.75), (-30, -40, 0.7), (30, -40, 0.7)):
+            d.ellipse([X(x + dx - r * rr), Y(y + dy - r * rr * 0.8), X(x + dx + r * rr), Y(y + dy + r * rr * 0.8)],
+                      fill=A((8, 8, 10), a), outline=c, width=LW(3))
+        for k, rr in enumerate((12, 8)):
+            d.ellipse([X(x - 40 - k * 30 - rr), Y(y + 90 + k * 30 - rr), X(x - 40 - k * 30 + rr), Y(y + 90 + k * 30 + rr)], outline=c, width=LW(3))
+        if text:
+            d.text((X(x), Y(y)), text, font=F(size * SS * Cam.z, 'Bold'), fill=c, anchor='mm')
+        return
+    txt = text if text else '...'
+    f = F(size * SS * Cam.z, 'Bold')
+    w = max(f.getlength(txt) / SS / Cam.z + 34, 60)
+    d.rounded_rectangle([X(x - w / 2), Y(y - 28), X(x + w / 2), Y(y + 28)], radius=int(L(18)),
+                        fill=A((8, 8, 10), a), outline=c, width=LW(3))
+    d.polygon([(X(x - 12), Y(y + 27)), (X(x + 6), Y(y + 27)), (X(x - 14), Y(y + 46))], fill=A((8, 8, 10), a), outline=c)
+    d.text((X(x), Y(y + 1)), txt.upper() if len(txt) < 14 else txt, font=f, fill=c, anchor='mm')
+
+
+def bulb(img, d, x, y, s, a, on=True):
+    if on:
+        glow_at(img, x, y, 220 * s, 0.8 * a)
+    c = A(WHITE, a)
+    d.ellipse([X(x - 34 * s), Y(y - 40 * s), X(x + 34 * s), Y(y + 28 * s)], outline=c, width=LW(4), fill=A((40, 40, 40) if not on else (235, 235, 235), a * (0.9 if on else 0.6)))
+    for k in range(3):
+        d.line([(X(x - 16 * s), Y(y + 34 * s + k * 9 * s)), (X(x + 16 * s), Y(y + 34 * s + k * 9 * s))], fill=c, width=LW(4))
+
+
+def flame(img, d, x, y, s, a, t):
+    glow_at(img, x, y - 70 * s, 400 * s, 0.9 * a)
+    fl = 1 + 0.07 * math.sin(t * 13) + 0.04 * math.sin(t * 7.3)
+    sway = 6 * s * math.sin(t * 5)
+    pts = []
+    for q in range(48):
+        u = q / 48 * 2 * math.pi
+        px = x + 46 * s * math.sin(u) * abs(math.sin(u / 2)) ** 0.9 + sway * (1 + math.cos(u)) / 2
+        py = y - 70 * s - 75 * s * fl * math.cos(u) * (1.0 if math.cos(u) > 0 else 0.55)
+        pts.append((X(px), Y(py)))
+    d.polygon(pts, fill=A(WHITE, a))
+    d.ellipse([X(x - 90 * s), Y(y - 12 * s), X(x + 90 * s), Y(y + 12 * s)], outline=A(WHITE, 0.6 * a), width=LW(3))
+
+
+def draw_shapes(img, d, e, t):
+    """Free drawing so EVERY scene can illustrate exactly what is said. Each shape: {"s": kind, ...,
+    "at": sec, "dur": draw-on secs}. kinds: line, arrow, dashed, rect, rrect, circle, dcircle (dashed circle),
+    poly, text, label, dot, glow."""
+    for sh in e['shapes']:
+        at = sh.get('at', e.get('at', 0))
+        p = eo(prog(t, at, sh.get('dur', 0.4)))
+        if p <= 0:
+            continue
+        a = sh.get('alpha', 1.0)
+        c = A(sh.get('color', WHITE), a * (1 if sh['s'] in ('line', 'arrow', 'dashed') else p))
+        k = sh['s']
+        w = LW(sh.get('w', 4))
+        fill = A((8, 8, 10), a * p) if sh.get('fill') == 'black' else (A(WHITE, a * p) if sh.get('fill') == 'white' else None)
+        if k in ('line', 'arrow', 'dashed'):
+            (x0, y0), (x1, y1) = sh['from'], sh['to']
+            ex, ey = x0 + (x1 - x0) * p, y0 + (y1 - y0) * p
+            if k == 'dashed':
+                ln = math.hypot(ex - x0, ey - y0)
+                q = 0
+                while q < ln:
+                    u0, u1 = q / max(ln, 1), min(q + 12, ln) / max(ln, 1)
+                    d.line([(X(x0 + (ex - x0) * u0), Y(y0 + (ey - y0) * u0)), (X(x0 + (ex - x0) * u1), Y(y0 + (ey - y0) * u1))], fill=c, width=w)
+                    q += 24
+            else:
+                d.line([(X(x0), Y(y0)), (X(ex), Y(ey))], fill=c, width=w)
+            if k == 'arrow' and p > 0.9:
+                an = math.atan2(y1 - y0, x1 - x0)
+                for da in (2.6, -2.6):
+                    d.line([(X(ex), Y(ey)), (X(ex + 22 * math.cos(an + da)), Y(ey + 22 * math.sin(an + da)))], fill=c, width=w)
+        elif k in ('rect', 'rrect'):
+            x0, y0, x1, y1 = sh['box']
+            if k == 'rect':
+                d.rectangle([X(x0), Y(y0), X(x1), Y(y1)], outline=c, width=w, fill=fill)
+            else:
+                d.rounded_rectangle([X(x0), Y(y0), X(x1), Y(y1)], radius=int(L(sh.get('r', 16))), outline=c, width=w, fill=fill)
+        elif k in ('circle', 'dcircle'):
+            x, y, r = sh['xy'][0], sh['xy'][1], sh.get('r', 50)
+            if k == 'circle':
+                d.ellipse([X(x - r), Y(y - r), X(x + r), Y(y + r)], outline=c, width=w, fill=fill)
+            else:
+                for q in range(0, 360, 20):
+                    d.arc([X(x - r), Y(y - r), X(x + r), Y(y + r)], q, q + 10, fill=c, width=LW(3))
+        elif k == 'poly':
+            pts = [(X(px), Y(py)) for px, py in sh['pts']]
+            if sh.get('closed', True):
+                d.polygon(pts, outline=c, fill=fill, width=w)
+            else:
+                m = max(2, int(len(pts) * p))
+                d.line(pts[:m], fill=c, width=w, joint='curve')
+        elif k == 'text':
+            big_text(d, sh['xy'][0], sh['xy'][1], sh['text'], p * a, sh.get('size', 60), sh.get('weight', 'Bold'))
+        elif k == 'label':
+            label(d, sh['xy'][0], sh['xy'][1], sh['text'], p * a, sh.get('size', 24))
+        elif k == 'dot':
+            x, y, r = sh['xy'][0], sh['xy'][1], sh.get('r', 8)
+            d.ellipse([X(x - r), Y(y - r), X(x + r), Y(y + r)], fill=c)
+        elif k == 'glow':
+            glow_at(img, sh['xy'][0], sh['xy'][1], sh.get('r', 200), p * a)
+
+
+def draw_extra(img, d, e, t, p):
+    k = e['type']
+    if k == 'stick':
+        x, y = e.get('x', W / 2), e.get('y', FLOOR)
+        pose = e.get('pose', 'stand')
+        if 'to' in e:
+            mp = clamp((t - e.get('move_at', e.get('at', 0) + 0.3)) / e.get('move_dur', 2.0))
+            x, y = x + (e['to'][0] - x) * mp, y + (e['to'][1] - y) * mp
+            if 0 < mp < 1 and pose == 'stand':
+                pose = 'walk'
+        stick(img, d, x, y, e.get('scale', 1.4), pose, p * e.get('alpha', 1), t, e.get('glow', False),
+              flip=e.get('flip', False))
+        if e.get('label'):
+            label(d, x, y + 34, e['label'], p, 22)
+    elif k == 'sticks':      # a row of stick figures (the crowd that "just stands")
+        for q in range(e.get('n', 3)):
+            pq = eo(prog(t, e.get('at', 0) + q * 0.08, 0.3))
+            stick(img, d, e.get('x', 200) + q * e.get('gap', 46), e.get('y', FLOOR), e.get('scale', 0.7),
+                  e.get('pose', 'stand'), pq * e.get('alpha', 0.8), t)
+    elif k == 'stairs':
+        draw_stairs(img, d, e, t, p)
+    elif k == 'bubble':
+        bubble(d, e.get('x', W / 2), e.get('y', 1100), e.get('text', ''), p, e.get('kind', 'speech'), e.get('size', 24))
+    elif k == 'bulb':
+        on = t >= e.get('on_at', e.get('at', 0))
+        bulb(img, d, e.get('x', W / 2), e.get('y', 1100), e.get('scale', 1.0), p, on)
+    elif k == 'flame':
+        flame(img, d, e.get('x', W / 2), e.get('y', 1350), e.get('scale', 1.0), p, t)
+    elif k == 'card':
+        x, y, sc_ = e.get('x', W / 2), e.get('y', 1000), e.get('scale', 1.0) * (0.8 + 0.2 * eback(prog(t, e.get('at', 0), 0.45)))
+        w_, h_ = 210 * sc_, 240 * sc_
+        glow_at(img, x, y, 420 * sc_, 0.5 * p)
+        d.rounded_rectangle([X(x - w_ / 2), Y(y - h_ / 2), X(x + w_ / 2), Y(y + h_ / 2)], radius=int(L(22 * sc_)), fill=A((238, 238, 238), p))
+        d.text((X(x), Y(y)), str(e.get('text', '1')), font=F(150 * sc_ * SS * Cam.z, 'Black'), fill=A((12, 12, 12), p), anchor='mm')
+        if e.get('caption'):
+            label(d, x, y + h_ / 2 + 50, e['caption'], p, 22)
+    elif k == 'blocks':
+        n, x, y = e.get('n', 5), e.get('x', 700), e.get('y', FLOOR)
+        for q in range(n):
+            pq = eo(prog(t, e.get('at', 0) + q * e.get('every', 0.5), 0.3))
+            if pq <= 0:
+                continue
+            yy = y - q * 46 - (1 - pq) * 60
+            d.rounded_rectangle([X(x - 70), Y(yy - 40), X(x + 70), Y(yy)], radius=int(L(6)), fill=A((235, 235, 235), pq))
+        if e.get('label'):
+            label(d, x, y + 34, e['label'], p, 22)
+    elif k == 'divider':
+        x = e.get('x', W / 2)
+        y0, y1 = e.get('y0', 700), e.get('y1', 1440)
+        yy = y0
+        while yy < y0 + (y1 - y0) * ss(prog(t, e.get('at', 0), 0.6)):
+            d.line([(X(x), Y(yy)), (X(x), Y(yy + 10))], fill=A(WHITE, 0.35), width=LW(2))
+            yy += 22
+    elif k == 'orbit':      # dashed option circles with icons in them (some crossed out)
+        for q, it in enumerate(e['items']):
+            pq = eo(prog(t, e.get('at', 0) + q * 0.35, 0.35))
+            if pq <= 0:
+                continue
+            x, y, r = it['x'], it['y'], it.get('r', 62)
+            for a_ in range(0, 360, 20):
+                d.arc([X(x - r), Y(y - r), X(x + r), Y(y + r)], a_, a_ + 10, fill=A(WHITE, 0.5 * pq), width=LW(2))
+            if it.get('icon'):
+                icon(img, d, it['icon'], x, y + (20 if it['icon'] in ('house', 'laptop', 'car', 'trophy', 'store') else 0), it.get('scale', 0.45), pq)
+            if it.get('label'):
+                label(d, x, y + r + 26, it['label'], pq, 20)
+            if it.get('cross_at') is not None and t >= it['cross_at']:
+                icon(img, d, 'cross', x + r * 0.7, y + r * 0.7, 0.4, 1)
+    elif k == 'zigzag':
+        x0, y0, x1, y1 = e.get('x0', 380), e.get('y0', 1250), e.get('x1', 980), e.get('y1', 700)
+        n = e.get('n', 9)
+        pts = []
+        for q in range(n + 1):
+            u = q / n
+            pts.append((x0 + (x1 - x0) * u, y0 + (y1 - y0) * u + (28 if q % 2 else -10)))
+        dp = ss(prog(t, e.get('at', 0), e.get('draw_dur', 1.6)))
+        m = max(2, int(len(pts) * dp))
+        dash = e.get('dashed', False)
+        for q in range(m - 1):
+            if dash:
+                for u in (0, 0.5):
+                    a0 = (pts[q][0] + (pts[q + 1][0] - pts[q][0]) * u, pts[q][1] + (pts[q + 1][1] - pts[q][1]) * u)
+                    a1 = (pts[q][0] + (pts[q + 1][0] - pts[q][0]) * (u + 0.3), pts[q][1] + (pts[q + 1][1] - pts[q][1]) * (u + 0.3))
+                    d.line([(X(a0[0]), Y(a0[1])), (X(a1[0]), Y(a1[1]))], fill=A(WHITE, 0.85), width=LW(3))
+            else:
+                d.line([(X(pts[q][0]), Y(pts[q][1])), (X(pts[q + 1][0]), Y(pts[q + 1][1]))], fill=A(WHITE, 0.9), width=LW(4))
+            if e.get('dots', True):
+                d.ellipse([X(pts[q][0] - 7), Y(pts[q][1] - 7), X(pts[q][0] + 7), Y(pts[q][1] + 7)], fill=A(WHITE, 0.9))
+    elif k == 'shapes':
+        draw_shapes(img, d, e, t)
+    elif k == 'money_rain':
+        rng = np.random.default_rng(e.get('seed', 4))
+        for q in range(e.get('n', 14)):
+            x = rng.uniform(80, 1000)
+            sp = rng.uniform(140, 260)
+            y = 600 + ((t - e.get('at', 0)) * sp + rng.uniform(0, 900)) % 900
+            icon(img, d, 'bill', x, y, 0.28, 0.75 * p, t + q)
+    elif k == 'person_box':     # the "you inside the box" ending shot
+        x, y = e.get('x', W / 2), e.get('y', 1420)
+        icon(img, d, 'box', x, y, e.get('scale', 1.6), p)
+        bust(img, d, x, y - 30, 1.0, 'you', p)
+
+
+EXTRA_TYPES = {'stick', 'sticks', 'stairs', 'bubble', 'bulb', 'flame', 'card', 'blocks', 'divider', 'orbit',
+               'zigzag', 'shapes', 'money_rain', 'person_box'}
 
 
 # ---------------- elements ----------------
@@ -339,6 +762,9 @@ def draw_el(img, d, e, t, sc_dur):
     at = e.get('at', 0)
     p = eo(prog(t, at, 0.45))
     if p <= 0 and k not in ('curve',):
+        return
+    if k in EXTRA_TYPES:
+        draw_extra(img, d, e, t, p)
         return
     if k == 'you' or k == 'figure':
         x, y = e.get('x', W / 2), e.get('y', FLOOR)
@@ -407,7 +833,8 @@ def draw_el(img, d, e, t, sc_dur):
         if isinstance(v1, (int, float)):
             cp = ss(prog(t, at, e.get('count_dur', 1.4)))
             val = v0 + (v1 - v0) * cp
-            s = e.get('prefix', '') + (f'{val:,.0f}' if (abs(v1) >= 1000 or e.get('comma')) else f'{val:.0f}') + e.get('suffix', '')
+            dec = e.get('decimals', 0)
+            s = e.get('prefix', '') + (f'{val:,.{dec}f}' if (abs(v1) >= 1000 or e.get('comma')) else f'{val:.{dec}f}') + e.get('suffix', '')
         else:
             s = str(v1)
         label(d, x, y - e.get('size', 110) * 0.72, e.get('label', ''), p, 26)
@@ -469,7 +896,7 @@ def draw_el(img, d, e, t, sc_dur):
         for q, it in enumerate(e['items']):
             pq = eo(prog(t, at + q * 0.5, 0.4))
             yy = y + q * 130
-            label(d, 160, yy - 40, it['label'], pq, 26, GREY)
+            d.text((X(140), Y(yy - 40)), ' '.join(it['label'].upper()), font=F(24 * SS * Cam.z, 'SemiBold'), fill=A(GREY, pq), anchor='lm')
             segs = it.get('segments', 24)
             filled = int(segs * it.get('fill', 0.1) * ss(prog(t, at + q * 0.5, 1.2)))
             for s_ in range(segs):
@@ -493,7 +920,7 @@ def draw_el(img, d, e, t, sc_dur):
 
 # ---------------- captions ----------------
 CAP_TOP = 300
-CAP_STY = {'norm': ('Bold', 58), 'big': ('Black', 96), 'ital': ('serif', 72)}
+CAP_STY = {'norm': ('SemiBold', 56), 'big': ('ExtraBold', 74), 'ital': ('serif', 68)}
 
 
 def layout(words, idxs):
@@ -522,25 +949,32 @@ def layout(words, idxs):
     return pos
 
 
-def draw_captions(d, sc, t):
+def draw_captions(img, d, sc, t):
     words, pages, times, lays = sc['_words'], sc['_pages'], sc['_times'], sc['_layouts']
+    blur_layer = None
     for pi, idxs in enumerate(pages):
         p0 = times[idxs[0]]
         p1 = times[pages[pi + 1][0]] if pi + 1 < len(pages) else 1e9
-        if t < p0 - 0.35 or t > p1 + 0.25:
+        first = pi == 0
+        if t < (p0 - 0.3 if first else p0 - 0.02) or t > p1:
             continue
-        fo = 1 - prog(t, p1, 0.22)
+        fo = 1 - prog(t, p1 - 0.14, 0.14) if pi + 1 < len(pages) else 1.0
+        pin = eo(prog(t, p0 - 0.3, 0.3)) if first else eo(prog(t, p0 - 0.02, 0.15))
         for i in idxs:
-            on = eo(prog(t, times[i], 0.22))
-            pre = 0.16 * eo(prog(t, times[i] - 0.35, 0.2))      # dim preview of the upcoming word
-            a = max(on, pre) * fo
-            if a <= 0:
-                continue
             x, y, s = lays[pi][i]
             w = words[i][0].upper() if s == 'big' else words[i][0]
-            col = WHITE if on > 0.05 else (150, 150, 150)
-            d.text((x * SS, (y + (1 - on) * 10) * SS), w, font=F(CAP_STY[s][1] * SS, CAP_STY[s][0]),
-                   fill=A(col, a), anchor='ls')
+            on = eo(prog(t, times[i], 0.25))
+            if on < 1:      # not spoken yet: soft blurred ghost of the word (like the refs)
+                if blur_layer is None:
+                    blur_layer = Image.new('L', (W, 760), 0)
+                    bd = ImageDraw.Draw(blur_layer)
+                bd.text((x, y), w, font=F(CAP_STY[s][1], CAP_STY[s][0]), fill=int(120 * (1 - on) * fo * pin), anchor='ls')
+            if on > 0:
+                d.text((x * SS, (y + (1 - on) * 8) * SS), w, font=F(CAP_STY[s][1] * SS, CAP_STY[s][0]),
+                       fill=A(WHITE, on * fo), anchor='ls')
+    if blur_layer is not None:
+        m = blur_layer.filter(ImageFilter.GaussianBlur(5)).resize((CW, 760 * SS), Image.BILINEAR)
+        img.paste((215, 215, 215), (0, 0, CW, 760 * SS), m)
 
 
 # ---------------- frame ----------------
@@ -559,7 +993,7 @@ def frame(spec, scenes, i, t, T, total):
         tl = t + (scenes[i]['_start'] - scenes[i0]['_start'])
         draw_el(img, d, e, tl, sc['_dur'])
         d = ImageDraw.Draw(img, 'RGBA')
-    draw_captions(d, sc, t)
+    draw_captions(img, d, sc, t)
     # bloom
     small = img.convert('RGB').resize((CW // 8, CH // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(5))
     out = img.convert('RGB').resize((W, H), Image.LANCZOS)
@@ -592,6 +1026,11 @@ def prepare(spec, vdir):
         sc['_layouts'] = [layout(words, p) for p in sc['_pages']]
         sc['_beams'] = sc.get('beams', spec.get('beams', [W / 2]))
         sc['_floor'] = sc.get('floor', spec.get('floor', True))
+    SCENE_STARTS[:] = [sc['_start'] for sc in scenes]
+    SCENE_DURS[:] = [sc['_dur'] for sc in scenes]
+    for j, sc in enumerate(scenes):
+        for e in sc.get('elements', []):
+            e['_t0'] = sc['_start']
     for i, sc in enumerate(scenes):
         act = []
         for j in range(i + 1):
@@ -631,7 +1070,7 @@ def sfx_events(scenes):
                         ev.append((s0 + it['cross_at'], 'record', 0.4))
                 continue
             txt = str(e.get('text', '')) + str(e.get('value', '')) + str(e.get('prefix', ''))
-            if k in ('pill', 'label', 'icon', 'figure', 'you', 'big'):
+            if k in ('pill', 'label', 'icon', 'figure', 'you', 'big', 'stick', 'bubble', 'card', 'bulb', 'person_box'):
                 ev.append((at, 'ching' if '$' in txt or e.get('name') in ('bill', 'coin') else 'pop', 0.35))
             elif k == 'counter':
                 cd, q = e.get('count_dur', 1.4), 0.0
@@ -642,7 +1081,7 @@ def sfx_events(scenes):
                     ev.append((at + cd, 'ching', 0.4))
             elif k == 'curve':
                 ev.append((at, 'riser', 0.3))
-            elif k in ('crowd', 'people_grid', 'hours_grid', 'bars'):
+            elif k in ('crowd', 'people_grid', 'hours_grid', 'bars', 'stairs', 'zigzag', 'orbit', 'blocks', 'flame'):
                 ev.append((at, 'riser', 0.22))
             if e.get('cross_at') is not None:
                 ev.append((s0 + e['cross_at'], 'record', 0.4))

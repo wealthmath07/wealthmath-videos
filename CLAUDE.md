@@ -37,7 +37,7 @@ Run all Python with `python3 -I`.
    - Last scene: short punchline + "Follow for more money moves".
    - **Style = CINEMATIC_SPEC.md (v2, matches the viral refs).** Minimal black stage, one idea per scene,
      glowing white bust = you, one persistent object across scenes (`span`), calm narrator, cinematic piano.
-     `music_volume` 0.42 for every tone. STORY_SPEC.md is still the guide for hook vs edu writing, tone mix
+     `music_volume` 0.6 for hook-* / 0.4 for edu-*. **Every scene's picture must show exactly what its line says** (see the rule at the top of CINEMATIC_SPEC.md) and each of the day's 6 videos uses a different world. STORY_SPEC.md is still the guide for hook vs edu writing, tone mix
      and series ideas, but ignore its visuals/extras tables (old renderer). Read STYLE_NOTES.md once per run.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).

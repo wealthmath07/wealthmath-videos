@@ -11,18 +11,34 @@ Example: `specs/2026-12-08-first-10k-hardest.json` (copy its structure).
 - **One persistent world object** per video when possible: a curve, a box, a grid that carries across
   several scenes with `"span": N` (or `"all"`). Its time keeps running across the spanned scenes, so a rider
   can climb the curve over 20+ seconds. This continuity is what makes the refs feel premium.
-- Captions: word-by-word at the top (upcoming word faintly previews). `**big**` for the 1-2 key words or
+- Captions: like the refs, the whole phrase shows BLURRED first and each word sharpens as it's spoken. `**big**` for the 1-2 key words or
   numbers per scene, `*italic*` (serif) for the emotional word. Digits on screen, words in `line`.
 - Big numbers via `counter` (counts up with ticks + cash ching). Small grey spaced labels via `label`.
   White `pill` only for one key phrase per scene, max.
+
+## EVERY SCENE MUST ILLUSTRATE ITS OWN LINE (Alfonso's #1 complaint, 12/8)
+The refs never reuse a generic animation: what you SEE is literally what the voice says.
+- Before writing elements, write the picture for each line in plain words ("he climbs 5 steps", "the
+  staircase slides him back down", "3 friends with '...' bubbles while you hold a lit bulb"). Then build it.
+- Pick ONE world metaphor per video that fits the topic and keep it the whole video (stairs / mountain /
+  box / people grid / hours grid / bulb + crowd / blocks stack / flame / zigzag / a scene you compose with
+  `shapes`). Rotate worlds across the day: never two videos with the same world on the same day, and do not
+  reuse yesterday's worlds if you can avoid it (check specs/ from the last 2 days).
+- Never fall back on "curve + counter" or "box + grid" by default. A counter is a detail ON the world, not the world.
+- Characters act: climb, slide back, run, cheer, shrug, point, stand with the crowd, say things in bubbles.
+- If the library has no prop for what's said, draw it with `shapes` (lines, arrows, rects, circles,
+  dashed circles, polygons, text, dots, glow). Example: a bucket with holes = poly + dots falling.
 
 ## Narrator
 OpenAI `gpt-4o-mini-tts` through Speko, voice from the plan, **use the plan's `speko_body` exactly**
 (it carries model, speed 0.95 and the calm documentary / deadpan instructions). Write lines that breathe:
 short sentences. "Your hours. Your shifts. Your time." Fragments are good. No hype words, no exclamation marks.
 
-## Music
-`beat` = plan's beat (`cinematic_piano` or `cinematic_dark`), `music_volume` 0.42 (all tones).
+## Music + loudness (measured from the refs)
+`beat` = plan's beat (`larp_dark` dark choir/sub/piano, `larp_phonk` cowbell drift-phonk, `cinematic_piano`).
+All original synths (trending TikTok sounds can't be embedded: copyrighted + not possible via the API).
+`music_volume`: hook-* and motivational = **0.6** (music ~6 dB under the voice, like the viral motivational refs);
+edu-* = **0.4** (explainers keep the bed quieter). SFX are automatic.
 
 ## Spec fields
 Top level: `style: "cinematic"`, title, topic, beat, seed, music_volume, caption, scenes.
@@ -53,6 +69,24 @@ Every element takes `at` (seconds into its scene) and optional `span`.
 | split | y, top, bottom — dashed divider for "them vs you" |
 | vs | text, x, y |
 | line | from [x,y], to [x,y], dur |
+| stick | stick figure: x, y, scale (1.4), pose stand/walk/run/climb/point/cheer/think/sad/shrug/lying, glow, to [x,y] + move_at/move_dur (walks), flip, label |
+| sticks | row of stick figures: n, x, gap, y, scale, pose, alpha |
+| stairs | world: x, y (bottom-left), steps, step_w, step_h, landing, house, house_at, house_glow, draw_dur, figures [{scene, step OR from/to (0 = floor, 1..n = step, n+1 = landing), move_at, dur, pose, glow, scale}], trail {from,to,at,dur}. Use `span` + figures keyed by `scene` index so the same staircase carries the story. |
+| bubble | text ('' = "..."), x, y, kind speech/thought, size |
+| bulb | x, y, scale, on_at (glows from then) |
+| flame | x, y (base), scale (flickers) |
+| card | big white number card: text, x, y, scale, caption |
+| blocks | stack that builds one block at a time: n, x, y, every (secs), label |
+| divider | dashed vertical line: x, y0, y1 |
+| orbit | dashed option circles: items [{x, y, r, icon, label, cross_at}] |
+| zigzag | rising dotted path: x0,y0,x1,y1, n, dashed, dots, draw_dur |
+| shapes | free drawing: shapes [{s: line/arrow/dashed/rect/rrect/circle/dcircle/poly/text/label/dot/glow, from/to, box, xy, r, pts, closed, fill black/white, w, at, dur, text, size}] |
+| money_rain | falling bills: n, seed |
+| person_box | you inside a glowing 3D box (ending shot) |
+
+Icons now also: credit_card, bank, scale (text = tilt -1..1), calendar (text = fraction checked), funnel, ladder,
+star, doc, dumbbell, briefcase, couch, gears (spin).
+Counters take `decimals` (e.g. 0.39%).
 
 ## Writing rules (unchanged)
 10-14 scenes, 62-80 s, MUST be over 60 s. Hook in the first line. Accurate facts (search when unsure),

@@ -15,8 +15,9 @@
   "21:00"
  ],
  "beats": [
+  "larp_dark",
   "cinematic_piano",
-  "cinematic_dark"
+  "larp_phonk"
  ],
  "voices": [
   {
@@ -123,6 +124,16 @@
   "edu-funny"
  ],
  "hook_queue": [
+  "Your savings account is a staircase that moves down. | world: stairs",
+  "Everyone stops climbing at 22. That's exactly where you pass them. | world: peak curve",
+  "Your first $1,000 is a locked box. Here's the key nobody gives you. | world: box",
+  "You had an idea. Your friends had opinions. Only one of those makes money. | world: bulb + crowd with bubbles",
+  "Out of 100 people your age, only a few will ever be rich. Here's what they do differently. | world: people grid",
+  "Every hour you work is a square. Most people fill the grid and still stay broke. | world: hours grid",
+  "Two roads at 18: the car payment or the quiet one. | world: split floor / fork",
+  "Your paycheck is a bucket with holes. | world: shapes (bucket + drips)",
+  "Nobody claps for the guy building in silence. Until the building's done. | world: blocks stack + crowd",
+  "Your money is either a fire you feed or a fire that burns you. | world: flame",
   "The kid everyone called a larper in high school is probably the richest one now.",
   "If you and your bro competed to see who could make the most money in 2027, you'd actually see some fucking results.",
   "The kid who cheated on every test is going to be richer than you. Not because cheating is good, but because he figured out what you never did.",

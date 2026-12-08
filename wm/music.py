@@ -346,12 +346,74 @@ def cinematic(seconds, rng, variant):
     return 0.8 * keys + 0.6 * pads + 0.7 * low + perc
 
 
+def cowbell(f, dur):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    s = np.sign(np.sin(2 * np.pi * f * t)) + np.sign(np.sin(2 * np.pi * f * 1.48 * t))
+    return bp(s, 500, 4000) * decay(n, 0.12, 0.001) * 0.5
+
+
+def choir(freqs, dur):
+    """'Aah' pad: detuned saws pushed through two vowel formants."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    s = np.zeros(n)
+    for f in freqs:
+        for det in (-0.15, 0, 0.15):
+            s += 2 * ((t * f * 2 ** (det / 12) * (1 + 0.003 * np.sin(2 * np.pi * 5 * t))) % 1) - 1
+    s = bp(s, 600, 1000) + 0.6 * bp(s, 1000, 1400)
+    e = np.clip(np.minimum(t / 0.8, (dur - t) / 0.6), 0, 1)
+    return s * e / (len(freqs) * 3)
+
+
+def larp(seconds, rng, variant):
+    """Dark 'larp edit' bed (original): slow, ominous, epic. 'dark' = choir + sub + sparse piano + trap hats;
+    'phonk' = drift-phonk style: cowbell riff, distorted 808, hard clap. ~70 / 140 BPM."""
+    beat = 60 / 70
+    bar = beat * 4
+    n = int((seconds + 3) * SR)
+    pad_, mel, low, drums = np.zeros(n), np.zeros(n), np.zeros(n), np.zeros(n)
+    prog = [[45, 48, 52], [41, 45, 48], [43, 47, 50], [40, 44, 47]]   # Am - F - G - E (harmonic minor tension)
+    riff = [69, 72, 76, 74, 72, 71, 72, 69]
+    for b in range(int(seconds / bar) + 2):
+        t0, ch = b * bar, prog[b % 4]
+        fr = [midi(x) for x in ch]
+        add(pad_, choir([f * 2 for f in fr], bar + 0.5), t0, 0.6 if variant == 'dark' else 0.35)
+        add(low, bass808(midi(ch[0] - 12), bar * 0.95, 1.4 if variant == 'dark' else 3.0), t0, 0.7)
+        if variant == 'dark':
+            for q in (0, 3, 6):
+                add(mel, piano([midi(riff[(b * 3 + q) % 8] + 12)], beat * 2, 1.4), t0 + q * beat / 2, 0.28)
+        else:
+            for q in range(8):
+                add(mel, cowbell(midi(riff[(q + b) % 8] - 12 + (12 if q in (3, 7) else 0)), beat / 2), t0 + q * beat / 2, 0.55)
+        if b >= 1:
+            for q in range(16):
+                if variant == 'dark' and q % 2:
+                    continue
+                add(drums, hat(rng), t0 + q * beat / 4, 0.07 if q % 4 else 0.1)
+            if variant == 'dark':
+                add(drums, snare(rng), t0 + 2 * beat, 0.5)
+                add(drums, kick(), t0, 0.6)
+            else:
+                add(drums, clap(rng), t0 + beat, 0.7)
+                add(drums, clap(rng), t0 + 3 * beat, 0.7)
+                for q in (0, 1.5, 2.5):
+                    add(drums, kick(), t0 + q * beat, 0.8)
+    pad_ = pad_ + 0.5 * reverb(pad_, rng, 3.5, 1.4)
+    mel = mel + 0.5 * reverb(mel, rng, 2.5, 0.9)
+    if variant == 'phonk':
+        low = np.tanh(low * 2.5) * 0.6
+    return 0.7 * pad_ + 0.8 * mel + 0.8 * low + 0.8 * drums
+
+
 STYLES = {'lux_trap': lux_trap, 'lofi': lofi, 'hype': hype,
           'house_deep': lambda s, r: house(s, r, 'deep'),
           'house_piano': lambda s, r: house(s, r, 'piano'),
           'house_funky': lambda s, r: house(s, r, 'funky'),
           'cinematic_piano': lambda s, r: cinematic(s, r, 'piano'),
-          'cinematic_dark': lambda s, r: cinematic(s, r, 'dark')}
+          'cinematic_dark': lambda s, r: cinematic(s, r, 'dark'),
+          'larp_dark': lambda s, r: larp(s, r, 'dark'),
+          'larp_phonk': lambda s, r: larp(s, r, 'phonk')}
 
 
 def make(style, seconds, seed=0):

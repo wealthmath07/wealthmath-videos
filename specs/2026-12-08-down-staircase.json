@@ -1,0 +1,95 @@
+{
+ "style": "cinematic",
+ "title": "The Down Staircase",
+ "topic": "Saving in a regular savings account is standing on stairs that move down",
+ "beat": "larp_dark",
+ "seed": 31,
+ "music_volume": 0.6,
+ "caption": "Your savings account is a staircase going down. Where's your emergency fund sitting right now? 👇\n#wealthmath #financetok #personalfinance #inflation #savingmoney #highyieldsavings #moneytips",
+ "scenes": [
+  {"line": "Imagine you, standing at the bottom of a staircase.",
+   "caption": "Imagine *you,* standing at the bottom of a staircase.", "floor": false,
+   "elements": [
+    {"type": "stairs", "span": 10, "x": 150, "y": 1450, "steps": 12, "step_w": 56, "step_h": 42, "landing": 150,
+     "at": 0.1, "draw_dur": 1.4, "house_at": 1.6,
+     "figures": [
+      {"scene": 0, "step": 0, "at": 0.5, "glow": true, "scale": 1.45},
+      {"scene": 1, "step": 0, "glow": true, "scale": 1.45},
+      {"scene": 2, "from": 0, "to": 5, "move_at": 0.6, "dur": 4.0, "glow": true, "scale": 1.45, "pose": "climb"},
+      {"scene": 3, "from": 5, "to": 2, "move_at": 1.6, "dur": 3.0, "glow": true, "scale": 1.45, "pose": "sad"},
+      {"scene": 4, "step": 2, "glow": true, "scale": 1.45, "pose": "sad"},
+      {"scene": 5, "step": 2, "glow": true, "scale": 1.45, "pose": "sad"},
+      {"scene": 6, "from": 2, "to": 1, "move_at": 2.0, "dur": 3.0, "glow": true, "scale": 1.45, "pose": "sad"},
+      {"scene": 7, "step": 1, "glow": true, "scale": 1.45, "pose": "think"},
+      {"scene": 8, "step": 1, "glow": true, "scale": 1.45},
+      {"scene": 8, "step": 13, "at": 0.8, "scale": 1.45, "pose": "cheer"},
+      {"scene": 9, "from": 1, "to": 8, "move_at": 1.0, "dur": 3.5, "glow": true, "scale": 1.45, "pose": "run"}
+     ]}
+   ]},
+  {"line": "At the top, is the life you want.",
+   "caption": "At the top, is the life you *want.*", "floor": false,
+   "elements": [
+    {"type": "big", "text": "THE LIFE", "sub": "at the top is", "x": 600, "y": 760, "size": 96, "at": 0.8}
+   ]},
+  {"line": "So you start saving. Every dollar is supposed to be a step up.",
+   "caption": "So you start **saving.** Every dollar is supposed to be a step up.", "floor": false,
+   "elements": []},
+  {"line": "But nobody tells you this. The staircase is moving. Down.",
+   "caption": "But nobody tells you this. The staircase is moving. **Down.**", "floor": false,
+   "elements": [
+    {"type": "shapes", "shapes": [
+     {"s": "arrow", "from": [640, 1080], "to": [440, 1260], "at": 1.8, "dur": 0.8, "w": 5},
+     {"s": "arrow", "from": [760, 990], "to": [560, 1170], "at": 2.1, "dur": 0.8, "w": 5}
+    ]}
+   ]},
+  {"line": "It's called inflation. Prices keep rising, around three percent a year.",
+   "caption": "It's called **inflation.** Prices keep rising, around 3% a year.", "floor": false,
+   "elements": [
+    {"type": "counter", "value": 3, "from": 0, "suffix": "%", "label": "prices / year", "x": 330, "y": 820, "size": 120, "at": 1.6}
+   ]},
+  {"line": "And the average savings account? It pays less than half a percent.",
+   "caption": "And the average savings account? It pays less than *half* a percent.", "floor": false,
+   "elements": [
+    {"type": "counter", "value": 0.39, "from": 0, "decimals": 2, "suffix": "%", "label": "avg savings rate", "x": 330, "y": 820, "size": 120, "at": 1.6}
+   ]},
+  {"line": "So ten thousand dollars, sitting there for ten years, only buys about seventy seven hundred dollars worth of stuff.",
+   "caption": "So $10K sitting there for 10 years only buys about **$7,700** worth of stuff.", "floor": false,
+   "elements": [
+    {"type": "counter", "value": 7744, "from": 10000, "prefix": "$", "label": "buying power", "x": 330, "y": 820, "size": 110, "at": 2.0, "count_dur": 3.0},
+    {"type": "label", "text": "Assumes 3% inflation, 0.4% interest", "x": 540, "y": 1560, "size": 20, "at": 1.0}
+   ]},
+  {"line": "Other people just stand there. Wondering why they never get anywhere.",
+   "caption": "Other people just **stand there.** Wondering why they never get anywhere.", "floor": false,
+   "elements": [
+    {"type": "sticks", "n": 3, "x": 30, "gap": 44, "y": 1450, "scale": 1.0, "at": 0.4},
+    {"type": "bubble", "text": "one day...", "x": 120, "y": 1250, "at": 2.6}
+   ]},
+  {"line": "The people at the top didn't climb faster.",
+   "caption": "The people at the top didn't climb *faster.*", "floor": false,
+   "elements": [
+    {"type": "sticks", "n": 3, "x": 30, "gap": 44, "y": 1450, "scale": 1.0, "at": 0}
+   ]},
+  {"line": "They just stopped standing on stairs that go down.",
+   "caption": "They just stopped standing on stairs that go **down.**", "floor": false,
+   "elements": [
+    {"type": "sticks", "n": 3, "x": 30, "gap": 44, "y": 1450, "scale": 1.0, "at": 0, "alpha": 0.5}
+   ]},
+  {"line": "A high yield savings account pays around four percent right now. Same money. Ten times the rate.",
+   "caption": "A high-yield savings account pays around **4%** right now. Same money. *Ten times* the rate.",
+   "elements": [
+    {"type": "bars", "y": 820, "at": 0.6, "items": [
+      {"label": "Big bank savings  0.39%", "fill": 0.05},
+      {"label": "High-yield savings  ~4%", "fill": 0.55}]},
+    {"type": "icon", "name": "bank", "x": 300, "y": 1400, "scale": 0.7, "at": 0.3},
+    {"type": "you", "x": 720, "at": 2.0, "point": "left"},
+    {"type": "label", "text": "Rates change. Not financial advice.", "x": 540, "y": 1560, "size": 20, "at": 1.0}
+   ]},
+  {"line": "Because with money, standing still is how you fall behind. Follow for more money moves.",
+   "caption": "Because with money, standing still is how you fall **behind.** Follow for more money moves.", "floor": false,
+   "elements": [
+    {"type": "stairs", "x": 150, "y": 1450, "steps": 12, "step_w": 56, "step_h": 42, "landing": 150, "at": 0, "draw_dur": 0.01, "house_at": 0, "house_glow": true,
+     "figures": [{"step": 13, "at": 0.3, "glow": true, "scale": 1.45, "pose": "cheer"}]},
+    {"type": "sticks", "n": 3, "x": 30, "gap": 44, "y": 1450, "scale": 1.0, "at": 0, "alpha": 0.5}
+   ]}
+ ]
+}
