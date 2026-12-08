@@ -1111,7 +1111,7 @@ def render(spec_path, vdir, out_path, preview_dir=None):
     for i, sc in enumerate(scenes):
         tmp, fin = f'{work}/tmp_s{i}.mp4', f'{work}/s{i}.mp4'
         p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
-                              '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26',
+                              '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '28',
                               '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
         nfr = int(round(sc['_dur'] * FPS))
         last = None
