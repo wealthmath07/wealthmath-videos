@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
 LOG = os.path.join(ROOT, 'log.csv')
-COLS = ['n', 'date', 'post_time', 'voice', 'gender', 'beat', 'topic', 'length_sec', 'video_file',
+COLS = ['n', 'date', 'post_time', 'voice', 'gender', 'beat', 'tone', 'topic', 'length_sec', 'video_file',
         'buffer_post_id', 'views', 'likes', 'comments', 'shares', 'metrics_updated']
 
 
@@ -50,6 +50,7 @@ def nxt():
             due += datetime.timedelta(days=1)
         plans.append({'n': n, 'date': now.date().isoformat(), 'voice': v['name'], 'voice_id': v['id'],
                       'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
+                      'tone': CFG.get('tones', ['any'])[k % len(CFG.get('tones', ['any']))],
                       'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
                       'suggested_topic': queue[k] if k < len(queue) else None})
     print(json.dumps({'posts': plans, 'used_topics': used}, indent=2))
@@ -60,7 +61,7 @@ def report():
     if not rs:
         print('No metrics yet.')
         return
-    for key in ('post_time', 'voice', 'gender', 'beat'):
+    for key in ('post_time', 'voice', 'gender', 'beat', 'tone'):
         agg = {}
         for r in rs:
             agg.setdefault(r[key], []).append(float(r['views'] or 0))

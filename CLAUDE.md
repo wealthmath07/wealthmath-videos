@@ -1,6 +1,6 @@
 # Wealth Math — daily video runbook
 
-This repo makes and auto-posts three short money/finance videos per day for the TikTok
+This repo makes and auto-posts six short money/finance videos per day for the TikTok
 account **@wealthmath.daily** (owner: Alfonso). Videos are faceless, in the black-and-white "story" style (pictogram people, a glowing
 white "you", word-by-word captions — see STORY_SPEC.md), an AI voiceover (Speko), an original synthesized beat, and a faint
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
@@ -14,8 +14,9 @@ Run all Python with `python3 -I`.
 
 1. **Plan:** `python3 -I wm/plan.py next` → gives `posts` (one plan per video for today:
    `n`, voice (+ id), beat, seed, post time / `due_at`) and the topics already used.
-   **Do steps 2-9 once for EACH post in `posts`** (3 per day), each with a different topic
-   and a different tone: one serious/mindset story, one money-math, one FUNNY (see "Tone mix" in STORY_SPEC.md).
+   **Do steps 2-9 once for EACH post in `posts`** (6 per day), each with a different topic.
+   Each post has a `tone` (serious / math / funny), so write it in that tone (see "Tone mix" in STORY_SPEC.md)
+   and log it. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
    Finish and schedule each video before starting the next, so one failure doesn't block the rest.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
    that lineup). Otherwise pick one not in `used_topics` (see Topic bank below; you may invent new ones in
@@ -48,16 +49,20 @@ Run all Python with `python3 -I`.
    "automatic"`, `mode: "customScheduled"`, `dueAt` = plan `due_at`, `text` = caption,
    `assets: [{"video": {"url": <github_raw_base + filename>}}]`,
    `metadata: {"tiktok": {"isAiGenerated": true}}`. Check the response has no `error`.
-9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
+   If `due_at` is less than 15 minutes away (or past), schedule for now + 20 minutes instead and log that time.
+9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
    then commit + push log.csv.
 10. **Metrics:** for every log row older than 2 days whose `metrics_updated` is empty or
     older than 3 days, call Buffer `get_post` with `includeMetrics: true` and record views,
     likes, comments, shares with `wm/plan.py metrics '<json>'`. Commit + push.
 11. **Cleanup:** delete MP4s in `videos/` older than 10 days (Buffer has already posted them).
-12. **Report to Alfonso** (final message, short, casual): for each of today's videos, the
-    topic, voice, beat, post time and caption. Every 7th day (when any of today's `n` values is a multiple of 21) also include
-    `python3 -I wm/plan.py report` results in plain words: best post time, voice,
-    male vs female, and beat so far, and say how confident (sample size) that is.
+12. **Report to Alfonso** (final message, short, casual): a compact list of today's videos
+    (time, tone, topic, voice, beat). Skip the full captions unless something is unusual.
+    **Every Monday** (and whenever metrics exist for the first time) also run `python3 -I wm/chart.py`,
+    commit + push `reports/results.png`, send it to Alfonso with SendUserFile if that tool exists
+    (otherwise link https://github.com/wealthmath07/wealthmath-videos/blob/main/reports/results.png),
+    and summarize `python3 -I wm/plan.py report` in plain words: best post time, voice, male vs
+    female, beat and tone so far, and how confident that is given the sample sizes (n).
 
 If something fails (Buffer error, push refused, Speko credit out), still finish what you
 can, and say plainly in the final message what failed and what Alfonso needs to do.

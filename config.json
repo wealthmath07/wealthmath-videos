@@ -2,11 +2,17 @@
   "timezone": "America/Denver",
   "post_times": [
     "07:00",
-    "10:00",
-    "12:30",
+    "08:00",
+    "09:30",
+    "10:30",
+    "12:00",
+    "13:00",
+    "14:30",
     "15:30",
+    "17:00",
     "18:00",
-    "20:30"
+    "19:30",
+    "21:00"
   ],
   "beats": [
     "house_deep",
@@ -85,17 +91,23 @@
     "build credit the right way",
     "5 money moves before 20"
   ],
-  "posts_per_day": 3,
+  "posts_per_day": 6,
   "slot_sets": [
     [
       "07:00",
-      "12:30",
-      "18:00"
+      "09:30",
+      "12:00",
+      "14:30",
+      "17:00",
+      "19:30"
     ],
     [
-      "10:00",
+      "08:00",
+      "10:30",
+      "13:00",
       "15:30",
-      "20:30"
+      "18:00",
+      "21:00"
     ]
   ],
   "topic_queue": [
@@ -109,5 +121,13 @@
     "car payments vs paying cash",
     "lifestyle creep"
   ],
-  "music_volume": 0.32
+  "music_volume": 0.32,
+  "tones": [
+    "serious",
+    "math",
+    "funny",
+    "serious",
+    "math",
+    "funny"
+  ]
 }
