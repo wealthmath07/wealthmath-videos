@@ -35,6 +35,9 @@ Run all Python with `python3 -I`.
      scene assumes a return, say so in the line or a `tag` like "Assumes ~7%/yr. Not guaranteed."
      When the topic is tax/retirement accounts, add "Rules & limits apply. Not financial advice."
    - Last scene: short punchline + "Follow for more money moves".
+   - Follow "Every video (non-negotiable quality bar)" in STORY_SPEC.md: a scene `title` on every scene,
+     visual math breakdowns, something new every 1-2 s, `music_volume` 0.55 for hook-* / 0.22 for edu-*,
+     `theme: light` for hook-funny. Also read STYLE_NOTES.md once per run for inspiration.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
 4. **Voice:** for each scene, in order, call Speko `audio_synthesize` with
@@ -80,4 +83,6 @@ what a W-2 vs 1099 means · why your first paycheck is smaller · how a credit s
 renting vs buying a house · what a down payment really costs · net worth explained ·
 assets vs liabilities · dollar-cost averaging · why timing the market fails · expense ratios ·
 student loans basics · scholarships vs loans · the latte factor myth · millionaire next door habits ·
-saving your first $1,000 · $100/month at 18 vs 30 · good debt vs bad debt
+saving your first $1,000 · $100/month at 18 vs 30 · good debt vs bad debt ·
+how $1M breaks down · hourly vs results-based pay · revenue vs profit · pricing your skills ·
+the 4% rule · job hopping vs raises · failing fast · selling outcomes not hours · first $1K online

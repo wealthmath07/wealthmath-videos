@@ -500,6 +500,115 @@ def draw_extras(img, d, sc, t, you_xy):
             labs = e.get('labels', ['', ''])
             d.text((x0, yb + 40), labs[0].upper(), font=F(28, 'SemiBold'), fill=RGBA(GREY, p), anchor='lm')
             d.text((x1, yb + 40), labs[1].upper(), font=F(28, 'SemiBold'), fill=RGBA(GREY, p), anchor='rm')
+        elif k == 'grid':
+            gx, gy, gw, gh = e.get('x', 140), e.get('y', 720), e.get('w', 800), e.get('h', 560)
+            n = int(e['n'])
+            key = ('_gimg', n, gw, gh)
+            if '_gimg' not in e:
+                cols = max(1, int(math.ceil(math.sqrt(n * gw / gh))))
+                rows = int(math.ceil(n / cols))
+                cell = min(gw / cols, gh / rows)
+                r = max(cell * 0.32, 1.2)
+                g = Image.new('RGBA', (gw, gh), (0, 0, 0, 0))
+                gd = ImageDraw.Draw(g)
+                for q in range(n):
+                    cx_, cy_ = (q % cols + 0.5) * cell, (q // cols + 0.5) * cell
+                    gd.ellipse([cx_ - r, cy_ - r, cx_ + r, cy_ + r], fill=(235, 235, 235, 255))
+                e['_gimg'], e['_grows'], e['_gcell'] = g, rows, cell
+            g, rows, cell = e['_gimg'], e['_grows'], e['_gcell']
+            fp = eo(prog(t, at, e.get('dur', 1.4)))
+            hh = max(int(rows * cell * fp), 1)
+            crop = g.crop((0, 0, g.width, min(hh, g.height)))
+            img.alpha_composite(crop, (int(gx), int(gy)))
+            d = ImageDraw.Draw(img)
+            if e.get('label'):
+                pill(d, W / 2, gy + rows * cell + 50, e['label'], p)
+        elif k == 'cards':
+            items = e['items']
+            y = e.get('y', 980)
+            nI = len(items)
+            cw = 300 if nI <= 2 else 250
+            gap = 120 if e.get('symbol') else 40
+            tot = nI * cw + (nI - 1) * gap
+            x0 = W / 2 - tot / 2
+            for q, it in enumerate(items):
+                pq = eo(prog(t, at + q * e.get('stagger', 0.8), 0.4))
+                if pq <= 0:
+                    continue
+                cx_ = x0 + q * (cw + gap) + cw / 2
+                hi = it.get('highlight')
+                d.rounded_rectangle([cx_ - cw / 2, y - 170, cx_ + cw / 2, y + 170], radius=18,
+                                    fill=RGBA((255, 255, 255) if hi else (18, 18, 20), pq), outline=RGBA(WHITE, pq), width=3)
+                fg = (10, 10, 10) if hi else WHITE
+                d.text((cx_, y - 105), it.get('label', '').upper(), font=F(28, 'Bold'), fill=RGBA(fg, pq), anchor='mm')
+                v = str(it.get('value', ''))
+                d.text((cx_, y + 5), v, font=F(min(84, int(84 * 7 / max(len(v), 7))), 'Black'), fill=RGBA(fg, pq), anchor='mm')
+                if it.get('sub'):
+                    d.text((cx_, y + 100), it['sub'].upper(), font=F(24, 'SemiBold'), fill=RGBA((120, 120, 124) if not hi else (60, 60, 60), pq), anchor='mm')
+                if q < nI - 1 and e.get('symbol'):
+                    ps = eo(prog(t, at + (q + 1) * e.get('stagger', 0.8) - 0.2, 0.3))
+                    d.text((cx_ + cw / 2 + gap / 2, y), e['symbol'], font=F(90, 'Black'), fill=RGBA(WHITE, ps), anchor='mm')
+        elif k == 'progress':
+            y = e.get('y', 1000)
+            x0, x1 = 160, 920
+            fp = prog(t, at, e.get('dur', 2.0))
+            fp = fp * fp * (3 - 2 * fp)
+            val = e.get('from', 0) + (e.get('to', 100) - e.get('from', 0)) * fp
+            d.text((W / 2, y - 95), ' '.join(e.get('label', 'Progress').upper()), font=F(30, 'SemiBold'), fill=RGBA(GREY, p), anchor='mm')
+            d.text((W / 2, y - 40), f"{val:.0f}%", font=F(70, 'Black'), fill=RGBA(WHITE, p), anchor='mm')
+            d.rounded_rectangle([x0, y + 10, x1, y + 50], radius=8, outline=RGBA(WHITE, p), width=3)
+            if val > 0.5:
+                d.rounded_rectangle([x0 + 6, y + 16, x0 + 6 + (x1 - x0 - 12) * val / 100, y + 44], radius=5, fill=RGBA(WHITE, p))
+        elif k == 'timer':
+            x, y, r = e.get('x', W / 2), e.get('y', 1000), e.get('r', 150)
+            fp = eo(prog(t, at, e.get('dur', 1.5)))
+            d.ellipse([x - r, y - r, x + r, y + r], outline=RGBA(WHITE, 0.2 * p), width=10)
+            d.arc([x - r, y - r, x + r, y + r], -90, -90 + 360 * fp * e.get('fill', 1.0), fill=RGBA(WHITE, p), width=10)
+            d.text((x, y - 10), e.get('text', ''), font=F(96, 'Black'), fill=RGBA(WHITE, p), anchor='mm')
+            if e.get('sub'):
+                d.text((x, y + 60), e['sub'].upper(), font=F(24, 'SemiBold'), fill=RGBA(GREY, p), anchor='mm')
+        elif k == 'scale':
+            x, y = e.get('x', W / 2), e.get('y', 1100)
+            tilt = e.get('tilt', 0.6) * eo(prog(t, at + 0.4, 1.0))
+            arm = 320
+            dy = tilt * 90
+            d.line([(x, y - 220), (x, y + 150)], fill=RGBA(WHITE, p), width=5)
+            d.polygon([(x - 70, y + 150), (x + 70, y + 150), (x, y + 100)], outline=RGBA(WHITE, p), fill=RGBA((0, 0, 0), p))
+            lx, ly, rx, ry = x - arm, y - 220 + dy, x + arm, y - 220 - dy
+            d.line([(lx, ly), (rx, ry)], fill=RGBA(WHITE, p), width=5)
+            for (px, py), lab in (((lx, ly), e.get('left', '')), ((rx, ry), e.get('right', ''))):
+                d.line([(px, py), (px - 70, py + 130)], fill=RGBA(WHITE, 0.6 * p), width=2)
+                d.line([(px, py), (px + 70, py + 130)], fill=RGBA(WHITE, 0.6 * p), width=2)
+                d.arc([px - 90, py + 90, px + 90, py + 170], 0, 180, fill=RGBA(WHITE, p), width=5)
+                d.text((px, py + 215), lab.upper(), font=F(30, 'Bold'), fill=RGBA(WHITE, p), anchor='mm')
+        elif k == 'stairs':
+            nS = e.get('n', 6)
+            x0, base, sw, sh = e.get('x', 220), e.get('y', 1400), e.get('step_w', 100), e.get('step_h', 70)
+            for q in range(nS):
+                pq = eo(prog(t, at + q * e.get('stagger', 0.35), 0.3))
+                if pq <= 0:
+                    continue
+                hgt = sh * (q + 1) * pq
+                d.rectangle([x0 + q * sw, base - hgt, x0 + (q + 1) * sw - 8, base], outline=RGBA(WHITE, pq), width=4)
+            if e.get('you', True):
+                top = sum(1 for q in range(nS) if t >= at + q * e.get('stagger', 0.35) + 0.3)
+                if top:
+                    fx = x0 + (top - 0.5) * sw - 4
+                    fy = base - sh * top
+                    img.alpha_composite(GLOW, (int(fx - 210), int(fy - 260)))
+                    d = ImageDraw.Draw(img)
+                    person(d, fx, fy, 1.1, WHITE, 1.0)
+        elif k == 'mark':
+            x, y, sz = e.get('x', W / 2), e.get('y', 1000), e.get('size', 90)
+            if e.get('kind', 'check') == 'check':
+                d.line([(x - sz, y), (x - sz * 0.3, y + sz * 0.7 * p)], fill=RGBA(WHITE, p), width=14)
+                if p > 0.5:
+                    d.line([(x - sz * 0.3, y + sz * 0.7), (x - sz * 0.3 + sz * 1.4 * (p - 0.5) * 2, y + sz * 0.7 - sz * 1.6 * (p - 0.5) * 2)], fill=RGBA(WHITE, 1), width=14)
+            else:
+                d.line([(x - sz, y - sz), (x - sz + 2 * sz * p, y - sz + 2 * sz * p)], fill=RGBA(WHITE, 1), width=12)
+                if p > 0.4:
+                    q2 = (p - 0.4) / 0.6
+                    d.line([(x + sz, y - sz), (x + sz - 2 * sz * q2, y - sz + 2 * sz * q2)], fill=RGBA(WHITE, 1), width=12)
         elif k == 'sticker':
             pp = prog(t, at, 0.35)
             if pp <= 0:
@@ -517,17 +626,61 @@ def draw_extras(img, d, sc, t, you_xy):
             img.alpha_composite(im2, (int(W / 2 - im2.width / 2), int(y - im2.height / 2)))
 
 
+def money_particles(d, T, n=16):
+    rng = np.random.default_rng(21)
+    for k in range(n):
+        x0, sp, ph = rng.uniform(60, W - 60), rng.uniform(60, 140), rng.uniform(0, 6.28)
+        y = (rng.uniform(0, H) - T * sp) % (H + 200) + 450 - 200
+        if y < 620:
+            continue
+        x = x0 + 30 * math.sin(T * 1.2 + ph)
+        ang = math.sin(T * 1.5 + ph) * 0.6
+        w_, h_ = 46, 24
+        c, s_ = math.cos(ang), math.sin(ang)
+        pts = [(x + c * dx - s_ * dy, y + s_ * dx + c * dy) for dx, dy in ((-w_, -h_), (w_, -h_), (w_, h_), (-w_, h_))]
+        d.polygon(pts, outline=RGBA(WHITE, 0.35), fill=RGBA((10, 10, 10), 0.6))
+        d.text((x, y), '$', font=F(24, 'Black'), fill=RGBA(WHITE, 0.45), anchor='mm')
+
+
 def frame(sc, t, T):
     img = Image.new('RGBA', (W, H), (0, 0, 0, 255))
     d = ImageDraw.Draw(img)
+    if sc.get('visual', {}).get('money'):
+        money_particles(d, T)
     you = draw_world(img, d, sc, t, T)
     d = ImageDraw.Draw(img)
     draw_extras(img, d, sc, t, you)
     d = ImageDraw.Draw(img)
+    if sc.get('title'):
+        pt = eo(prog(t, 0.1, 0.4))
+        f = F(28, 'Bold')
+        s_ = ' '.join(sc['title'].upper())
+        tw = f.getlength(s_) + 60
+        d.rounded_rectangle([W / 2 - tw / 2, 670, W / 2 + tw / 2, 722], radius=26, outline=RGBA(WHITE, 0.8 * pt), fill=RGBA((0, 0, 0), 0.8 * pt), width=2)
+        d.text((W / 2, 697), s_, font=f, fill=RGBA(WHITE, pt), anchor='mm')
     draw_captions(d, sc, t)
     d.text((W / 2, 205), WATERMARK, font=F(30, 'Medium'), fill=RGBA(WHITE, 0.22), anchor='mm')
     img.alpha_composite(VIG)
-    return img.convert('RGB')
+    out = img.convert('RGB')
+    if t < 0.24 and sc['_i'] > 0:   # quick push-in transition from the previous scene
+        q = eo(t / 0.24)
+        z = 1.07 - 0.07 * q
+        cw, ch = int(W / z), int(H / z)
+        out = out.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H), Image.BILINEAR)
+        out = Image.blend(Image.new('RGB', (W, H), (0, 0, 0)), out, 0.35 + 0.65 * q)
+    if sc.get('_theme') == 'light':
+        from PIL import ImageOps
+        out = ImageOps.invert(out)
+    return out
+
+
+SWEARS = [(r'fuck', 'f*ck'), (r'shit', 'sh*t'), (r'bitch', 'b*tch'), (r'asshole', 'a**hole')]
+
+
+def censor(txt):
+    for pat, rep in SWEARS:
+        txt = re.sub(pat, lambda m: rep.upper() if m.group(0).isupper() else (rep.capitalize() if m.group(0)[0].isupper() else rep), txt, flags=re.I)
+    return txt
 
 
 EMOJI = re.compile('[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F]')
@@ -535,7 +688,7 @@ EMOJI = re.compile('[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F]')
 
 def _clean(o):
     if isinstance(o, str):
-        return EMOJI.sub('', o).strip()
+        return censor(EMOJI.sub('', o).strip())
     if isinstance(o, list):
         return [_clean(x) for x in o]
     if isinstance(o, dict):
@@ -550,14 +703,68 @@ def prepare(spec, vdir):
         wav = f'{vdir}/l{i}.wav'
         sc['_i'] = i
         sc['_mode'] = sc.get('caption_mode', spec.get('caption_mode', 'lines'))
+        sc['_theme'] = spec.get('theme', 'dark')
         sc['_dur'] = round(max(R.dur(wav) + 0.6, 2.8) * FPS) / FPS
         s0, s1 = speech_span(wav)
-        words = parse_caption(sc.get('caption', sc['line']))
+        words = parse_caption(censor(sc.get('caption', sc['line'])))
         sc['_words'] = words
         sc['_pages'] = paginate(words)
         sc['_times'] = word_times(words, 0.15 + s0, 0.15 + s1)
         sc['_layouts'] = [layout(words, p) for p in sc['_pages']]
     return scenes
+
+
+def sfx_events(scenes, starts):
+    ev = []
+    for i, sc in enumerate(scenes):
+        s0 = starts[i]
+        if i > 0:
+            ev.append((s0 - 0.12, 'whoosh', 0.55))
+        for wi, (w, st) in enumerate(sc['_words']):
+            if st == 'big' and (wi == 0 or sc['_words'][wi - 1][1] != 'big'):
+                ev.append((s0 + sc['_times'][wi], 'boom', 0.7))
+            elif sc['_mode'] == 'word' and wi % 3 == 0:
+                ev.append((s0 + sc['_times'][wi], 'tick', 0.25))
+        if '$' in sc.get('caption', sc['line']):
+            pass
+        v = sc.get('visual', {})
+        for a in v.get('ats', []):
+            ev.append((s0 + a, 'pop', 0.5))
+        for g in v.get('groups', []):
+            ev.append((s0 + g.get('at', 0), 'pop', 0.45))
+        for e in sc.get('extras', []):
+            at = s0 + e.get('at', 0)
+            k = e['type']
+            txt_ = str(e.get('text', '')) + str(e.get('value', '')) + str(e.get('prefix', ''))
+            if k in ('tag', 'bubble', 'box', 'pill'):
+                ev.append((at, 'ching' if '$' in txt_ else 'pop', 0.5))
+            elif k == 'sticker':
+                ev.append((at, 'boom', 0.6))
+            elif k == 'counter':
+                cd = e.get('count_dur', 1.5)
+                q = 0.0
+                while q < cd:
+                    ev.append((at + q, 'tick', 0.22))
+                    q += 0.09
+                if e.get('prefix') == '$':
+                    ev.append((at + cd, 'ching', 0.5))
+            elif k == 'networth':
+                ev.append((at, 'riser', 0.45))
+                ev.append((at + e.get('dur', 4.0), 'ching', 0.6))
+            elif k in ('grid', 'progress', 'timer'):
+                ev.append((at, 'riser', 0.3))
+                ev.append((at + e.get('dur', 1.5), 'ding' if k != 'grid' else 'pop', 0.45))
+            elif k == 'cards':
+                for q in range(len(e['items'])):
+                    ev.append((at + q * e.get('stagger', 0.8), 'ching' if '$' in str(e['items'][q].get('value', '')) else 'pop', 0.5))
+            elif k == 'stairs':
+                for q in range(e.get('n', 6)):
+                    ev.append((at + q * e.get('stagger', 0.35), 'pop', 0.35))
+            elif k == 'mark':
+                ev.append((at, 'ding' if e.get('kind', 'check') == 'check' else 'scratch', 0.5))
+            elif k == 'scale':
+                ev.append((at + 0.4, 'whoosh', 0.35))
+    return ev
 
 
 def render(spec_path, vdir, out_path, preview_dir=None):
@@ -595,6 +802,9 @@ def render(spec_path, vdir, out_path, preview_dir=None):
             sys.exit(f'scene {i} failed')
         os.rename(tmp, fin)
         files.append(os.path.abspath(fin))
+    import sfx as SFX
+    SFX.build(sfx_events(scenes, starts), total, f'{work}/sfx.wav')
+    spec['_sfx'] = f'{work}/sfx.wav'
     R.mix_and_mux(spec, vdir, starts, total, files, work, out_path)
 
 

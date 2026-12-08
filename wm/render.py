@@ -299,10 +299,20 @@ def mix_and_mux(spec, vdir, starts, total, files, work, out_path):
     beat = spec.get('beat', 'house_piano')
     run([sys.executable, '-I', os.path.join(HERE, 'music.py'), beat, str(total), f'{work}/music.wav', str(spec.get('seed', 0))])
     vol = spec.get('music_volume', 0.32)
-    fc = (f'[0:a]asplit=2[v1][v2];[1:a]loudnorm=I=-16:TP=-2,volume={vol}[m];'
-          '[m][v1]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=350[md];'
-          '[v2][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
-    run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{work}/voice.wav', '-i', f'{work}/music.wav',
+    sfx = spec.get('_sfx')
+    sv = spec.get('sfx_volume', 0.45)
+    if sfx:
+        fc = (f'[0:a]asplit=2[v1][v2];[1:a]loudnorm=I=-16:TP=-2,volume={vol}[m];'
+              '[m][v1]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=350[md];'
+              f'[2:a]volume={sv}[sx];'
+              '[v2][md][sx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
+        extra = ['-i', sfx]
+    else:
+        fc = (f'[0:a]asplit=2[v1][v2];[1:a]loudnorm=I=-16:TP=-2,volume={vol}[m];'
+              '[m][v1]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=350[md];'
+              '[v2][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]')
+        extra = []
+    run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{work}/voice.wav', '-i', f'{work}/music.wav', *extra,
          '-filter_complex', fc, '-map', '[a]', '-ar', '44100', f'{work}/audio.wav'])
     tmp_out = out_path + '.tmp.mp4'
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{work}/joined.mp4', '-i', f'{work}/audio.wav', '-map', '0:v', '-map', '1:a',

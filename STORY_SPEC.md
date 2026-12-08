@@ -54,6 +54,23 @@ a "3 mistakes" list, a math reveal, and a before/after).
    sign boxes, deadpan punchline. Funny but never mean to the viewer; roast the habit, not the person.
 No emoji in on-screen text (they're stripped); emoji are fine in the post caption.
 
+## Every video (non-negotiable quality bar)
+- **Sound effects are automatic** (whoosh on scene changes, pops on tags/boxes, ticks on counters, ching on $,
+  boom on BIG words, riser before charts, ding on check marks), so use those elements on purpose to create the rhythm:
+  something new should appear every 1-2 seconds.
+- **Music volume by type** (set `music_volume` at the top of the spec): `hook-*` videos `0.55` (loud,
+  emotional bed), `edu-*` videos `0.22` (quiet texture, voice clearly on top).
+- **Give every scene a `title`**: a 2-5 word pill label ("THE TIME CEILING", "WHERE IT GOES").
+- **Break every number down visually**: grids of people/dots for "X people × $Y", value `cards` with
+  `≠`/`=`/`vs`, `scale` for "A vs B", `progress` bars, `timer` rings, `stairs` for growth, `mark` ✓/✗ for verdicts.
+- **One idea per scene, one comparison per scene.** Structure: surprising claim → simple math, one step per
+  scene → flip the viewer's belief → short command payoff ("CHARGE FOR RESULTS." / "START TODAY.").
+- Scenes push in from the previous one automatically. To make it feel continuous, reuse the same object
+  across 2-3 scenes as it transforms (box → grid → bigger grid; one stair → six stairs).
+- `money: true` on a scene's `visual` adds floating dollar bills (use on wins/payoffs).
+- Top-level `"theme": "light"` = inverted white background with black figures. Use it for `hook-funny` videos.
+- Swears are censored on screen automatically (F*CK) while the voice says them, for cussing=yes videos.
+
 ## Visuals (`visual.kind`)
 | kind | use | options |
 |---|---|---|
@@ -74,6 +91,13 @@ No emoji in on-screen text (they're stripped); emoji are fine in the post captio
 | `bubble` | speech bubble (comedy, what other people say): `text` lowercase ("lookin good bro", "lmao", "you're boring"), `x`,`y` or `dx`,`dy` from you, `at` |
 | `box` | outlined sign / label box: `text` ("3XL", "GYM", "FIX IT", "DAY 30\nEASY"), `x`,`y`,`size`,`at` |
 | `networth` | animated net-worth line chart with big $ counter: `lump`/`monthly`, `rate` (0.07), `years`, `at`, `dur`, `labels` ["age 20","age 60"] — say "assuming ~7%" in the line |
+| `grid` | dots for "1,000 people": `n` (100-10000), `x`,`y`,`w`,`h` (140,720,800,560), `at`, `dur`, `label` pill under it |
+| `cards` | side-by-side value cards: `items` [{`label`,`value`,`sub`,`highlight`}], `symbol` "≠"/"="/"vs", `y` (980), `at`, `stagger`. Use with `you:false` or a visual without a centered figure |
+| `progress` | bar + %: `label`, `from`, `to`, `y`, `at`, `dur` |
+| `timer` | ring with big text: `text` ("23h"), `sub`, `x`,`y`,`r`, `at`, `fill` 0-1 |
+| `scale` | balance: `left`, `right`, `tilt` (-1..1, + = left side heavier), `y`, `at` |
+| `stairs` | growing steps with you climbing: `n`, `x`,`y`, `at`, `stagger` |
+| `mark` | animated ✓ / ✗: `kind` "check"/"cross", `x`,`y`,`size`, `at` (put a ✗ over a `box` to cross it out) |
 | `sticker` | tilted black/white title card that pops in: `text` (use \n for 2 lines), `y`, `at` — use once per video for the "name" of the idea |
 
 Keep visuals between y=650 and y=1550; captions own y=330-650. Use a different `kind`
