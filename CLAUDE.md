@@ -48,7 +48,7 @@ Run all Python with `python3 -I`.
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
 4. **Voice (LOCKED narrator: Cartesia `Skylar`, FEMALE — the reference videos use a female narrator; never change it):** for each scene,
    in order, call Speko `audio_synthesize` with the plan's `speko_body`, replacing only `<line>` with the scene's `line`
-   (KEEP the `<emotion value="excited"/>` prefix in front of it — that is the approved energetic delivery).
+   (keep `speed` 1.12 and the "Happy, upbeat, energized, smiling while talking" instructions — Alfonso's chosen delivery).
    Each result says where the WAV was saved; copy it to `work/<slug>/vo/l<i>.wav` (`work/` is git-ignored).
    **Then immediately** (the download link expires in 15 min) call Speko `audio_transcribe` with that result's
    download link as `audio_url` and `word_timestamps: true`, and save the returned JSON (`{"words": [...]}`) as
