@@ -71,8 +71,9 @@ Measured on the references (music mixed in, so approximate): speech rate 6.1-7.7
 21-40 pauses/min averaging 0.35-0.6 s, speech level only ~1-4 dB above the music in gaps, music energy
 sub 33-69 % / low-mid 21-36 % / mid 5-17 % / high 4-18 %, pulse ~80-100 BPM (or double-time hats).
 Our old narrator was far too slow (4.0 syl/s, 56 pauses/min): fixed.
-- Narrator: OpenAI gpt-4o-mini-tts `ash`, speed 1.05, "low calm confident storyteller, natural pace" instructions
-  (config.json `tts`). Measured 6.5 syl/s, 4 pauses per 9 s, median pitch ~105 Hz.
+- Narrator: **FEMALE** — the references' narrator median pitch is ~155-215 Hz (6 of 7). Locked: Cartesia `Skylar`
+  (db6b0ed5-d5d3-463d-ae85-518a07d3c2b4): median 178 Hz, IQR 153-216 Hz (expressive like the refs), 6.8 syl/s.
+  (Ash, a male voice, was briefly chosen by mistake on 12/8 and replaced the same night.)
 - Music: `signature` (wm/music.py) — dark sub-heavy bed, ~94 BPM, sparse distant piano, air + soft hats, swell in
   the second half; measured band split 61/15/13/11 %. Original synthesis (the references' exact tracks could not be
   identified, and their audio can't be reused).

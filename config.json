@@ -19,9 +19,10 @@
  ],
  "voices": [
   {
-   "name": "Ash",
-   "gender": "male",
-   "id": "ash"
+   "name": "Skylar",
+   "gender": "female",
+   "id": "db6b0ed5-d5d3-463d-ae85-518a07d3c2b4",
+   "provider": "cartesia"
   }
  ],
  "speko": {
@@ -245,8 +246,20 @@
   "larp_phonk"
  ],
  "locked": {
-  "narrator": "OpenAI gpt-4o-mini-tts voice ash, speed 1.05, instructions above (approved sample 12/8)",
+  "narrator": "Cartesia Skylar (female) db6b0ed5-d5d3-463d-ae85-518a07d3c2b4 \u2014 references use a female narrator (measured median pitch ~170-215 Hz); Skylar measured 178 Hz, IQR 153-216, 6.8 syl/s. Switched from Ash 12/8 at Alfonso's correction.",
   "music": "signature (wm/music.py)",
   "note": "Do not rotate voices or beats. A/B testing of voice/beat ended 12/8 at Alfonso's request (locked production identity)."
+ },
+ "tts_body": {
+  "intent": {
+   "language": "en-US"
+  },
+  "constraints": {
+   "allowedProviders": {
+    "tts": [
+     "cartesia"
+    ]
+   }
+  }
  }
 }

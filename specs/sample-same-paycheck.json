@@ -446,8 +446,9 @@
      "suffix": "",
      "label": "INVESTED",
      "from": 4000,
-     "count_at": 3.9,
-     "count_dur": 1.6
+     "count_at": 0,
+     "count_dur": 1.6,
+     "at": "w:about"
     },
     {
      "id": "s_car",
@@ -514,7 +515,7 @@
       166
      ],
      "track": 0.1,
-     "at": 4.2
+     "at": "w:about"
     }
    ]
   },

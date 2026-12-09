@@ -46,7 +46,7 @@ Run all Python with `python3 -I`.
      `beat` is LOCKED to `signature` and `music_volume` 0.55 for every video (approved sample). `gap` 0.3. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
-4. **Voice (LOCKED narrator: OpenAI `ash`, speed 1.05, storyteller instructions — never change it):** for each scene,
+4. **Voice (LOCKED narrator: Cartesia `Skylar`, FEMALE — the reference videos use a female narrator; never change it):** for each scene,
    in order, call Speko `audio_synthesize` with the plan's `speko_body`, replacing `"<line>"` with the scene's `line`.
    Each result says where the WAV was saved; copy it to `work/<slug>/vo/l<i>.wav` (`work/` is git-ignored).
    **Then immediately** (the download link expires in 15 min) call Speko `audio_transcribe` with that result's
@@ -54,7 +54,8 @@ Run all Python with `python3 -I`.
    `work/<slug>/vo/l<i>.json`. The renderer uses these REAL word times for captions and every `"at": "w:word"`
    reveal. If a transcription fails, retry once; if it still fails the renderer falls back to estimated timing.
    Do NOT use ElevenLabs (paid). If a voice errors, use the next voice in `config.json` and log that one;
-   if OpenAI itself fails, fall back to Cartesia voice Jameson (a5136bf9-224c-4d76-b823-52bd5efcffcc, `voices_old_cartesia`) and log it.
+   If Cartesia fails, retry once; then fall back to OpenAI `sage` (model gpt-4o-mini-tts, speed 1.05, calm young woman
+   storyteller instructions) and log it.
 5. **Preview + QC (mandatory):** `python3 -I wm/studio.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`
    then Read `work/<slug>/pv/montage.png` and run the QC list at the end of STUDIO_SPEC.md (scale, overlaps with the
    caption band, every scene shows what its line says, nothing revealed early). Fix, re-preview until clean.

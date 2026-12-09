@@ -58,7 +58,9 @@ def nxt():
                       'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
                       'suggested_topic': None})
         t = CFG.get('tts')
-        if t:
+        if CFG.get('tts_body'):
+            plans[-1]['speko_body'] = {'text': '<line>', **json.loads(json.dumps(CFG['tts_body'])), 'voice': v['id']}
+        elif t:
             ins = t['instructions']['funny' if 'funny' in plans[-1]['tone'] else 'default']
             plans[-1]['speko_body'] = {'text': '<line>', 'intent': {'language': 'en-US'}, 'voice': v['id'],
                                        'model': t['model'], 'speed': t['speed'], 'instructions': ins,

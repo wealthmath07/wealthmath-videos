@@ -32,13 +32,13 @@ S = [
   "caption": "**10 years later,** one has payments. The other has about **$86,000.**",
   "lights": [cone(LX, 0.25), cone(RX, 1.1)],
   "elements": [floor, fig("L", state="dim"), fig("R"), pay("L", value=0, alpha=0.35, label="LEFT OVER"),
-               pay("R", value=86542, **{"from": 4000}, suffix="", label="INVESTED", count_at=3.9, count_dur=1.6)] +
+               pay("R", value=86542, **{"from": 4000}, suffix="", label="INVESTED", count_at=0, count_dur=1.6, at="w:about")] +
               [stack_el(k, t + "  •  payment", y, alpha=0.6) for k, t, y in stack] +
               [{"id": "growth", "type": "curve", "kind": "exp", "x0": 1430, "x1": 1760, "y": FY, "h": 520, "w": 4},
                {"id": "plus", "type": "pill", "text": "+ $500 / mo invested", "x": RX, "y": 470, "size": 19},
                {"type": "pill", "text": "10 years later", "x": 960, "y": 95, "at": 0},
                {"type": "title", "text": "$500/mo for 10 yrs  •  assumes ~7%/yr  •  not guaranteed", "x": RX, "y": 380, "size": 13,
-                "font": "mont", "color": [160, 160, 166], "track": 0.1, "at": 4.2}]},
+                "font": "mont", "color": [160, 160, 166], "track": 0.1, "at": "w:about"}]},
  {"line": "Same paycheck. Only one of them is free.", "caption": "Same paycheck. Only one of them is **free.**",
   "lights": [cone(LX, 0.15), {"type": "glow", "x": RX, "y": 700, "r": 420, "i": 0.7, "color": [60, 140, 255]}, cone(RX, 0.8)],
   "elements": [floor, fig("L", state="dim"), fig("R", keys=[{"at": "w:free.", "dur": 0.5, "state": "blue", "pose_l": 150, "pose_r": 150}]),
