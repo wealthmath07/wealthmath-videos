@@ -246,7 +246,7 @@
   "larp_phonk"
  ],
  "locked": {
-  "narrator": "Cartesia Skylar (female) db6b0ed5-d5d3-463d-ae85-518a07d3c2b4 \u2014 references use a female narrator (measured median pitch ~170-215 Hz); Skylar measured 178 Hz, IQR 153-216, 6.8 syl/s. Switched from Ash 12/8 at Alfonso's correction.",
+  "narrator": "Cartesia Skylar (female) db6b0ed5-d5d3-463d-ae85-518a07d3c2b4 \u2014 references use a female narrator (measured median pitch ~170-215 Hz); Skylar measured 178 Hz, IQR 153-216, 6.8 syl/s. Switched from Ash 12/8 at Alfonso's correction. Energy: Cartesia emotion tag <emotion value=\"excited\"/> prefixed to every line (Alfonso asked for happier/more energized 12/8).",
   "music": "signature (wm/music.py)",
   "note": "Do not rotate voices or beats. A/B testing of voice/beat ended 12/8 at Alfonso's request (locked production identity)."
  },
@@ -261,5 +261,6 @@
     ]
    }
   }
- }
+ },
+ "tts_text_prefix": "<emotion value=\"excited\"/>"
 }
