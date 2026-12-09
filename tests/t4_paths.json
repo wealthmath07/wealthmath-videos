@@ -1,0 +1,142 @@
+{
+ "aspect": "16:9",
+ "beat": "cinematic_dark",
+ "music_volume": 0.4,
+ "captions": {
+  "style": "bold",
+  "y": 900
+ },
+ "lights": [
+  {
+   "type": "glow",
+   "x": 960,
+   "y": 500,
+   "r": 700,
+   "i": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "line": "Miss a turn, and a GPS never makes you start over. It just finds a new way to the same place.",
+   "caption": "Miss a turn, and a GPS never makes you **start over.** It just finds a **new way** to the same place.",
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       260,
+       600
+      ],
+      [
+       700,
+       600
+      ],
+      [
+       700,
+       380
+      ],
+      [
+       1560,
+       380
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.55,
+     "at": 0,
+     "draw_dur": 1.2
+    },
+    {
+     "type": "flag",
+     "x": 1560,
+     "y": 380,
+     "at": 1.0
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       260,
+       600
+      ],
+      [
+       1000,
+       600
+      ]
+     ],
+     "w": 4,
+     "at": 0.6,
+     "draw_dur": 2.4
+    },
+    {
+     "type": "dot",
+     "x": 260,
+     "y": 600,
+     "r": 13,
+     "at": 0.4,
+     "keys": [
+      {
+       "at": 0.6,
+       "dur": 2.4,
+       "x": 1000
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "Wrong turn",
+     "x": 1000,
+     "y": 545,
+     "size": 16,
+     "at": "w:turn"
+    },
+    {
+     "type": "xbox",
+     "x": 560,
+     "y": 170,
+     "w": 220,
+     "h": 70,
+     "label": "Turn back",
+     "at": "w:never"
+    },
+    {
+     "type": "xbox",
+     "x": 800,
+     "y": 170,
+     "w": 220,
+     "h": 70,
+     "label": "Start over",
+     "at": "w:start"
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       1000,
+       600
+      ],
+      [
+       1000,
+       380
+      ],
+      [
+       1560,
+       380
+      ]
+     ],
+     "w": 4,
+     "at": "w:new",
+     "draw_dur": 1.6
+    },
+    {
+     "type": "pill",
+     "text": "New route",
+     "x": 1000,
+     "y": 330,
+     "size": 16,
+     "at": "w:way"
+    }
+   ]
+  }
+ ]
+}

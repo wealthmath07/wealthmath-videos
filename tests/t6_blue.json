@@ -1,0 +1,67 @@
+{
+ "aspect": "16:9",
+ "beat": "cinematic_dark",
+ "music_volume": 0.4,
+ "dust": true,
+ "floor": {
+  "y": 900,
+  "kind": "perspective"
+ },
+ "captions": {
+  "style": "top",
+  "y_top": 110
+ },
+ "lights": [
+  {
+   "type": "glow",
+   "x": 1000,
+   "y": 800,
+   "r": 360,
+   "i": 0.6,
+   "color": [
+    60,
+    140,
+    255
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "line": "After work, one of them scrolls. The other one builds a small business.",
+   "caption": "After work, one scrolls. The other builds a small **business.**",
+   "elements": [
+    {
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 900,
+     "h": 220,
+     "at": 0.1
+    },
+    {
+     "type": "watch",
+     "x": 560,
+     "y": 640,
+     "s": 0.85,
+     "at": 0.4
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "x": 1000,
+     "y": 900,
+     "h": 220,
+     "state": "blue",
+     "at": "w:other"
+    },
+    {
+     "type": "shop",
+     "x": 1380,
+     "y": 900,
+     "w": 330,
+     "at": "w:small"
+    }
+   ]
+  }
+ ]
+}

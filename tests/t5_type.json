@@ -1,0 +1,136 @@
+{
+ "aspect": "16:9",
+ "beat": "cinematic_dark",
+ "music_volume": 0.4,
+ "captions": {
+  "style": "bold",
+  "y": 900
+ },
+ "lights": [
+  {
+   "type": "glow",
+   "x": 960,
+   "y": 540,
+   "r": 650,
+   "i": 0.45
+  }
+ ],
+ "scenes": [
+  {
+   "line": "Your mistakes aren't dead ends. They're just new coordinates.",
+   "caption": "Your **mistakes** aren't dead ends. They're just new **coordinates.**",
+   "elements": [
+    {
+     "id": "track",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       540
+      ],
+      [
+       1960,
+       540
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.4,
+     "at": 0,
+     "draw_dur": 1.0
+    },
+    {
+     "id": "d1",
+     "type": "dot",
+     "x": 620,
+     "y": 540,
+     "r": 11,
+     "at": "w:dead"
+    },
+    {
+     "type": "title",
+     "text": "41.88, -87.63",
+     "x": 620,
+     "y": 600,
+     "size": 14,
+     "font": "mont",
+     "at": "w:new",
+     "track": 0.1
+    },
+    {
+     "type": "dot",
+     "x": 1300,
+     "y": 540,
+     "r": 11,
+     "at": "w:new",
+     "rings": false
+    },
+    {
+     "type": "title",
+     "text": "34.05, -118.24",
+     "x": 1300,
+     "y": 600,
+     "size": 14,
+     "font": "mont",
+     "at": "w:coordinates.",
+     "track": 0.1
+    }
+   ]
+  },
+  {
+   "line": "So keep driving.",
+   "caption": false,
+   "min_dur": 3.2,
+   "elements": [
+    {
+     "id": "track",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       540
+      ],
+      [
+       1960,
+       540
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.4
+    },
+    {
+     "id": "d1",
+     "type": "dot",
+     "x": 1500,
+     "y": 540,
+     "r": 11
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       620,
+       540
+      ],
+      [
+       1500,
+       540
+      ]
+     ],
+     "w": 3,
+     "at": 0,
+     "draw_dur": 0.6
+    },
+    {
+     "type": "hero",
+     "text": "Keep **driving**",
+     "x": 1000,
+     "y": 540,
+     "size": 96,
+     "at": 0.35
+    }
+   ]
+  }
+ ]
+}

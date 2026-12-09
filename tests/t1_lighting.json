@@ -1,0 +1,165 @@
+{
+ "aspect": "16:9",
+ "beat": "cinematic_dark",
+ "music_volume": 0.4,
+ "floor": {
+  "y": 880
+ },
+ "captions": {
+  "style": "bold"
+ },
+ "lights": [
+  {
+   "type": "cone",
+   "x": 960,
+   "w0": 150,
+   "w1": 430,
+   "y1": 880,
+   "i": 1.0
+  }
+ ],
+ "scenes": [
+  {
+   "line": "Twenty five dollars an hour feels safe.",
+   "caption": "$25 an hour feels **safe.**",
+   "elements": [
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 880,
+     "h": 190,
+     "pose_l": 12,
+     "pose_r": 12,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:safe",
+       "dur": 0.6,
+       "pose_r": 95
+      }
+     ]
+    },
+    {
+     "id": "wage",
+     "type": "number",
+     "value": 25,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/HR",
+     "x": 960,
+     "y": 470,
+     "size": 110,
+     "label": "HOURLY WAGE",
+     "at": "w:$25",
+     "count_dur": 0.9
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1290,
+     "y": 760,
+     "r": 46,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "line": "But it has a ceiling. Every hour is capped.",
+   "caption": "But it has a **ceiling.** Every hour is capped.",
+   "elements": [
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 880,
+     "h": 190,
+     "pose_l": 155,
+     "pose_r": 155
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1290,
+     "y": 760,
+     "r": 46
+    },
+    {
+     "type": "pill",
+     "text": "The time ceiling",
+     "x": 960,
+     "y": 95,
+     "at": 0.1
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       470,
+       0
+      ],
+      [
+       470,
+       420
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.5,
+     "at": 0.2,
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       1450,
+       0
+      ],
+      [
+       1450,
+       420
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.5,
+     "at": 0.2,
+     "draw_dur": 0.8
+    },
+    {
+     "type": "bar",
+     "x": 960,
+     "y": 215,
+     "w": 1000,
+     "th": 15,
+     "at": 0.3,
+     "keys": [
+      {
+       "at": "w:ceiling",
+       "dur": 1.0,
+       "y": 430
+      }
+     ]
+    },
+    {
+     "type": "title",
+     "text": "Time ceiling  \u2022  locked",
+     "x": 960,
+     "y": 180,
+     "size": 34,
+     "at": 0.4,
+     "keys": [
+      {
+       "at": "w:ceiling",
+       "dur": 1.0,
+       "y": 395
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

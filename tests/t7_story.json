@@ -1,0 +1,152 @@
+{
+ "aspect": "9:16",
+ "beat": "cinematic_dark",
+ "music_volume": 0.4,
+ "captions": {
+  "style": "soft",
+  "y": 330
+ },
+ "camera": {
+  "zoom": 1.0,
+  "x": 540,
+  "y": 1100
+ },
+ "scenes": [
+  {
+   "line": "Everyone says college is your peak. Then they spend the next ten years sliding down from it.",
+   "caption": "Everyone says college is your *peak.* Then they spend the next 10 years sliding down from it.",
+   "camera": {
+    "zoom": 1.12,
+    "x": 520,
+    "y": 1050
+   },
+   "cam_dur": 5,
+   "elements": [
+    {
+     "type": "curve",
+     "kind": "peak",
+     "x0": 60,
+     "x1": 1020,
+     "y": 1400,
+     "h": 700,
+     "w": 4.5,
+     "at": 0,
+     "draw_dur": 1.6
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       60,
+       1440
+      ],
+      [
+       1020,
+       1440
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.3,
+     "at": 0.3,
+     "draw_dur": 0.8
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "x": 377,
+     "y": 704,
+     "h": 170,
+     "at": 1.2
+    },
+    {
+     "type": "number",
+     "value": 22,
+     "from": 18,
+     "x": 647,
+     "y": 790,
+     "size": 120,
+     "label": "AGE",
+     "at": "w:peak.",
+     "count_dur": 0.6
+    },
+    {
+     "type": "pill",
+     "text": "Best 4 years",
+     "x": 540,
+     "y": 1500,
+     "size": 20,
+     "at": "w:college"
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 377,
+     "y": 704,
+     "h": 120,
+     "at": "w:9",
+     "keys": [
+      {
+       "at": "w:9",
+       "dur": 0.9,
+       "x": 502,
+       "y": 910
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 377,
+     "y": 704,
+     "h": 114,
+     "at": "w:10",
+     "keys": [
+      {
+       "at": "w:10",
+       "dur": 1.1,
+       "x": 598,
+       "y": 1067
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 377,
+     "y": 704,
+     "h": 108,
+     "at": "w:11",
+     "keys": [
+      {
+       "at": "w:11",
+       "dur": 1.3,
+       "x": 694,
+       "y": 1187
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 377,
+     "y": 704,
+     "h": 102,
+     "at": "w:12",
+     "keys": [
+      {
+       "at": "w:12",
+       "dur": 1.5,
+       "x": 790,
+       "y": 1270
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

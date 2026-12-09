@@ -1,0 +1,160 @@
+{
+ "aspect": "16:9",
+ "beat": "cinematic_dark",
+ "music_volume": 0.4,
+ "floor": {
+  "y": 900
+ },
+ "captions": {
+  "style": "bold"
+ },
+ "lights": [
+  {
+   "type": "cone",
+   "x": 1360,
+   "w0": 140,
+   "w1": 420,
+   "y1": 900,
+   "i": 0.9
+  }
+ ],
+ "scenes": [
+  {
+   "line": "Solve it in ten minutes and you earn four dollars. Drag it out three hours, and you earn seventy five.",
+   "caption": "Solve it in 10 minutes, you earn $4. Drag it out 3 hours, you earn **$75.**",
+   "elements": [
+    {
+     "type": "pill",
+     "text": "10 min ($4) vs 3 hrs ($75)",
+     "x": 960,
+     "y": 95,
+     "at": 0
+    },
+    {
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 640,
+     "h": 560,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:Drag",
+       "dur": 0.6,
+       "alpha": 0.45
+      }
+     ]
+    },
+    {
+     "type": "title",
+     "text": "Solved in 10 minutes",
+     "x": 560,
+     "y": 320,
+     "size": 26,
+     "at": 0.3
+    },
+    {
+     "type": "number",
+     "value": 4.17,
+     "from": 0,
+     "decimals": 2,
+     "prefix": "$",
+     "x": 560,
+     "y": 420,
+     "size": 92,
+     "at": "w:earn",
+     "count_dur": 0.8
+    },
+    {
+     "type": "pill",
+     "text": "Problem solved",
+     "x": 560,
+     "y": 540,
+     "size": 18,
+     "at": "w:$4."
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 790,
+     "h": 170,
+     "at": 0.4,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "card",
+     "x": 1360,
+     "y": 540,
+     "w": 640,
+     "h": 560,
+     "at": 0.2,
+     "active": false,
+     "keys": [
+      {
+       "at": "w:Drag",
+       "dur": 0.6,
+       "active": true
+      }
+     ]
+    },
+    {
+     "type": "title",
+     "text": "Stretched to 3 hours",
+     "x": 1360,
+     "y": 320,
+     "size": 26,
+     "at": 0.3,
+     "alpha": 0.3,
+     "keys": [
+      {
+       "at": "w:Drag",
+       "dur": 0.6,
+       "alpha": 1.0
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "value": 75,
+     "from": 4.17,
+     "decimals": 2,
+     "prefix": "$",
+     "x": 1360,
+     "y": 420,
+     "size": 92,
+     "at": "w:Drag",
+     "count_at": 1.2,
+     "count_dur": 1.4
+    },
+    {
+     "type": "clock",
+     "x": 1360,
+     "y": 560,
+     "r": 44,
+     "at": "w:Drag",
+     "speed": 6
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 790,
+     "h": 170,
+     "state": "dim",
+     "at": 0.4,
+     "pose_l": 150,
+     "pose_r": 150,
+     "keys": [
+      {
+       "at": "w:$75.",
+       "dur": 0.5,
+       "state": "lit"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
