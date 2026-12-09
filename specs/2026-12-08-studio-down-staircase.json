@@ -1,0 +1,2121 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The Down Staircase",
+ "topic": "Saving in a regular savings account is standing on stairs that move down",
+ "beat": "larp_dark",
+ "seed": 31,
+ "music_volume": 0.6,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Your savings account is a staircase going down. Where's your emergency fund sitting right now? \ud83d\udc47\n#wealthmath #financetok #personalfinance #inflation #savingmoney #highyieldsavings #moneytips",
+ "scenes": [
+  {
+   "line": "Imagine you, standing at the bottom of a staircase.",
+   "caption": "Imagine **you,** standing at the bottom of a staircase.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 290,
+     "w0": 110,
+     "w1": 300,
+     "y1": 860,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 290,
+     "y": 860,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "line": "At the top, is the life you want.",
+   "caption": "At the top, is the life you **want.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 290,
+     "w0": 110,
+     "w1": 300,
+     "y1": 860,
+     "i": 0.6
+    },
+    {
+     "type": "cone",
+     "x": 1640,
+     "w0": 100,
+     "w1": 300,
+     "y1": 360,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 290,
+     "y": 860,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "at": "w:top",
+     "lit": 0,
+     "keys": [
+      {
+       "at": "w:want.",
+       "dur": 0.8,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "The life you want",
+     "x": 1640,
+     "y": 170,
+     "at": "w:life"
+    }
+   ]
+  },
+  {
+   "line": "So you start saving. Every dollar is supposed to be a step up.",
+   "caption": "So you start **saving.** Every dollar is supposed to be a step up.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 722.0,
+     "w0": 110,
+     "w1": 300,
+     "y1": 660,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 290,
+     "y": 860,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:saving.",
+       "dur": 3.2,
+       "x": 722.0,
+       "y": 660
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "+ $100 saved",
+     "x": 722.0,
+     "y": 450,
+     "size": 18,
+     "at": "w:dollar"
+    }
+   ]
+  },
+  {
+   "line": "But nobody tells you this. The staircase is moving. Down.",
+   "caption": "But nobody tells you this. The staircase is moving. **Down.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 498.0,
+     "w0": 110,
+     "w1": 300,
+     "y1": 760,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 722.0,
+     "y": 660,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:moving.",
+       "dur": 2.0,
+       "x": 498.0,
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "from": [
+      1210.0,
+      400
+     ],
+     "to": [
+      986.0,
+      500
+     ],
+     "at": "w:moving.",
+     "draw_dur": 0.7,
+     "w": 3
+    },
+    {
+     "type": "arrow",
+     "from": [
+      1098.0,
+      450
+     ],
+     "to": [
+      874.0,
+      550
+     ],
+     "at": "w:Down.",
+     "draw_dur": 0.7,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": "It's called inflation. Prices keep rising, around three percent a year.",
+   "caption": "It's called **inflation.** Prices keep rising, around 3% a year.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 498.0,
+     "w0": 110,
+     "w1": 300,
+     "y1": 760,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 498.0,
+     "y": 760,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "num",
+     "type": "number",
+     "x": 600,
+     "y": 300,
+     "size": 120,
+     "value": 3,
+     "from": 0,
+     "suffix": "%",
+     "label": "PRICES / YEAR",
+     "at": "w:inflation.",
+     "count_at": 0.3,
+     "count_dur": 0.8
+    }
+   ]
+  },
+  {
+   "line": "And the average savings account? It pays less than half a percent.",
+   "caption": "And the average savings account? It pays less than **half a percent.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 498.0,
+     "w0": 110,
+     "w1": 300,
+     "y1": 760,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 498.0,
+     "y": 760,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "num",
+     "type": "number",
+     "x": 600,
+     "y": 300,
+     "size": 120,
+     "value": 0.39,
+     "from": 3,
+     "decimals": 2,
+     "suffix": "%",
+     "label": "AVG SAVINGS RATE",
+     "count_at": 1.6,
+     "count_dur": 1.0
+    }
+   ]
+  },
+  {
+   "line": "So ten thousand dollars, sitting there for ten years, only buys about seventy seven hundred dollars worth of stuff.",
+   "caption": "So $10K sitting there for 10 years only buys about **$7,700** worth of stuff.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 386.0,
+     "w0": 110,
+     "w1": 300,
+     "y1": 810,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 498.0,
+     "y": 760,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim",
+     "keys": [
+      {
+       "at": "w:years",
+       "dur": 2.0,
+       "x": 386.0,
+       "y": 810
+      }
+     ]
+    },
+    {
+     "id": "num",
+     "type": "number",
+     "x": 600,
+     "y": 300,
+     "size": 120,
+     "value": 7744,
+     "from": 10000,
+     "prefix": "$",
+     "label": "BUYING POWER",
+     "count_at": 2.2,
+     "count_dur": 2.4
+    },
+    {
+     "type": "title",
+     "text": "Assumes 3% inflation, 0.4% interest",
+     "x": 600,
+     "y": 400,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.12,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "line": "Other people just stand there. Wondering why they never get anywhere.",
+   "caption": "Other people just **stand there.** Wondering why they never get anywhere.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 386.0,
+     "w0": 110,
+     "w1": 300,
+     "y1": 810,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 386.0,
+     "y": 810,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 70,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8,
+     "at": 0.3
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 155,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8,
+     "at": 0.44999999999999996
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 240,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8,
+     "at": 0.6
+    },
+    {
+     "type": "pill",
+     "text": "One day...",
+     "x": 155,
+     "y": 660,
+     "size": 18,
+     "at": "w:Wondering"
+    }
+   ]
+  },
+  {
+   "line": "The people at the top didn't climb faster.",
+   "caption": "The people at the top didn't climb **faster.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1520,
+     "w0": 100,
+     "w1": 280,
+     "y1": 360,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 386.0,
+     "y": 810,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 70,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 155,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 240,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "winner",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1520,
+     "y": 360,
+     "h": 150,
+     "pose_l": 150,
+     "pose_r": 150,
+     "at": "w:top"
+    }
+   ]
+  },
+  {
+   "line": "They just stopped standing on stairs that go down.",
+   "caption": "They just stopped standing on stairs that go **down.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 946.0,
+     "w0": 110,
+     "w1": 300,
+     "y1": 560,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0.2,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 70,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 155,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 240,
+     "y": 860,
+     "h": 120,
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "winner",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1520,
+     "y": 360,
+     "h": 150,
+     "pose_l": 150,
+     "pose_r": 150
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 386.0,
+     "y": 810,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:stopped",
+       "dur": 2.6,
+       "x": 946.0,
+       "y": 560
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "A high yield savings account pays around four percent right now. Same money. Ten times the rate.",
+   "caption": "A high-yield savings account pays around **4%** right now. Same money. Ten times the rate.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "type": "pill",
+     "text": "Same $10K  \u2022  different account",
+     "x": 960,
+     "y": 95,
+     "at": 0.2
+    },
+    {
+     "type": "card",
+     "x": 620,
+     "y": 470,
+     "w": 560,
+     "h": 560,
+     "at": 0.3,
+     "active": false
+    },
+    {
+     "type": "title",
+     "text": "Big bank savings",
+     "x": 620,
+     "y": 250,
+     "size": 26,
+     "at": 0.4,
+     "alpha": 0.45
+    },
+    {
+     "type": "number",
+     "value": 39,
+     "prefix": "$",
+     "suffix": "/yr",
+     "x": 620,
+     "y": 360,
+     "size": 84,
+     "at": 0.6,
+     "alpha": 0.45,
+     "count_dur": 0.8,
+     "from": 0
+    },
+    {
+     "type": "title",
+     "text": "0.39% APY",
+     "x": 620,
+     "y": 440,
+     "size": 18,
+     "font": "mont",
+     "at": 0.6,
+     "alpha": 0.45
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 620,
+     "y": 700,
+     "h": 150,
+     "at": 0.6,
+     "pose_l": 5,
+     "pose_r": 5
+    },
+    {
+     "type": "card",
+     "x": 1300,
+     "y": 470,
+     "w": 560,
+     "h": 560,
+     "at": "w:high"
+    },
+    {
+     "type": "title",
+     "text": "High-yield savings",
+     "x": 1300,
+     "y": 250,
+     "size": 26,
+     "at": "w:high"
+    },
+    {
+     "type": "number",
+     "value": 400,
+     "prefix": "$",
+     "suffix": "/yr",
+     "x": 1300,
+     "y": 360,
+     "size": 84,
+     "at": "w:four",
+     "count_dur": 1.2,
+     "from": 0
+    },
+    {
+     "type": "title",
+     "text": "~4% APY",
+     "x": 1300,
+     "y": 440,
+     "size": 18,
+     "font": "mont",
+     "at": "w:four"
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 700,
+     "h": 150,
+     "at": "w:Same",
+     "pose_l": 150,
+     "pose_r": 150
+    },
+    {
+     "type": "title",
+     "text": "Rates change. Not financial advice.",
+     "x": 960,
+     "y": 800,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      150,
+      150,
+      156
+     ],
+     "track": 0.12,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "line": "Because with money, standing still is how you fall behind. Follow for more money moves.",
+   "caption": "Because with money, standing still is how you fall **behind.** Follow for more money moves.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1520,
+     "w0": 100,
+     "w1": 300,
+     "y1": 360,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floorline",
+     "type": "line",
+     "pts": [
+      [
+       -40,
+       860
+      ],
+      [
+       170,
+       860
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": 0
+    },
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       170,
+       860
+      ],
+      [
+       330,
+       860
+      ],
+      [
+       330,
+       810
+      ],
+      [
+       442,
+       810
+      ],
+      [
+       442,
+       760
+      ],
+      [
+       554,
+       760
+      ],
+      [
+       554,
+       710
+      ],
+      [
+       666,
+       710
+      ],
+      [
+       666,
+       660
+      ],
+      [
+       778,
+       660
+      ],
+      [
+       778,
+       610
+      ],
+      [
+       890,
+       610
+      ],
+      [
+       890,
+       560
+      ],
+      [
+       1002,
+       560
+      ],
+      [
+       1002,
+       510
+      ],
+      [
+       1114,
+       510
+      ],
+      [
+       1114,
+       460
+      ],
+      [
+       1226,
+       460
+      ],
+      [
+       1226,
+       410
+      ],
+      [
+       1338,
+       410
+      ],
+      [
+       1338,
+       360
+      ],
+      [
+       1450,
+       360
+      ],
+      [
+       1710,
+       360
+      ]
+     ],
+     "w": 3.2,
+     "at": 0,
+     "draw_dur": 0.8
+    },
+    {
+     "id": "house",
+     "type": "house",
+     "x": 1640,
+     "y": 360,
+     "w": 150,
+     "lit": 1,
+     "at": 0.2
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 1520,
+     "y": 360,
+     "h": 150,
+     "pose_l": 150,
+     "pose_r": 150,
+     "at": 0.5,
+     "prop": "crown"
+    },
+    {
+     "type": "hero",
+     "text": "Don't stand **still.**",
+     "x": 760,
+     "y": 300,
+     "size": 78,
+     "at": "w:behind."
+    }
+   ]
+  }
+ ]
+}

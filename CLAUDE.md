@@ -1,8 +1,8 @@
 # Wealth Math — daily video runbook
 
 This repo makes and auto-posts six short money/finance videos per day for the TikTok
-account **@wealthmath.daily** (owner: Alfonso). Videos are faceless, in the black-and-white "story" style (pictogram people, a glowing
-white "you", word-by-word captions — see CINEMATIC_SPEC.md), an AI voiceover (Speko), an original synthesized beat, and a faint
+account **@wealthmath.daily** (owner: Alfonso). Videos are faceless 16:9 LANDSCAPE motion graphics made with the STUDIO engine (`wm/studio.py`,
+rules in DESIGN_SYSTEM.md + STUDIO_SPEC.md, measured from Alfonso's viral reference videos), an AI voiceover (Speko), an original synthesized beat, and a faint
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
 from this repo's public raw URL.
 
@@ -23,8 +23,10 @@ Run all Python with `python3 -I`.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
    that lineup). Otherwise pick one not in `used_topics` (see Topic bank below; you may invent new ones in
    the same spirit). Audience: 16-25 year olds starting out with money.
-3. **Write the script** as `specs/<date>-<slug>.json` following `CINEMATIC_SPEC.md`
-   (cinematic v2 is the default; `story.py`/STORY_SPEC visuals and `SPEC.md` are old styles, only if Alfonso asks):
+3. **Write the script** as `specs/<date>-<slug>.json` following **STUDIO_SPEC.md + DESIGN_SYSTEM.md** (read both
+   every run; copy the structure of `examples/make_down_staircase.py` and the scene structures in `tests/*.json`;
+   writing a small generator script per video in `work/<slug>/` is encouraged). Old renderers (story.py, story2.py,
+   CINEMATIC_SPEC.md, SPEC.md) are retired; only use them if Alfonso asks:
    - 10-14 scenes, 62-80 s total (≈ 170-210 spoken words). MUST be over 60 s (TikTok only pays for videos ≥1 min); check the preview total and add a scene if it is under 62 s. Strong hook in scene 1
      (curiosity, a surprising number, or "most people get this wrong"). Second-person
      story framing, the viewer is the white figure. For hook videos, the hook IS the first line.
@@ -35,10 +37,11 @@ Run all Python with `python3 -I`.
      scene assumes a return, say so in the line or a `label` element like "Assumes ~7%/yr. Not guaranteed."
      When the topic is tax/retirement accounts, add "Rules & limits apply. Not financial advice."
    - Last scene: short punchline + "Follow for more money moves".
-   - **Style = CINEMATIC_SPEC.md (v2, matches the viral refs).** Minimal black stage, one idea per scene,
-     glowing white bust = you, one persistent object across scenes (`span`), calm narrator, cinematic piano.
-     `music_volume` 0.6 for hook-* / 0.4 for edu-*. **Every scene's picture must show exactly what its line says** (see the rule at the top of CINEMATIC_SPEC.md) and each of the day's 6 videos uses a different world. STORY_SPEC.md is still the guide for hook vs edu writing, tone mix
-     and series ideas, but ignore its visuals/extras tables (old renderer). Read STYLE_NOTES.md once per run.
+   - **Style = STUDIO (v3).** One continuous animation (persistent `id`s morph between scenes), soft spotlight on the
+     subject of each line, big glowing characters (120-220 px), reveals synced to words (`"at": "w:word"`), 3-4
+     different scene structures per video, a different main metaphor for each of the day's 6 videos.
+     `aspect` "16:9", `captions.style` "bold" (use "top" + blue accent for one-vs-the-crowd stories, "soft" rarely).
+     `music_volume` 0.6 for hook-* / 0.4 for edu-*. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
 4. **Voice:** for each scene, in order, call Speko `audio_synthesize` with the plan's `speko_body`,
@@ -47,8 +50,9 @@ Run all Python with `python3 -I`.
    WAV was saved; copy it to `work/<slug>/vo/l<i>.wav` (`work/` is git-ignored).
    Do NOT use ElevenLabs (paid). If a voice errors, use the next voice in `config.json` and log that one;
    if OpenAI itself fails, fall back to Cartesia voice Jameson (a5136bf9-224c-4d76-b823-52bd5efcffcc, `voices_old_cartesia`) and log it.
-5. **Preview + check:** `python3 -I wm/story2.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`
-   then Read `work/<slug>/pv/montage.png`. Fix overlapping/cut-off text, then re-preview.
+5. **Preview + QC (mandatory):** `python3 -I wm/studio.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`
+   then Read `work/<slug>/pv/montage.png` and run the QC list at the end of STUDIO_SPEC.md (scale, overlaps with the
+   caption band, every scene shows what its line says, nothing revealed early). Fix, re-preview until clean.
 6. **Render:** same command without `--preview`.
 7. **Publish file:** `git add specs videos log.csv && git commit` (end the message with the
    session's attribution lines) and `git -c push.negotiate=true push`.

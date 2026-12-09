@@ -605,6 +605,25 @@ def draw_el(img, d, e, t, a):
             else:
                 draw_spaced(d, x, y, w.upper(), f, A(WHITE, al), tr, 'left')
             x += ww + sp
+    elif k == 'house':
+        x, y, w = e['x'], e['y'], e.get('w', 170) * U
+        h = w * 0.62
+        c = A(WHITE, al)
+        d.rectangle([X(x - w / 2), Y(y - h), X(x + w / 2), Y(y)], fill=A((8, 8, 10), al), outline=c, width=lw(2.5 * U))
+        d.line([(X(x - w / 2 - w * 0.12), Y(y - h)), (X(x), Y(y - h - w * 0.5)), (X(x + w / 2 + w * 0.12), Y(y - h))], fill=c, width=lw(2.8 * U), joint='curve')
+        d.rectangle([X(x - w * 0.12), Y(y - h * 0.55), X(x + w * 0.12), Y(y)], outline=c, width=lw(2 * U))
+        if e.get('lit', 0) > 0:
+            d.rectangle([X(x + w * 0.2), Y(y - h * 0.72), X(x + w * 0.4), Y(y - h * 0.42)], fill=A((255, 236, 190), al * e['lit']))
+    elif k == 'arrow':
+        (x0, y0), (x1, y1) = e['from'], e['to']
+        dp = e.get('draw', 1.0)
+        ex, ey = x0 + (x1 - x0) * dp, y0 + (y1 - y0) * dp
+        c = A(WHITE, al * e.get('opacity', 1.0))
+        d.line([(X(x0), Y(y0)), (X(ex), Y(ey))], fill=c, width=lw(e.get('w', 3) * U))
+        if dp > 0.95:
+            an = math.atan2(y1 - y0, x1 - x0)
+            for da in (2.55, -2.55):
+                d.line([(X(ex), Y(ey)), (X(ex + 22 * U * math.cos(an + da)), Y(ey + 22 * U * math.sin(an + da)))], fill=c, width=lw(e.get('w', 3) * U))
     elif k == 'strings':       # puppet strings from the top (hush.run "invisible trap")
         for sx in e['xs']:
             d.line([(X(sx), Y(e.get('y0', 0))), (X(sx), Y(e['y1']))], fill=A(WHITE, al * 0.35), width=lw(1.4 * U))
@@ -811,14 +830,14 @@ def scene_elements(scenes, i, t):
         if p_prev is not None:
             u = ease(prog(t, 0, MORPH))
             pe = lerp_props(element_state(p_prev, prev, prev['_dur']), pe, u)
-            out.append((pe, 1.0, t + 5))
+            out.append((pe, 1.0, t))
             continue
         a0 = resolve_at(e.get('at', 0), sc)
         ap = prog(t, a0, e.get('fade', 0.4))
         if e.get('until') is not None:
             ap *= 1 - prog(t, resolve_at(e['until'], sc), 0.35)
         # line-type reveal draws on instead of fading
-        if e['type'] in ('line', 'curve', 'spiral') and 'draw' not in e.get('keys_fixed', {}) and e.get('reveal', 'draw') == 'draw' and 'draw' not in e:
+        if e['type'] in ('line', 'curve', 'spiral', 'arrow') and 'draw' not in e.get('keys_fixed', {}) and e.get('reveal', 'draw') == 'draw' and 'draw' not in e:
             pe['draw'] = ease(prog(t, a0, e.get('draw_dur', 1.0)))
             ap = 1.0 if t >= a0 else 0.0
         out.append((pe, ap, t - a0))
@@ -965,7 +984,7 @@ def render(spec_path, vdir, out_path, preview=None, frames_at=None):
     os.makedirs(work, exist_ok=True)
     tmp = f'{work}/video_tmp.mp4'
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                          '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(spec.get('crf', 24)), '-pix_fmt', 'yuv420p', tmp],
+                          '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(spec.get('crf', 26)), '-pix_fmt', 'yuv420p', tmp],
                          stdin=subprocess.PIPE)
     n = int(round(total * FPS))
     for fno in range(n):
@@ -975,6 +994,35 @@ def render(spec_path, vdir, out_path, preview=None, frames_at=None):
     p.stdin.close()
     if p.wait() != 0:
         sys.exit('encode failed')
+    import sfx as SFX
+    ev = []
+    for i, sc in enumerate(scenes):
+        s0 = sc['_start']
+        if i > 0:
+            ev.append((s0 - 0.08, 'whoosh', 0.28))
+        for e in sc.get('elements', []):
+            if e.get('id') and i > 0 and any(x.get('id') == e['id'] for x in scenes[i - 1].get('elements', [])):
+                continue
+            at = s0 + resolve_at(e.get('at', 0), sc)
+            k = e['type']
+            if k in ('pill', 'figure', 'title', 'hero', 'house', 'shop', 'xbox', 'flag'):
+                ev.append((at, 'pop', 0.3))
+            elif k == 'number':
+                ca, cd = at + e.get('count_at', 0), e.get('count_dur', 1.2)
+                q = 0.0
+                while q < cd:
+                    ev.append((ca + q, 'tick', 0.15))
+                    q += 0.07
+                ev.append((ca + cd, 'ching' if '$' in e.get('prefix', '') else 'ding', 0.35))
+            elif k in ('line', 'curve', 'spiral', 'arrow'):
+                ev.append((at, 'riser', 0.18))
+            elif k in ('card', 'clock', 'scale'):
+                ev.append((at, 'whoosh', 0.2))
+            for kf in e.get('keys', []):
+                ev.append((s0 + resolve_at(kf.get('at', 0), sc), 'whoosh', 0.18))
+    SFX.build(ev, total, f'{work}/sfx.wav')
+    spec['_sfx'] = f'{work}/sfx.wav'
+    spec.setdefault('sfx_volume', 0.35)
     has_voice = any('_wav' in sc for sc in scenes)
     if has_voice or spec.get('beat'):
         import render as R

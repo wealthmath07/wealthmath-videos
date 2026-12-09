@@ -1,6 +1,6 @@
 # Wealth Math design system (v3 "studio") — derived from the reference videos
 
-Status: TESTING (7 reproduction tests in `tests/`). Not used by the daily run until Alfonso approves.
+Status: ACTIVE — the daily run uses it from Dec 9, 2026 (Alfonso: "tomorrow's posts should be the new ones"). Tests in `tests/`.
 Renderer: `wm/studio.py`. Previous system preserved at git tag `pre-studio-overhaul` (story.py / story2.py untouched).
 
 ## 1. What was measured (Dec 8, 2026)

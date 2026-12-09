@@ -232,5 +232,6 @@
    "funny": "Calm, dry, deadpan late-night narrator. Slow, deliberate pace with short pauses before the punchline. Understated and quietly amused, never loud, salesy or excited."
   }
  },
- "renderer": "wm/story2.py"
+ "renderer": "wm/studio.py",
+ "aspect": "16:9"
 }
