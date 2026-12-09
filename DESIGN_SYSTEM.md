@@ -80,3 +80,14 @@ Our old narrator was far too slow (4.0 syl/s, 56 pauses/min): fixed.
 - Mix: music loudnorm -16 then x0.55, side-chain ducked under the voice, SFX bus x0.35, master -14 LUFS.
 - Scene gap 0.3 s (pauses come from sentence breaks, not dead air).
 - Word timing: real per-word timestamps from Speko transcription (`vo/l<i>.json`).
+
+## 8. Alfonso's favourite reference (cryothum, 12/9) — measured
+Narrator: female, median 184 Hz, range 134-278 Hz (wide = the "urgent" energy), 7.3 syl/s, only ~21 pauses/min
+(continuous delivery), voice ~3.6 dB over the music. Skylar "upbeat" measures 182 Hz / 144-287 Hz — near-identical.
+Music: ~97 BPM, band split 37/35/13/15 % -> `signature` retuned to 97 BPM and 45/30/12/13 %.
+His preferred TikTok sounds (Solitude - juno, Solace - Txmy, Expansión, Clouds as Witnesses - $uicideboy$, oskr./AH MUSIC
+originals) are copyrighted library tracks: they can't be baked into our files or attached through Buffer's API.
+Visual notes from it: very sparse white line-art (coin, scale with price/value pans, glasses + globe, building with
+"A REASON" pill, hub-and-spoke "REASON" diagram with convenience/time saved/problem solved/certainty icons,
+complex-gears vs simple-paperclip with effort/value bars, Venn of wants/frustrations/willing to pay, "WEALTH" glowing
+word, dotted network of people). Objects are thin 2 px outlines, lots of black space, tiny spaced caps labels.

@@ -411,7 +411,7 @@ def signature(seconds, rng):
     ~94 BPM slow pulse, energy concentrated in sub (43-69 %) and low-mids, almost no midrange melody
     (5-17 %), airy highs (shimmer + soft hats). Dark, tense, cinematic. Gentle swell into the 2nd half,
     fade in 1.5 s / out 2.5 s. Original synthesis = no licensing issues."""
-    beat = 60 / 94
+    beat = 60 / 97
     bar = beat * 4
     n = int((seconds + 3) * SR)
     sub, padb, air, perc, keys = np.zeros(n), np.zeros(n), np.zeros(n), np.zeros(n), np.zeros(n)
@@ -442,7 +442,7 @@ def signature(seconds, rng):
                 add(perc, snare(rng), t0 + 2 * beat, 0.12 * build)
     padb = lp(padb, 900) + 0.5 * reverb(padb, rng, 3.5, 1.4)
     keys = keys + 0.8 * reverb(keys, rng, 3.5, 1.5)
-    out = 0.55 * lp(sub, 220) + 0.85 * padb + 0.9 * keys + 13.0 * air + 6.0 * perc
+    out = 0.32 * lp(sub, 220) + 1.9 * padb + 1.1 * keys + 17.0 * air + 7.5 * perc
     m = len(out)
     env = np.ones(m)
     fi, fo = int(1.5 * SR), int(2.5 * SR)
