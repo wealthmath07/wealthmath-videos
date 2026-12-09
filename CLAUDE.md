@@ -25,7 +25,9 @@ Run all Python with `python3 -I`.
    the same spirit). Audience: 16-25 year olds starting out with money.
 3. **Write the script** as `specs/<date>-<slug>.json` following **STUDIO_SPEC.md + DESIGN_SYSTEM.md** (read both
    every run; copy the structure of `examples/make_down_staircase.py` and the scene structures in `tests/*.json`;
-   writing a small generator script per video in `work/<slug>/` is encouraged). Old renderers (story.py, story2.py,
+   writing a small generator script per video in `work/<slug>/` is encouraged). **Write the words with
+   SCRIPT_FORMULA.md** (the references' storytelling moves). `examples/make_same_paycheck.py` is the APPROVED
+   production sample (voice, music, mix, sync, look) — every video must feel like the same studio made it. Old renderers (story.py, story2.py,
    CINEMATIC_SPEC.md, SPEC.md) are retired; only use them if Alfonso asks:
    - 10-14 scenes, 62-80 s total (≈ 170-210 spoken words). MUST be over 60 s (TikTok only pays for videos ≥1 min); check the preview total and add a scene if it is under 62 s. Strong hook in scene 1
      (curiosity, a surprising number, or "most people get this wrong"). Second-person
@@ -41,13 +43,16 @@ Run all Python with `python3 -I`.
      subject of each line, big glowing characters (120-220 px), reveals synced to words (`"at": "w:word"`), 3-4
      different scene structures per video, a different main metaphor for each of the day's 6 videos.
      `aspect` "16:9", `captions.style` "bold" (use "top" + blue accent for one-vs-the-crowd stories, "soft" rarely).
-     `music_volume` 0.6 for hook-* / 0.4 for edu-*. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
+     `beat` is LOCKED to `signature` and `music_volume` 0.55 for every video (approved sample). `gap` 0.3. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
-4. **Voice:** for each scene, in order, call Speko `audio_synthesize` with the plan's `speko_body`,
-   replacing `"<line>"` with the scene's `line` (keep model, speed and instructions exactly: that is the calm
-   documentary narrator). Each result says where the
-   WAV was saved; copy it to `work/<slug>/vo/l<i>.wav` (`work/` is git-ignored).
+4. **Voice (LOCKED narrator: OpenAI `ash`, speed 1.05, storyteller instructions — never change it):** for each scene,
+   in order, call Speko `audio_synthesize` with the plan's `speko_body`, replacing `"<line>"` with the scene's `line`.
+   Each result says where the WAV was saved; copy it to `work/<slug>/vo/l<i>.wav` (`work/` is git-ignored).
+   **Then immediately** (the download link expires in 15 min) call Speko `audio_transcribe` with that result's
+   download link as `audio_url` and `word_timestamps: true`, and save the returned JSON (`{"words": [...]}`) as
+   `work/<slug>/vo/l<i>.json`. The renderer uses these REAL word times for captions and every `"at": "w:word"`
+   reveal. If a transcription fails, retry once; if it still fails the renderer falls back to estimated timing.
    Do NOT use ElevenLabs (paid). If a voice errors, use the next voice in `config.json` and log that one;
    if OpenAI itself fails, fall back to Cartesia voice Jameson (a5136bf9-224c-4d76-b823-52bd5efcffcc, `voices_old_cartesia`) and log it.
 5. **Preview + QC (mandatory):** `python3 -I wm/studio.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`

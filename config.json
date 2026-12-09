@@ -15,40 +15,13 @@
   "21:00"
  ],
  "beats": [
-  "larp_dark",
-  "cinematic_piano",
-  "larp_phonk"
+  "signature"
  ],
  "voices": [
-  {
-   "name": "Onyx",
-   "gender": "male",
-   "id": "onyx"
-  },
   {
    "name": "Ash",
    "gender": "male",
    "id": "ash"
-  },
-  {
-   "name": "Sage",
-   "gender": "female",
-   "id": "sage"
-  },
-  {
-   "name": "Echo",
-   "gender": "male",
-   "id": "echo"
-  },
-  {
-   "name": "Ballad",
-   "gender": "male",
-   "id": "ballad"
-  },
-  {
-   "name": "Coral",
-   "gender": "female",
-   "id": "coral"
   }
  ],
  "speko": {
@@ -226,12 +199,54 @@
  "tts": {
   "model": "gpt-4o-mini-tts",
   "provider": "openai",
-  "speed": 0.95,
+  "speed": 1.05,
   "instructions": {
-   "default": "Calm, deep, intimate late-night documentary narrator. Slow, deliberate pace. Short dramatic pauses between phrases. Quietly confident, never salesy or excited.",
-   "funny": "Calm, dry, deadpan late-night narrator. Slow, deliberate pace with short pauses before the punchline. Understated and quietly amused, never loud, salesy or excited."
+   "default": "Low, calm, confident storyteller telling a short true story to one person. Natural conversational pace, never slow or dragged. Brief pauses only between sentences. Lean slightly on the key word of each sentence. Warm, grounded, quietly intense. Not salesy, not excited, not robotic.",
+   "funny": "Low, calm, confident storyteller telling a short true story to one person. Natural conversational pace, never slow or dragged. Brief pauses only between sentences. Dry and deadpan, a hint of amusement on the punchline. Not salesy, not excited, not robotic."
   }
  },
  "renderer": "wm/studio.py",
- "aspect": "16:9"
+ "aspect": "16:9",
+ "voices_ab_test_retired": [
+  {
+   "name": "Onyx",
+   "gender": "male",
+   "id": "onyx"
+  },
+  {
+   "name": "Ash",
+   "gender": "male",
+   "id": "ash"
+  },
+  {
+   "name": "Sage",
+   "gender": "female",
+   "id": "sage"
+  },
+  {
+   "name": "Echo",
+   "gender": "male",
+   "id": "echo"
+  },
+  {
+   "name": "Ballad",
+   "gender": "male",
+   "id": "ballad"
+  },
+  {
+   "name": "Coral",
+   "gender": "female",
+   "id": "coral"
+  }
+ ],
+ "beats_ab_test_retired": [
+  "larp_dark",
+  "cinematic_piano",
+  "larp_phonk"
+ ],
+ "locked": {
+  "narrator": "OpenAI gpt-4o-mini-tts voice ash, speed 1.05, instructions above (approved sample 12/8)",
+  "music": "signature (wm/music.py)",
+  "note": "Do not rotate voices or beats. A/B testing of voice/beat ended 12/8 at Alfonso's request (locked production identity)."
+ }
 }

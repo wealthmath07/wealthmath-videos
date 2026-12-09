@@ -65,3 +65,17 @@ scene before the narrator explains it.
 ## 6. QC rule
 After every preview: compare against the matching reference frame (`tests/compare/`), check scale (characters
 ≥ 14 % H), no element overlaps captions, ≤ 3 focal elements, only one accent colour, no white backgrounds.
+
+## 7. Locked audio identity (12/8, approved-sample candidate)
+Measured on the references (music mixed in, so approximate): speech rate 6.1-7.7 syllables per voiced second,
+21-40 pauses/min averaging 0.35-0.6 s, speech level only ~1-4 dB above the music in gaps, music energy
+sub 33-69 % / low-mid 21-36 % / mid 5-17 % / high 4-18 %, pulse ~80-100 BPM (or double-time hats).
+Our old narrator was far too slow (4.0 syl/s, 56 pauses/min): fixed.
+- Narrator: OpenAI gpt-4o-mini-tts `ash`, speed 1.05, "low calm confident storyteller, natural pace" instructions
+  (config.json `tts`). Measured 6.5 syl/s, 4 pauses per 9 s, median pitch ~105 Hz.
+- Music: `signature` (wm/music.py) — dark sub-heavy bed, ~94 BPM, sparse distant piano, air + soft hats, swell in
+  the second half; measured band split 61/15/13/11 %. Original synthesis (the references' exact tracks could not be
+  identified, and their audio can't be reused).
+- Mix: music loudnorm -16 then x0.55, side-chain ducked under the voice, SFX bus x0.35, master -14 LUFS.
+- Scene gap 0.3 s (pauses come from sentence breaks, not dead air).
+- Word timing: real per-word timestamps from Speko transcription (`vo/l<i>.json`).
