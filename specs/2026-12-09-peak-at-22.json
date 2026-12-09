@@ -1,0 +1,1242 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Peak At 22",
+ "topic": "Everyone stops climbing at 22. That's exactly where you pass them. | world: peak curve",
+ "beat": "signature",
+ "seed": 73,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Everyone peaks at 22. Let them. Be honest: are you still climbing or telling college stories? \ud83d\ude02\ud83d\udc47\n#wealthmath #financetok #personalfinance #moneytips #indexfunds #investing #glowup",
+ "scenes": [
+  {
+   "line": "Everyone stops climbing at twenty two. That's exactly where you pass them.",
+   "caption": "Everyone **stops climbing** at 22. That's exactly where you **pass them.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 576.0,
+     "w0": 120,
+     "w1": 360,
+     "y1": 270.0,
+     "i": 0.9
+    },
+    {
+     "type": "cone",
+     "x": 1600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "base",
+     "type": "line",
+     "pts": [
+      [
+       120,
+       820
+      ],
+      [
+       1780,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "peak",
+     "type": "curve",
+     "kind": "peak",
+     "x0": 180,
+     "x1": 1380,
+     "y": 820,
+     "h": 560,
+     "w": 4.5,
+     "draw_dur": 1.6,
+     "at": 0
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 534.0,
+     "y": 347.7659295241213,
+     "h": 130,
+     "at": 1.0
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 576.0,
+     "y": 264.0,
+     "h": 124,
+     "at": 1.15
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 618.0,
+     "y": 292.25832488146193,
+     "h": 118,
+     "at": 1.3
+    },
+    {
+     "id": "age",
+     "type": "number",
+     "value": 22,
+     "from": 18,
+     "x": 836.0,
+     "y": 300.0,
+     "size": 110,
+     "label": "AGE",
+     "at": "w:22.",
+     "count_dur": 0.6
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1600,
+     "y": 820,
+     "h": 180,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:you",
+     "keys": [
+      {
+       "at": "w:pass",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "In college, everybody's peaking. Parties every weekend. Spring break. A group chat that never sleeps.",
+   "caption": "In college, everybody's **peaking.** Parties every weekend. Spring break. A group chat that never sleeps.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 576.0,
+     "w0": 120,
+     "w1": 360,
+     "y1": 270.0,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "base",
+     "type": "line",
+     "pts": [
+      [
+       120,
+       820
+      ],
+      [
+       1780,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "peak",
+     "type": "curve",
+     "kind": "peak",
+     "x0": 180,
+     "x1": 1380,
+     "y": 820,
+     "h": 560,
+     "w": 4.5,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "lit",
+     "x": 534.0,
+     "y": 347.7659295241213,
+     "h": 130
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "lit",
+     "x": 576.0,
+     "y": 264.0,
+     "h": 124
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "lit",
+     "x": 618.0,
+     "y": 292.25832488146193,
+     "h": 118
+    },
+    {
+     "id": "age",
+     "type": "number",
+     "value": 22,
+     "x": 836.0,
+     "y": 300.0,
+     "size": 110,
+     "label": "AGE",
+     "alpha": 0.4
+    },
+    {
+     "type": "pill",
+     "text": "PARTIES",
+     "x": 1100,
+     "y": 420,
+     "at": "w:Parties"
+    },
+    {
+     "type": "pill",
+     "text": "SPRING BREAK",
+     "x": 1150,
+     "y": 510,
+     "at": "w:Spring"
+    },
+    {
+     "type": "pill",
+     "text": "GROUP CHAT: 999+",
+     "x": 1200,
+     "y": 600,
+     "at": "w:group"
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1600,
+     "y": 820,
+     "h": 180,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    }
+   ]
+  },
+  {
+   "line": "Then graduation hits. And the curve just... flattens.",
+   "caption": "Then **graduation** hits. And the curve just... **flattens.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1068.0,
+     "w0": 120,
+     "w1": 360,
+     "y1": 711.2188493453846,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "base",
+     "type": "line",
+     "pts": [
+      [
+       120,
+       820
+      ],
+      [
+       1780,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "peak",
+     "type": "curve",
+     "kind": "peak",
+     "x0": 180,
+     "x1": 1380,
+     "y": 820,
+     "h": 560,
+     "w": 4.5,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "age",
+     "type": "number",
+     "value": 22,
+     "x": 836.0,
+     "y": 300.0,
+     "size": 110,
+     "label": "AGE",
+     "alpha": 0.25
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 534.0,
+     "y": 347.7659295241213,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:curve",
+       "dur": 1.4,
+       "x": 924.0,
+       "y": 615.6220685118132
+      }
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 576.0,
+     "y": 264.0,
+     "h": 124,
+     "keys": [
+      {
+       "at": "w:curve",
+       "dur": 1.7,
+       "x": 1068.0,
+       "y": 705.2188493453846
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 618.0,
+     "y": 292.25832488146193,
+     "h": 118,
+     "keys": [
+      {
+       "at": "w:curve",
+       "dur": 2.0,
+       "x": 1212.0,
+       "y": 759.7389586470516
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "GRADUATION",
+     "x": 576.0,
+     "y": 70.0,
+     "at": "w:graduation"
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1600,
+     "y": 820,
+     "h": 180,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    }
+   ]
+  },
+  {
+   "line": "Your friends get their first real paycheck. And immediately lease a car they saw on TikTok.",
+   "caption": "Your friends get their first real **paycheck.** And immediately lease a **car** they saw on TikTok.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1068.0,
+     "w0": 120,
+     "w1": 360,
+     "y1": 711.2188493453846,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "base",
+     "type": "line",
+     "pts": [
+      [
+       120,
+       820
+      ],
+      [
+       1780,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "peak",
+     "type": "curve",
+     "kind": "peak",
+     "x0": 180,
+     "x1": 1380,
+     "y": 820,
+     "h": 560,
+     "w": 4.5,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 918.0,
+     "y": 615.6220685118132,
+     "h": 130
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 1068.0,
+     "y": 705.2188493453846,
+     "h": 124
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 1218.0,
+     "y": 759.7389586470516,
+     "h": 118
+    },
+    {
+     "type": "pill",
+     "text": "1ST PAYCHECK",
+     "x": 1050,
+     "y": 420,
+     "at": "w:paycheck."
+    },
+    {
+     "type": "xbox",
+     "x": 1100,
+     "y": 530,
+     "w": 330,
+     "h": 70,
+     "label": "NEW CAR LEASE",
+     "crossed": 0,
+     "at": "w:lease"
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1600,
+     "y": 820,
+     "h": 180,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    }
+   ]
+  },
+  {
+   "line": "And bro is still telling the same college story. For the fortieth time.",
+   "caption": "And bro is still telling the **same college story.** For the **40th** time.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 924.0,
+     "w0": 120,
+     "w1": 360,
+     "y1": 621.6220685118132,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "base",
+     "type": "line",
+     "pts": [
+      [
+       120,
+       820
+      ],
+      [
+       1780,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "peak",
+     "type": "curve",
+     "kind": "peak",
+     "x0": 180,
+     "x1": 1380,
+     "y": 820,
+     "h": 560,
+     "w": 4.5,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 918.0,
+     "y": 615.6220685118132,
+     "h": 130
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 1068.0,
+     "y": 705.2188493453846,
+     "h": 124
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "outline",
+     "x": 1218.0,
+     "y": 759.7389586470516,
+     "h": 118
+    },
+    {
+     "type": "number",
+     "value": 40,
+     "from": 1,
+     "prefix": "STORY #",
+     "x": 1100,
+     "y": 400,
+     "size": 90,
+     "at": "w:story.",
+     "count_dur": 1.2
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1600,
+     "y": 820,
+     "h": 180,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    }
+   ]
+  },
+  {
+   "line": "Meanwhile, you're doing the boring stuff. And nobody claps for boring.",
+   "caption": "Meanwhile, you're doing the **boring** stuff. And nobody claps for boring.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "THE BORING STUFF",
+     "x": 960,
+     "y": 300,
+     "at": "w:boring"
+    },
+    {
+     "type": "title",
+     "text": "( crickets )",
+     "x": 960,
+     "y": 400,
+     "size": 22,
+     "font": "mont",
+     "color": [
+      150,
+      150,
+      156
+     ],
+     "at": "w:claps"
+    }
+   ]
+  },
+  {
+   "line": "You save twenty percent of every check. You learn one skill people actually pay for.",
+   "caption": "You save **20%** of every check. You learn **one skill** people actually pay for.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:save",
+       "dur": 0.5,
+       "pose_r": 110
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "SAVE 20%",
+     "x": 600,
+     "y": 380,
+     "at": "w:20%"
+    },
+    {
+     "type": "pill",
+     "text": "1 PAID SKILL",
+     "x": 1320,
+     "y": 380,
+     "at": "w:skill"
+    }
+   ]
+  },
+  {
+   "line": "You put two hundred dollars a month into an index fund. And you don't touch it.",
+   "caption": "You put **$200** a month into an index fund. And you **don't touch it.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:touch",
+       "dur": 0.5,
+       "pose_l": 40,
+       "pose_r": 40
+      }
+     ]
+    },
+    {
+     "id": "mo",
+     "type": "number",
+     "value": 200,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/mo",
+     "x": 960,
+     "y": 330,
+     "size": 100,
+     "label": "INDEX FUND",
+     "at": "w:$200",
+     "count_dur": 0.8
+    },
+    {
+     "type": "xbox",
+     "x": 960,
+     "y": 470,
+     "w": 280,
+     "h": 64,
+     "label": "WITHDRAW",
+     "crossed": 0,
+     "at": "w:don't",
+     "keys": [
+      {
+       "at": "w:touch",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And here's the funny part. Boring compounds.",
+   "caption": "And here's the funny part. Boring **compounds.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 500,
+     "r": 600,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 330,
+     "y": 840,
+     "h": 170,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit"
+    },
+    {
+     "id": "grow",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 420,
+     "x1": 1500,
+     "y": 840,
+     "h": 560,
+     "w": 5,
+     "at": "w:compounds.",
+     "draw_dur": 1.6
+    },
+    {
+     "id": "mo",
+     "type": "number",
+     "value": 200,
+     "prefix": "$",
+     "suffix": "/mo",
+     "x": 760,
+     "y": 250,
+     "size": 80,
+     "label": "INDEX FUND"
+    }
+   ]
+  },
+  {
+   "line": "Two hundred a month from twenty two to thirty two, at seven percent, is about thirty four thousand dollars.",
+   "caption": "$200 a month from 22 to 32, at 7%, is about **$34,000.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 500,
+     "r": 600,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 330,
+     "y": 840,
+     "h": 170,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "grow",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 420,
+     "x1": 1500,
+     "y": 840,
+     "h": 560,
+     "w": 5
+    },
+    {
+     "id": "mo",
+     "type": "number",
+     "value": 34617,
+     "from": 200,
+     "prefix": "$",
+     "x": 760,
+     "y": 250,
+     "size": 110,
+     "label": "AGE 22 TO 32",
+     "count_at": 3.0,
+     "count_dur": 2.0
+    },
+    {
+     "type": "title",
+     "text": "$200/mo for 10 yrs  \u2022  assumes ~7%/yr  \u2022  not guaranteed",
+     "x": 760,
+     "y": 340,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "line": "And it keeps growing, even while you're asleep.",
+   "caption": "And it keeps growing, even while you're **asleep.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 500,
+     "r": 600,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 330,
+     "y": 840,
+     "h": 170,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:asleep.",
+       "dur": 0.6,
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "grow",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 420,
+     "x1": 1500,
+     "y": 840,
+     "h": 560,
+     "w": 5,
+     "keys": [
+      {
+       "at": "w:growing,",
+       "dur": 2.0,
+       "h": 640
+      }
+     ]
+    },
+    {
+     "id": "mo",
+     "type": "number",
+     "value": 34617,
+     "prefix": "$",
+     "x": 760,
+     "y": 250,
+     "size": 110,
+     "label": "AGE 22 TO 32"
+    },
+    {
+     "type": "title",
+     "text": "z z z",
+     "x": 330,
+     "y": 560,
+     "size": 30,
+     "at": "w:asleep."
+    }
+   ]
+  },
+  {
+   "line": "At the ten year reunion, they're still talking about senior year. You're talking about your next move.",
+   "caption": "At the 10-year reunion, they're still talking about **senior year.** You're talking about your **next move.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 700,
+     "i": 0.3
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 700,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "type": "pill",
+     "text": "10-YEAR REUNION",
+     "x": 960,
+     "y": 95,
+     "at": 0.2
+    },
+    {
+     "type": "card",
+     "x": 600,
+     "y": 460,
+     "w": 560,
+     "h": 560,
+     "active": false,
+     "at": "w:they're"
+    },
+    {
+     "type": "title",
+     "text": "SENIOR YEAR STORIES",
+     "x": 600,
+     "y": 260,
+     "size": 26,
+     "at": "w:senior",
+     "alpha": 0.5
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 600,
+     "y": 700,
+     "h": 170,
+     "at": "w:they're"
+    },
+    {
+     "type": "card",
+     "x": 1320,
+     "y": 460,
+     "w": 560,
+     "h": 560,
+     "at": "w:You're"
+    },
+    {
+     "type": "title",
+     "text": "NEXT MOVE",
+     "x": 1320,
+     "y": 260,
+     "size": 26,
+     "at": "w:next"
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 700,
+     "h": 190,
+     "at": "w:You're",
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:move.",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Their best years were behind them. Yours were just loading.",
+   "caption": "Their best years were **behind them.** Yours were just **loading.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 450,
+     "r": 600,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "id": "base",
+     "type": "line",
+     "pts": [
+      [
+       120,
+       820
+      ],
+      [
+       1780,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "peak",
+     "type": "curve",
+     "kind": "peak",
+     "x0": 180,
+     "x1": 1380,
+     "y": 820,
+     "h": 560,
+     "w": 4.5,
+     "draw_dur": 1.0,
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "id": "grow",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 180,
+     "x1": 1700,
+     "y": 840,
+     "h": 620,
+     "w": 5,
+     "at": "w:Yours",
+     "draw_dur": 1.8
+    },
+    {
+     "type": "pill",
+     "text": "LOADING...",
+     "x": 1500,
+     "y": 330,
+     "at": "w:loading."
+    }
+   ]
+  },
+  {
+   "line": "Let them peak early. You peak last. Follow for more money moves.",
+   "caption": "Let them peak early. You peak **last.** Follow for more money moves.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 450,
+     "r": 600,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1700,
+     "w0": 120,
+     "w1": 360,
+     "y1": 200,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "base",
+     "type": "line",
+     "pts": [
+      [
+       120,
+       820
+      ],
+      [
+       1780,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "peak",
+     "type": "curve",
+     "kind": "peak",
+     "x0": 180,
+     "x1": 1380,
+     "y": 820,
+     "h": 560,
+     "w": 4.5,
+     "draw_dur": 1.6,
+     "alpha": 0.35
+    },
+    {
+     "id": "grow",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 180,
+     "x1": 1700,
+     "y": 840,
+     "h": 620,
+     "w": 5
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "state": "blue",
+     "x": 1690,
+     "y": 200,
+     "h": 150,
+     "pose_l": 150,
+     "pose_r": 150,
+     "at": "w:You"
+    },
+    {
+     "type": "hero",
+     "text": "You peak **last.**",
+     "x": 760,
+     "y": 230,
+     "size": 84,
+     "at": "w:last."
+    }
+   ]
+  }
+ ]
+}
