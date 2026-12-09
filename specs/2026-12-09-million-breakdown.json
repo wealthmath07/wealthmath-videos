@@ -1,0 +1,1561 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The Million Breakdown",
+ "topic": "how a million dollars actually breaks down (1,000 customers x $1,000)",
+ "beat": "signature",
+ "seed": 66,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "A million dollars is just 1,000 people paying you $1,000. What would YOU sell for $1,000? \ud83d\udc47\n#wealthmath #financetok #personalfinance #millionaire #sidehustle #entrepreneur #moneytips",
+ "scenes": [
+  {
+   "line": "A million dollars sounds impossible. Until you break it into pieces.",
+   "caption": "A **million dollars** sounds impossible. Until you break it into pieces.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "x": 960,
+     "y": 260,
+     "size": 120,
+     "label": "THE GOAL",
+     "value": 1000000,
+     "from": 0,
+     "prefix": "$",
+     "at": "w:million",
+     "count_dur": 1.4
+    },
+    {
+     "type": "pill",
+     "text": "THE REAL MATH",
+     "x": 960,
+     "y": 95,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "line": "A million is just one thousand customers, each paying you one thousand dollars.",
+   "caption": "A million is just **1,000 customers,** each paying you **$1,000.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 640,
+     "w0": 120,
+     "w1": 300,
+     "y1": 840,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 1280,
+     "w0": 120,
+     "w1": 300,
+     "y1": 840,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "qty",
+     "type": "number",
+     "x": 640,
+     "y": 300,
+     "size": 104,
+     "label": "CUSTOMERS",
+     "value": 1000,
+     "from": 0,
+     "at": "w:1,000",
+     "count_dur": 0.9
+    },
+    {
+     "id": "times",
+     "type": "title",
+     "text": "x",
+     "x": 960,
+     "y": 300,
+     "size": 60,
+     "at": "w:each"
+    },
+    {
+     "id": "each",
+     "type": "number",
+     "x": 1280,
+     "y": 300,
+     "size": 104,
+     "prefix": "$",
+     "label": "EACH PAYS",
+     "value": 1000,
+     "from": 0,
+     "at": "w:paying",
+     "count_dur": 0.9
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 300,
+     "y": 840,
+     "h": 150,
+     "at": "w:customers,"
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 430,
+     "y": 840,
+     "h": 150,
+     "at": "w:customers,"
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1490,
+     "y": 840,
+     "h": 150,
+     "at": "w:each"
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1620,
+     "y": 840,
+     "h": 150,
+     "at": "w:each"
+    }
+   ]
+  },
+  {
+   "line": "Or ten thousand customers paying a hundred bucks.",
+   "caption": "Or **10,000** customers paying a **hundred** bucks.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 640,
+     "w0": 120,
+     "w1": 300,
+     "y1": 840,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 1280,
+     "w0": 120,
+     "w1": 300,
+     "y1": 840,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "qty",
+     "type": "number",
+     "x": 640,
+     "y": 300,
+     "size": 104,
+     "label": "CUSTOMERS",
+     "value": 10000,
+     "from": 1000,
+     "count_at": 0.3,
+     "count_dur": 0.9
+    },
+    {
+     "id": "times",
+     "type": "title",
+     "text": "x",
+     "x": 960,
+     "y": 300,
+     "size": 60
+    },
+    {
+     "id": "each",
+     "type": "number",
+     "x": 1280,
+     "y": 300,
+     "size": 104,
+     "prefix": "$",
+     "label": "EACH PAYS",
+     "value": 100,
+     "from": 1000,
+     "count_dur": 0.9
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 300,
+     "y": 840,
+     "h": 150
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 430,
+     "y": 840,
+     "h": 150
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1490,
+     "y": 840,
+     "h": 150
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1620,
+     "y": 840,
+     "h": 150
+    }
+   ]
+  },
+  {
+   "line": "Or just one hundred clients paying ten thousand each.",
+   "caption": "Or just **100 clients** paying **$10,000** each.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 640,
+     "w0": 120,
+     "w1": 300,
+     "y1": 840,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 1280,
+     "w0": 120,
+     "w1": 300,
+     "y1": 840,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "qty",
+     "type": "number",
+     "x": 640,
+     "y": 300,
+     "size": 104,
+     "label": "CLIENTS",
+     "value": 100,
+     "from": 10000,
+     "count_dur": 0.9
+    },
+    {
+     "id": "times",
+     "type": "title",
+     "text": "x",
+     "x": 960,
+     "y": 300,
+     "size": 60
+    },
+    {
+     "id": "each",
+     "type": "number",
+     "x": 1280,
+     "y": 300,
+     "size": 104,
+     "prefix": "$",
+     "label": "EACH PAYS",
+     "value": 10000,
+     "from": 100,
+     "count_dur": 0.9,
+     "count_at": 1.4
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "ghost",
+     "x": 300,
+     "y": 840,
+     "h": 150
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "ghost",
+     "x": 430,
+     "y": 840,
+     "h": 150
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "ghost",
+     "x": 1490,
+     "y": 840,
+     "h": 150
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "state": "ghost",
+     "x": 1620,
+     "y": 840,
+     "h": 150
+    }
+   ]
+  },
+  {
+   "line": "Same million. Three completely different businesses.",
+   "caption": "Same **million.** Three completely different businesses.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 700,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "cd0",
+     "type": "card",
+     "x": 420,
+     "y": 470,
+     "w": 470,
+     "h": 470,
+     "active": true,
+     "at": "w:Same"
+    },
+    {
+     "id": "ct0",
+     "type": "title",
+     "text": "1,000 x $1K",
+     "x": 420,
+     "y": 360,
+     "size": 30,
+     "at": "w:Same"
+    },
+    {
+     "id": "cv0",
+     "type": "number",
+     "value": "$1M",
+     "x": 420,
+     "y": 520,
+     "size": 96,
+     "at": "w:Same"
+    },
+    {
+     "id": "cd1",
+     "type": "card",
+     "x": 960,
+     "y": 470,
+     "w": 470,
+     "h": 470,
+     "active": true,
+     "at": "w:million."
+    },
+    {
+     "id": "ct1",
+     "type": "title",
+     "text": "10,000 x $100",
+     "x": 960,
+     "y": 360,
+     "size": 30,
+     "at": "w:million."
+    },
+    {
+     "id": "cv1",
+     "type": "number",
+     "value": "$1M",
+     "x": 960,
+     "y": 520,
+     "size": 96,
+     "at": "w:million."
+    },
+    {
+     "id": "cd2",
+     "type": "card",
+     "x": 1500,
+     "y": 470,
+     "w": 470,
+     "h": 470,
+     "active": true,
+     "at": "w:different"
+    },
+    {
+     "id": "ct2",
+     "type": "title",
+     "text": "100 x $10K",
+     "x": 1500,
+     "y": 360,
+     "size": 30,
+     "at": "w:different"
+    },
+    {
+     "id": "cv2",
+     "type": "number",
+     "value": "$1M",
+     "x": 1500,
+     "y": 520,
+     "size": 96,
+     "at": "w:different"
+    },
+    {
+     "type": "pill",
+     "text": "= $1,000,000",
+     "x": 960,
+     "y": 95,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "line": "Now picture one thousand people. That's one small concert crowd.",
+   "caption": "Now picture **1,000 people.** That's one small concert crowd.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 520,
+     "r": 650,
+     "i": 0.55
+    }
+   ],
+   "elements": [
+    {
+     "id": "frame",
+     "type": "card",
+     "x": 960,
+     "y": 500,
+     "w": 1100,
+     "h": 600,
+     "dashed": true,
+     "at": 0.2
+    },
+    {
+     "id": "g0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 560,
+     "y": 470,
+     "h": 130,
+     "at": 0.4
+    },
+    {
+     "id": "g1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 720,
+     "y": 470,
+     "h": 130,
+     "at": 0.48000000000000004
+    },
+    {
+     "id": "g2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 880,
+     "y": 470,
+     "h": 130,
+     "at": 0.56
+    },
+    {
+     "id": "g3",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1040,
+     "y": 470,
+     "h": 130,
+     "at": 0.64
+    },
+    {
+     "id": "g4",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1200,
+     "y": 470,
+     "h": 130,
+     "at": 0.72
+    },
+    {
+     "id": "g5",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1360,
+     "y": 470,
+     "h": 130,
+     "at": 0.8
+    },
+    {
+     "id": "g6",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 560,
+     "y": 700,
+     "h": 130,
+     "at": 0.88
+    },
+    {
+     "id": "g7",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 720,
+     "y": 700,
+     "h": 130,
+     "at": 0.9600000000000001
+    },
+    {
+     "id": "g8",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 880,
+     "y": 700,
+     "h": 130,
+     "at": 1.04
+    },
+    {
+     "id": "g9",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1040,
+     "y": 700,
+     "h": 130,
+     "at": 1.12
+    },
+    {
+     "id": "g10",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1200,
+     "y": 700,
+     "h": 130,
+     "at": 1.2000000000000002
+    },
+    {
+     "id": "g11",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1360,
+     "y": 700,
+     "h": 130,
+     "at": 1.28
+    },
+    {
+     "id": "gnum",
+     "type": "number",
+     "value": 1000,
+     "from": 0,
+     "x": 960,
+     "y": 150,
+     "size": 96,
+     "label": "PEOPLE",
+     "at": "w:1,000",
+     "count_dur": 1.0
+    }
+   ]
+  },
+  {
+   "line": "And they don't have to show up at once. Three customers a day, for one year, gets you there.",
+   "caption": "And they don't have to show up at once. **3 customers a day,** for one year, gets you there.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 520,
+     "r": 650,
+     "i": 0.55
+    }
+   ],
+   "elements": [
+    {
+     "id": "frame",
+     "type": "card",
+     "x": 960,
+     "y": 500,
+     "w": 1100,
+     "h": 600,
+     "dashed": true
+    },
+    {
+     "id": "g0",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 560,
+     "y": 470,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g1",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 720,
+     "y": 470,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 880,
+     "y": 470,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1040,
+     "y": 470,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g4",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1200,
+     "y": 470,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g5",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1360,
+     "y": 470,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g6",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 560,
+     "y": 700,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g7",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 720,
+     "y": 700,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g8",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 880,
+     "y": 700,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g9",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1040,
+     "y": 700,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g10",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1200,
+     "y": 700,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "g11",
+     "type": "figure",
+     "kind": "bust",
+     "state": "dim",
+     "x": 1360,
+     "y": 700,
+     "h": 130,
+     "keys": [
+      {
+       "at": "w:3",
+       "dur": 2.5,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "gnum",
+     "type": "number",
+     "value": 1095,
+     "from": 0,
+     "x": 960,
+     "y": 150,
+     "size": 96,
+     "label": "3 A DAY x 365 DAYS",
+     "count_at": 3.8,
+     "count_dur": 1.6
+    },
+    {
+     "type": "clock",
+     "x": 1650,
+     "y": 200,
+     "r": 60,
+     "speed": 3,
+     "at": "w:day,"
+    }
+   ]
+  },
+  {
+   "line": "Think a website for a local business. Or a few months of coaching. Real things people already buy.",
+   "caption": "Think a **website** for a local business. Or a few months of **coaching.** Real things people already buy.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 520,
+     "r": 500,
+     "i": 0.3
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.1,
+     "keys": [
+      {
+       "at": "w:Real",
+       "dur": 0.6,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "type": "shop",
+     "x": 520,
+     "y": 840,
+     "w": 260,
+     "label": "WEBSITES",
+     "at": "w:website"
+    },
+    {
+     "type": "shop",
+     "x": 1400,
+     "y": 840,
+     "w": 260,
+     "label": "COACHING",
+     "at": "w:coaching."
+    },
+    {
+     "type": "pill",
+     "text": "$1,000",
+     "x": 520,
+     "y": 520,
+     "at": "w:local"
+    },
+    {
+     "type": "pill",
+     "text": "$1,000",
+     "x": 1400,
+     "y": 520,
+     "at": "w:coaching."
+    }
+   ]
+  },
+  {
+   "line": "But here's what nobody tells you. A million in sales is not a million in your pocket.",
+   "caption": "But here's what nobody tells you. A million in sales is **not** a million in your pocket.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1560,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "sc",
+     "type": "scale",
+     "x": 960,
+     "y": 660,
+     "s": 1.25,
+     "tilt": 0,
+     "left": "SALES",
+     "right": "YOUR POCKET",
+     "at": "w:sales",
+     "keys": [
+      {
+       "at": "w:not",
+       "dur": 0.8,
+       "tilt": -0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Costs, taxes, and refunds all take a bite first. Profit is only the slice that's left.",
+   "caption": "Costs, taxes, and refunds all take a bite **first.** Profit is only the slice that's left.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1560,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "sc",
+     "type": "scale",
+     "x": 960,
+     "y": 660,
+     "s": 1.25,
+     "tilt": -0.8,
+     "left": "SALES",
+     "right": "PROFIT"
+    },
+    {
+     "type": "xbox",
+     "x": 250,
+     "y": 300,
+     "w": 260,
+     "h": 70,
+     "label": "COSTS",
+     "crossed": 0,
+     "at": "w:Costs,",
+     "keys": [
+      {
+       "at": "w:first.",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "type": "xbox",
+     "x": 250,
+     "y": 400,
+     "w": 260,
+     "h": 70,
+     "label": "TAXES",
+     "crossed": 0,
+     "at": "w:taxes,",
+     "keys": [
+      {
+       "at": "w:first.",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "type": "xbox",
+     "x": 250,
+     "y": 500,
+     "w": 260,
+     "h": 70,
+     "label": "REFUNDS",
+     "crossed": 0,
+     "at": "w:refunds",
+     "keys": [
+      {
+       "at": "w:first.",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "So the real question isn't how do I get rich. It's what is worth a thousand dollars to someone?",
+   "caption": "So the real question isn't how do I get rich. It's what is worth **$1,000** to someone?",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:It's",
+       "dur": 0.6,
+       "pose_l": 40,
+       "pose_r": 40
+      }
+     ]
+    },
+    {
+     "type": "xbox",
+     "x": 960,
+     "y": 260,
+     "w": 520,
+     "h": 80,
+     "label": "HOW DO I GET RICH?",
+     "crossed": 0,
+     "at": 0.4,
+     "keys": [
+      {
+       "at": "w:It's",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "WHAT'S WORTH $1,000 TO SOMEONE?",
+     "x": 960,
+     "y": 400,
+     "size": 26,
+     "at": "w:worth"
+    }
+   ]
+  },
+  {
+   "line": "A skill. A service. A product that saves people time, or money.",
+   "caption": "A **skill.** A **service.** A product that saves people time, or money.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:skill.",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "SKILL",
+     "x": 560,
+     "y": 420,
+     "at": "w:skill."
+    },
+    {
+     "type": "pill",
+     "text": "SERVICE",
+     "x": 960,
+     "y": 340,
+     "at": "w:service."
+    },
+    {
+     "type": "pill",
+     "text": "PRODUCT",
+     "x": 1360,
+     "y": 420,
+     "at": "w:product"
+    }
+   ]
+  },
+  {
+   "line": "Get one customer. Then ten. Then a hundred. That's when the math starts working for you.",
+   "caption": "Get **one** customer. Then **ten.** Then a **hundred.** That's when the math starts working for you.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 700,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "route",
+     "type": "line",
+     "pts": [
+      [
+       260,
+       700
+      ],
+      [
+       700,
+       700
+      ],
+      [
+       700,
+       480
+      ],
+      [
+       1200,
+       480
+      ],
+      [
+       1200,
+       300
+      ],
+      [
+       1660,
+       300
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.5,
+     "at": 0,
+     "draw_dur": 1.0
+    },
+    {
+     "type": "flag",
+     "x": 700,
+     "y": 700,
+     "label": "1 CUSTOMER",
+     "at": "w:one"
+    },
+    {
+     "type": "flag",
+     "x": 1200,
+     "y": 480,
+     "label": "10",
+     "at": "w:ten."
+    },
+    {
+     "type": "flag",
+     "x": 1660,
+     "y": 300,
+     "label": "100",
+     "at": "w:hundred."
+    },
+    {
+     "id": "dot",
+     "type": "dot",
+     "x": 260,
+     "y": 700,
+     "r": 14,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:one",
+       "dur": 0.8,
+       "x": 700,
+       "y": 700
+      },
+      {
+       "at": "w:ten.",
+       "dur": 1.0,
+       "x": 1200,
+       "y": 480
+      },
+      {
+       "at": "w:hundred.",
+       "dur": 1.0,
+       "x": 1660,
+       "y": 300
+      }
+     ]
+    },
+    {
+     "id": "trav",
+     "type": "line",
+     "pts": [
+      [
+       260,
+       700
+      ],
+      [
+       700,
+       700
+      ],
+      [
+       700,
+       480
+      ],
+      [
+       1200,
+       480
+      ],
+      [
+       1200,
+       300
+      ],
+      [
+       1660,
+       300
+      ]
+     ],
+     "w": 4,
+     "at": "w:one",
+     "draw_dur": 3.4
+    }
+   ]
+  },
+  {
+   "line": "A million is just a thousand yeses. Go get the first one. Follow for more money moves.",
+   "caption": "A million is just a thousand **yeses.** Go get the first one. Follow for more money moves.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:Go",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "type": "hero",
+     "text": "A thousand **yeses.**",
+     "x": 960,
+     "y": 300,
+     "size": 84,
+     "at": "w:yeses."
+    }
+   ]
+  }
+ ]
+}
