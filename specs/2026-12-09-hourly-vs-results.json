@@ -1,0 +1,1289 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Hourly vs Results",
+ "topic": "hourly pay vs getting paid for results",
+ "beat": "signature",
+ "seed": 80,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "There are only 24 hours in a day. Your income doesn't have to be capped by them. What skill could you sell as a result? \ud83d\udc47\n#wealthmath #financetok #personalfinance #sidehustle #freelancing #moneytips #careeradvice",
+ "scenes": [
+  {
+   "line": "There are only twenty four hours in a day. If you get paid by the hour, that's the hard limit on your income.",
+   "caption": "There are only **24 hours** in a day. If you get paid by the hour, that's the **hard limit** on your income.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 760,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 760,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1250,
+     "y": 560,
+     "r": 120,
+     "speed": 1.0,
+     "at": "w:24"
+    },
+    {
+     "id": "cap",
+     "type": "bar",
+     "x": 960,
+     "y": 210,
+     "w": 1300,
+     "th": 14,
+     "at": "w:hard"
+    },
+    {
+     "id": "captx",
+     "type": "pill",
+     "text": "MAX: 24 HRS / DAY",
+     "x": 960,
+     "y": 130,
+     "at": "w:hard"
+    }
+   ]
+  },
+  {
+   "line": "Say you make twenty bucks an hour. Forty hours a week. Fifty two weeks a year.",
+   "caption": "Say you make **$20** an hour. **40 hours** a week. **52 weeks** a year.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 760,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 760,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1250,
+     "y": 560,
+     "r": 120,
+     "speed": 1.0
+    },
+    {
+     "id": "cap",
+     "type": "bar",
+     "x": 960,
+     "y": 210,
+     "w": 1300,
+     "th": 14
+    },
+    {
+     "id": "captx",
+     "type": "pill",
+     "text": "MAX: 24 HRS / DAY",
+     "x": 960,
+     "y": 130
+    },
+    {
+     "id": "num",
+     "type": "number",
+     "x": 760,
+     "y": 360,
+     "size": 104,
+     "value": 20,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/hr",
+     "label": "YOUR RATE",
+     "at": "w:$20",
+     "count_dur": 0.6
+    },
+    {
+     "type": "pill",
+     "text": "x 40 HRS",
+     "x": 620,
+     "y": 480,
+     "at": "w:40"
+    },
+    {
+     "type": "pill",
+     "text": "x 52 WEEKS",
+     "x": 900,
+     "y": 480,
+     "at": "w:52"
+    }
+   ]
+  },
+  {
+   "line": "That's about forty one thousand six hundred dollars a year. Before taxes.",
+   "caption": "That's about **$41,600** a year. Before **taxes.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 760,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 760,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1250,
+     "y": 560,
+     "r": 120,
+     "speed": 1.0
+    },
+    {
+     "id": "cap",
+     "type": "bar",
+     "x": 960,
+     "y": 210,
+     "w": 1300,
+     "th": 14
+    },
+    {
+     "id": "captx",
+     "type": "pill",
+     "text": "MAX: 24 HRS / DAY",
+     "x": 960,
+     "y": 130
+    },
+    {
+     "id": "num",
+     "type": "number",
+     "x": 760,
+     "y": 360,
+     "size": 104,
+     "value": 41600,
+     "from": 20,
+     "prefix": "$",
+     "suffix": "",
+     "label": "PER YEAR",
+     "count_at": 0.3,
+     "count_dur": 1.4
+    },
+    {
+     "type": "title",
+     "text": "$20 x 2,080 hrs",
+     "x": 760,
+     "y": 460,
+     "size": 18,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.12,
+     "at": 0.4
+    },
+    {
+     "type": "pill",
+     "text": "BEFORE TAXES",
+     "x": 760,
+     "y": 530,
+     "size": 18,
+     "at": "w:taxes."
+    }
+   ]
+  },
+  {
+   "line": "Want more? The only lever you have is more hours. And nobody can sell you more hours.",
+   "caption": "Want more? The only lever you have is **more hours.** And nobody can sell you more hours.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 760,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 1250,
+     "w0": 120,
+     "w1": 300,
+     "y1": 700,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 760,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim",
+     "keys": [
+      {
+       "at": "w:Want",
+       "dur": 0.5,
+       "pose_l": 30,
+       "pose_r": 30
+      }
+     ]
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1250,
+     "y": 560,
+     "r": 120,
+     "speed": 6,
+     "keys": [
+      {
+       "at": "w:more",
+       "dur": 1.0,
+       "r": 150
+      }
+     ]
+    },
+    {
+     "id": "cap",
+     "type": "bar",
+     "x": 960,
+     "y": 210,
+     "w": 1300,
+     "th": 14,
+     "keys": [
+      {
+       "at": "w:nobody",
+       "dur": 0.6,
+       "y": 300
+      }
+     ]
+    },
+    {
+     "id": "captx",
+     "type": "pill",
+     "text": "MAX: 24 HRS / DAY",
+     "x": 960,
+     "y": 130
+    },
+    {
+     "id": "num",
+     "type": "number",
+     "x": 760,
+     "y": 360,
+     "size": 104,
+     "value": 41600,
+     "prefix": "$",
+     "label": "PER YEAR",
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "line": "Here's the shit nobody explains in school. Some people don't get paid for time. They get paid for results.",
+   "caption": "Here's the sh*t nobody explains in school. Some people don't get paid for **time.** They get paid for **results.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 700,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "pill",
+     "text": "NOBODY TEACHES THIS",
+     "x": 960,
+     "y": 200,
+     "at": "w:nobody"
+    },
+    {
+     "type": "clock",
+     "x": 560,
+     "y": 660,
+     "r": 80,
+     "at": "w:time."
+    },
+    {
+     "type": "dot",
+     "x": 1360,
+     "y": 660,
+     "r": 18,
+     "at": "w:results."
+    },
+    {
+     "type": "hero",
+     "text": "Time **\u2260** results",
+     "x": 960,
+     "y": 420,
+     "size": 96,
+     "at": "w:results."
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       360,
+       560
+      ],
+      [
+       1560,
+       560
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.35,
+     "at": "w:time.",
+     "draw_dur": 1.2
+    }
+   ]
+  },
+  {
+   "line": "A freelancer builds a website for a local gym. She charges fifteen hundred dollars.",
+   "caption": "A freelancer builds a **website** for a local gym. She charges **$1,500.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 300,
+     "y1": 760,
+     "i": 0.2
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 340,
+     "y1": 760,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "cl",
+     "type": "card",
+     "x": 600,
+     "y": 460,
+     "w": 560,
+     "h": 600,
+     "active": false,
+     "at": 0.2
+    },
+    {
+     "id": "tl",
+     "type": "title",
+     "text": "HOURLY",
+     "x": 600,
+     "y": 220,
+     "size": 30,
+     "alpha": 0.5,
+     "at": 0.2
+    },
+    {
+     "id": "fl",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 600,
+     "y": 720,
+     "h": 170,
+     "pose_l": 5,
+     "pose_r": 5,
+     "at": 0.2
+    },
+    {
+     "id": "cr",
+     "type": "card",
+     "x": 1320,
+     "y": 460,
+     "w": 560,
+     "h": 600,
+     "active": true,
+     "at": 0.2
+    },
+    {
+     "id": "tr",
+     "type": "title",
+     "text": "RESULTS",
+     "x": 1320,
+     "y": 220,
+     "size": 30,
+     "at": 0.2
+    },
+    {
+     "id": "fr",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 720,
+     "h": 190,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2
+    },
+    {
+     "id": "nl",
+     "type": "number",
+     "value": 20,
+     "prefix": "$",
+     "suffix": "/hr",
+     "x": 600,
+     "y": 360,
+     "size": 84,
+     "alpha": 0.5,
+     "at": 0.3
+    },
+    {
+     "id": "nr",
+     "type": "number",
+     "value": 1500,
+     "from": 0,
+     "prefix": "$",
+     "x": 1320,
+     "y": 360,
+     "size": 84,
+     "at": "w:$1,500.",
+     "count_dur": 0.8
+    },
+    {
+     "id": "pr",
+     "type": "pill",
+     "text": "1 WEBSITE",
+     "x": 1320,
+     "y": 460,
+     "size": 18,
+     "at": "w:website"
+    }
+   ]
+  },
+  {
+   "line": "If it takes her ten hours, she just made a hundred and fifty bucks an hour.",
+   "caption": "If it takes her **10 hours,** she just made **$150** an hour.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 300,
+     "y1": 760,
+     "i": 0.2
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 340,
+     "y1": 760,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "cl",
+     "type": "card",
+     "x": 600,
+     "y": 460,
+     "w": 560,
+     "h": 600,
+     "active": false
+    },
+    {
+     "id": "tl",
+     "type": "title",
+     "text": "HOURLY",
+     "x": 600,
+     "y": 220,
+     "size": 30,
+     "alpha": 0.5
+    },
+    {
+     "id": "fl",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 600,
+     "y": 720,
+     "h": 170,
+     "pose_l": 5,
+     "pose_r": 5
+    },
+    {
+     "id": "cr",
+     "type": "card",
+     "x": 1320,
+     "y": 460,
+     "w": 560,
+     "h": 600,
+     "active": true
+    },
+    {
+     "id": "tr",
+     "type": "title",
+     "text": "RESULTS",
+     "x": 1320,
+     "y": 220,
+     "size": 30
+    },
+    {
+     "id": "fr",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 720,
+     "h": 190,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:$150",
+       "dur": 0.5,
+       "pose_r": 130
+      }
+     ]
+    },
+    {
+     "id": "nl",
+     "type": "number",
+     "value": 20,
+     "prefix": "$",
+     "suffix": "/hr",
+     "x": 600,
+     "y": 360,
+     "size": 84,
+     "alpha": 0.5
+    },
+    {
+     "id": "nr2",
+     "type": "number",
+     "value": 150,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/hr",
+     "x": 1320,
+     "y": 360,
+     "size": 84,
+     "at": "w:$150",
+     "count_dur": 0.7
+    },
+    {
+     "id": "pr",
+     "type": "pill",
+     "text": "$1,500 / 10 HRS",
+     "x": 1320,
+     "y": 460,
+     "size": 18
+    }
+   ]
+  },
+  {
+   "line": "And when she gets faster, she earns more per hour. On the clock, getting faster pays the same damn amount.",
+   "caption": "And when she gets **faster,** she earns more per hour. On the clock, getting faster pays the **same damn amount.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 300,
+     "y1": 760,
+     "i": 0.7
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 340,
+     "y1": 760,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "cl",
+     "type": "card",
+     "x": 600,
+     "y": 460,
+     "w": 560,
+     "h": 600,
+     "active": false
+    },
+    {
+     "id": "tl",
+     "type": "title",
+     "text": "HOURLY",
+     "x": 600,
+     "y": 220,
+     "size": 30,
+     "alpha": 0.5
+    },
+    {
+     "id": "fl",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 600,
+     "y": 720,
+     "h": 170,
+     "pose_l": 5,
+     "pose_r": 5
+    },
+    {
+     "id": "cr",
+     "type": "card",
+     "x": 1320,
+     "y": 460,
+     "w": 560,
+     "h": 600,
+     "active": true
+    },
+    {
+     "id": "tr",
+     "type": "title",
+     "text": "RESULTS",
+     "x": 1320,
+     "y": 220,
+     "size": 30
+    },
+    {
+     "id": "fr",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 720,
+     "h": 190,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "nl",
+     "type": "number",
+     "value": 20,
+     "prefix": "$",
+     "suffix": "/hr",
+     "x": 600,
+     "y": 360,
+     "size": 84,
+     "alpha": 0.5,
+     "keys": [
+      {
+       "at": "w:clock,",
+       "dur": 0.4,
+       "alpha": 1.0
+      }
+     ]
+    },
+    {
+     "id": "nr2",
+     "type": "number",
+     "value": 300,
+     "from": 150,
+     "prefix": "$",
+     "suffix": "/hr",
+     "x": 1320,
+     "y": 360,
+     "size": 84,
+     "count_at": 0.9,
+     "count_dur": 1.2
+    },
+    {
+     "id": "pr",
+     "type": "pill",
+     "text": "$1,500 / 5 HRS",
+     "x": 1320,
+     "y": 460,
+     "size": 18,
+     "at": 0.9
+    },
+    {
+     "type": "pill",
+     "text": "STILL $20/HR",
+     "x": 600,
+     "y": 460,
+     "size": 18,
+     "at": "w:same"
+    }
+   ]
+  },
+  {
+   "line": "That's the difference. Hourly pays for your time. Results pay for the problem you solve.",
+   "caption": "That's the difference. Hourly pays for your **time.** Results pay for the **problem you solve.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 400,
+     "y1": 760,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "sc",
+     "type": "scale",
+     "x": 960,
+     "y": 680,
+     "s": 1.3,
+     "tilt": 0,
+     "left": "YOUR TIME",
+     "right": "PROBLEM SOLVED",
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:problem",
+       "dur": 0.9,
+       "tilt": -0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Now, real talk. Results pay comes with risk. No client, no check. That's why most people start on the side.",
+   "caption": "Now, real talk. Results pay comes with **risk.** No client, no check. That's why most people start **on the side.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 700,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "route",
+     "type": "line",
+     "pts": [
+      [
+       220,
+       700
+      ],
+      [
+       640,
+       700
+      ],
+      [
+       640,
+       500
+      ],
+      [
+       1120,
+       500
+      ],
+      [
+       1120,
+       300
+      ],
+      [
+       1640,
+       300
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.5,
+     "at": 0,
+     "draw_dur": 1.2
+    },
+    {
+     "type": "flag",
+     "x": 220,
+     "y": 700,
+     "label": "KEEP THE JOB",
+     "at": "w:side."
+    },
+    {
+     "type": "xbox",
+     "x": 960,
+     "y": 220,
+     "w": 360,
+     "h": 70,
+     "label": "NO CLIENT = NO CHECK",
+     "crossed": 0,
+     "at": "w:No"
+    },
+    {
+     "id": "dot",
+     "type": "dot",
+     "x": 220,
+     "y": 700,
+     "r": 14,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "line": "Keep the job. Pick one skill. Sell one result to one person.",
+   "caption": "Keep the job. Pick **one skill.** Sell **one result** to one person.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 700,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "route",
+     "type": "line",
+     "pts": [
+      [
+       220,
+       700
+      ],
+      [
+       640,
+       700
+      ],
+      [
+       640,
+       500
+      ],
+      [
+       1120,
+       500
+      ],
+      [
+       1120,
+       300
+      ],
+      [
+       1640,
+       300
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.5
+    },
+    {
+     "type": "flag",
+     "x": 640,
+     "y": 700,
+     "label": "1 SKILL",
+     "at": "w:skill."
+    },
+    {
+     "type": "flag",
+     "x": 1120,
+     "y": 500,
+     "label": "1 RESULT",
+     "at": "w:result"
+    },
+    {
+     "id": "dot",
+     "type": "dot",
+     "x": 220,
+     "y": 700,
+     "r": 14,
+     "keys": [
+      {
+       "at": "w:Pick",
+       "dur": 0.9,
+       "x": 640,
+       "y": 700
+      },
+      {
+       "at": "w:Sell",
+       "dur": 1.2,
+       "x": 1120,
+       "y": 500
+      }
+     ]
+    },
+    {
+     "id": "trav",
+     "type": "line",
+     "pts": [
+      [
+       220,
+       700
+      ],
+      [
+       640,
+       700
+      ],
+      [
+       640,
+       500
+      ],
+      [
+       1120,
+       500
+      ]
+     ],
+     "w": 4,
+     "at": "w:Pick",
+     "draw_dur": 2.4
+    }
+   ]
+  },
+  {
+   "line": "Edit one video. Fix one website. Run one ad for a local shop.",
+   "caption": "Edit one **video.** Fix one **website.** Run one **ad** for a local shop.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.1,
+     "keys": [
+      {
+       "at": "w:ad",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "EDIT A VIDEO",
+     "x": 560,
+     "y": 420,
+     "at": "w:video."
+    },
+    {
+     "type": "pill",
+     "text": "FIX A WEBSITE",
+     "x": 960,
+     "y": 330,
+     "at": "w:website."
+    },
+    {
+     "type": "pill",
+     "text": "RUN AN AD",
+     "x": 1360,
+     "y": 420,
+     "at": "w:ad"
+    },
+    {
+     "type": "shop",
+     "x": 1500,
+     "y": 840,
+     "w": 220,
+     "label": "LOCAL SHOP",
+     "at": "w:shop."
+    }
+   ]
+  },
+  {
+   "line": "Your first result might pay fifty bucks. That's fine. You're learning to price the result, not the hour.",
+   "caption": "Your first result might pay **$50.** That's fine. You're learning to price the **result,** not the hour.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:fine.",
+       "dur": 0.5,
+       "pose_l": 40,
+       "pose_r": 40
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "value": 50,
+     "from": 0,
+     "prefix": "$",
+     "x": 960,
+     "y": 330,
+     "size": 110,
+     "label": "FIRST RESULT",
+     "at": "w:$50.",
+     "count_dur": 0.6
+    },
+    {
+     "type": "xbox",
+     "x": 1400,
+     "y": 470,
+     "w": 260,
+     "h": 64,
+     "label": "PER HOUR",
+     "crossed": 0,
+     "at": "w:13",
+     "keys": [
+      {
+       "at": "w:hour.",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "PER RESULT",
+     "x": 520,
+     "y": 470,
+     "at": "w:13"
+    }
+   ]
+  },
+  {
+   "line": "Your time is limited as hell. Your results aren't. Follow for more money moves.",
+   "caption": "Your time is limited as hell. Your results **aren't.** Follow for more money moves.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 650,
+     "r": 480,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:aren't.",
+       "dur": 0.5,
+       "state": "blue",
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "type": "clock",
+     "x": 520,
+     "y": 560,
+     "r": 90,
+     "speed": 1.0,
+     "at": 0.1,
+     "until": "w:results"
+    },
+    {
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1180,
+     "x1": 1700,
+     "y": 840,
+     "h": 520,
+     "w": 4,
+     "at": "w:results",
+     "draw_dur": 1.2
+    }
+   ]
+  }
+ ]
+}
