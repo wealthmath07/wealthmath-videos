@@ -1,0 +1,638 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Same Paycheck",
+ "beat": "signature",
+ "seed": 5,
+ "music_volume": 0.55,
+ "captions": {
+  "style": "bold"
+ },
+ "gap": 0.3,
+ "scenes": [
+  {
+   "line": "Two people earn the exact same paycheck.",
+   "caption": "Two people earn the **exact same** paycheck.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       200,
+       820
+      ],
+      [
+       1720,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 620,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:Two"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:people"
+    },
+    {
+     "id": "payL",
+     "type": "number",
+     "x": 620,
+     "y": 300,
+     "size": 96,
+     "value": 4000,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "PAYCHECK",
+     "from": 0,
+     "at": "w:paycheck.",
+     "count_dur": 0.7
+    },
+    {
+     "id": "payR",
+     "type": "number",
+     "x": 1300,
+     "y": 300,
+     "size": 96,
+     "value": 4000,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "PAYCHECK",
+     "from": 0,
+     "at": "w:paycheck.",
+     "count_dur": 0.7
+    }
+   ]
+  },
+  {
+   "line": "One upgrades his life with every raise. New car. New phone. Bigger apartment.",
+   "caption": "One upgrades his life with every raise. New **car.** New **phone.** Bigger **apartment.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.25
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       200,
+       820
+      ],
+      [
+       1720,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 620,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:upgrades",
+       "dur": 0.6,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "payL",
+     "type": "number",
+     "x": 620,
+     "y": 300,
+     "size": 96,
+     "value": 4000,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "PAYCHECK",
+     "keys": [
+      {
+       "at": "w:apartment.",
+       "dur": 1.0,
+       "value": 0,
+       "label": "LEFT OVER"
+      }
+     ]
+    },
+    {
+     "id": "payR",
+     "type": "number",
+     "x": 1300,
+     "y": 300,
+     "size": 96,
+     "value": 4000,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "PAYCHECK",
+     "alpha": 0.35
+    },
+    {
+     "id": "s_car",
+     "type": "pill",
+     "text": "New car",
+     "x": 620,
+     "y": 440,
+     "size": 19,
+     "at": "w:car"
+    },
+    {
+     "id": "s_phone",
+     "type": "pill",
+     "text": "New phone",
+     "x": 620,
+     "y": 508,
+     "size": 19,
+     "at": "w:phone"
+    },
+    {
+     "id": "s_apt",
+     "type": "pill",
+     "text": "Bigger apartment",
+     "x": 620,
+     "y": 576,
+     "size": 19,
+     "at": "w:apartment."
+    }
+   ]
+  },
+  {
+   "line": "The other keeps living the same, and invests the difference.",
+   "caption": "The other keeps living the same, and **invests** the difference.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.25
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       200,
+       820
+      ],
+      [
+       1720,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 620,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit"
+    },
+    {
+     "id": "payL",
+     "type": "number",
+     "x": 620,
+     "y": 300,
+     "size": 96,
+     "value": 0,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "alpha": 0.35
+    },
+    {
+     "id": "payR",
+     "type": "number",
+     "x": 1300,
+     "y": 300,
+     "size": 96,
+     "value": 4000,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "PAYCHECK"
+    },
+    {
+     "id": "s_car",
+     "type": "pill",
+     "text": "New car",
+     "x": 620,
+     "y": 440,
+     "size": 19,
+     "alpha": 0.35
+    },
+    {
+     "id": "s_phone",
+     "type": "pill",
+     "text": "New phone",
+     "x": 620,
+     "y": 508,
+     "size": 19,
+     "alpha": 0.35
+    },
+    {
+     "id": "s_apt",
+     "type": "pill",
+     "text": "Bigger apartment",
+     "x": 620,
+     "y": 576,
+     "size": 19,
+     "alpha": 0.35
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1430,
+     "x1": 1760,
+     "y": 820,
+     "h": 330,
+     "w": 4,
+     "at": "w:invests",
+     "draw_dur": 1.4
+    },
+    {
+     "id": "plus",
+     "type": "pill",
+     "text": "+ $500 / mo invested",
+     "x": 1300,
+     "y": 470,
+     "size": 19,
+     "at": "w:difference."
+    }
+   ]
+  },
+  {
+   "line": "Ten years later, one has payments. The other has about eighty six thousand dollars.",
+   "caption": "**10 years later,** one has payments. The other has about **$86,000.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.25
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       200,
+       820
+      ],
+      [
+       1720,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 620,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "payL",
+     "type": "number",
+     "x": 620,
+     "y": 300,
+     "size": 96,
+     "value": 0,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "alpha": 0.35
+    },
+    {
+     "id": "payR",
+     "type": "number",
+     "x": 1300,
+     "y": 300,
+     "size": 96,
+     "value": 86542,
+     "prefix": "$",
+     "suffix": "",
+     "label": "INVESTED",
+     "from": 4000,
+     "count_at": 3.9,
+     "count_dur": 1.6
+    },
+    {
+     "id": "s_car",
+     "type": "pill",
+     "text": "New car  \u2022  payment",
+     "x": 620,
+     "y": 440,
+     "size": 19,
+     "alpha": 0.6
+    },
+    {
+     "id": "s_phone",
+     "type": "pill",
+     "text": "New phone  \u2022  payment",
+     "x": 620,
+     "y": 508,
+     "size": 19,
+     "alpha": 0.6
+    },
+    {
+     "id": "s_apt",
+     "type": "pill",
+     "text": "Bigger apartment  \u2022  payment",
+     "x": 620,
+     "y": 576,
+     "size": 19,
+     "alpha": 0.6
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1430,
+     "x1": 1760,
+     "y": 820,
+     "h": 520,
+     "w": 4
+    },
+    {
+     "id": "plus",
+     "type": "pill",
+     "text": "+ $500 / mo invested",
+     "x": 1300,
+     "y": 470,
+     "size": 19
+    },
+    {
+     "type": "pill",
+     "text": "10 years later",
+     "x": 960,
+     "y": 95,
+     "at": 0
+    },
+    {
+     "type": "title",
+     "text": "$500/mo for 10 yrs  \u2022  assumes ~7%/yr  \u2022  not guaranteed",
+     "x": 1300,
+     "y": 380,
+     "size": 13,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": 4.2
+    }
+   ]
+  },
+  {
+   "line": "Same paycheck. Only one of them is free.",
+   "caption": "Same paycheck. Only one of them is **free.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 700,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       200,
+       820
+      ],
+      [
+       1720,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 620,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:free.",
+       "dur": 0.5,
+       "state": "blue",
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "payL",
+     "type": "number",
+     "x": 620,
+     "y": 300,
+     "size": 96,
+     "value": 0,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "alpha": 0.2
+    },
+    {
+     "id": "payR",
+     "type": "number",
+     "x": 1300,
+     "y": 300,
+     "size": 96,
+     "value": 86542,
+     "prefix": "$",
+     "suffix": "",
+     "label": "INVESTED"
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1430,
+     "x1": 1760,
+     "y": 820,
+     "h": 520,
+     "w": 4
+    }
+   ]
+  }
+ ]
+}

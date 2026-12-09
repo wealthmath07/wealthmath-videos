@@ -406,6 +406,53 @@ def larp(seconds, rng, variant):
     return 0.7 * pad_ + 0.8 * mel + 0.8 * low + 0.8 * drums
 
 
+def signature(seconds, rng):
+    """WEALTH MATH SIGNATURE BED (locked 12/2026). Matched to the 7 reference videos' measured music:
+    ~94 BPM slow pulse, energy concentrated in sub (43-69 %) and low-mids, almost no midrange melody
+    (5-17 %), airy highs (shimmer + soft hats). Dark, tense, cinematic. Gentle swell into the 2nd half,
+    fade in 1.5 s / out 2.5 s. Original synthesis = no licensing issues."""
+    beat = 60 / 94
+    bar = beat * 4
+    n = int((seconds + 3) * SR)
+    sub, padb, air, perc, keys = np.zeros(n), np.zeros(n), np.zeros(n), np.zeros(n), np.zeros(n)
+    roots = [33, 29, 31, 28]                       # A1 F1 G1 E1 (A minor, tense)
+    chords = [[57, 60, 64], [53, 57, 60], [55, 59, 62], [52, 56, 59]]
+    nb = int(seconds / bar) + 2
+    for b in range(nb):
+        t0 = b * bar
+        r, ch = roots[(b // 2) % 4], chords[(b // 2) % 4]
+        build = min(1.0, max(0.0, (t0 / max(seconds, 1) - 0.35) / 0.45))
+        t = np.arange(int(bar * SR)) / SR
+        f = midi(r)
+        drone = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2 * f * t)
+        add(sub, drone * np.clip(np.minimum(t / 0.5, (bar - t) / 0.4 + 0.6), 0, 1), t0, 0.55)
+        for q in (0, 2):                            # heartbeat sub pulses
+            add(sub, bass808(midi(r), beat * 1.2, 1.2), t0 + q * beat, 0.45 + 0.25 * build)
+        add(padb, pad([midi(x - 12) for x in ch], bar + 0.6, 520), t0, 0.5)
+        if b % 2 == 0:                              # sparse, deep, far-away piano note
+            add(keys, piano([midi(ch[2] + 12)], bar * 1.5, 1.6), t0 + beat * 0.5, 0.16)
+        # air: soft noise shimmer + light hats
+        nz = rng.normal(0, 1, int(bar * SR))
+        add(air, hp(nz, 6500) * 0.02 * (0.6 + 0.4 * np.sin(np.pi * t / bar)), t0, 1.0)
+        if b >= 2:
+            for q in range(8):
+                add(perc, hat(rng), t0 + q * beat / 2, (0.05 if q % 2 else 0.07) * (0.6 + 0.6 * build))
+            if build > 0.2:
+                add(perc, lp(kick(True), 140), t0, 0.35 * build)
+                add(perc, snare(rng), t0 + 2 * beat, 0.12 * build)
+    padb = lp(padb, 900) + 0.5 * reverb(padb, rng, 3.5, 1.4)
+    keys = keys + 0.8 * reverb(keys, rng, 3.5, 1.5)
+    out = 0.55 * lp(sub, 220) + 0.85 * padb + 0.9 * keys + 13.0 * air + 6.0 * perc
+    m = len(out)
+    env = np.ones(m)
+    fi, fo = int(1.5 * SR), int(2.5 * SR)
+    env[:fi] = np.linspace(0, 1, fi)
+    end = int(seconds * SR)
+    env[max(end - fo, 0):end] = np.linspace(1, 0, min(fo, end))
+    env[end:] = 0
+    return out * env
+
+
 STYLES = {'lux_trap': lux_trap, 'lofi': lofi, 'hype': hype,
           'house_deep': lambda s, r: house(s, r, 'deep'),
           'house_piano': lambda s, r: house(s, r, 'piano'),
@@ -413,7 +460,8 @@ STYLES = {'lux_trap': lux_trap, 'lofi': lofi, 'hype': hype,
           'cinematic_piano': lambda s, r: cinematic(s, r, 'piano'),
           'cinematic_dark': lambda s, r: cinematic(s, r, 'dark'),
           'larp_dark': lambda s, r: larp(s, r, 'dark'),
-          'larp_phonk': lambda s, r: larp(s, r, 'phonk')}
+          'larp_phonk': lambda s, r: larp(s, r, 'phonk'),
+          'signature': lambda s, r: signature(s, r)}
 
 
 def make(style, seconds, seed=0):

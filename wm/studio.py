@@ -679,6 +679,35 @@ def word_times(words, s0, s1):
     return ts
 
 
+def align_times(cap_words, tw, offset):
+    """Map caption words onto transcript word timings by relative character position (captions may use digits
+    where the voice says words, so exact matching is impossible; position along the sentence is robust)."""
+    def norm(w):
+        return re.sub(r'[^\w$%]', '', w)
+    if len(tw) == len(cap_words):          # same word count: use the exact start of each spoken word
+        return [offset + w.get('start_ms', 0) / 1000 for w in tw]
+    tl = [max(len(norm(w.get('text', w.get('word', '')))), 1) + 1 for w in tw]
+    tot = sum(tl)
+    tf, acc = [], 0
+    for l in tl:
+        tf.append(acc / tot)
+        acc += l
+    cl = [max(len(norm(w)), 1) + 1 for w, _ in cap_words]
+    ctot = sum(cl)
+    out, acc = [], 0
+    for l in cl:
+        f = acc / ctot
+        j = max(k for k in range(len(tf)) if tf[k] <= f + 1e-9)
+        nxt = tf[j + 1] if j + 1 < len(tf) else 1.0
+        w0 = tw[j]
+        s_ = w0.get('start_ms', w0.get('start', 0) * 1000) / 1000
+        e_ = w0.get('end_ms', w0.get('end', 0) * 1000) / 1000
+        u = (f - tf[j]) / max(nxt - tf[j], 1e-6)
+        out.append(offset + s_ + (e_ - s_) * u)
+        acc += l
+    return out
+
+
 def paginate(words, max_chars):
     pages, cur, n = [], [], 0
     for i, (w, _) in enumerate(words):
@@ -775,7 +804,10 @@ def resolve_at(v, sc):
         if key.lstrip('-').isdigit():
             i = int(key)
         else:
-            i = next((j for j, (w, _) in enumerate(words) if re.sub(r'[^\w$%]', '', w).lower() == key.lower()), 0)
+            nk = re.sub(r'[^\w$%]', '', key).lower()
+            i = next((j for j, (w, _) in enumerate(words) if re.sub(r'[^\w$%]', '', w).lower() == nk), None)
+            if i is None:
+                i = next((j for j, (w, _) in enumerate(words) if re.sub(r'[^\w$%]', '', w).lower().startswith(nk[:4])), 0)
         return sc['_times'][max(0, min(i, len(words) - 1))]
     return float(v or 0)
 
@@ -939,16 +971,22 @@ def prepare(spec, vdir):
         if wav and os.path.exists(wav):
             sc['_wav'] = wav
             s0, s1 = S1.speech_span(wav)
-            dur = wav_dur(wav) + spec.get('gap', 0.5)
+            dur = wav_dur(wav) + spec.get('gap', 0.3)
         else:
             dur = sc.get('dur', 4.0)
             s0, s1 = 0.15, dur - 0.6
-        sc['_dur'] = round(max(dur, sc.get('min_dur', 2.4)) * FPS) / FPS
+        sc['_dur'] = round(max(dur, sc.get('min_dur', 2.0)) * FPS) / FPS
         sc['_start'] = t0
         t0 += sc['_dur']
         txt = sc.get('caption', sc.get('line', ''))
         sc['_words'] = parse_cap(txt) if txt else []
         sc['_times'] = word_times(sc['_words'], 0.12 + s0, 0.12 + s1) if sc['_words'] else []
+        wj = f'{vdir}/l{i}.json' if vdir and vdir != '-' else None
+        if wj and os.path.exists(wj) and sc['_words']:      # REAL word timestamps from Speko transcription
+            tw = json.load(open(wj))
+            tw = tw.get('words', tw) if isinstance(tw, dict) else tw
+            if tw:
+                sc['_times'] = align_times(sc['_words'], tw, 0.15)
         cs = spec.get('captions', {'style': 'bold'})
         style = sc.get('cap_style', cs.get('style', 'bold'))
         sc['_pages'] = paginate(sc['_words'], {'bold': 26, 'top': 40, 'soft': 44}[style]) if sc['_words'] else []
