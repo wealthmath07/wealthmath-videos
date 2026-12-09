@@ -1,0 +1,1344 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Revenue Is Not Profit",
+ "topic": "revenue is not profit (what businesses actually keep)",
+ "beat": "signature",
+ "seed": 94,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "$100K in sales can mean $5K in your pocket. What's YOUR profit margin on your paycheck? \ud83d\udc40\ud83d\udc47\n#wealthmath #financetok #personalfinance #smallbusiness #entrepreneur #moneytips #businesstips",
+ "scenes": [
+  {
+   "line": "Your friend says his business made a hundred thousand dollars. Bro, that's revenue. Not money.",
+   "caption": "Your friend says his business made **$100,000.** Bro, that's **revenue.** Not money.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "bro",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 840,
+     "h": 200,
+     "at": 0.2
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim",
+     "at": 0.3
+    },
+    {
+     "id": "bnum",
+     "type": "number",
+     "value": 100000,
+     "from": 0,
+     "prefix": "$",
+     "x": 1360,
+     "y": 300,
+     "size": 100,
+     "label": "\"I MADE\"",
+     "at": "w:$100,000.",
+     "count_dur": 1.0
+    },
+    {
+     "type": "pill",
+     "text": "THAT'S REVENUE",
+     "x": 1360,
+     "y": 430,
+     "at": "w:revenue."
+    }
+   ]
+  },
+  {
+   "line": "Revenue is everything customers paid. Profit is what's left after everyone else gets their cut.",
+   "caption": "**Revenue** is everything customers paid. **Profit** is what's left after everyone else gets their cut.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 700,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "bro",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 840,
+     "h": 200,
+     "state": "dim"
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "bnum",
+     "type": "number",
+     "value": 100000,
+     "prefix": "$",
+     "x": 1360,
+     "y": 300,
+     "size": 100,
+     "label": "REVENUE",
+     "alpha": 0.4
+    },
+    {
+     "type": "hero",
+     "text": "Revenue **\u2260** profit",
+     "x": 960,
+     "y": 560,
+     "size": 84,
+     "at": "w:Profit"
+    }
+   ]
+  },
+  {
+   "line": "Let's open a tiny restaurant. One hundred thousand dollars in sales. You feel rich.",
+   "caption": "Let's open a tiny **restaurant.** $100,000 in sales. You feel **rich.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 480,
+     "w0": 120,
+     "w1": 420,
+     "y1": 840,
+     "i": 0.9
+    },
+    {
+     "type": "cone",
+     "x": 1310,
+     "w0": 120,
+     "w1": 400,
+     "y1": 700,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "shop",
+     "type": "shop",
+     "x": 480,
+     "y": 840,
+     "w": 360,
+     "label": "TINY RESTAURANT",
+     "at": "w:restaurant."
+    },
+    {
+     "id": "mbar",
+     "type": "bar",
+     "x": 1310.0,
+     "y": 300,
+     "w": 820.0,
+     "th": 26,
+     "at": "w:$100,000"
+    },
+    {
+     "id": "mnum",
+     "type": "number",
+     "prefix": "$",
+     "x": 1310,
+     "y": 200,
+     "size": 96,
+     "value": 100000,
+     "from": 0,
+     "label": "SALES",
+     "at": "w:$100,000",
+     "count_dur": 1.0
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 760,
+     "y": 840,
+     "h": 180,
+     "at": "w:rich.",
+     "pose_l": 140,
+     "pose_r": 140
+    }
+   ]
+  },
+  {
+   "line": "First, food. About thirty grand. Ingredients don't grow on trees. Okay, some do.",
+   "caption": "First, **food.** About $30K. Ingredients don't grow on trees. Okay, **some do.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 480,
+     "w0": 120,
+     "w1": 420,
+     "y1": 840,
+     "i": 0.7
+    },
+    {
+     "type": "cone",
+     "x": 1310,
+     "w0": 120,
+     "w1": 400,
+     "y1": 700,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "shop",
+     "type": "shop",
+     "x": 480,
+     "y": 840,
+     "w": 360,
+     "label": "TINY RESTAURANT"
+    },
+    {
+     "id": "mbar",
+     "type": "bar",
+     "x": 1310.0,
+     "y": 300,
+     "w": 820.0,
+     "th": 26,
+     "keys": [
+      {
+       "at": "w:$30K.",
+       "dur": 0.8,
+       "x": 1187.0,
+       "w": 574.0
+      }
+     ]
+    },
+    {
+     "id": "mnum",
+     "type": "number",
+     "prefix": "$",
+     "x": 1310,
+     "y": 200,
+     "size": 96,
+     "value": 70000,
+     "from": 100000,
+     "label": "LEFT",
+     "count_at": 1.4,
+     "count_dur": 0.8
+    },
+    {
+     "id": "cost0",
+     "type": "xbox",
+     "x": 1310,
+     "y": 430,
+     "w": 440,
+     "h": 62,
+     "label": "FOOD  -$30K",
+     "crossed": 0,
+     "at": "w:food.",
+     "keys": [
+      {
+       "at": "w:$30K.",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Then staff. Another thirty grand. Turns out people want to get paid.",
+   "caption": "Then **staff.** Another $30K. Turns out people want to get **paid.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 480,
+     "w0": 120,
+     "w1": 420,
+     "y1": 840,
+     "i": 0.7
+    },
+    {
+     "type": "cone",
+     "x": 1310,
+     "w0": 120,
+     "w1": 400,
+     "y1": 700,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "shop",
+     "type": "shop",
+     "x": 480,
+     "y": 840,
+     "w": 360,
+     "label": "TINY RESTAURANT"
+    },
+    {
+     "id": "mbar",
+     "type": "bar",
+     "x": 1187.0,
+     "y": 300,
+     "w": 574.0,
+     "th": 26,
+     "keys": [
+      {
+       "at": "w:$30K.",
+       "dur": 0.8,
+       "x": 1064.0,
+       "w": 328.0
+      }
+     ]
+    },
+    {
+     "id": "mnum",
+     "type": "number",
+     "prefix": "$",
+     "x": 1310,
+     "y": 200,
+     "size": 96,
+     "value": 40000,
+     "from": 70000,
+     "label": "LEFT",
+     "count_at": 1.2,
+     "count_dur": 0.8
+    },
+    {
+     "id": "cost0",
+     "type": "xbox",
+     "x": 1310,
+     "y": 430,
+     "w": 440,
+     "h": 62,
+     "label": "FOOD  -$30K",
+     "crossed": 1
+    },
+    {
+     "id": "cost1",
+     "type": "xbox",
+     "x": 1310,
+     "y": 510,
+     "w": 440,
+     "h": 62,
+     "label": "STAFF  -$30K",
+     "crossed": 0,
+     "at": "w:staff.",
+     "keys": [
+      {
+       "at": "w:$30K.",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Rent, utilities, and that fancy espresso machine. Twenty five thousand more.",
+   "caption": "Rent, utilities, and that fancy **espresso machine.** $25K more.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 480,
+     "w0": 120,
+     "w1": 420,
+     "y1": 840,
+     "i": 0.7
+    },
+    {
+     "type": "cone",
+     "x": 1310,
+     "w0": 120,
+     "w1": 400,
+     "y1": 700,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "shop",
+     "type": "shop",
+     "x": 480,
+     "y": 840,
+     "w": 360,
+     "label": "TINY RESTAURANT"
+    },
+    {
+     "id": "mbar",
+     "type": "bar",
+     "x": 1064.0,
+     "y": 300,
+     "w": 328.0,
+     "th": 26,
+     "keys": [
+      {
+       "at": "w:$25K",
+       "dur": 0.8,
+       "x": 961.5,
+       "w": 123.0
+      }
+     ]
+    },
+    {
+     "id": "mnum",
+     "type": "number",
+     "prefix": "$",
+     "x": 1310,
+     "y": 200,
+     "size": 96,
+     "value": 15000,
+     "from": 40000,
+     "label": "LEFT",
+     "count_at": 3.0,
+     "count_dur": 0.8
+    },
+    {
+     "id": "cost0",
+     "type": "xbox",
+     "x": 1310,
+     "y": 430,
+     "w": 440,
+     "h": 62,
+     "label": "FOOD  -$30K",
+     "crossed": 1
+    },
+    {
+     "id": "cost1",
+     "type": "xbox",
+     "x": 1310,
+     "y": 510,
+     "w": 440,
+     "h": 62,
+     "label": "STAFF  -$30K",
+     "crossed": 1
+    },
+    {
+     "id": "cost2",
+     "type": "xbox",
+     "x": 1310,
+     "y": 590,
+     "w": 440,
+     "h": 62,
+     "label": "RENT + BILLS  -$25K",
+     "crossed": 0,
+     "at": "w:Rent,",
+     "keys": [
+      {
+       "at": "w:$25K",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Card fees, insurance, the delivery app taking its cut. Ten more.",
+   "caption": "Card fees, insurance, the delivery app taking its **cut.** Ten more.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 480,
+     "w0": 120,
+     "w1": 420,
+     "y1": 840,
+     "i": 0.7
+    },
+    {
+     "type": "cone",
+     "x": 1310,
+     "w0": 120,
+     "w1": 400,
+     "y1": 700,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "shop",
+     "type": "shop",
+     "x": 480,
+     "y": 840,
+     "w": 360,
+     "label": "TINY RESTAURANT"
+    },
+    {
+     "id": "mbar",
+     "type": "bar",
+     "x": 961.5,
+     "y": 300,
+     "w": 123.0,
+     "th": 26,
+     "keys": [
+      {
+       "at": "w:Ten",
+       "dur": 0.8,
+       "x": 920.5,
+       "w": 41.0
+      }
+     ]
+    },
+    {
+     "id": "mnum",
+     "type": "number",
+     "prefix": "$",
+     "x": 1310,
+     "y": 200,
+     "size": 96,
+     "value": 5000,
+     "from": 15000,
+     "label": "LEFT",
+     "count_at": 2.8,
+     "count_dur": 0.8
+    },
+    {
+     "id": "cost0",
+     "type": "xbox",
+     "x": 1310,
+     "y": 430,
+     "w": 440,
+     "h": 62,
+     "label": "FOOD  -$30K",
+     "crossed": 1
+    },
+    {
+     "id": "cost1",
+     "type": "xbox",
+     "x": 1310,
+     "y": 510,
+     "w": 440,
+     "h": 62,
+     "label": "STAFF  -$30K",
+     "crossed": 1
+    },
+    {
+     "id": "cost2",
+     "type": "xbox",
+     "x": 1310,
+     "y": 590,
+     "w": 440,
+     "h": 62,
+     "label": "RENT + BILLS  -$25K",
+     "crossed": 1
+    },
+    {
+     "id": "cost3",
+     "type": "xbox",
+     "x": 1310,
+     "y": 670,
+     "w": 440,
+     "h": 62,
+     "label": "FEES + APPS  -$10K",
+     "crossed": 0,
+     "at": "w:Card",
+     "keys": [
+      {
+       "at": "w:Ten",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Out of a hundred thousand, you've got about five thousand left. Before taxes.",
+   "caption": "Out of $100,000, you've got about **$5,000** left. Before **taxes.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1310,
+     "w0": 120,
+     "w1": 400,
+     "y1": 700,
+     "i": 1.1
+    },
+    {
+     "type": "cone",
+     "x": 480,
+     "w0": 120,
+     "w1": 420,
+     "y1": 840,
+     "i": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "shop",
+     "type": "shop",
+     "x": 480,
+     "y": 840,
+     "w": 360,
+     "label": "TINY RESTAURANT",
+     "alpha": 0.6
+    },
+    {
+     "id": "mbar",
+     "type": "bar",
+     "x": 920.5,
+     "y": 300,
+     "w": 41.0,
+     "th": 26
+    },
+    {
+     "id": "mnum",
+     "type": "number",
+     "prefix": "$",
+     "x": 1310,
+     "y": 200,
+     "size": 96,
+     "value": 5000,
+     "label": "WHAT YOU KEEP"
+    },
+    {
+     "type": "pill",
+     "text": "BEFORE TAXES",
+     "x": 1310,
+     "y": 420,
+     "at": "w:taxes."
+    },
+    {
+     "type": "title",
+     "text": "Illustrative example",
+     "x": 1310,
+     "y": 500,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      150,
+      150,
+      156
+     ],
+     "track": 0.12,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "line": "That's a five percent margin. And for a lot of restaurants, that's actually normal.",
+   "caption": "That's a **5% margin.** And for a lot of restaurants, that's actually **normal.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 400,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "shop",
+     "type": "shop",
+     "x": 1460,
+     "y": 840,
+     "w": 360,
+     "label": "TINY RESTAURANT",
+     "alpha": 0.6
+    },
+    {
+     "type": "number",
+     "value": 5,
+     "from": 0,
+     "suffix": "%",
+     "x": 760,
+     "y": 330,
+     "size": 120,
+     "label": "PROFIT MARGIN",
+     "at": "w:5%",
+     "count_dur": 0.7
+    },
+    {
+     "type": "title",
+     "text": "Typical restaurant margin: ~3-5% (Toast)",
+     "x": 760,
+     "y": 440,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:normal."
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 760,
+     "y": 840,
+     "h": 180,
+     "at": 0.2,
+     "pose_l": 30,
+     "pose_r": 30
+    }
+   ]
+  },
+  {
+   "line": "So when someone flexes their revenue, ask one boring question. What did you keep?",
+   "caption": "So when someone flexes their revenue, ask one boring question. What did you **keep?**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "bro",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 840,
+     "h": 200,
+     "at": 0.1,
+     "keys": [
+      {
+       "at": "w:keep?",
+       "dur": 0.5,
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:ask",
+       "dur": 0.5,
+       "pose_r": 110
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "value": 100000,
+     "prefix": "$",
+     "x": 1360,
+     "y": 300,
+     "size": 90,
+     "label": "\"I MADE\"",
+     "at": "w:flexes"
+    },
+    {
+     "type": "pill",
+     "text": "WHAT DID YOU KEEP?",
+     "x": 560,
+     "y": 360,
+     "size": 24,
+     "at": "w:What"
+    }
+   ]
+  },
+  {
+   "line": "This works for your life too. Your salary is revenue. Your savings is profit.",
+   "caption": "This works for your life too. Your salary is **revenue.** Your savings is **profit.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "SALARY = REVENUE",
+     "x": 600,
+     "y": 380,
+     "at": "w:revenue."
+    },
+    {
+     "type": "pill",
+     "text": "SAVINGS = PROFIT",
+     "x": 1320,
+     "y": 380,
+     "at": "w:profit."
+    }
+   ]
+  },
+  {
+   "line": "Make sixty thousand and save nothing? Your profit margin is zero.",
+   "caption": "Make $60K and save **nothing?** Your profit margin is **zero.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 340,
+     "y1": 760,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 340,
+     "y1": 760,
+     "i": 0.2
+    }
+   ],
+   "elements": [
+    {
+     "id": "cl",
+     "type": "card",
+     "x": 600,
+     "y": 460,
+     "w": 560,
+     "h": 620,
+     "active": false,
+     "at": 0.2
+    },
+    {
+     "id": "tl",
+     "type": "title",
+     "text": "$60K SALARY",
+     "x": 600,
+     "y": 200,
+     "size": 28,
+     "alpha": 0.6,
+     "at": 0.2
+    },
+    {
+     "id": "cr",
+     "type": "card",
+     "x": 1320,
+     "y": 460,
+     "w": 560,
+     "h": 620,
+     "at": 0.2
+    },
+    {
+     "id": "tr",
+     "type": "title",
+     "text": "$40K SALARY",
+     "x": 1320,
+     "y": 200,
+     "size": 28,
+     "at": 0.2
+    },
+    {
+     "id": "fl",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 720,
+     "h": 180,
+     "at": 0.3,
+     "pose_l": 5,
+     "pose_r": 5
+    },
+    {
+     "id": "sl",
+     "type": "number",
+     "value": 0,
+     "prefix": "$",
+     "x": 600,
+     "y": 320,
+     "size": 80,
+     "label": "SAVED",
+     "at": "w:nothing?"
+    },
+    {
+     "id": "ml",
+     "type": "number",
+     "value": 0,
+     "suffix": "%",
+     "x": 600,
+     "y": 450,
+     "size": 80,
+     "label": "MARGIN",
+     "at": "w:zero."
+    }
+   ]
+  },
+  {
+   "line": "Make forty thousand and save four? That's a ten percent margin. You're the better business.",
+   "caption": "Make $40K and save **$4K?** That's a **10% margin.** You're the better business.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 340,
+     "y1": 760,
+     "i": 0.2
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 340,
+     "y1": 760,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 1320,
+     "y": 650,
+     "r": 380,
+     "i": 0.0,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "cl",
+     "type": "card",
+     "x": 600,
+     "y": 460,
+     "w": 560,
+     "h": 620,
+     "active": false
+    },
+    {
+     "id": "tl",
+     "type": "title",
+     "text": "$60K SALARY",
+     "x": 600,
+     "y": 200,
+     "size": 28,
+     "alpha": 0.6
+    },
+    {
+     "id": "cr",
+     "type": "card",
+     "x": 1320,
+     "y": 460,
+     "w": 560,
+     "h": 620
+    },
+    {
+     "id": "tr",
+     "type": "title",
+     "text": "$40K SALARY",
+     "x": 1320,
+     "y": 200,
+     "size": 28
+    },
+    {
+     "id": "fl",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 600,
+     "y": 720,
+     "h": 180,
+     "pose_l": 5,
+     "pose_r": 5
+    },
+    {
+     "id": "sl",
+     "type": "number",
+     "value": 0,
+     "prefix": "$",
+     "x": 600,
+     "y": 320,
+     "size": 80,
+     "label": "SAVED",
+     "alpha": 0.5
+    },
+    {
+     "id": "ml",
+     "type": "number",
+     "value": 0,
+     "suffix": "%",
+     "x": 600,
+     "y": 450,
+     "size": 80,
+     "label": "MARGIN",
+     "alpha": 0.5
+    },
+    {
+     "id": "fr",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 720,
+     "h": 190,
+     "at": 0.2,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:better",
+       "dur": 0.6,
+       "state": "blue",
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "sr",
+     "type": "number",
+     "value": 4000,
+     "from": 0,
+     "prefix": "$",
+     "x": 1320,
+     "y": 320,
+     "size": 80,
+     "label": "SAVED",
+     "at": "w:$4K?",
+     "count_dur": 0.7
+    },
+    {
+     "id": "mr",
+     "type": "number",
+     "value": 10,
+     "from": 0,
+     "suffix": "%",
+     "x": 1320,
+     "y": 450,
+     "size": 80,
+     "label": "MARGIN",
+     "at": "w:10%",
+     "count_dur": 0.7
+    }
+   ]
+  },
+  {
+   "line": "Don't count what comes in. Count what stays. Follow for more money moves.",
+   "caption": "Don't count what comes in. Count what **stays.** Follow for more money moves.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 650,
+     "r": 480,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 840,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       840
+      ],
+      [
+       1760,
+       840
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "fr",
+     "type": "figure",
+     "kind": "suit",
+     "state": "blue",
+     "x": 960,
+     "y": 840,
+     "h": 200,
+     "pose_l": 150,
+     "pose_r": 150
+    },
+    {
+     "type": "xbox",
+     "x": 960,
+     "y": 300,
+     "w": 420,
+     "h": 72,
+     "label": "WHAT COMES IN",
+     "crossed": 0,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:5",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "WHAT STAYS",
+     "x": 960,
+     "y": 430,
+     "size": 30,
+     "at": "w:stays."
+    }
+   ]
+  }
+ ]
+}
