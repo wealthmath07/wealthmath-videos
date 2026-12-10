@@ -1058,6 +1058,7 @@ def render(spec_path, vdir, out_path, preview=None, frames_at=None):
                 ev.append((at, 'whoosh', 0.2))
             for kf in e.get('keys', []):
                 ev.append((s0 + resolve_at(kf.get('at', 0), sc), 'whoosh', 0.18))
+    ev = list(dict.fromkeys((round(a, 2), b, c) for a, b, c in ev))   # same sound at the same instant plays once
     SFX.build(ev, total, f'{work}/sfx.wav')
     spec['_sfx'] = f'{work}/sfx.wav'
     spec.setdefault('sfx_volume', 0.35)
