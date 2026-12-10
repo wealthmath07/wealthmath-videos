@@ -1,0 +1,6983 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Better Squares",
+ "topic": "Every hour you work is a square. Most people fill the grid and still stay broke. | world: hours grid",
+ "beat": "signature",
+ "seed": 129,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Everybody gets the same 168 squares a week. What are you planting in yours? \ud83d\udfe6\ud83d\udc47\n#wealthmath #financetok #personalfinance #sidehustle #moneymindset #selfimprovement",
+ "scenes": [
+  {
+   "line": "Every hour you work is a square. Most people fill the grid, and still stay broke.",
+   "caption": "Every hour you work is a **square.** Most people **fill** the grid, and still stay **broke.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 330,
+     "r": 900,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:broke.",
+       "dur": 0.5,
+       "pose_l": 40,
+       "pose_r": 40
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "line",
+     "id": "one",
+     "pts": [
+      [
+       900,
+       330
+      ],
+      [
+       1020,
+       330
+      ]
+     ],
+     "w": 120,
+     "color": [
+      246,
+      246,
+      246
+     ],
+     "at": "w:square.",
+     "draw_dur": 0.3,
+     "keys": [
+      {
+       "at": "w:fill",
+       "dur": 0.4,
+       "alpha": 0
+      }
+     ],
+     "alpha": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gs0",
+     "pts": [
+      [
+       202.0,
+       130
+      ],
+      [
+       694.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gj0",
+     "pts": [
+      [
+       714.0,
+       130
+      ],
+      [
+       1206.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gf0",
+     "pts": [
+      [
+       1226.0,
+       130
+      ],
+      [
+       1718.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gs1",
+     "pts": [
+      [
+       202.0,
+       194
+      ],
+      [
+       694.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gj1",
+     "pts": [
+      [
+       714.0,
+       194
+      ],
+      [
+       1206.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gf1",
+     "pts": [
+      [
+       1226.0,
+       194
+      ],
+      [
+       1718.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gs2",
+     "pts": [
+      [
+       202.0,
+       258
+      ],
+      [
+       694.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gj2",
+     "pts": [
+      [
+       714.0,
+       258
+      ],
+      [
+       1206.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gf2",
+     "pts": [
+      [
+       1226.0,
+       258
+      ],
+      [
+       1718.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gs3",
+     "pts": [
+      [
+       202.0,
+       322
+      ],
+      [
+       694.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gj3",
+     "pts": [
+      [
+       714.0,
+       322
+      ],
+      [
+       1206.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gf3",
+     "pts": [
+      [
+       1226.0,
+       322
+      ],
+      [
+       1718.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gs4",
+     "pts": [
+      [
+       202.0,
+       386
+      ],
+      [
+       694.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gj4",
+     "pts": [
+      [
+       714.0,
+       386
+      ],
+      [
+       1206.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gf4",
+     "pts": [
+      [
+       1226.0,
+       386
+      ],
+      [
+       1718.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gs5",
+     "pts": [
+      [
+       202.0,
+       450
+      ],
+      [
+       694.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gw5",
+     "pts": [
+      [
+       714.0,
+       450
+      ],
+      [
+       1206.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gf5",
+     "pts": [
+      [
+       1226.0,
+       450
+      ],
+      [
+       1718.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gs6",
+     "pts": [
+      [
+       202.0,
+       514
+      ],
+      [
+       694.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gw6",
+     "pts": [
+      [
+       714.0,
+       514
+      ],
+      [
+       1206.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "id": "gf6",
+     "pts": [
+      [
+       1226.0,
+       514
+      ],
+      [
+       1718.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "at": "w:fill",
+     "draw_dur": 1.0
+    }
+   ]
+  },
+  {
+   "line": "Here's your whole week. One hundred and sixty eight squares. Everybody gets the same grid.",
+   "caption": "Here's your whole **week.** **168** squares. Everybody gets the **same grid.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 330,
+     "r": 900,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 180,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "line",
+     "id": "gs0",
+     "pts": [
+      [
+       202.0,
+       130
+      ],
+      [
+       694.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gj0",
+     "pts": [
+      [
+       714.0,
+       130
+      ],
+      [
+       1206.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf0",
+     "pts": [
+      [
+       1226.0,
+       130
+      ],
+      [
+       1718.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs1",
+     "pts": [
+      [
+       202.0,
+       194
+      ],
+      [
+       694.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gj1",
+     "pts": [
+      [
+       714.0,
+       194
+      ],
+      [
+       1206.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf1",
+     "pts": [
+      [
+       1226.0,
+       194
+      ],
+      [
+       1718.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs2",
+     "pts": [
+      [
+       202.0,
+       258
+      ],
+      [
+       694.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gj2",
+     "pts": [
+      [
+       714.0,
+       258
+      ],
+      [
+       1206.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf2",
+     "pts": [
+      [
+       1226.0,
+       258
+      ],
+      [
+       1718.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs3",
+     "pts": [
+      [
+       202.0,
+       322
+      ],
+      [
+       694.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gj3",
+     "pts": [
+      [
+       714.0,
+       322
+      ],
+      [
+       1206.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf3",
+     "pts": [
+      [
+       1226.0,
+       322
+      ],
+      [
+       1718.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs4",
+     "pts": [
+      [
+       202.0,
+       386
+      ],
+      [
+       694.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gj4",
+     "pts": [
+      [
+       714.0,
+       386
+      ],
+      [
+       1206.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf4",
+     "pts": [
+      [
+       1226.0,
+       386
+      ],
+      [
+       1718.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs5",
+     "pts": [
+      [
+       202.0,
+       450
+      ],
+      [
+       694.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gw5",
+     "pts": [
+      [
+       714.0,
+       450
+      ],
+      [
+       1206.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf5",
+     "pts": [
+      [
+       1226.0,
+       450
+      ],
+      [
+       1718.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs6",
+     "pts": [
+      [
+       202.0,
+       514
+      ],
+      [
+       694.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gw6",
+     "pts": [
+      [
+       714.0,
+       514
+      ],
+      [
+       1206.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf6",
+     "pts": [
+      [
+       1226.0,
+       514
+      ],
+      [
+       1718.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "number",
+     "value": 168,
+     "x": 1480,
+     "y": 710,
+     "size": 110,
+     "from": 0,
+     "label": "HOURS IN A WEEK",
+     "at": "w:168.",
+     "count_dur": 0.9
+    }
+   ]
+  },
+  {
+   "line": "Fifty six go to sleep. Forty go to your job. That leaves seventy two. Be honest. Where do those go?",
+   "caption": "**56** go to sleep. **40** go to your **job.** That leaves **72.** Be honest. Where do **those** go?",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 330,
+     "r": 900,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 180,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "line",
+     "id": "gs0",
+     "pts": [
+      [
+       202.0,
+       130
+      ],
+      [
+       694.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:sleep.",
+       "dur": 0.6,
+       "alpha": 0.12
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gj0",
+     "pts": [
+      [
+       714.0,
+       130
+      ],
+      [
+       1206.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:job.",
+       "dur": 0.6,
+       "alpha": 0.35
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gf0",
+     "pts": [
+      [
+       1226.0,
+       130
+      ],
+      [
+       1718.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs1",
+     "pts": [
+      [
+       202.0,
+       194
+      ],
+      [
+       694.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:sleep.",
+       "dur": 0.6,
+       "alpha": 0.12
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gj1",
+     "pts": [
+      [
+       714.0,
+       194
+      ],
+      [
+       1206.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:job.",
+       "dur": 0.6,
+       "alpha": 0.35
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gf1",
+     "pts": [
+      [
+       1226.0,
+       194
+      ],
+      [
+       1718.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs2",
+     "pts": [
+      [
+       202.0,
+       258
+      ],
+      [
+       694.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:sleep.",
+       "dur": 0.6,
+       "alpha": 0.12
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gj2",
+     "pts": [
+      [
+       714.0,
+       258
+      ],
+      [
+       1206.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:job.",
+       "dur": 0.6,
+       "alpha": 0.35
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gf2",
+     "pts": [
+      [
+       1226.0,
+       258
+      ],
+      [
+       1718.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs3",
+     "pts": [
+      [
+       202.0,
+       322
+      ],
+      [
+       694.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:sleep.",
+       "dur": 0.6,
+       "alpha": 0.12
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gj3",
+     "pts": [
+      [
+       714.0,
+       322
+      ],
+      [
+       1206.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:job.",
+       "dur": 0.6,
+       "alpha": 0.35
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gf3",
+     "pts": [
+      [
+       1226.0,
+       322
+      ],
+      [
+       1718.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs4",
+     "pts": [
+      [
+       202.0,
+       386
+      ],
+      [
+       694.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:sleep.",
+       "dur": 0.6,
+       "alpha": 0.12
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gj4",
+     "pts": [
+      [
+       714.0,
+       386
+      ],
+      [
+       1206.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:job.",
+       "dur": 0.6,
+       "alpha": 0.35
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gf4",
+     "pts": [
+      [
+       1226.0,
+       386
+      ],
+      [
+       1718.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs5",
+     "pts": [
+      [
+       202.0,
+       450
+      ],
+      [
+       694.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:sleep.",
+       "dur": 0.6,
+       "alpha": 0.12
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gw5",
+     "pts": [
+      [
+       714.0,
+       450
+      ],
+      [
+       1206.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf5",
+     "pts": [
+      [
+       1226.0,
+       450
+      ],
+      [
+       1718.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gs6",
+     "pts": [
+      [
+       202.0,
+       514
+      ],
+      [
+       694.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:sleep.",
+       "dur": 0.6,
+       "alpha": 0.12
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "gw6",
+     "pts": [
+      [
+       714.0,
+       514
+      ],
+      [
+       1206.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "gf6",
+     "pts": [
+      [
+       1226.0,
+       514
+      ],
+      [
+       1718.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.9
+    },
+    {
+     "type": "pill",
+     "text": "sleep: 56",
+     "x": 448.0,
+     "y": 322,
+     "size": 24,
+     "at": "w:sleep."
+    },
+    {
+     "type": "pill",
+     "text": "job: 40",
+     "x": 960.0,
+     "y": 258,
+     "size": 24,
+     "at": "w:job."
+    },
+    {
+     "type": "number",
+     "value": 72,
+     "x": 1480,
+     "y": 710,
+     "size": 110,
+     "from": 0,
+     "label": "HOURS LEFT",
+     "at": "w:72.",
+     "count_dur": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Now watch two people with the same job. Same boss. Same forty squares.",
+   "caption": "Now watch **two people** with the same job. Same boss. Same **40 squares.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 520,
+     "w0": 120,
+     "w1": 460,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 1400,
+     "w0": 120,
+     "w1": 460,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "ml",
+     "kind": "suit",
+     "x": 520,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "keys": [],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "mr",
+     "kind": "suit",
+     "x": 1400,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "keys": [],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "line",
+     "id": "Ls0",
+     "pts": [
+      [
+       140.0,
+       150
+      ],
+      [
+       388.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lj0",
+     "pts": [
+      [
+       396.0,
+       150
+      ],
+      [
+       644.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lf0",
+     "pts": [
+      [
+       652.0,
+       150
+      ],
+      [
+       900.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Ls1",
+     "pts": [
+      [
+       140.0,
+       182
+      ],
+      [
+       388.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lj1",
+     "pts": [
+      [
+       396.0,
+       182
+      ],
+      [
+       644.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lf1",
+     "pts": [
+      [
+       652.0,
+       182
+      ],
+      [
+       900.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Ls2",
+     "pts": [
+      [
+       140.0,
+       214
+      ],
+      [
+       388.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lj2",
+     "pts": [
+      [
+       396.0,
+       214
+      ],
+      [
+       644.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lf2",
+     "pts": [
+      [
+       652.0,
+       214
+      ],
+      [
+       900.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Ls3",
+     "pts": [
+      [
+       140.0,
+       246
+      ],
+      [
+       388.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lj3",
+     "pts": [
+      [
+       396.0,
+       246
+      ],
+      [
+       644.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lf3",
+     "pts": [
+      [
+       652.0,
+       246
+      ],
+      [
+       900.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Ls4",
+     "pts": [
+      [
+       140.0,
+       278
+      ],
+      [
+       388.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lj4",
+     "pts": [
+      [
+       396.0,
+       278
+      ],
+      [
+       644.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lf4",
+     "pts": [
+      [
+       652.0,
+       278
+      ],
+      [
+       900.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Ls5",
+     "pts": [
+      [
+       140.0,
+       310
+      ],
+      [
+       388.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lw5",
+     "pts": [
+      [
+       396.0,
+       310
+      ],
+      [
+       644.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lf5",
+     "pts": [
+      [
+       652.0,
+       310
+      ],
+      [
+       900.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Ls6",
+     "pts": [
+      [
+       140.0,
+       342
+      ],
+      [
+       388.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lw6",
+     "pts": [
+      [
+       396.0,
+       342
+      ],
+      [
+       644.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Lf6",
+     "pts": [
+      [
+       652.0,
+       342
+      ],
+      [
+       900.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rs0",
+     "pts": [
+      [
+       1020.0,
+       150
+      ],
+      [
+       1268.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rj0",
+     "pts": [
+      [
+       1276.0,
+       150
+      ],
+      [
+       1524.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rf0",
+     "pts": [
+      [
+       1532.0,
+       150
+      ],
+      [
+       1780.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rs1",
+     "pts": [
+      [
+       1020.0,
+       182
+      ],
+      [
+       1268.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rj1",
+     "pts": [
+      [
+       1276.0,
+       182
+      ],
+      [
+       1524.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rf1",
+     "pts": [
+      [
+       1532.0,
+       182
+      ],
+      [
+       1780.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rs2",
+     "pts": [
+      [
+       1020.0,
+       214
+      ],
+      [
+       1268.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rj2",
+     "pts": [
+      [
+       1276.0,
+       214
+      ],
+      [
+       1524.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rf2",
+     "pts": [
+      [
+       1532.0,
+       214
+      ],
+      [
+       1780.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rs3",
+     "pts": [
+      [
+       1020.0,
+       246
+      ],
+      [
+       1268.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rj3",
+     "pts": [
+      [
+       1276.0,
+       246
+      ],
+      [
+       1524.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rf3",
+     "pts": [
+      [
+       1532.0,
+       246
+      ],
+      [
+       1780.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rs4",
+     "pts": [
+      [
+       1020.0,
+       278
+      ],
+      [
+       1268.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rj4",
+     "pts": [
+      [
+       1276.0,
+       278
+      ],
+      [
+       1524.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rf4",
+     "pts": [
+      [
+       1532.0,
+       278
+      ],
+      [
+       1780.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rs5",
+     "pts": [
+      [
+       1020.0,
+       310
+      ],
+      [
+       1268.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rw5",
+     "pts": [
+      [
+       1276.0,
+       310
+      ],
+      [
+       1524.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rf5",
+     "pts": [
+      [
+       1532.0,
+       310
+      ],
+      [
+       1780.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rs6",
+     "pts": [
+      [
+       1020.0,
+       342
+      ],
+      [
+       1268.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rw6",
+     "pts": [
+      [
+       1276.0,
+       342
+      ],
+      [
+       1524.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "Rf6",
+     "pts": [
+      [
+       1532.0,
+       342
+      ],
+      [
+       1780.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "at": "w:40.",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "pill",
+     "text": "same job",
+     "x": 960,
+     "y": 560,
+     "size": 22,
+     "at": "w:job."
+    },
+    {
+     "type": "pill",
+     "text": "same boss",
+     "x": 960,
+     "y": 640,
+     "size": 22,
+     "at": "w:boss."
+    }
+   ]
+  },
+  {
+   "line": "The first one keeps selling squares. Extra shift. Another extra shift. And the second he stops, the money stops.",
+   "caption": "The first one keeps **selling** squares. Extra shift. **Another** extra shift. And the second he **stops,** the money **stops.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 520,
+     "w0": 120,
+     "w1": 460,
+     "y1": 820,
+     "i": 1
+    },
+    {
+     "type": "cone",
+     "x": 1400,
+     "w0": 120,
+     "w1": 460,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "ml",
+     "kind": "suit",
+     "x": 520,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:stops,",
+       "dur": 0.5,
+       "state": "dim",
+       "pose_l": 4,
+       "pose_r": 4
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "mr",
+     "kind": "suit",
+     "x": 1400,
+     "y": 820,
+     "h": 210,
+     "state": "dim",
+     "keys": [],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "line",
+     "id": "Ls0",
+     "pts": [
+      [
+       140.0,
+       150
+      ],
+      [
+       388.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Lj0",
+     "pts": [
+      [
+       396.0,
+       150
+      ],
+      [
+       644.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Lf0",
+     "pts": [
+      [
+       652.0,
+       150
+      ],
+      [
+       900.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Ls1",
+     "pts": [
+      [
+       140.0,
+       182
+      ],
+      [
+       388.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Lj1",
+     "pts": [
+      [
+       396.0,
+       182
+      ],
+      [
+       644.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Lf1",
+     "pts": [
+      [
+       652.0,
+       182
+      ],
+      [
+       900.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Ls2",
+     "pts": [
+      [
+       140.0,
+       214
+      ],
+      [
+       388.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Lj2",
+     "pts": [
+      [
+       396.0,
+       214
+      ],
+      [
+       644.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Lf2",
+     "pts": [
+      [
+       652.0,
+       214
+      ],
+      [
+       900.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Ls3",
+     "pts": [
+      [
+       140.0,
+       246
+      ],
+      [
+       388.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Lj3",
+     "pts": [
+      [
+       396.0,
+       246
+      ],
+      [
+       644.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Lf3",
+     "pts": [
+      [
+       652.0,
+       246
+      ],
+      [
+       900.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Ls4",
+     "pts": [
+      [
+       140.0,
+       278
+      ],
+      [
+       388.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Lj4",
+     "pts": [
+      [
+       396.0,
+       278
+      ],
+      [
+       644.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Lf4",
+     "pts": [
+      [
+       652.0,
+       278
+      ],
+      [
+       900.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Ls5",
+     "pts": [
+      [
+       140.0,
+       310
+      ],
+      [
+       388.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Lw5",
+     "pts": [
+      [
+       396.0,
+       310
+      ],
+      [
+       644.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Lf5",
+     "pts": [
+      [
+       652.0,
+       310
+      ],
+      [
+       900.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Ls6",
+     "pts": [
+      [
+       140.0,
+       342
+      ],
+      [
+       388.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Lw6",
+     "pts": [
+      [
+       396.0,
+       342
+      ],
+      [
+       644.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Lf6",
+     "pts": [
+      [
+       652.0,
+       342
+      ],
+      [
+       900.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12,
+     "keys": [
+      {
+       "at": "w:shift.",
+       "dur": 0.5,
+       "alpha": 0.5
+      },
+      {
+       "at": "w:Another",
+       "dur": 0.6,
+       "alpha": 0.9
+      },
+      {
+       "at": "w:money",
+       "dur": 0.6,
+       "alpha": 0.1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "Rs0",
+     "pts": [
+      [
+       1020.0,
+       150
+      ],
+      [
+       1268.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rj0",
+     "pts": [
+      [
+       1276.0,
+       150
+      ],
+      [
+       1524.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.3
+    },
+    {
+     "type": "line",
+     "id": "Rf0",
+     "pts": [
+      [
+       1532.0,
+       150
+      ],
+      [
+       1780.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rs1",
+     "pts": [
+      [
+       1020.0,
+       182
+      ],
+      [
+       1268.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rj1",
+     "pts": [
+      [
+       1276.0,
+       182
+      ],
+      [
+       1524.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.3
+    },
+    {
+     "type": "line",
+     "id": "Rf1",
+     "pts": [
+      [
+       1532.0,
+       182
+      ],
+      [
+       1780.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rs2",
+     "pts": [
+      [
+       1020.0,
+       214
+      ],
+      [
+       1268.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rj2",
+     "pts": [
+      [
+       1276.0,
+       214
+      ],
+      [
+       1524.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.3
+    },
+    {
+     "type": "line",
+     "id": "Rf2",
+     "pts": [
+      [
+       1532.0,
+       214
+      ],
+      [
+       1780.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rs3",
+     "pts": [
+      [
+       1020.0,
+       246
+      ],
+      [
+       1268.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rj3",
+     "pts": [
+      [
+       1276.0,
+       246
+      ],
+      [
+       1524.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.3
+    },
+    {
+     "type": "line",
+     "id": "Rf3",
+     "pts": [
+      [
+       1532.0,
+       246
+      ],
+      [
+       1780.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rs4",
+     "pts": [
+      [
+       1020.0,
+       278
+      ],
+      [
+       1268.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rj4",
+     "pts": [
+      [
+       1276.0,
+       278
+      ],
+      [
+       1524.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.3
+    },
+    {
+     "type": "line",
+     "id": "Rf4",
+     "pts": [
+      [
+       1532.0,
+       278
+      ],
+      [
+       1780.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rs5",
+     "pts": [
+      [
+       1020.0,
+       310
+      ],
+      [
+       1268.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rw5",
+     "pts": [
+      [
+       1276.0,
+       310
+      ],
+      [
+       1524.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rf5",
+     "pts": [
+      [
+       1532.0,
+       310
+      ],
+      [
+       1780.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rs6",
+     "pts": [
+      [
+       1020.0,
+       342
+      ],
+      [
+       1268.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rw6",
+     "pts": [
+      [
+       1276.0,
+       342
+      ],
+      [
+       1524.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Rf6",
+     "pts": [
+      [
+       1532.0,
+       342
+      ],
+      [
+       1780.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "pill",
+     "text": "+ 1 shift",
+     "x": 400,
+     "y": 460,
+     "size": 24,
+     "at": "w:Extra",
+     "until": "w:stops,"
+    },
+    {
+     "type": "pill",
+     "text": "+ 1 shift",
+     "x": 660,
+     "y": 460,
+     "size": 24,
+     "at": "w:Another",
+     "until": "w:stops,"
+    },
+    {
+     "type": "pill",
+     "text": "$0",
+     "x": 520,
+     "y": 460,
+     "size": 30,
+     "at": "w:money"
+    }
+   ]
+  },
+  {
+   "line": "The other one takes seven squares. One hour a day. And he doesn't sell them. He plants them.",
+   "caption": "The other one takes **7 squares.** One hour a day. And he doesn't **sell** them. He **plants** them.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 520,
+     "w0": 120,
+     "w1": 460,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "cone",
+     "x": 1400,
+     "w0": 120,
+     "w1": 460,
+     "y1": 820,
+     "i": 1
+    },
+    {
+     "type": "glow",
+     "x": 1400,
+     "y": 420,
+     "r": 420,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "ml",
+     "kind": "suit",
+     "x": 520,
+     "y": 820,
+     "h": 210,
+     "state": "ghost",
+     "keys": [],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "mr",
+     "kind": "suit",
+     "x": 1400,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:plants",
+       "dur": 0.5,
+       "state": "blue"
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "line",
+     "id": "Ls0",
+     "pts": [
+      [
+       140.0,
+       150
+      ],
+      [
+       388.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj0",
+     "pts": [
+      [
+       396.0,
+       150
+      ],
+      [
+       644.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf0",
+     "pts": [
+      [
+       652.0,
+       150
+      ],
+      [
+       900.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls1",
+     "pts": [
+      [
+       140.0,
+       182
+      ],
+      [
+       388.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj1",
+     "pts": [
+      [
+       396.0,
+       182
+      ],
+      [
+       644.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf1",
+     "pts": [
+      [
+       652.0,
+       182
+      ],
+      [
+       900.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls2",
+     "pts": [
+      [
+       140.0,
+       214
+      ],
+      [
+       388.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj2",
+     "pts": [
+      [
+       396.0,
+       214
+      ],
+      [
+       644.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf2",
+     "pts": [
+      [
+       652.0,
+       214
+      ],
+      [
+       900.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls3",
+     "pts": [
+      [
+       140.0,
+       246
+      ],
+      [
+       388.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj3",
+     "pts": [
+      [
+       396.0,
+       246
+      ],
+      [
+       644.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf3",
+     "pts": [
+      [
+       652.0,
+       246
+      ],
+      [
+       900.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls4",
+     "pts": [
+      [
+       140.0,
+       278
+      ],
+      [
+       388.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj4",
+     "pts": [
+      [
+       396.0,
+       278
+      ],
+      [
+       644.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf4",
+     "pts": [
+      [
+       652.0,
+       278
+      ],
+      [
+       900.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls5",
+     "pts": [
+      [
+       140.0,
+       310
+      ],
+      [
+       388.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lw5",
+     "pts": [
+      [
+       396.0,
+       310
+      ],
+      [
+       644.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf5",
+     "pts": [
+      [
+       652.0,
+       310
+      ],
+      [
+       900.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls6",
+     "pts": [
+      [
+       140.0,
+       342
+      ],
+      [
+       388.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lw6",
+     "pts": [
+      [
+       396.0,
+       342
+      ],
+      [
+       644.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf6",
+     "pts": [
+      [
+       652.0,
+       342
+      ],
+      [
+       900.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Rs0",
+     "pts": [
+      [
+       1020.0,
+       150
+      ],
+      [
+       1268.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj0",
+     "pts": [
+      [
+       1276.0,
+       150
+      ],
+      [
+       1524.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf0",
+     "pts": [
+      [
+       1532.0,
+       150
+      ],
+      [
+       1780.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs1",
+     "pts": [
+      [
+       1020.0,
+       182
+      ],
+      [
+       1268.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj1",
+     "pts": [
+      [
+       1276.0,
+       182
+      ],
+      [
+       1524.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf1",
+     "pts": [
+      [
+       1532.0,
+       182
+      ],
+      [
+       1780.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs2",
+     "pts": [
+      [
+       1020.0,
+       214
+      ],
+      [
+       1268.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj2",
+     "pts": [
+      [
+       1276.0,
+       214
+      ],
+      [
+       1524.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf2",
+     "pts": [
+      [
+       1532.0,
+       214
+      ],
+      [
+       1780.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs3",
+     "pts": [
+      [
+       1020.0,
+       246
+      ],
+      [
+       1268.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj3",
+     "pts": [
+      [
+       1276.0,
+       246
+      ],
+      [
+       1524.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf3",
+     "pts": [
+      [
+       1532.0,
+       246
+      ],
+      [
+       1780.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs4",
+     "pts": [
+      [
+       1020.0,
+       278
+      ],
+      [
+       1268.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj4",
+     "pts": [
+      [
+       1276.0,
+       278
+      ],
+      [
+       1524.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf4",
+     "pts": [
+      [
+       1532.0,
+       278
+      ],
+      [
+       1780.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs5",
+     "pts": [
+      [
+       1020.0,
+       310
+      ],
+      [
+       1268.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rw5",
+     "pts": [
+      [
+       1276.0,
+       310
+      ],
+      [
+       1524.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rf5",
+     "pts": [
+      [
+       1532.0,
+       310
+      ],
+      [
+       1780.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs6",
+     "pts": [
+      [
+       1020.0,
+       342
+      ],
+      [
+       1268.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rw6",
+     "pts": [
+      [
+       1276.0,
+       342
+      ],
+      [
+       1524.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rf6",
+     "pts": [
+      [
+       1532.0,
+       342
+      ],
+      [
+       1780.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "pl0",
+     "pts": [
+      [
+       1628.0,
+       150
+      ],
+      [
+       1652.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:squares.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl1",
+     "pts": [
+      [
+       1628.0,
+       182
+      ],
+      [
+       1652.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:squares.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl2",
+     "pts": [
+      [
+       1628.0,
+       214
+      ],
+      [
+       1652.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:squares.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl3",
+     "pts": [
+      [
+       1628.0,
+       246
+      ],
+      [
+       1652.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:squares.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl4",
+     "pts": [
+      [
+       1628.0,
+       278
+      ],
+      [
+       1652.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:squares.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl5",
+     "pts": [
+      [
+       1628.0,
+       310
+      ],
+      [
+       1652.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:squares.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl6",
+     "pts": [
+      [
+       1628.0,
+       342
+      ],
+      [
+       1652.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:squares.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "pill",
+     "text": "1 hour a day",
+     "x": 1400,
+     "y": 460,
+     "size": 24,
+     "at": "w:hour"
+    }
+   ]
+  },
+  {
+   "line": "He learns a skill people pay for. He finds a few clients. He invests what he earns.",
+   "caption": "He learns a **skill** people pay for. He finds a few **clients.** He **invests** what he earns.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 520,
+     "w0": 120,
+     "w1": 460,
+     "y1": 820,
+     "i": 0.1
+    },
+    {
+     "type": "cone",
+     "x": 1400,
+     "w0": 120,
+     "w1": 460,
+     "y1": 820,
+     "i": 1
+    },
+    {
+     "type": "glow",
+     "x": 1400,
+     "y": 420,
+     "r": 420,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "ml",
+     "kind": "suit",
+     "x": 520,
+     "y": 820,
+     "h": 210,
+     "state": "ghost",
+     "keys": [],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "mr",
+     "kind": "suit",
+     "x": 1400,
+     "y": 820,
+     "h": 210,
+     "state": "blue",
+     "keys": [],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "line",
+     "id": "Ls0",
+     "pts": [
+      [
+       140.0,
+       150
+      ],
+      [
+       388.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj0",
+     "pts": [
+      [
+       396.0,
+       150
+      ],
+      [
+       644.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf0",
+     "pts": [
+      [
+       652.0,
+       150
+      ],
+      [
+       900.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls1",
+     "pts": [
+      [
+       140.0,
+       182
+      ],
+      [
+       388.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj1",
+     "pts": [
+      [
+       396.0,
+       182
+      ],
+      [
+       644.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf1",
+     "pts": [
+      [
+       652.0,
+       182
+      ],
+      [
+       900.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls2",
+     "pts": [
+      [
+       140.0,
+       214
+      ],
+      [
+       388.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj2",
+     "pts": [
+      [
+       396.0,
+       214
+      ],
+      [
+       644.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf2",
+     "pts": [
+      [
+       652.0,
+       214
+      ],
+      [
+       900.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls3",
+     "pts": [
+      [
+       140.0,
+       246
+      ],
+      [
+       388.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj3",
+     "pts": [
+      [
+       396.0,
+       246
+      ],
+      [
+       644.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf3",
+     "pts": [
+      [
+       652.0,
+       246
+      ],
+      [
+       900.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls4",
+     "pts": [
+      [
+       140.0,
+       278
+      ],
+      [
+       388.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lj4",
+     "pts": [
+      [
+       396.0,
+       278
+      ],
+      [
+       644.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf4",
+     "pts": [
+      [
+       652.0,
+       278
+      ],
+      [
+       900.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls5",
+     "pts": [
+      [
+       140.0,
+       310
+      ],
+      [
+       388.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lw5",
+     "pts": [
+      [
+       396.0,
+       310
+      ],
+      [
+       644.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf5",
+     "pts": [
+      [
+       652.0,
+       310
+      ],
+      [
+       900.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Ls6",
+     "pts": [
+      [
+       140.0,
+       342
+      ],
+      [
+       388.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.06
+    },
+    {
+     "type": "line",
+     "id": "Lw6",
+     "pts": [
+      [
+       396.0,
+       342
+      ],
+      [
+       644.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Lf6",
+     "pts": [
+      [
+       652.0,
+       342
+      ],
+      [
+       900.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.1
+    },
+    {
+     "type": "line",
+     "id": "Rs0",
+     "pts": [
+      [
+       1020.0,
+       150
+      ],
+      [
+       1268.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj0",
+     "pts": [
+      [
+       1276.0,
+       150
+      ],
+      [
+       1524.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf0",
+     "pts": [
+      [
+       1532.0,
+       150
+      ],
+      [
+       1780.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs1",
+     "pts": [
+      [
+       1020.0,
+       182
+      ],
+      [
+       1268.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj1",
+     "pts": [
+      [
+       1276.0,
+       182
+      ],
+      [
+       1524.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf1",
+     "pts": [
+      [
+       1532.0,
+       182
+      ],
+      [
+       1780.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs2",
+     "pts": [
+      [
+       1020.0,
+       214
+      ],
+      [
+       1268.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj2",
+     "pts": [
+      [
+       1276.0,
+       214
+      ],
+      [
+       1524.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf2",
+     "pts": [
+      [
+       1532.0,
+       214
+      ],
+      [
+       1780.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs3",
+     "pts": [
+      [
+       1020.0,
+       246
+      ],
+      [
+       1268.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj3",
+     "pts": [
+      [
+       1276.0,
+       246
+      ],
+      [
+       1524.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf3",
+     "pts": [
+      [
+       1532.0,
+       246
+      ],
+      [
+       1780.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs4",
+     "pts": [
+      [
+       1020.0,
+       278
+      ],
+      [
+       1268.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rj4",
+     "pts": [
+      [
+       1276.0,
+       278
+      ],
+      [
+       1524.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.9
+    },
+    {
+     "type": "line",
+     "id": "Rf4",
+     "pts": [
+      [
+       1532.0,
+       278
+      ],
+      [
+       1780.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs5",
+     "pts": [
+      [
+       1020.0,
+       310
+      ],
+      [
+       1268.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rw5",
+     "pts": [
+      [
+       1276.0,
+       310
+      ],
+      [
+       1524.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rf5",
+     "pts": [
+      [
+       1532.0,
+       310
+      ],
+      [
+       1780.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rs6",
+     "pts": [
+      [
+       1020.0,
+       342
+      ],
+      [
+       1268.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rw6",
+     "pts": [
+      [
+       1276.0,
+       342
+      ],
+      [
+       1524.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "Rf6",
+     "pts": [
+      [
+       1532.0,
+       342
+      ],
+      [
+       1780.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 0.12
+    },
+    {
+     "type": "line",
+     "id": "pl0",
+     "pts": [
+      [
+       1628.0,
+       150
+      ],
+      [
+       1652.0,
+       150
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "line",
+     "id": "pl1",
+     "pts": [
+      [
+       1628.0,
+       182
+      ],
+      [
+       1652.0,
+       182
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "line",
+     "id": "pl2",
+     "pts": [
+      [
+       1628.0,
+       214
+      ],
+      [
+       1652.0,
+       214
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "line",
+     "id": "pl3",
+     "pts": [
+      [
+       1628.0,
+       246
+      ],
+      [
+       1652.0,
+       246
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "line",
+     "id": "pl4",
+     "pts": [
+      [
+       1628.0,
+       278
+      ],
+      [
+       1652.0,
+       278
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "line",
+     "id": "pl5",
+     "pts": [
+      [
+       1628.0,
+       310
+      ],
+      [
+       1652.0,
+       310
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "line",
+     "id": "pl6",
+     "pts": [
+      [
+       1628.0,
+       342
+      ],
+      [
+       1652.0,
+       342
+      ]
+     ],
+     "w": 24,
+     "dashed": true,
+     "dash": 24,
+     "gap": 8,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "learn a skill",
+     "x": 900,
+     "y": 480,
+     "size": 26,
+     "at": "w:skill"
+    },
+    {
+     "type": "pill",
+     "text": "find clients",
+     "x": 900,
+     "y": 580,
+     "size": 26,
+     "at": "w:clients."
+    },
+    {
+     "type": "pill",
+     "text": "invest it",
+     "x": 900,
+     "y": 680,
+     "size": 26,
+     "at": "w:invests"
+    },
+    {
+     "type": "arrow",
+     "from": [
+      1250,
+      600
+     ],
+     "to": [
+      1080,
+      580
+     ],
+     "at": "w:skill",
+     "draw_dur": 0.5
+    }
+   ]
+  },
+  {
+   "line": "The first few months? Nothing happens. It looks like wasted squares. That's exactly when most people quit.",
+   "caption": "The first few **months?** **Nothing** happens. It looks like **wasted** squares. That's exactly when most people **quit.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "mr",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "keys": [
+      {
+       "at": "w:wasted",
+       "dur": 0.5,
+       "state": "dim",
+       "pose_l": 4,
+       "pose_r": 4
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "z",
+     "value": 0,
+     "x": 960,
+     "y": 300,
+     "size": 130,
+     "prefix": "$",
+     "label": "MONTHS 1 TO 3",
+     "at": "w:Nothing"
+    },
+    {
+     "type": "line",
+     "id": "flat",
+     "pts": [
+      [
+       300,
+       460
+      ],
+      [
+       1600,
+       460
+      ]
+     ],
+     "w": 5,
+     "at": "w:Nothing",
+     "draw_dur": 1.6
+    },
+    {
+     "type": "pill",
+     "text": "most people quit here",
+     "x": 1480,
+     "y": 545,
+     "size": 22,
+     "at": "w:quit."
+    }
+   ]
+  },
+  {
+   "line": "But one hour a day is three hundred and sixty five hours a year. That's nine full work weeks, spent on himself.",
+   "caption": "But one hour a day is **365 hours** a year. That's **9** full work weeks, spent on **himself.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 330,
+     "r": 700,
+     "i": 0.5,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "mr",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "keys": [
+      {
+       "at": "w:himself.",
+       "dur": 0.5,
+       "pose_l": 140,
+       "pose_r": 140
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "value": 365,
+     "x": 960,
+     "y": 240,
+     "size": 150,
+     "from": 0,
+     "suffix": " hrs",
+     "label": "1 HOUR A DAY, FOR A YEAR",
+     "at": "w:365.",
+     "count_dur": 1
+    },
+    {
+     "type": "line",
+     "id": "wk0",
+     "pts": [
+      [
+       440.0,
+       430
+      ],
+      [
+       520.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:Thats",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "wk1",
+     "pts": [
+      [
+       560.0,
+       430
+      ],
+      [
+       640.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:9.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "wk2",
+     "pts": [
+      [
+       680.0,
+       430
+      ],
+      [
+       760.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:9.",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "wk3",
+     "pts": [
+      [
+       800.0,
+       430
+      ],
+      [
+       880.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:full",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "wk4",
+     "pts": [
+      [
+       920.0,
+       430
+      ],
+      [
+       1000.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:full",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "wk5",
+     "pts": [
+      [
+       1040.0,
+       430
+      ],
+      [
+       1120.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:work",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "wk6",
+     "pts": [
+      [
+       1160.0,
+       430
+      ],
+      [
+       1240.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:work",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "wk7",
+     "pts": [
+      [
+       1280.0,
+       430
+      ],
+      [
+       1360.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:weeks,",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "wk8",
+     "pts": [
+      [
+       1400.0,
+       430
+      ],
+      [
+       1480.0,
+       430
+      ]
+     ],
+     "w": 80,
+     "dashed": true,
+     "dash": 80,
+     "gap": 40,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:weeks,",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "title",
+     "text": "9 work weeks (40 hrs each)",
+     "x": 960,
+     "y": 530,
+     "size": 24,
+     "at": "w:weeks,"
+    }
+   ]
+  },
+  {
+   "line": "A square you sell pays you once. A square you plant can keep paying you for years.",
+   "caption": "A square you **sell** pays you **once.** A square you **plant** can keep paying you for **years.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 500,
+     "w0": 120,
+     "w1": 560,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "cone",
+     "x": 1420,
+     "w0": 120,
+     "w1": 560,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "card",
+     "id": "c1",
+     "x": 500,
+     "y": 470,
+     "w": 720,
+     "h": 680,
+     "active": false,
+     "at": 0
+    },
+    {
+     "type": "card",
+     "id": "c2",
+     "x": 1420,
+     "y": 470,
+     "w": 720,
+     "h": 680,
+     "active": true,
+     "at": "w:plant"
+    },
+    {
+     "type": "title",
+     "text": "sold",
+     "x": 500,
+     "y": 190,
+     "size": 26,
+     "at": "w:sell"
+    },
+    {
+     "type": "line",
+     "id": "so",
+     "pts": [
+      [
+       450.0,
+       320
+      ],
+      [
+       550.0,
+       320
+      ]
+     ],
+     "w": 100,
+     "dashed": true,
+     "dash": 100,
+     "gap": 20,
+     "alpha": 1.0,
+     "at": "w:sell",
+     "draw_dur": 0.3
+    },
+    {
+     "type": "number",
+     "value": "$",
+     "x": 500,
+     "y": 560,
+     "size": 130,
+     "at": "w:once.",
+     "label": "ONCE"
+    },
+    {
+     "type": "title",
+     "text": "planted",
+     "x": 1420,
+     "y": 190,
+     "size": 26,
+     "at": "w:plant"
+    },
+    {
+     "type": "line",
+     "id": "pl9",
+     "pts": [
+      [
+       1370.0,
+       320
+      ],
+      [
+       1470.0,
+       320
+      ]
+     ],
+     "w": 100,
+     "dashed": true,
+     "dash": 100,
+     "gap": 20,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:plant",
+     "draw_dur": 0.3
+    },
+    {
+     "type": "number",
+     "value": "$",
+     "x": 1180,
+     "y": 740,
+     "size": 90,
+     "at": "w:can"
+    },
+    {
+     "type": "number",
+     "value": "$",
+     "x": 1300,
+     "y": 655,
+     "size": 90,
+     "at": "w:keep"
+    },
+    {
+     "type": "number",
+     "value": "$",
+     "x": 1420,
+     "y": 570,
+     "size": 90,
+     "at": "w:paying"
+    },
+    {
+     "type": "number",
+     "value": "$",
+     "x": 1540,
+     "y": 485,
+     "size": 90,
+     "at": "w:for"
+    },
+    {
+     "type": "number",
+     "value": "$",
+     "x": 1660,
+     "y": 400,
+     "size": 90,
+     "at": "w:years."
+    }
+   ]
+  },
+  {
+   "line": "You don't need more hours. You need better squares. Follow for more money moves.",
+   "caption": "You don't need more hours. You need **better squares.** Follow for more **money moves.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 330,
+     "r": 900,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 700,
+     "r": 400,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 180,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:better",
+       "dur": 0.5,
+       "state": "blue",
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "line",
+     "id": "gs0",
+     "pts": [
+      [
+       202.0,
+       130
+      ],
+      [
+       694.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.15
+    },
+    {
+     "type": "line",
+     "id": "gj0",
+     "pts": [
+      [
+       714.0,
+       130
+      ],
+      [
+       1206.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.45
+    },
+    {
+     "type": "line",
+     "id": "gf0",
+     "pts": [
+      [
+       1226.0,
+       130
+      ],
+      [
+       1718.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "gs1",
+     "pts": [
+      [
+       202.0,
+       194
+      ],
+      [
+       694.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.15
+    },
+    {
+     "type": "line",
+     "id": "gj1",
+     "pts": [
+      [
+       714.0,
+       194
+      ],
+      [
+       1206.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.45
+    },
+    {
+     "type": "line",
+     "id": "gf1",
+     "pts": [
+      [
+       1226.0,
+       194
+      ],
+      [
+       1718.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "gs2",
+     "pts": [
+      [
+       202.0,
+       258
+      ],
+      [
+       694.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.15
+    },
+    {
+     "type": "line",
+     "id": "gj2",
+     "pts": [
+      [
+       714.0,
+       258
+      ],
+      [
+       1206.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.45
+    },
+    {
+     "type": "line",
+     "id": "gf2",
+     "pts": [
+      [
+       1226.0,
+       258
+      ],
+      [
+       1718.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "gs3",
+     "pts": [
+      [
+       202.0,
+       322
+      ],
+      [
+       694.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.15
+    },
+    {
+     "type": "line",
+     "id": "gj3",
+     "pts": [
+      [
+       714.0,
+       322
+      ],
+      [
+       1206.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.45
+    },
+    {
+     "type": "line",
+     "id": "gf3",
+     "pts": [
+      [
+       1226.0,
+       322
+      ],
+      [
+       1718.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "gs4",
+     "pts": [
+      [
+       202.0,
+       386
+      ],
+      [
+       694.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.15
+    },
+    {
+     "type": "line",
+     "id": "gj4",
+     "pts": [
+      [
+       714.0,
+       386
+      ],
+      [
+       1206.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.45
+    },
+    {
+     "type": "line",
+     "id": "gf4",
+     "pts": [
+      [
+       1226.0,
+       386
+      ],
+      [
+       1718.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "gs5",
+     "pts": [
+      [
+       202.0,
+       450
+      ],
+      [
+       694.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.15
+    },
+    {
+     "type": "line",
+     "id": "gw5",
+     "pts": [
+      [
+       714.0,
+       450
+      ],
+      [
+       1206.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "gf5",
+     "pts": [
+      [
+       1226.0,
+       450
+      ],
+      [
+       1718.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "gs6",
+     "pts": [
+      [
+       202.0,
+       514
+      ],
+      [
+       694.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.15
+    },
+    {
+     "type": "line",
+     "id": "gw6",
+     "pts": [
+      [
+       714.0,
+       514
+      ],
+      [
+       1206.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "gf6",
+     "pts": [
+      [
+       1226.0,
+       514
+      ],
+      [
+       1718.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl0",
+     "pts": [
+      [
+       1418.0,
+       130
+      ],
+      [
+       1462.0,
+       130
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:better",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl1",
+     "pts": [
+      [
+       1418.0,
+       194
+      ],
+      [
+       1462.0,
+       194
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:better",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl2",
+     "pts": [
+      [
+       1418.0,
+       258
+      ],
+      [
+       1462.0,
+       258
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:better",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl3",
+     "pts": [
+      [
+       1418.0,
+       322
+      ],
+      [
+       1462.0,
+       322
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:better",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl4",
+     "pts": [
+      [
+       1418.0,
+       386
+      ],
+      [
+       1462.0,
+       386
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:better",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl5",
+     "pts": [
+      [
+       1418.0,
+       450
+      ],
+      [
+       1462.0,
+       450
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:better",
+     "draw_dur": 0.25
+    },
+    {
+     "type": "line",
+     "id": "pl6",
+     "pts": [
+      [
+       1418.0,
+       514
+      ],
+      [
+       1462.0,
+       514
+      ]
+     ],
+     "w": 44,
+     "dashed": true,
+     "dash": 44,
+     "gap": 20,
+     "alpha": 1.0,
+     "color": [
+      70,
+      170,
+      255
+     ],
+     "at": "w:better",
+     "draw_dur": 0.25
+    }
+   ],
+   "min_dur": 5.6
+  }
+ ]
+}
