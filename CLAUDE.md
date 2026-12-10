@@ -43,7 +43,7 @@ Run all Python with `python3 -I`.
      subject of each line, big glowing characters (120-220 px), reveals synced to words (`"at": "w:word"`), 3-4
      different scene structures per video, a different main metaphor for each of the day's 6 videos.
      `aspect` "16:9", `captions.style` "bold" (use "top" + blue accent for one-vs-the-crowd stories, "soft" rarely).
-     `beat` is LOCKED to `signature` and `music_volume` 0.55 for every video (approved sample). `gap` 0.3. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
+     **NO MUSIC IN THE FILE (12/9): set `music_volume` 0** — Alfonso adds a TikTok library sound by hand in the TikTok app (sound name in config `tiktok_sound`). Keep `beat` `signature` in the spec (it renders silent). SFX stay. `gap` 0.3. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
 4. **Voice (LOCKED narrator: Cartesia `Skylar`, FEMALE — the reference videos use a female narrator; never change it):** for each scene,
@@ -64,7 +64,8 @@ Run all Python with `python3 -I`.
 7. **Publish file:** `git add specs videos log.csv && git commit` (end the message with the
    session's attribution lines) and `git -c push.negotiate=true push`.
 8. **Schedule post:** Buffer `create_post` with `channelId` from config, `schedulingType:
-   "automatic"`, `mode: "customScheduled"`, `dueAt` = plan `due_at`, `text` = caption,
+   "notification"` (12/9: Alfonso asked to finish every post in the TikTok app so he can add the sound — Buffer
+   reminds him at `due_at`; NEVER use "automatic" unless he says so), `mode: "customScheduled"`, `dueAt` = plan `due_at`, `text` = caption,
    `assets: [{"video": {"url": <github_raw_base + filename>}}]`,
    `metadata: {"tiktok": {"isAiGenerated": true}}`. Check the response has no `error`.
    If `due_at` is less than 15 minutes away (or past), schedule for now + 20 minutes instead and log that time.
@@ -75,7 +76,8 @@ Run all Python with `python3 -I`.
     likes, comments, shares with `wm/plan.py metrics '<json>'`. Commit + push.
 11. **Cleanup:** delete MP4s in `videos/` older than 10 days (Buffer has already posted them).
 12. **Report to Alfonso** (final message, short, casual): a compact list of today's videos
-    (time, tone, topic, voice, beat). Skip the full captions unless something is unusual.
+    (time, tone, topic). Remind him: at each time Buffer pings him -> open it in TikTok -> add the sound from
+    config `tiktok_sound` -> set that sound's volume to ~20 % and keep "original sound" at 100 % -> post. Skip the full captions unless something is unusual.
     **Every Monday** (and whenever metrics exist for the first time) also run `python3 -I wm/chart.py`,
     commit + push `reports/results.png`, send it to Alfonso with SendUserFile if that tool exists
     (otherwise link https://github.com/wealthmath07/wealthmath-videos/blob/main/reports/results.png),
