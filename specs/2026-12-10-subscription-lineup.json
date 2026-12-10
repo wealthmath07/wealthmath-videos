@@ -1,0 +1,1971 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The Subscription Lineup",
+ "topic": "the subscription leak | hook: You're not broke because of Netflix. You're broke because nothing gets audited.",
+ "beat": "signature",
+ "seed": 136,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Netflix is innocent. The other 3 are going to jail \ud83d\ude94 What subscription did you forget you were paying for? \ud83d\udc47\n#wealthmath #financetok #personalfinance #subscriptions #moneytok #savemoney",
+ "scenes": [
+  {
+   "line": "You're not broke because of Netflix. You're broke because nobody audits your shit.",
+   "caption": "You're not broke because of **Netflix.** You're broke because nobody **audits** your sh*t.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:audits",
+       "dur": 0.5,
+       "pose_l": 70,
+       "pose_r": 70
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "text": "netflix",
+     "x": 960,
+     "y": 440,
+     "size": 32,
+     "at": "w:Netflix.",
+     "until": "w:nobody"
+    },
+    {
+     "type": "hero",
+     "text": "nobody **audits** it",
+     "x": 960,
+     "y": 400,
+     "size": 84,
+     "at": "w:audits"
+    }
+   ]
+  },
+  {
+   "line": "So let's do a police lineup. Suspect one, the streaming app. Honestly? Innocent. You actually use that one.",
+   "caption": "So let's do a **police lineup.** Suspect **one,** the streaming app. Honestly? **Innocent.** You actually use that one.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 390,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 770,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 1150,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 1530,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "line",
+     "id": "w0",
+     "pts": [
+      [
+       180,
+       420
+      ],
+      [
+       1740,
+       420
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16,
+     "at": 0.2,
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "pts": [
+      [
+       180,
+       500
+      ],
+      [
+       1740,
+       500
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16,
+     "at": 0.2,
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "pts": [
+      [
+       180,
+       580
+      ],
+      [
+       1740,
+       580
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16,
+     "at": 0.2,
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "w3",
+     "pts": [
+      [
+       180,
+       660
+      ],
+      [
+       1740,
+       660
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16,
+     "at": 0.2,
+     "draw_dur": 0.8
+    },
+    {
+     "type": "line",
+     "id": "w4",
+     "pts": [
+      [
+       180,
+       740
+      ],
+      [
+       1740,
+       740
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16,
+     "at": 0.2,
+     "draw_dur": 0.8
+    },
+    {
+     "type": "figure",
+     "id": "s0",
+     "kind": "suit",
+     "x": 390,
+     "y": 820,
+     "h": 230,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:use",
+       "dur": 0.5,
+       "pose_l": 140,
+       "pose_r": 140
+      }
+     ],
+     "at": "w:lineup.",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s1",
+     "kind": "bust",
+     "x": 770,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "at": "w:lineup.",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s2",
+     "kind": "bust",
+     "x": 1150,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "at": "w:lineup.",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s3",
+     "kind": "pill",
+     "x": 1530,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "at": "w:lineup.",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "id": "t0",
+     "text": "1",
+     "x": 390,
+     "y": 745,
+     "size": 30,
+     "invert": true,
+     "at": "w:lineup."
+    },
+    {
+     "type": "pill",
+     "id": "t1",
+     "text": "2",
+     "x": 770,
+     "y": 745,
+     "size": 30,
+     "invert": true,
+     "at": "w:lineup."
+    },
+    {
+     "type": "pill",
+     "id": "t2",
+     "text": "3",
+     "x": 1150,
+     "y": 745,
+     "size": 30,
+     "invert": true,
+     "at": "w:lineup."
+    },
+    {
+     "type": "pill",
+     "id": "t3",
+     "text": "4",
+     "x": 1530,
+     "y": 745,
+     "size": 30,
+     "invert": true,
+     "at": "w:lineup."
+    },
+    {
+     "type": "title",
+     "text": "the lineup",
+     "x": 960,
+     "y": 120,
+     "size": 28,
+     "at": "w:lineup."
+    },
+    {
+     "type": "pill",
+     "text": "streaming  \u2022  $18/mo",
+     "x": 390,
+     "y": 500,
+     "size": 20,
+     "at": "w:streaming"
+    },
+    {
+     "type": "pill",
+     "text": "innocent",
+     "x": 390,
+     "y": 360,
+     "size": 28,
+     "at": "w:Innocent."
+    }
+   ]
+  },
+  {
+   "line": "Suspect two. The gym you haven't seen since January. Thirty bucks a month, just to feel guilty.",
+   "caption": "Suspect **two.** The **gym** you haven't seen since **January.** 30 bucks a month, just to feel **guilty.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 390,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 770,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1150,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 1530,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "line",
+     "id": "w0",
+     "pts": [
+      [
+       180,
+       420
+      ],
+      [
+       1740,
+       420
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "pts": [
+      [
+       180,
+       500
+      ],
+      [
+       1740,
+       500
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "pts": [
+      [
+       180,
+       580
+      ],
+      [
+       1740,
+       580
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w3",
+     "pts": [
+      [
+       180,
+       660
+      ],
+      [
+       1740,
+       660
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w4",
+     "pts": [
+      [
+       180,
+       740
+      ],
+      [
+       1740,
+       740
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "figure",
+     "id": "s0",
+     "kind": "suit",
+     "x": 390,
+     "y": 820,
+     "h": 230,
+     "state": "ghost",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s1",
+     "kind": "bust",
+     "x": 770,
+     "y": 820,
+     "h": 230,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s2",
+     "kind": "bust",
+     "x": 1150,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s3",
+     "kind": "pill",
+     "x": 1530,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "id": "t0",
+     "text": "1",
+     "x": 390,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t1",
+     "text": "2",
+     "x": 770,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t2",
+     "text": "3",
+     "x": 1150,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t3",
+     "text": "4",
+     "x": 1530,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "title",
+     "text": "the lineup",
+     "x": 960,
+     "y": 120,
+     "size": 28
+    },
+    {
+     "type": "pill",
+     "text": "the gym  \u2022  $30/mo",
+     "x": 770,
+     "y": 500,
+     "size": 20,
+     "at": "w:gym"
+    },
+    {
+     "type": "pill",
+     "text": "last seen: january",
+     "x": 770,
+     "y": 360,
+     "size": 24,
+     "at": "w:January."
+    }
+   ]
+  },
+  {
+   "line": "Suspect three. The free trial from eight months ago. It's a photo app. You edited one fucking picture.",
+   "caption": "Suspect **three.** The **free trial** from 8 months ago. It's a photo app. You edited **one** f*cking picture.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 390,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 770,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 1150,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1530,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "line",
+     "id": "w0",
+     "pts": [
+      [
+       180,
+       420
+      ],
+      [
+       1740,
+       420
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "pts": [
+      [
+       180,
+       500
+      ],
+      [
+       1740,
+       500
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "pts": [
+      [
+       180,
+       580
+      ],
+      [
+       1740,
+       580
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w3",
+     "pts": [
+      [
+       180,
+       660
+      ],
+      [
+       1740,
+       660
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w4",
+     "pts": [
+      [
+       180,
+       740
+      ],
+      [
+       1740,
+       740
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "figure",
+     "id": "s0",
+     "kind": "suit",
+     "x": 390,
+     "y": 820,
+     "h": 230,
+     "state": "ghost",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s1",
+     "kind": "bust",
+     "x": 770,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s2",
+     "kind": "bust",
+     "x": 1150,
+     "y": 820,
+     "h": 230,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s3",
+     "kind": "pill",
+     "x": 1530,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "id": "t0",
+     "text": "1",
+     "x": 390,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t1",
+     "text": "2",
+     "x": 770,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t2",
+     "text": "3",
+     "x": 1150,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t3",
+     "text": "4",
+     "x": 1530,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "title",
+     "text": "the lineup",
+     "x": 960,
+     "y": 120,
+     "size": 28
+    },
+    {
+     "type": "pill",
+     "text": "\"free\" trial",
+     "x": 1150,
+     "y": 500,
+     "size": 22,
+     "at": "w:free"
+    },
+    {
+     "type": "pill",
+     "text": "photos edited: 1",
+     "x": 1150,
+     "y": 360,
+     "size": 26,
+     "at": "w:one"
+    }
+   ]
+  },
+  {
+   "line": "And suspect four. Nobody knows what it is. It's ten bucks a month. It's been there since ninth grade.",
+   "caption": "And suspect **four.** **Nobody** knows what it is. It's **10 bucks** a month. It's been there since **ninth grade.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 390,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 770,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 1150,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "cone",
+     "x": 1530,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "line",
+     "id": "w0",
+     "pts": [
+      [
+       180,
+       420
+      ],
+      [
+       1740,
+       420
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w1",
+     "pts": [
+      [
+       180,
+       500
+      ],
+      [
+       1740,
+       500
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w2",
+     "pts": [
+      [
+       180,
+       580
+      ],
+      [
+       1740,
+       580
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w3",
+     "pts": [
+      [
+       180,
+       660
+      ],
+      [
+       1740,
+       660
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "line",
+     "id": "w4",
+     "pts": [
+      [
+       180,
+       740
+      ],
+      [
+       1740,
+       740
+      ]
+     ],
+     "w": 1.6,
+     "opacity": 0.16
+    },
+    {
+     "type": "figure",
+     "id": "s0",
+     "kind": "suit",
+     "x": 390,
+     "y": 820,
+     "h": 230,
+     "state": "ghost",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s1",
+     "kind": "bust",
+     "x": 770,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s2",
+     "kind": "bust",
+     "x": 1150,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s3",
+     "kind": "pill",
+     "x": 1530,
+     "y": 820,
+     "h": 230,
+     "state": "outline",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "id": "t0",
+     "text": "1",
+     "x": 390,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t1",
+     "text": "2",
+     "x": 770,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t2",
+     "text": "3",
+     "x": 1150,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "id": "t3",
+     "text": "4",
+     "x": 1530,
+     "y": 745,
+     "size": 30,
+     "invert": true
+    },
+    {
+     "type": "title",
+     "text": "the lineup",
+     "x": 960,
+     "y": 120,
+     "size": 28
+    },
+    {
+     "type": "pill",
+     "text": "???  \u2022  $10/mo",
+     "x": 1530,
+     "y": 500,
+     "size": 22,
+     "at": "w:Nobody"
+    },
+    {
+     "type": "pill",
+     "text": "since 9th grade",
+     "x": 1530,
+     "y": 360,
+     "size": 24,
+     "at": "w:ninth"
+    }
+   ]
+  },
+  {
+   "line": "In one survey, people guessed they spend eighty six bucks a month on subscriptions. The real total? Two hundred and nineteen.",
+   "caption": "In one **survey,** people **guessed** they spend **86** bucks a month on subscriptions. The **real total?** **$219.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 540,
+     "w0": 120,
+     "w1": 460,
+     "y1": 790,
+     "i": 0.7
+    },
+    {
+     "type": "cone",
+     "x": 1380,
+     "w0": 120,
+     "w1": 460,
+     "y1": 790,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "type": "card",
+     "id": "c1",
+     "x": 540,
+     "y": 480,
+     "w": 600,
+     "h": 620,
+     "active": false,
+     "at": 0.2
+    },
+    {
+     "type": "card",
+     "id": "c2",
+     "x": 1380,
+     "y": 480,
+     "w": 600,
+     "h": 620,
+     "active": true,
+     "at": "w:real"
+    },
+    {
+     "type": "title",
+     "text": "their guess",
+     "x": 540,
+     "y": 240,
+     "size": 24,
+     "at": "w:guessed"
+    },
+    {
+     "type": "number",
+     "value": 86,
+     "x": 540,
+     "y": 380,
+     "size": 120,
+     "prefix": "$",
+     "from": 0,
+     "at": "w:86.",
+     "count_dur": 0.5
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 540,
+     "y": 780,
+     "h": 220,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "title",
+     "text": "real total",
+     "x": 1380,
+     "y": 240,
+     "size": 24,
+     "at": "w:real"
+    },
+    {
+     "type": "number",
+     "value": 219,
+     "x": 1380,
+     "y": 380,
+     "size": 140,
+     "prefix": "$",
+     "from": 86,
+     "at": "w:$219.",
+     "count_dur": 0.7
+    },
+    {
+     "type": "figure",
+     "id": "y2",
+     "kind": "suit",
+     "x": 1380,
+     "y": 780,
+     "h": 220,
+     "at": "w:real",
+     "keys": [
+      {
+       "at": "w:$219.",
+       "dur": 0.4,
+       "pose_l": 60,
+       "pose_r": 60
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "title",
+     "text": "C+R Research survey of 1,000 U.S. consumers (2022)",
+     "x": 960,
+     "y": 840,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.1,
+     "at": "w:survey,"
+    }
+   ],
+   "min_dur": 7.4
+  },
+  {
+   "line": "And this year, Gen Z wastes about twenty seven dollars a month on subscriptions they don't even use.",
+   "caption": "And this year, **Gen Z** wastes about **$27** a month on subscriptions they **don't even use.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "w27",
+     "value": 27,
+     "x": 960,
+     "y": 360,
+     "size": 160,
+     "prefix": "$",
+     "from": 0,
+     "suffix": "/mo",
+     "label": "WASTED",
+     "at": "w:$27",
+     "count_dur": 0.6
+    },
+    {
+     "type": "title",
+     "text": "CNET subscription survey, 2026",
+     "x": 960,
+     "y": 480,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.1,
+     "at": "w:$27"
+    },
+    {
+     "type": "dot",
+     "id": "d0",
+     "x": 560,
+     "y": 540,
+     "r": 11,
+     "rings": false,
+     "at": "w:subscriptions",
+     "keys": [
+      {
+       "at": "w:subscriptions",
+       "dur": 1.6,
+       "y": 800,
+       "alpha": 0.1
+      }
+     ],
+     "alpha": 1.0
+    },
+    {
+     "type": "dot",
+     "id": "d1",
+     "x": 680,
+     "y": 540,
+     "r": 11,
+     "rings": false,
+     "at": "w:subscriptions",
+     "keys": [
+      {
+       "at": "w:subscriptions",
+       "dur": 1.8,
+       "y": 800,
+       "alpha": 0.1
+      }
+     ],
+     "alpha": 1.0
+    },
+    {
+     "type": "dot",
+     "id": "d2",
+     "x": 1240,
+     "y": 540,
+     "r": 11,
+     "rings": false,
+     "at": "w:subscriptions",
+     "keys": [
+      {
+       "at": "w:subscriptions",
+       "dur": 2.0,
+       "y": 800,
+       "alpha": 0.1
+      }
+     ],
+     "alpha": 1.0
+    },
+    {
+     "type": "dot",
+     "id": "d3",
+     "x": 1360,
+     "y": 540,
+     "r": 11,
+     "rings": false,
+     "at": "w:subscriptions",
+     "keys": [
+      {
+       "at": "w:subscriptions",
+       "dur": 2.2,
+       "y": 800,
+       "alpha": 0.1
+      }
+     ],
+     "alpha": 1.0
+    }
+   ]
+  },
+  {
+   "line": "Twenty seven doesn't sound like shit. But invested at seven percent for forty years, it's around seventy thousand dollars.",
+   "caption": "27 doesn't sound like sh*t. But **invested** at 7% for 40 years, it's around **$70,000.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 400,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    },
+    {
+     "type": "glow",
+     "x": 1250,
+     "y": 450,
+     "r": 600,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 400,
+     "y": 820,
+     "h": 190,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "w27",
+     "value": 27,
+     "x": 960,
+     "y": 240,
+     "size": 110,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "INVESTED INSTEAD",
+     "keys": []
+    },
+    {
+     "type": "curve",
+     "id": "ex",
+     "kind": "exp",
+     "x0": 540,
+     "x1": 1700,
+     "y": 820,
+     "h": 520,
+     "w": 5,
+     "at": "w:invested",
+     "draw_dur": 3.2
+    },
+    {
+     "type": "number",
+     "id": "big",
+     "value": 70000,
+     "x": 1000,
+     "y": 440,
+     "size": 130,
+     "prefix": "~$",
+     "from": 0,
+     "label": "AFTER 40 YEARS",
+     "at": "w:around",
+     "count_dur": 0.9
+    },
+    {
+     "type": "title",
+     "text": "assumes ~7%/yr. not guaranteed.",
+     "x": 1000,
+     "y": 535,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.1,
+     "at": "w:7%"
+    }
+   ],
+   "min_dur": 7.2
+  },
+  {
+   "line": "So tonight, take ten minutes. Open your bank app. Find every charge that repeats. Haven't used it in a month? Cancel it.",
+   "caption": "So **tonight,** take **10 minutes.** Open your **bank app.** Find every charge that **repeats.** Haven't used it in a month? **Cancel** it.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 400,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "glow",
+     "x": 1250,
+     "y": 450,
+     "r": 600,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 400,
+     "y": 820,
+     "h": 210,
+     "keys": [
+      {
+       "at": "w:Open",
+       "dur": 0.5,
+       "pose_r": 110
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "clock",
+     "x": 400,
+     "y": 420,
+     "r": 90,
+     "speed": 1.4,
+     "at": "w:10."
+    },
+    {
+     "type": "pill",
+     "text": "open your bank app",
+     "x": 1200,
+     "y": 220,
+     "size": 32,
+     "at": "w:Open",
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "text": "find every repeat charge",
+     "x": 1200,
+     "y": 350,
+     "size": 32,
+     "at": "w:every",
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "text": "not used in a month?",
+     "x": 1200,
+     "y": 480,
+     "size": 32,
+     "at": "w:Haven't",
+     "invert": true
+    },
+    {
+     "type": "pill",
+     "text": "cancel it",
+     "x": 1200,
+     "y": 610,
+     "size": 36,
+     "at": "w:Cancel",
+     "invert": false
+    }
+   ]
+  },
+  {
+   "line": "Still miss it a week later? Fine. Buy it back. You won't.",
+   "caption": "Still miss it a **week later?** **Fine.** Buy it back. You **won't.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "keys": [
+      {
+       "at": "w:Fine.",
+       "dur": 0.4,
+       "pose_l": 60,
+       "pose_r": 60
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "text": "1 week later",
+     "x": 960,
+     "y": 300,
+     "size": 26,
+     "at": "w:week",
+     "until": "w:You"
+    },
+    {
+     "type": "hero",
+     "text": "you **won't**",
+     "x": 960,
+     "y": 340,
+     "size": 96,
+     "at": "w:won't."
+    }
+   ],
+   "min_dur": 4.4
+  },
+  {
+   "line": "Netflix walks free. Everybody else is going to jail. Follow for more money moves.",
+   "caption": "Netflix walks **free.** Everybody else is going to **jail.** Follow for more **money moves.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 390,
+     "w0": 120,
+     "w1": 400,
+     "y1": 820,
+     "i": 1
+    },
+    {
+     "type": "cone",
+     "x": 1150,
+     "w0": 120,
+     "w1": 900,
+     "y1": 820,
+     "i": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "s0",
+     "kind": "suit",
+     "x": 390,
+     "y": 820,
+     "h": 230,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:walks",
+       "dur": 1.2,
+       "x": 300,
+       "pose_l": 140,
+       "pose_r": 140
+      }
+     ],
+     "at": 0,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s1",
+     "kind": "bust",
+     "x": 770,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "at": 0,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s2",
+     "kind": "bust",
+     "x": 1150,
+     "y": 820,
+     "h": 230,
+     "state": "dim",
+     "at": 0,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "figure",
+     "id": "s3",
+     "kind": "pill",
+     "x": 1530,
+     "y": 820,
+     "h": 230,
+     "state": "outline",
+     "at": 0,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "text": "netflix: free to go",
+     "x": 330,
+     "y": 470,
+     "size": 22,
+     "at": "w:free."
+    },
+    {
+     "type": "pill",
+     "text": "cancelled",
+     "x": 1150,
+     "y": 260,
+     "size": 30,
+     "at": "w:jail."
+    },
+    {
+     "type": "line",
+     "id": "bar0",
+     "pts": [
+      [
+       600,
+       330
+      ],
+      [
+       600,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar1",
+     "pts": [
+      [
+       690,
+       330
+      ],
+      [
+       690,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar2",
+     "pts": [
+      [
+       780,
+       330
+      ],
+      [
+       780,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar3",
+     "pts": [
+      [
+       870,
+       330
+      ],
+      [
+       870,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar4",
+     "pts": [
+      [
+       960,
+       330
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar5",
+     "pts": [
+      [
+       1050,
+       330
+      ],
+      [
+       1050,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar6",
+     "pts": [
+      [
+       1140,
+       330
+      ],
+      [
+       1140,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar7",
+     "pts": [
+      [
+       1230,
+       330
+      ],
+      [
+       1230,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar8",
+     "pts": [
+      [
+       1320,
+       330
+      ],
+      [
+       1320,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar9",
+     "pts": [
+      [
+       1410,
+       330
+      ],
+      [
+       1410,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar10",
+     "pts": [
+      [
+       1500,
+       330
+      ],
+      [
+       1500,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar11",
+     "pts": [
+      [
+       1590,
+       330
+      ],
+      [
+       1590,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bar12",
+     "pts": [
+      [
+       1680,
+       330
+      ],
+      [
+       1680,
+       820
+      ]
+     ],
+     "w": 6,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    },
+    {
+     "type": "line",
+     "id": "bt",
+     "pts": [
+      [
+       580,
+       330
+      ],
+      [
+       1700,
+       330
+      ]
+     ],
+     "w": 10,
+     "at": "w:jail.",
+     "draw_dur": 0.35
+    }
+   ],
+   "min_dur": 5.6
+  }
+ ]
+}
