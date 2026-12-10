@@ -1,0 +1,1461 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The 50/30/20 Budget",
+ "topic": "the 50/30/20 budget",
+ "beat": "signature",
+ "seed": 122,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "The 50/30/20 budget isn't broken. You're just using it wrong \ud83c\udf21\ufe0f What % of your pay goes to needs? Be honest \ud83d\udc47\n#wealthmath #financetok #personalfinance #budgeting #503020rule #moneytips #savingmoney",
+ "scenes": [
+  {
+   "line": "Everyone tells you to budget fifty, thirty, twenty. Nobody tells you that rule is about twenty years old.",
+   "caption": "Everyone tells you to budget **50, 30, 20.** Nobody tells you that rule is about **20 years** old.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "at": 0,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "n1",
+     "value": 50,
+     "x": 660.0,
+     "y": 340,
+     "size": 100,
+     "suffix": "%",
+     "at": "w:50,"
+    },
+    {
+     "type": "number",
+     "id": "n2",
+     "value": 30,
+     "x": 1140.0,
+     "y": 340,
+     "size": 100,
+     "suffix": "%",
+     "at": "w:30,"
+    },
+    {
+     "type": "number",
+     "id": "n3",
+     "value": 20,
+     "x": 1440.0,
+     "y": 340,
+     "size": 100,
+     "suffix": "%",
+     "at": "w:20."
+    },
+    {
+     "type": "pill",
+     "text": "about 20 years old",
+     "x": 960,
+     "y": 515,
+     "size": 26,
+     "at": "w:years"
+    }
+   ]
+  },
+  {
+   "line": "Here's how it works. Fifty percent of your take home pay goes to needs. Thirty to wants. Twenty to your future.",
+   "caption": "Here's how it works. **50** percent of your take-home pay goes to **needs.** **30** to **wants.** **20** to your **future.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 430,
+     "r": 800,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "n1",
+     "value": 50,
+     "x": 660.0,
+     "y": 320,
+     "size": 110,
+     "suffix": "%"
+    },
+    {
+     "type": "number",
+     "id": "n2",
+     "value": 30,
+     "x": 1140.0,
+     "y": 320,
+     "size": 110,
+     "suffix": "%"
+    },
+    {
+     "type": "number",
+     "id": "n3",
+     "value": 20,
+     "x": 1440.0,
+     "y": 320,
+     "size": 110,
+     "suffix": "%"
+    },
+    {
+     "type": "bar",
+     "id": "b1",
+     "x": 660.0,
+     "y": 430,
+     "w": 588,
+     "th": 64,
+     "at": "w:50."
+    },
+    {
+     "type": "bar",
+     "id": "b2",
+     "x": 1140.0,
+     "y": 430,
+     "w": 348,
+     "th": 64,
+     "at": "w:30.",
+     "alpha": 0.65
+    },
+    {
+     "type": "bar",
+     "id": "b3",
+     "x": 1440.0,
+     "y": 430,
+     "w": 228,
+     "th": 64,
+     "at": "w:future.",
+     "alpha": 0.4
+    },
+    {
+     "type": "title",
+     "id": "tn",
+     "text": "needs",
+     "x": 660.0,
+     "y": 515,
+     "size": 24,
+     "at": "w:needs."
+    },
+    {
+     "type": "title",
+     "id": "tw",
+     "text": "wants",
+     "x": 1140.0,
+     "y": 515,
+     "size": 24,
+     "at": "w:wants."
+    },
+    {
+     "type": "title",
+     "id": "tf",
+     "text": "future",
+     "x": 1440.0,
+     "y": 515,
+     "size": 24,
+     "at": "w:future."
+    }
+   ]
+  },
+  {
+   "line": "Say you bring home twenty eight hundred a month. That's fourteen hundred for needs, eight forty for wants, and five sixty for future you.",
+   "caption": "Say you bring home **$2,800** a month. That's **$1,400** for needs, **$840** for wants, and **$560** for future you.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 430,
+     "r": 800,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "d1",
+     "value": 1400,
+     "x": 660.0,
+     "y": 320,
+     "size": 96,
+     "prefix": "$",
+     "from": 0,
+     "at": "w:$1,400",
+     "count_dur": 0.6
+    },
+    {
+     "type": "number",
+     "id": "d2",
+     "value": 840,
+     "x": 1140.0,
+     "y": 320,
+     "size": 96,
+     "prefix": "$",
+     "from": 0,
+     "at": "w:$840",
+     "count_dur": 0.6
+    },
+    {
+     "type": "number",
+     "id": "d3",
+     "value": 560,
+     "x": 1440.0,
+     "y": 320,
+     "size": 96,
+     "prefix": "$",
+     "from": 0,
+     "at": "w:$560",
+     "count_dur": 0.6
+    },
+    {
+     "type": "bar",
+     "id": "b1",
+     "x": 660.0,
+     "y": 430,
+     "w": 588,
+     "th": 64
+    },
+    {
+     "type": "bar",
+     "id": "b2",
+     "x": 1140.0,
+     "y": 430,
+     "w": 348,
+     "th": 64,
+     "alpha": 0.65
+    },
+    {
+     "type": "bar",
+     "id": "b3",
+     "x": 1440.0,
+     "y": 430,
+     "w": 228,
+     "th": 64,
+     "alpha": 0.4
+    },
+    {
+     "type": "pill",
+     "text": "take-home: $2,800 / month",
+     "x": 960,
+     "y": 130,
+     "size": 24,
+     "at": "w:$2,800"
+    },
+    {
+     "type": "title",
+     "id": "tn",
+     "text": "needs",
+     "x": 660.0,
+     "y": 515,
+     "size": 24
+    },
+    {
+     "type": "title",
+     "id": "tw",
+     "text": "wants",
+     "x": 1140.0,
+     "y": 515,
+     "size": 24
+    },
+    {
+     "type": "title",
+     "id": "tf",
+     "text": "future",
+     "x": 1440.0,
+     "y": 515,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "line": "Sounds clean. Now meet real life. Rent, twelve hundred. Car, four hundred. Food, three fifty. Phone and insurance, one fifty.",
+   "caption": "Sounds clean. Now meet **real life.** Rent, **$1,200.** Car, **$400.** Food, **$350.** Phone and insurance, **$150.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "glow",
+     "x": 480,
+     "y": 400,
+     "r": 500,
+     "i": 0.5
+    },
+    {
+     "type": "glow",
+     "x": 1440,
+     "y": 400,
+     "r": 500,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "keys": [
+      {
+       "at": "w:Phone",
+       "dur": 0.8,
+       "pose_l": 60,
+       "pose_r": 60
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "title",
+     "text": "real life",
+     "x": 960,
+     "y": 120,
+     "size": 28,
+     "at": "w:real"
+    },
+    {
+     "type": "pill",
+     "text": "rent  $1,200",
+     "x": 480,
+     "y": 230,
+     "size": 30,
+     "at": "w:Rent"
+    },
+    {
+     "type": "pill",
+     "text": "car  $400",
+     "x": 480,
+     "y": 345,
+     "size": 30,
+     "at": "w:Car"
+    },
+    {
+     "type": "pill",
+     "text": "food  $350",
+     "x": 480,
+     "y": 460,
+     "size": 30,
+     "at": "w:Food"
+    },
+    {
+     "type": "pill",
+     "text": "phone + insurance  $150",
+     "x": 480,
+     "y": 575,
+     "size": 30,
+     "at": "w:Phone"
+    },
+    {
+     "type": "number",
+     "id": "tot",
+     "value": 0,
+     "x": 1440,
+     "y": 390,
+     "size": 130,
+     "prefix": "$",
+     "label": "NEEDS SO FAR",
+     "at": "w:Rent",
+     "keys": [
+      {
+       "at": "w:$1,200.",
+       "dur": 0.5,
+       "value": 1200
+      },
+      {
+       "at": "w:$400.",
+       "dur": 0.5,
+       "value": 1600
+      },
+      {
+       "at": "w:$350.",
+       "dur": 0.5,
+       "value": 1950
+      },
+      {
+       "at": "w:$150.",
+       "dur": 0.5,
+       "value": 2100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "That's twenty one hundred. Your needs just ate seventy five percent.",
+   "caption": "That's **$2,100.** Your needs just ate **75%.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 430,
+     "r": 800,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "tot",
+     "value": 2100,
+     "x": 810,
+     "y": 320,
+     "size": 110,
+     "prefix": "$",
+     "label": "NEEDS",
+     "keys": []
+    },
+    {
+     "type": "bar",
+     "id": "b1",
+     "x": 660.0,
+     "y": 430,
+     "w": 588,
+     "th": 64,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:ate",
+       "dur": 0.9,
+       "x": 810.0,
+       "w": 888
+      }
+     ]
+    },
+    {
+     "type": "bar",
+     "id": "b2",
+     "x": 1140.0,
+     "y": 430,
+     "w": 348,
+     "th": 64,
+     "at": 0,
+     "alpha": 0.65,
+     "keys": [
+      {
+       "at": "w:ate",
+       "dur": 0.9,
+       "x": 1350.0,
+       "w": 168
+      }
+     ]
+    },
+    {
+     "type": "bar",
+     "id": "b3",
+     "x": 1440.0,
+     "y": 430,
+     "w": 228,
+     "th": 64,
+     "at": 0,
+     "alpha": 0.4,
+     "keys": [
+      {
+       "at": "w:ate",
+       "dur": 0.9,
+       "x": 1500.0,
+       "w": 108
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "value": 75,
+     "x": 810,
+     "y": 540,
+     "size": 90,
+     "suffix": "%",
+     "at": "w:75%.",
+     "from": 50,
+     "count_dur": 0.5
+    },
+    {
+     "type": "pill",
+     "text": "everything else",
+     "x": 1410,
+     "y": 515,
+     "size": 22,
+     "at": "w:75%."
+    }
+   ],
+   "min_dur": 4.6
+  },
+  {
+   "line": "And you're not bad with money. Housing and food alone are almost half of what the average American household spends.",
+   "caption": "And **you're not** bad with money. **Housing** and **food** alone are almost **half** of what the average American household spends.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1
+    },
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 400,
+     "r": 600,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "house",
+     "x": 240,
+     "y": 820,
+     "w": 230,
+     "lit": 1,
+     "at": "w:Housing"
+    },
+    {
+     "type": "number",
+     "value": 47,
+     "x": 1260,
+     "y": 360,
+     "size": 170,
+     "suffix": "%",
+     "from": 0,
+     "label": "HOUSING + FOOD",
+     "at": "w:almost",
+     "count_dur": 0.8
+    },
+    {
+     "type": "title",
+     "text": "of average U.S. household spending, 2025  \u2022  Bureau of Labor Statistics",
+     "x": 1260,
+     "y": 490,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.1,
+     "at": "w:average"
+    }
+   ]
+  },
+  {
+   "line": "But this is where people quit. They can't hit twenty, so they save zero. That's the real mistake.",
+   "caption": "But this is where people **quit.** They can't hit **20,** so they save **zero.** That's the real mistake.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:zero.",
+       "dur": 0.6,
+       "state": "dim",
+       "pose_l": 4,
+       "pose_r": 4
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "sv",
+     "value": 20,
+     "x": 960,
+     "y": 360,
+     "size": 170,
+     "suffix": "%",
+     "label": "SAVING",
+     "at": "w:20,",
+     "keys": [
+      {
+       "at": "w:save",
+       "dur": 0.9,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "the real mistake",
+     "x": 960,
+     "y": 500,
+     "size": 24,
+     "at": "w:real"
+    }
+   ]
+  },
+  {
+   "line": "The rule isn't a law. It's a thermometer. It just shows you where the fever is.",
+   "caption": "The rule isn't a **law.** It's a **thermometer.** It just shows you where the **fever** is.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1250,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "glow",
+     "x": 520,
+     "y": 500,
+     "r": 420,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 1250,
+     "y": 820,
+     "h": 200,
+     "keys": [
+      {
+       "at": "w:shows",
+       "dur": 0.5,
+       "pose_l": 110
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "xbox",
+     "x": 1250,
+     "y": 340,
+     "w": 360,
+     "h": 90,
+     "label": "",
+     "crossed": 0,
+     "at": "w:law.",
+     "keys": [
+      {
+       "at": "w:It's",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "type": "title",
+     "text": "a law",
+     "x": 1250,
+     "y": 340,
+     "size": 34,
+     "at": "w:law.",
+     "color": [
+      150,
+      150,
+      156
+     ]
+    },
+    {
+     "type": "card",
+     "id": "th",
+     "x": 520,
+     "y": 420,
+     "w": 90,
+     "h": 520,
+     "active": true,
+     "at": "w:thermometer."
+    },
+    {
+     "type": "dot",
+     "id": "tb",
+     "x": 520,
+     "y": 710,
+     "r": 62,
+     "rings": false,
+     "at": "w:thermometer."
+    },
+    {
+     "type": "line",
+     "id": "tf2",
+     "pts": [
+      [
+       520,
+       700
+      ],
+      [
+       520,
+       300
+      ]
+     ],
+     "w": 44,
+     "at": "w:shows",
+     "draw_dur": 1.2
+    },
+    {
+     "type": "title",
+     "text": "50% NEEDS  \u2022  OK",
+     "x": 710,
+     "y": 470,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.1,
+     "at": "w:where"
+    },
+    {
+     "type": "pill",
+     "id": "fv",
+     "text": "75% needs: fever",
+     "x": 750,
+     "y": 300,
+     "size": 20,
+     "at": "w:fever"
+    }
+   ]
+  },
+  {
+   "line": "If needs are the fever, skipping lattes won't fix it. You need a roommate, a cheaper car, or a bigger paycheck.",
+   "caption": "If needs are the fever, skipping **lattes** won't fix it. You need a **roommate,** a **cheaper car,** or a **bigger paycheck.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 520,
+     "y": 500,
+     "r": 420,
+     "i": 0.6
+    },
+    {
+     "type": "glow",
+     "x": 1350,
+     "y": 450,
+     "r": 600,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "card",
+     "id": "th",
+     "x": 520,
+     "y": 420,
+     "w": 90,
+     "h": 520,
+     "active": true
+    },
+    {
+     "type": "dot",
+     "id": "tb",
+     "x": 520,
+     "y": 710,
+     "r": 62,
+     "rings": false
+    },
+    {
+     "type": "line",
+     "id": "tf2",
+     "pts": [
+      [
+       520,
+       700
+      ],
+      [
+       520,
+       300
+      ]
+     ],
+     "w": 44
+    },
+    {
+     "type": "pill",
+     "id": "fv",
+     "text": "75% needs: fever",
+     "x": 750,
+     "y": 300,
+     "size": 20
+    },
+    {
+     "type": "xbox",
+     "x": 1380,
+     "y": 190,
+     "w": 440,
+     "h": 80,
+     "label": "",
+     "crossed": 0,
+     "at": "w:lattes",
+     "keys": [
+      {
+       "at": "w:won't",
+       "dur": 0.4,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "type": "title",
+     "text": "skip lattes",
+     "x": 1380,
+     "y": 190,
+     "size": 26,
+     "at": "w:lattes",
+     "color": [
+      150,
+      150,
+      156
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "roommate",
+     "x": 1380,
+     "y": 340,
+     "size": 28,
+     "at": "w:roommate,"
+    },
+    {
+     "type": "pill",
+     "text": "cheaper car",
+     "x": 1380,
+     "y": 450,
+     "size": 28,
+     "at": "w:cheaper"
+    },
+    {
+     "type": "pill",
+     "text": "bigger paycheck",
+     "x": 1380,
+     "y": 560,
+     "size": 28,
+     "at": "w:bigger"
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 1380,
+     "y": 820,
+     "h": 180,
+     "at": "w:bigger",
+     "pose_l": 10,
+     "pose_r": 10
+    }
+   ]
+  },
+  {
+   "line": "While you work on that, save five percent. Raise it one point every month. Fifteen months later, you're at twenty.",
+   "caption": "While you work on that, save **5** percent. Raise it **1 point** every month. **15 months** later, you're at **20.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 440,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 450,
+     "r": 600,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "line",
+     "id": "st",
+     "pts": [
+      [
+       420,
+       820
+      ],
+      [
+       494,
+       820
+      ],
+      [
+       494,
+       788
+      ],
+      [
+       568,
+       788
+      ],
+      [
+       568,
+       756
+      ],
+      [
+       642,
+       756
+      ],
+      [
+       642,
+       724
+      ],
+      [
+       716,
+       724
+      ],
+      [
+       716,
+       692
+      ],
+      [
+       790,
+       692
+      ],
+      [
+       790,
+       660
+      ],
+      [
+       864,
+       660
+      ],
+      [
+       864,
+       628
+      ],
+      [
+       938,
+       628
+      ],
+      [
+       938,
+       596
+      ],
+      [
+       1012,
+       596
+      ],
+      [
+       1012,
+       564
+      ],
+      [
+       1086,
+       564
+      ],
+      [
+       1086,
+       532
+      ],
+      [
+       1160,
+       532
+      ],
+      [
+       1160,
+       500
+      ],
+      [
+       1234,
+       500
+      ],
+      [
+       1234,
+       468
+      ],
+      [
+       1308,
+       468
+      ],
+      [
+       1308,
+       436
+      ],
+      [
+       1382,
+       436
+      ],
+      [
+       1382,
+       404
+      ],
+      [
+       1456,
+       404
+      ],
+      [
+       1456,
+       372
+      ],
+      [
+       1530,
+       372
+      ],
+      [
+       1530,
+       340
+      ],
+      [
+       1604,
+       340
+      ]
+     ],
+     "w": 5,
+     "at": "w:Raise",
+     "draw_dur": 2.2
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 440,
+     "y": 820,
+     "h": 160,
+     "keys": [
+      {
+       "at": "w:Raise",
+       "dur": 2.6,
+       "x": 1560,
+       "y": 340
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "pc",
+     "value": 5,
+     "x": 760,
+     "y": 330,
+     "size": 150,
+     "suffix": "%",
+     "label": "SAVED EVERY MONTH",
+     "at": "w:5.",
+     "keys": [
+      {
+       "at": "w:Raise",
+       "dur": 2.6,
+       "value": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Don't quit because it isn't perfect. Move the numbers. Follow for more money moves.",
+   "caption": "Don't quit because it isn't **perfect.** **Move** the numbers. Follow for more **money moves.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 430,
+     "r": 800,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "keys": [
+      {
+       "at": "w:Move",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "bar",
+     "id": "b1",
+     "x": 810.0,
+     "y": 430,
+     "w": 888,
+     "th": 64,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:Move",
+       "dur": 1.2,
+       "x": 690.0,
+       "w": 648
+      }
+     ]
+    },
+    {
+     "type": "bar",
+     "id": "b2",
+     "x": 1380.0,
+     "y": 430,
+     "w": 228,
+     "th": 64,
+     "at": 0,
+     "alpha": 0.65,
+     "keys": [
+      {
+       "at": "w:Move",
+       "dur": 1.2,
+       "x": 1170.0,
+       "w": 288
+      }
+     ]
+    },
+    {
+     "type": "bar",
+     "id": "b3",
+     "x": 1530.0,
+     "y": 430,
+     "w": 48,
+     "th": 64,
+     "at": 0,
+     "alpha": 0.4,
+     "keys": [
+      {
+       "at": "w:Move",
+       "dur": 1.2,
+       "x": 1440.0,
+       "w": 228
+      }
+     ]
+    },
+    {
+     "type": "title",
+     "text": "needs",
+     "x": 690.0,
+     "y": 515,
+     "size": 24,
+     "at": "w:numbers."
+    },
+    {
+     "type": "title",
+     "text": "wants",
+     "x": 1170.0,
+     "y": 515,
+     "size": 24,
+     "at": "w:numbers."
+    },
+    {
+     "type": "title",
+     "text": "future",
+     "x": 1440.0,
+     "y": 515,
+     "size": 24,
+     "at": "w:numbers."
+    },
+    {
+     "type": "pill",
+     "text": "move the numbers",
+     "x": 960,
+     "y": 270,
+     "size": 28,
+     "at": "w:numbers."
+    }
+   ],
+   "min_dur": 5.8
+  }
+ ]
+}
