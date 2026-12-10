@@ -1,0 +1,1360 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The $25 an Hour Illusion",
+ "topic": "the $25 an hour illusion (gross vs take-home) | hook: Making $25 an hour doesn't mean you can afford a $25-an-hour lifestyle.",
+ "beat": "signature",
+ "seed": 108,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "$25 an hour is really under $18 once you do this math \ud83d\ude33 What's YOUR real hourly number? \ud83d\udc47\n#wealthmath #financetok #personalfinance #paycheck #moneymath #budgeting #moneytips",
+ "scenes": [
+  {
+   "line": "Making twenty five dollars an hour doesn't mean you can afford a twenty five dollar an hour lifestyle.",
+   "caption": "Making **$25** an hour doesn't mean you can afford a **$25** an hour **lifestyle.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 540,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1380,
+     "w0": 120,
+     "w1": 560,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 540,
+     "y": 820,
+     "h": 200,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:lifestyle.",
+       "dur": 0.5,
+       "pose_r": 100
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "rate",
+     "value": 25,
+     "x": 540,
+     "y": 380,
+     "size": 130,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/hr",
+     "label": "ON PAPER",
+     "at": "w:$25",
+     "count_dur": 0.6
+    },
+    {
+     "type": "house",
+     "x": 1240,
+     "y": 820,
+     "w": 210,
+     "lit": 1,
+     "at": "w:afford"
+    },
+    {
+     "type": "watch",
+     "x": 1520,
+     "y": 690,
+     "s": 1.0,
+     "at": "w:13"
+    },
+    {
+     "type": "pill",
+     "text": "new shoes",
+     "x": 1520,
+     "y": 470,
+     "size": 20,
+     "at": "w:13"
+    },
+    {
+     "type": "pill",
+     "text": "takeout every night",
+     "x": 1380,
+     "y": 390,
+     "size": 20,
+     "at": "w:13"
+    },
+    {
+     "type": "pill",
+     "text": "the $25/hr lifestyle",
+     "x": 1380,
+     "y": 250,
+     "size": 26,
+     "at": "w:lifestyle."
+    }
+   ]
+  },
+  {
+   "line": "Twenty five times forty hours. One thousand dollars a week. That's the number in your head.",
+   "caption": "25 times 40 hours. **$1,000** a week. That's the number in your **head.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 430,
+     "r": 700,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "card",
+     "id": "bg",
+     "x": 960,
+     "y": 430,
+     "w": 1230,
+     "h": 74,
+     "active": false,
+     "at": "w:25"
+    },
+    {
+     "type": "bar",
+     "id": "pb",
+     "x": 960.0,
+     "y": 430,
+     "w": 1200.0,
+     "th": 44,
+     "at": "w:$1,000"
+    },
+    {
+     "type": "number",
+     "id": "pay",
+     "value": 1000,
+     "x": 960,
+     "y": 250,
+     "size": 120,
+     "from": 0,
+     "prefix": "$",
+     "label": "$25 \u00d7 40 HOURS",
+     "at": "w:$1,000",
+     "count_dur": 0.8
+    },
+    {
+     "type": "pill",
+     "text": "the number in your head",
+     "x": 960,
+     "y": 545,
+     "size": 22,
+     "at": "w:head."
+    }
+   ]
+  },
+  {
+   "line": "Now watch it shrink. Social Security and Medicare take about seventy seven dollars. Federal income tax takes about seventy eight.",
+   "caption": "Now watch it **shrink.** Social Security and Medicare take about **$77.** Federal income tax takes about **$78.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 430,
+     "r": 700,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "card",
+     "id": "bg",
+     "x": 960,
+     "y": 430,
+     "w": 1230,
+     "h": 74,
+     "active": false
+    },
+    {
+     "type": "bar",
+     "id": "pb",
+     "x": 960.0,
+     "y": 430,
+     "w": 1200.0,
+     "th": 44,
+     "keys": [
+      {
+       "at": "w:$77.",
+       "dur": 0.8,
+       "x": 913.8,
+       "w": 1107.6
+      },
+      {
+       "at": "w:$78.",
+       "dur": 0.8,
+       "x": 867.0,
+       "w": 1014.0
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "id": "pay",
+     "value": 1000,
+     "x": 960,
+     "y": 250,
+     "size": 120,
+     "prefix": "$",
+     "label": "YOUR WEEK",
+     "keys": [
+      {
+       "at": "w:$77.",
+       "dur": 0.8,
+       "value": 923.5
+      },
+      {
+       "at": "w:$78.",
+       "dur": 0.7,
+       "value": 845
+      }
+     ]
+    },
+    {
+     "type": "xbox",
+     "x": 620,
+     "y": 590,
+     "w": 460,
+     "h": 70,
+     "label": "Social Security + Medicare",
+     "crossed": 0,
+     "at": "w:Social",
+     "keys": [
+      {
+       "at": "w:$77.",
+       "dur": 0.4,
+       "crossed": 0
+      }
+     ]
+    },
+    {
+     "type": "xbox",
+     "x": 1300,
+     "y": 590,
+     "w": 460,
+     "h": 70,
+     "label": "Federal income tax",
+     "crossed": 0,
+     "at": "w:Federal"
+    },
+    {
+     "type": "pill",
+     "text": "- $77",
+     "x": 620,
+     "y": 680,
+     "size": 24,
+     "at": "w:$77."
+    },
+    {
+     "type": "pill",
+     "text": "- $78",
+     "x": 1300,
+     "y": 680,
+     "size": 24,
+     "at": "w:$78."
+    }
+   ]
+  },
+  {
+   "line": "You take home about eight hundred forty five. And that's before state tax or health insurance.",
+   "caption": "You take home about **$845.** And that's **before** state tax or health insurance.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 430,
+     "r": 700,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "card",
+     "id": "bg",
+     "x": 960,
+     "y": 430,
+     "w": 1230,
+     "h": 74,
+     "active": false
+    },
+    {
+     "type": "bar",
+     "id": "pb",
+     "x": 867.0,
+     "y": 430,
+     "w": 1014.0,
+     "th": 44
+    },
+    {
+     "type": "number",
+     "id": "pay",
+     "value": 845,
+     "x": 960,
+     "y": 250,
+     "size": 120,
+     "prefix": "$",
+     "label": "TAKE-HOME PER WEEK"
+    },
+    {
+     "type": "xbox",
+     "x": 560,
+     "y": 620,
+     "w": 300,
+     "h": 66,
+     "label": "state tax?",
+     "crossed": 0,
+     "at": "w:state"
+    },
+    {
+     "type": "xbox",
+     "x": 1360,
+     "y": 620,
+     "w": 340,
+     "h": 66,
+     "label": "health insurance?",
+     "crossed": 0,
+     "at": "w:health"
+    },
+    {
+     "type": "title",
+     "text": "2026 federal estimate  \u2022  single, no kids, standard deduction, full year",
+     "x": 960,
+     "y": 520,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "line": "So your twenty five is really about twenty one. But we're not done.",
+   "caption": "So your **$25** is really about **$21.** But we're **not done.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 460,
+     "y1": 790,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 460,
+     "y1": 790,
+     "i": 1
+    }
+   ],
+   "elements": [
+    {
+     "type": "card",
+     "id": "c1",
+     "x": 560,
+     "y": 500,
+     "w": 560,
+     "h": 640,
+     "active": false
+    },
+    {
+     "type": "card",
+     "id": "c2",
+     "x": 1360,
+     "y": 500,
+     "w": 560,
+     "h": 640,
+     "active": true
+    },
+    {
+     "type": "title",
+     "text": "on paper",
+     "x": 560,
+     "y": 250,
+     "size": 24
+    },
+    {
+     "type": "number",
+     "id": "r1",
+     "value": 25,
+     "x": 560,
+     "y": 400,
+     "size": 110,
+     "prefix": "$",
+     "alpha": 0.5,
+     "at": "w:$25"
+    },
+    {
+     "type": "figure",
+     "id": "g1",
+     "kind": "suit",
+     "x": 560,
+     "y": 790,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "title",
+     "text": "after tax",
+     "x": 1360,
+     "y": 250,
+     "size": 24
+    },
+    {
+     "type": "number",
+     "id": "r2",
+     "value": 21,
+     "x": 1360,
+     "y": 400,
+     "size": 130,
+     "from": 25,
+     "prefix": "$",
+     "at": "w:really",
+     "count_at": 0.4,
+     "count_dur": 1
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 1360,
+     "y": 790,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    }
+   ]
+  },
+  {
+   "line": "You drive thirty minutes each way. Nobody pays you for that. Forty hours just became forty five.",
+   "caption": "You drive **30 minutes** each way. **Nobody** pays you for that. 40 hours just became **45.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 600,
+     "r": 800,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "house",
+     "id": "hs",
+     "x": 330,
+     "y": 820,
+     "w": 200,
+     "lit": 1,
+     "at": 0
+    },
+    {
+     "type": "shop",
+     "id": "wk",
+     "x": 1620,
+     "y": 820,
+     "w": 240,
+     "label": "WORK",
+     "at": 0
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "pts": [
+      [
+       420,
+       790
+      ],
+      [
+       1500,
+       790
+      ]
+     ],
+     "dashed": true,
+     "w": 4,
+     "opacity": 0.7,
+     "at": "w:drive"
+    },
+    {
+     "type": "dot",
+     "id": "car",
+     "x": 440,
+     "y": 790,
+     "r": 16,
+     "at": "w:drive",
+     "keys": [
+      {
+       "at": "w:drive",
+       "dur": 1.4,
+       "x": 1480
+      },
+      {
+       "at": "w:pays",
+       "dur": 1.6,
+       "x": 440
+      }
+     ]
+    },
+    {
+     "type": "clock",
+     "x": 560,
+     "y": 330,
+     "r": 100,
+     "speed": 1.2,
+     "at": "w:30"
+    },
+    {
+     "type": "pill",
+     "text": "unpaid",
+     "x": 960,
+     "y": 700,
+     "size": 24,
+     "at": "w:Nobody"
+    },
+    {
+     "type": "number",
+     "id": "hrs",
+     "value": 40,
+     "x": 1200,
+     "y": 330,
+     "size": 130,
+     "suffix": " hrs",
+     "label": "YOUR WORK WEEK",
+     "at": "w:40",
+     "keys": [
+      {
+       "at": "w:45.",
+       "dur": 0.7,
+       "value": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Add fifty bucks of gas. Now you keep seven ninety five, for forty five hours of your life.",
+   "caption": "Add **50** bucks of gas. Now you keep **$795,** for **45 hours** of your life.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 450,
+     "r": 800,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "house",
+     "id": "hs",
+     "x": 330,
+     "y": 820,
+     "w": 200,
+     "lit": 1
+    },
+    {
+     "type": "shop",
+     "id": "wk",
+     "x": 1620,
+     "y": 820,
+     "w": 240,
+     "label": "WORK"
+    },
+    {
+     "type": "line",
+     "id": "road",
+     "pts": [
+      [
+       420,
+       790
+      ],
+      [
+       1500,
+       790
+      ]
+     ],
+     "dashed": true,
+     "w": 4,
+     "opacity": 0.7
+    },
+    {
+     "type": "dot",
+     "id": "car",
+     "x": 960,
+     "y": 790,
+     "r": 16
+    },
+    {
+     "type": "number",
+     "id": "kp",
+     "value": 845,
+     "x": 600,
+     "y": 330,
+     "size": 120,
+     "prefix": "$",
+     "label": "YOU KEEP",
+     "at": "w:gas.",
+     "keys": [
+      {
+       "at": "w:keep",
+       "dur": 0.8,
+       "value": 795
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "- $50 gas",
+     "x": 600,
+     "y": 460,
+     "size": 22,
+     "at": "w:gas."
+    },
+    {
+     "type": "number",
+     "id": "hrs",
+     "value": 45,
+     "x": 1300,
+     "y": 330,
+     "size": 130,
+     "suffix": " hrs",
+     "label": "YOUR WORK WEEK"
+    },
+    {
+     "type": "title",
+     "text": "example: $10 a day in gas, 5 days",
+     "x": 600,
+     "y": 530,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      170,
+      170,
+      176
+     ],
+     "track": 0.1,
+     "at": "w:gas."
+    }
+   ]
+  },
+  {
+   "line": "So what's your real wage? Under eighteen dollars an hour.",
+   "caption": "So what's your **real wage?** Under **$18** an hour.",
+   "min_dur": 4.2,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 460,
+     "y1": 790,
+     "i": 0.3
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 460,
+     "y1": 790,
+     "i": 1.1
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 500,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "card",
+     "id": "c1",
+     "x": 560,
+     "y": 500,
+     "w": 560,
+     "h": 640,
+     "active": false
+    },
+    {
+     "type": "card",
+     "id": "c2",
+     "x": 1360,
+     "y": 500,
+     "w": 560,
+     "h": 640,
+     "active": true
+    },
+    {
+     "type": "title",
+     "text": "on paper",
+     "x": 560,
+     "y": 250,
+     "size": 24
+    },
+    {
+     "type": "number",
+     "id": "r1",
+     "value": 25,
+     "x": 560,
+     "y": 400,
+     "size": 110,
+     "prefix": "$",
+     "alpha": 0.4
+    },
+    {
+     "type": "figure",
+     "id": "g1",
+     "kind": "suit",
+     "x": 560,
+     "y": 790,
+     "h": 200,
+     "state": "ghost",
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "title",
+     "text": "real life",
+     "x": 1360,
+     "y": 250,
+     "size": 24
+    },
+    {
+     "type": "number",
+     "id": "r2",
+     "value": 17.67,
+     "x": 1360,
+     "y": 400,
+     "size": 120,
+     "from": 25,
+     "decimals": 2,
+     "prefix": "$",
+     "label": "$795 \u00f7 45 HOURS",
+     "at": "w:Under",
+     "count_dur": 0.9
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 1360,
+     "y": 790,
+     "h": 200,
+     "keys": [
+      {
+       "at": "w:$18",
+       "dur": 0.4,
+       "state": "blue"
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    }
+   ]
+  },
+  {
+   "line": "Now price everything in hours. Those hundred and forty dollar shoes aren't just a hundred and forty dollars. They're a full eight hour shift.",
+   "caption": "Now price everything in **hours.** Those **$140** shoes aren't just $140. They're a full **8-hour shift.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 400,
+     "r": 800,
+     "i": 0.6
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 180,
+     "keys": [
+      {
+       "at": "w:8-hour",
+       "dur": 0.5,
+       "pose_l": 60,
+       "pose_r": 60
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "price",
+     "value": 140,
+     "x": 960,
+     "y": 260,
+     "size": 130,
+     "prefix": "$",
+     "label": "NEW SHOES",
+     "at": "w:$140",
+     "from": 0,
+     "count_dur": 0.5
+    },
+    {
+     "type": "clock",
+     "id": "k0",
+     "x": 460,
+     "y": 500,
+     "r": 54,
+     "speed": 1,
+     "at": "w:full"
+    },
+    {
+     "type": "clock",
+     "id": "k1",
+     "x": 603,
+     "y": 500,
+     "r": 54,
+     "speed": 1,
+     "at": "w:full"
+    },
+    {
+     "type": "clock",
+     "id": "k2",
+     "x": 746,
+     "y": 500,
+     "r": 54,
+     "speed": 1,
+     "at": "w:full"
+    },
+    {
+     "type": "clock",
+     "id": "k3",
+     "x": 889,
+     "y": 500,
+     "r": 54,
+     "speed": 1,
+     "at": "w:full"
+    },
+    {
+     "type": "clock",
+     "id": "k4",
+     "x": 1032,
+     "y": 500,
+     "r": 54,
+     "speed": 1,
+     "at": "w:full"
+    },
+    {
+     "type": "clock",
+     "id": "k5",
+     "x": 1175,
+     "y": 500,
+     "r": 54,
+     "speed": 1,
+     "at": "w:full"
+    },
+    {
+     "type": "clock",
+     "id": "k6",
+     "x": 1318,
+     "y": 500,
+     "r": 54,
+     "speed": 1,
+     "at": "w:full"
+    },
+    {
+     "type": "clock",
+     "id": "k7",
+     "x": 1461,
+     "y": 500,
+     "r": 54,
+     "speed": 1,
+     "at": "w:full"
+    },
+    {
+     "type": "title",
+     "text": "8 hours of your life",
+     "x": 960,
+     "y": 600,
+     "size": 26,
+     "at": "w:8-hour"
+    }
+   ]
+  },
+  {
+   "line": "That forty dollar delivery? More than two hours on your feet, for a cold burrito.",
+   "caption": "That **$40** delivery? More than **2 hours** on your feet, for a **cold burrito.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 400,
+     "r": 800,
+     "i": 0.6
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 180,
+     "keys": [
+      {
+       "at": "w:burrito.",
+       "dur": 0.5,
+       "pose_l": 120,
+       "pose_r": 120
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "number",
+     "id": "price",
+     "value": 40,
+     "x": 960,
+     "y": 260,
+     "size": 130,
+     "prefix": "$",
+     "label": "DELIVERY"
+    },
+    {
+     "type": "clock",
+     "id": "k0",
+     "x": 889,
+     "y": 500,
+     "r": 54,
+     "speed": 1
+    },
+    {
+     "type": "clock",
+     "id": "k1",
+     "x": 1032,
+     "y": 500,
+     "r": 54,
+     "speed": 1
+    },
+    {
+     "type": "title",
+     "text": "2+ hours",
+     "x": 960,
+     "y": 600,
+     "size": 26,
+     "at": "w:2"
+    },
+    {
+     "type": "pill",
+     "text": "one cold burrito",
+     "x": 1400,
+     "y": 500,
+     "size": 22,
+     "at": "w:cold"
+    }
+   ]
+  },
+  {
+   "line": "So before you buy anything, ask one question. Would I work that shift again, just for this?",
+   "caption": "So before you buy **anything,** ask one question. Would I work that **shift** again, just for **this?**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 700,
+     "y1": 820,
+     "i": 1
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "scale",
+     "id": "sc",
+     "x": 960,
+     "y": 820,
+     "s": 1.5,
+     "tilt": 0,
+     "left": "the thing",
+     "right": "your shift",
+     "at": "w:buy",
+     "keys": [
+      {
+       "at": "w:work",
+       "dur": 1.2,
+       "tilt": 0.9
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 300,
+     "y": 820,
+     "h": 200,
+     "keys": [
+      {
+       "at": "w:Would",
+       "dur": 0.5,
+       "pose_r": 130
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "text": "would I work it again?",
+     "x": 960,
+     "y": 150,
+     "size": 26,
+     "at": "w:Would"
+    }
+   ]
+  },
+  {
+   "line": "Know your real number. Spend like it. Follow for more money moves.",
+   "caption": "Know your **real number.** Spend like it. Follow for more **money moves.**",
+   "min_dur": 5.6,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 380,
+     "r": 420,
+     "i": 0.8,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "id": "floor",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "number",
+     "id": "r2",
+     "value": 17.67,
+     "x": 960,
+     "y": 380,
+     "size": 150,
+     "decimals": 2,
+     "prefix": "$",
+     "suffix": "/hr",
+     "label": "NOT $25",
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "id": "you",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "state": "blue",
+     "keys": [
+      {
+       "at": "w:Follow",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ],
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "type": "pill",
+     "text": "what's yours?",
+     "x": 960,
+     "y": 520,
+     "size": 26,
+     "at": "w:Spend"
+    }
+   ]
+  }
+ ]
+}
