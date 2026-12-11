@@ -1,0 +1,1404 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The Minimum Payment Trap",
+ "topic": "the minimum payment trap on credit cards",
+ "beat": "signature",
+ "seed": 150,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "That $80 minimum payment is costing you $4,000 \ud83d\udcb3 Did you know paying the minimum takes 15 years? \ud83d\udc47\n#wealthmath #financetok #personalfinance #creditcard #debtfree #moneytips #creditcarddebt",
+ "scenes": [
+  {
+   "line": "Your credit card says you only owe eighty dollars this month. That number is a trap.",
+   "caption": "Your credit card says you only owe **$80** this month. That number is a **trap.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:trap.",
+       "dur": 0.5,
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "x": 960,
+     "y": 300,
+     "size": 120,
+     "value": 80,
+     "from": 0,
+     "prefix": "$",
+     "label": "MINIMUM DUE",
+     "at": "w:$80",
+     "count_dur": 0.8
+    },
+    {
+     "id": "tag",
+     "type": "pill",
+     "text": "trap",
+     "x": 960,
+     "y": 470,
+     "size": 26,
+     "invert": true,
+     "at": "w:trap."
+    }
+   ]
+  },
+  {
+   "line": "Let's do the math. Say you owe three thousand dollars, at about twenty percent interest. That's close to the average card rate right now.",
+   "caption": "Let's do the math. Say you owe **$3,000,** at about **20%** interest. That's close to the average card rate right now.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "x": 960,
+     "y": 300,
+     "size": 120,
+     "value": 80,
+     "prefix": "$",
+     "label": "BALANCE",
+     "keys": [
+      {
+       "at": "w:$3000",
+       "dur": 1.0,
+       "value": 3000
+      }
+     ]
+    },
+    {
+     "id": "tag",
+     "type": "pill",
+     "text": "~20% APR",
+     "x": 960,
+     "y": 470,
+     "size": 24,
+     "at": "w:20%"
+    },
+    {
+     "type": "title",
+     "text": "Avg card APR ~19.8% (Bankrate, Dec 2026)",
+     "x": 960,
+     "y": 530,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:average"
+    }
+   ]
+  },
+  {
+   "line": "Most cards set the minimum at one percent of your balance, plus the interest. So you pay eighty bucks.",
+   "caption": "Most cards set the minimum at **1%** of your balance, plus the **interest.** So you pay **$80.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "x": 960,
+     "y": 300,
+     "size": 120,
+     "value": 3000,
+     "prefix": "$",
+     "label": "MINIMUM",
+     "keys": [
+      {
+       "at": "w:pay",
+       "dur": 0.8,
+       "value": 80
+      }
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "1% of balance = $30",
+     "x": 640,
+     "y": 520,
+     "size": 20,
+     "at": "w:1%"
+    },
+    {
+     "id": "p2",
+     "type": "pill",
+     "text": "+ interest = $50",
+     "x": 1280,
+     "y": 520,
+     "size": 20,
+     "at": "w:interest."
+    },
+    {
+     "type": "title",
+     "text": "Typical formula. Varies by card.",
+     "x": 960,
+     "y": 600,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:interest."
+    }
+   ]
+  },
+  {
+   "line": "Here's the catch. Fifty of those dollars are just interest. Only thirty actually touch your balance.",
+   "caption": "Here's the catch. **$50** of those dollars are just **interest.** Only **$30** actually touch your balance.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "sc",
+     "type": "scale",
+     "x": 960,
+     "y": 800,
+     "s": 1.5,
+     "tilt": 0,
+     "left": "INTEREST $50",
+     "right": "BALANCE $30",
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:interest.",
+       "dur": 0.8,
+       "tilt": 0.7
+      }
+     ]
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "x": 960,
+     "y": 180,
+     "size": 90,
+     "value": 80,
+     "prefix": "$",
+     "label": "YOUR $80"
+    },
+    {
+     "type": "pill",
+     "text": "to the bank",
+     "x": 560,
+     "y": 300,
+     "size": 20,
+     "at": "w:interest."
+    },
+    {
+     "type": "pill",
+     "text": "to your debt",
+     "x": 1360,
+     "y": 300,
+     "size": 20,
+     "at": "w:$30"
+    }
+   ]
+  },
+  {
+   "line": "Next month, same thing. And the minimum shrinks as the balance shrinks, so you crawl even slower.",
+   "caption": "Next month, same thing. And the minimum **shrinks** as the balance shrinks, so you **crawl** even slower.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 420.0,
+     "w0": 120,
+     "w1": 300,
+     "y1": 364,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       260,
+       330
+      ],
+      [
+       380,
+       330
+      ],
+      [
+       380,
+       364
+      ],
+      [
+       460,
+       364
+      ],
+      [
+       460,
+       398
+      ],
+      [
+       540,
+       398
+      ],
+      [
+       540,
+       432
+      ],
+      [
+       620,
+       432
+      ],
+      [
+       620,
+       466
+      ],
+      [
+       700,
+       466
+      ],
+      [
+       700,
+       500
+      ],
+      [
+       780,
+       500
+      ],
+      [
+       780,
+       534
+      ],
+      [
+       860,
+       534
+      ],
+      [
+       860,
+       568
+      ],
+      [
+       940,
+       568
+      ],
+      [
+       940,
+       602
+      ],
+      [
+       1020,
+       602
+      ],
+      [
+       1020,
+       636
+      ],
+      [
+       1100,
+       636
+      ],
+      [
+       1100,
+       670
+      ],
+      [
+       1180,
+       670
+      ],
+      [
+       1180,
+       704
+      ],
+      [
+       1260,
+       704
+      ],
+      [
+       1260,
+       738
+      ],
+      [
+       1340,
+       738
+      ],
+      [
+       1340,
+       772
+      ],
+      [
+       1420,
+       772
+      ],
+      [
+       1420,
+       806
+      ],
+      [
+       1500,
+       806
+      ]
+     ],
+     "w": 3.2,
+     "at": 0,
+     "draw_dur": 1.6
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 330,
+     "y": 330,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:crawl",
+       "dur": 2.5,
+       "x": 420.0,
+       "y": 364
+      }
+     ]
+    },
+    {
+     "id": "top",
+     "type": "pill",
+     "text": "$3,000",
+     "x": 320,
+     "y": 140,
+     "size": 20,
+     "at": 0.4
+    },
+    {
+     "id": "bot",
+     "type": "pill",
+     "text": "$0",
+     "x": 1460.0,
+     "y": 746,
+     "size": 20,
+     "at": 0.8
+    },
+    {
+     "type": "pill",
+     "text": "minimum shrinks too",
+     "x": 1200,
+     "y": 330,
+     "size": 20,
+     "at": "w:shrinks"
+    }
+   ]
+  },
+  {
+   "line": "Pay only the minimum, and it takes almost fifteen years to hit zero.",
+   "caption": "Pay only the minimum, and it takes almost **15 years** to hit **zero.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1460.0,
+     "w0": 120,
+     "w1": 300,
+     "y1": 806,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "stairs",
+     "type": "line",
+     "pts": [
+      [
+       260,
+       330
+      ],
+      [
+       380,
+       330
+      ],
+      [
+       380,
+       364
+      ],
+      [
+       460,
+       364
+      ],
+      [
+       460,
+       398
+      ],
+      [
+       540,
+       398
+      ],
+      [
+       540,
+       432
+      ],
+      [
+       620,
+       432
+      ],
+      [
+       620,
+       466
+      ],
+      [
+       700,
+       466
+      ],
+      [
+       700,
+       500
+      ],
+      [
+       780,
+       500
+      ],
+      [
+       780,
+       534
+      ],
+      [
+       860,
+       534
+      ],
+      [
+       860,
+       568
+      ],
+      [
+       940,
+       568
+      ],
+      [
+       940,
+       602
+      ],
+      [
+       1020,
+       602
+      ],
+      [
+       1020,
+       636
+      ],
+      [
+       1100,
+       636
+      ],
+      [
+       1100,
+       670
+      ],
+      [
+       1180,
+       670
+      ],
+      [
+       1180,
+       704
+      ],
+      [
+       1260,
+       704
+      ],
+      [
+       1260,
+       738
+      ],
+      [
+       1340,
+       738
+      ],
+      [
+       1340,
+       772
+      ],
+      [
+       1420,
+       772
+      ],
+      [
+       1420,
+       806
+      ],
+      [
+       1500,
+       806
+      ]
+     ],
+     "w": 3.2
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 420.0,
+     "y": 364,
+     "h": 150,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:takes",
+       "dur": 2.6,
+       "x": 1460.0,
+       "y": 806
+      }
+     ]
+    },
+    {
+     "id": "top",
+     "type": "pill",
+     "text": "$3,000",
+     "x": 320,
+     "y": 140,
+     "size": 20
+    },
+    {
+     "id": "bot",
+     "type": "pill",
+     "text": "$0",
+     "x": 1460.0,
+     "y": 746,
+     "size": 20,
+     "alpha": 0
+    },
+    {
+     "id": "yrs",
+     "type": "number",
+     "x": 1300,
+     "y": 300,
+     "size": 110,
+     "value": 14.7,
+     "from": 0,
+     "decimals": 1,
+     "suffix": " yrs",
+     "label": "MINIMUM ONLY",
+     "at": "w:takes",
+     "count_dur": 2.4
+    }
+   ]
+  },
+  {
+   "line": "You'd pay around seven thousand dollars total. For a three thousand dollar balance.",
+   "caption": "You'd pay around **$7,000** total. For a **$3,000** balance.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.9
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 620,
+     "y": 470,
+     "w": 560,
+     "h": 500,
+     "at": 0.1
+    },
+    {
+     "id": "cR",
+     "type": "card",
+     "x": 1300,
+     "y": 470,
+     "w": 560,
+     "h": 500,
+     "active": false,
+     "at": "w:For"
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "You pay",
+     "x": 620,
+     "y": 280,
+     "size": 26,
+     "at": 0.2
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "You borrowed",
+     "x": 1300,
+     "y": 280,
+     "size": 26,
+     "alpha": 0.5,
+     "at": "w:For"
+    },
+    {
+     "id": "vL",
+     "type": "number",
+     "x": 620,
+     "y": 450,
+     "size": 100,
+     "value": 6983,
+     "from": 0,
+     "prefix": "$",
+     "at": "w:around",
+     "count_dur": 1.4
+    },
+    {
+     "id": "vR",
+     "type": "number",
+     "x": 1300,
+     "y": 450,
+     "size": 100,
+     "value": 3000,
+     "prefix": "$",
+     "alpha": 0.6,
+     "at": "w:$3000"
+    },
+    {
+     "type": "title",
+     "text": "$3,000 at 20% APR, min = 1% + interest ($25 floor)",
+     "x": 960,
+     "y": 790,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:total."
+    }
+   ]
+  },
+  {
+   "line": "That's four thousand dollars of pure interest. You basically bought everything twice.",
+   "caption": "That's **$4,000** of pure interest. You basically bought everything **twice.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 620,
+     "y": 470,
+     "w": 560,
+     "h": 500
+    },
+    {
+     "id": "cR",
+     "type": "card",
+     "x": 1300,
+     "y": 470,
+     "w": 560,
+     "h": 500,
+     "active": false
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "Pure interest",
+     "x": 620,
+     "y": 280,
+     "size": 26
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "You borrowed",
+     "x": 1300,
+     "y": 280,
+     "size": 26,
+     "alpha": 0.5
+    },
+    {
+     "id": "vL",
+     "type": "number",
+     "x": 620,
+     "y": 450,
+     "size": 100,
+     "value": 3983,
+     "prefix": "$"
+    },
+    {
+     "id": "vR",
+     "type": "number",
+     "x": 1300,
+     "y": 450,
+     "size": 100,
+     "value": 3000,
+     "prefix": "$",
+     "alpha": 0.6
+    },
+    {
+     "type": "pill",
+     "text": "x2",
+     "x": 960,
+     "y": 450,
+     "size": 34,
+     "invert": true,
+     "at": "w:twice."
+    }
+   ]
+  },
+  {
+   "line": "Now flip it. Pay a flat one hundred fifty dollars a month instead.",
+   "caption": "Now **flip** it. Pay a flat **$150** a month instead.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.3
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 620,
+     "y": 470,
+     "w": 560,
+     "h": 500,
+     "active": false
+    },
+    {
+     "id": "cR",
+     "type": "card",
+     "x": 1300,
+     "y": 470,
+     "w": 560,
+     "h": 500,
+     "active": true
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "Minimum only",
+     "x": 620,
+     "y": 280,
+     "size": 26,
+     "alpha": 0.5
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "Flat $150/mo",
+     "x": 1300,
+     "y": 280,
+     "size": 26,
+     "keys": [
+      {
+       "at": "w:$150",
+       "dur": 0.3,
+       "alpha": 1
+      }
+     ],
+     "alpha": 0.3
+    },
+    {
+     "id": "vL",
+     "type": "number",
+     "x": 620,
+     "y": 450,
+     "size": 100,
+     "value": 176,
+     "suffix": " mo",
+     "alpha": 0.5
+    },
+    {
+     "id": "vR",
+     "type": "number",
+     "x": 1300,
+     "y": 450,
+     "size": 100,
+     "value": 150,
+     "prefix": "$",
+     "suffix": "/mo"
+    },
+    {
+     "id": "fR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 690,
+     "h": 140,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:flat"
+    }
+   ]
+  },
+  {
+   "line": "You're debt free in about two years, and the interest is under seven hundred dollars.",
+   "caption": "You're **debt free** in about **2 years,** and the interest is under **$700.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.3
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 620,
+     "y": 470,
+     "w": 560,
+     "h": 500,
+     "active": false
+    },
+    {
+     "id": "cR",
+     "type": "card",
+     "x": 1300,
+     "y": 470,
+     "w": 560,
+     "h": 500,
+     "active": true
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "Minimum only",
+     "x": 620,
+     "y": 280,
+     "size": 26,
+     "alpha": 0.5
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "Flat $150/mo",
+     "x": 1300,
+     "y": 280,
+     "size": 26
+    },
+    {
+     "id": "vL",
+     "type": "number",
+     "x": 620,
+     "y": 450,
+     "size": 100,
+     "value": 3983,
+     "prefix": "$",
+     "label": "INTEREST",
+     "alpha": 0.5
+    },
+    {
+     "id": "iR",
+     "type": "number",
+     "x": 1300,
+     "y": 450,
+     "size": 100,
+     "value": 680,
+     "from": 0,
+     "prefix": "$",
+     "label": "INTEREST",
+     "at": "w:interest",
+     "count_dur": 1.2
+    },
+    {
+     "id": "fR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 690,
+     "h": 140,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:free",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "25 months",
+     "x": 1300,
+     "y": 340,
+     "size": 18,
+     "at": "w:2"
+    },
+    {
+     "type": "pill",
+     "text": "14.7 years",
+     "x": 620,
+     "y": 340,
+     "size": 18,
+     "alpha": 0.6,
+     "at": "w:2"
+    }
+   ]
+  },
+  {
+   "line": "Same debt. Same card. The only difference is the number you type in.",
+   "caption": "Same debt. Same card. The only difference is the **number** you type in.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    },
+    {
+     "type": "glow",
+     "x": 1300,
+     "y": 680,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor2",
+     "type": "line",
+     "pts": [
+      [
+       260,
+       820
+      ],
+      [
+       1660,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 620,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2
+    },
+    {
+     "id": "fR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1300,
+     "y": 820,
+     "h": 200,
+     "pose_l": 150,
+     "pose_r": 150,
+     "keys": [
+      {
+       "at": "w:difference",
+       "dur": 0.6,
+       "state": "blue"
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "x": 620,
+     "y": 330,
+     "size": 96,
+     "value": 80,
+     "prefix": "$",
+     "label": "TYPED IN",
+     "alpha": 0.5,
+     "at": "w:number"
+    },
+    {
+     "type": "number",
+     "x": 1300,
+     "y": 330,
+     "size": 96,
+     "value": 150,
+     "prefix": "$",
+     "label": "TYPED IN",
+     "at": "w:number"
+    }
+   ]
+  },
+  {
+   "line": "Your statement even warns you. There's a box showing how long the minimum takes. Read it once, and you won't ignore it again.",
+   "caption": "Your statement even **warns** you. There's a box showing how long the minimum takes. Read it once, and you won't **ignore** it again.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 520,
+     "r": 520,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "card",
+     "x": 960,
+     "y": 470,
+     "w": 760,
+     "h": 600,
+     "at": 0.1
+    },
+    {
+     "type": "title",
+     "text": "Statement",
+     "x": 960,
+     "y": 220,
+     "size": 26,
+     "at": 0.2
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       660,
+       300
+      ],
+      [
+       1100,
+       300
+      ]
+     ],
+     "w": 3,
+     "opacity": 0.35,
+     "at": 0.3
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       660,
+       345
+      ],
+      [
+       1000,
+       345
+      ]
+     ],
+     "w": 3,
+     "opacity": 0.35,
+     "at": 0.4
+    },
+    {
+     "type": "card",
+     "x": 960,
+     "y": 540,
+     "w": 620,
+     "h": 260,
+     "dashed": true,
+     "at": "w:box"
+    },
+    {
+     "type": "title",
+     "text": "Minimum payment warning",
+     "x": 960,
+     "y": 460,
+     "size": 20,
+     "at": "w:box"
+    },
+    {
+     "type": "title",
+     "text": "Pay only the minimum: ~15 years",
+     "x": 960,
+     "y": 530,
+     "size": 18,
+     "font": "mont",
+     "at": "w:minimum"
+    },
+    {
+     "type": "title",
+     "text": "Pay more: done much sooner",
+     "x": 960,
+     "y": 590,
+     "size": 18,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:takes."
+    },
+    {
+     "type": "title",
+     "text": "Required on US card statements (CARD Act). Example numbers.",
+     "x": 960,
+     "y": 805,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:Read"
+    }
+   ]
+  },
+  {
+   "line": "Pay more than the minimum, or the minimum pays the bank. Follow for more money moves.",
+   "caption": "Pay more than the minimum, or the minimum pays the **bank.** Follow for more money moves.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 680,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "state": "blue",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "pose_l": 150,
+     "pose_r": 150,
+     "at": 0.2
+    },
+    {
+     "type": "hero",
+     "text": "Beat the **minimum.**",
+     "x": 960,
+     "y": 330,
+     "size": 84,
+     "at": "w:Pay"
+    },
+    {
+     "type": "title",
+     "text": "Example math, not financial advice.",
+     "x": 960,
+     "y": 420,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}
