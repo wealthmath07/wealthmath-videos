@@ -1,0 +1,2130 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The Bucket With Holes",
+ "topic": "Your paycheck is a bucket with holes. | world: shapes (bucket + drips)",
+ "beat": "signature",
+ "seed": 157,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Your paycheck isn't small. It's leaking \ud83e\udea3\ud83d\udca7 What's the biggest hole in YOUR bucket? \ud83d\udc47\n#wealthmath #financetok #personalfinance #budgeting #moneytips #payyourselffirst #genz",
+ "scenes": [
+  {
+   "line": "Your paycheck isn't small. It's a bucket with holes in it.",
+   "caption": "Your paycheck isn't **small.** It's a **bucket** with holes in it.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket",
+     "at": 0.2,
+     "draw_dur": 1.0
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 620.0,
+     "w": 300,
+     "th": 302.0,
+     "alpha": 0.0,
+     "at": 0.8
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 468.0,
+     "w": 400.57142857142844,
+     "th": 7,
+     "alpha": 0.9,
+     "at": 0.8
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 9,
+     "rings": false,
+     "at": "w:holes"
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 9,
+     "rings": false,
+     "at": "w:holes"
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 9,
+     "rings": false,
+     "at": "w:it."
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:holes",
+     "keys": [
+      {
+       "at": "w:holes",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:it.",
+     "keys": [
+      {
+       "at": "w:it.",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:in",
+     "keys": [
+      {
+       "at": "w:in",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "title",
+     "text": "the bucket",
+     "x": 960,
+     "y": 110,
+     "size": 28,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "line": "Payday hits. The bucket fills up. You feel rich for about forty eight hours.",
+   "caption": "Payday hits. The bucket **fills** up. You feel **rich** for about **48 hours.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 400,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 727.25,
+     "w": 300,
+     "th": 87.5,
+     "alpha": 0.0,
+     "keys": [
+      {
+       "at": "w:fills",
+       "dur": 1.2,
+       "y": 590.75,
+       "w": 300,
+       "th": 360.5
+      }
+     ]
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 682.5,
+     "w": 334.17857142857156,
+     "th": 7,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:fills",
+       "dur": 1.2,
+       "y": 409.5,
+       "w": 418.67857142857156,
+       "th": 7
+      }
+     ]
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 9,
+     "rings": false
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 9,
+     "rings": false
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 9,
+     "rings": false
+    },
+    {
+     "type": "arrow",
+     "from": [
+      960,
+      150
+     ],
+     "to": [
+      960,
+      300
+     ],
+     "w": 3,
+     "at": "w:Payday",
+     "draw_dur": 0.6
+    },
+    {
+     "type": "pill",
+     "text": "Payday",
+     "x": 960,
+     "y": 120,
+     "size": 20,
+     "at": "w:Payday"
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 400,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:feel",
+     "keys": [
+      {
+       "at": "w:rich",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ],
+     "prop": "crown"
+    },
+    {
+     "type": "title",
+     "text": "(48 hours)",
+     "x": 400,
+     "y": 560,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:48"
+    }
+   ]
+  },
+  {
+   "line": "Then, the first hole. Food delivery. Twelve dollars of food, plus fees, plus a tip, plus your dignity.",
+   "caption": "Then, the first hole. **Food delivery.** $12 of food, plus fees, plus a tip, plus your **dignity.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 590.75,
+     "w": 300,
+     "th": 360.5,
+     "alpha": 0.0,
+     "keys": [
+      {
+       "at": "w:fees,",
+       "dur": 3.0,
+       "y": 620.0,
+       "w": 300,
+       "th": 302.0
+      }
+     ]
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 409.5,
+     "w": 418.67857142857156,
+     "th": 7,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:fees,",
+       "dur": 3.0,
+       "y": 468.0,
+       "w": 400.57142857142844,
+       "th": 7
+      }
+     ]
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 9,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:first",
+       "dur": 0.4,
+       "r": 16
+      }
+     ]
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 9,
+     "rings": false
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 9,
+     "rings": false
+    },
+    {
+     "type": "pill",
+     "text": "Food delivery",
+     "x": 520,
+     "y": 560,
+     "size": 20,
+     "at": "w:Food"
+    },
+    {
+     "type": "title",
+     "text": "$12 food",
+     "x": 520,
+     "y": 640,
+     "size": 18,
+     "font": "mont",
+     "at": "w:$12"
+    },
+    {
+     "type": "title",
+     "text": "+ fees  + tip",
+     "x": 520,
+     "y": 680,
+     "size": 18,
+     "font": "mont",
+     "at": "w:fees,"
+    },
+    {
+     "type": "title",
+     "text": "+ dignity",
+     "x": 520,
+     "y": 720,
+     "size": 18,
+     "font": "mont",
+     "at": "w:dignity."
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:$12",
+     "keys": [
+      {
+       "at": "w:$12",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:food,",
+     "keys": [
+      {
+       "at": "w:food,",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:fees,",
+     "keys": [
+      {
+       "at": "w:fees,",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:tip,",
+     "keys": [
+      {
+       "at": "w:tip,",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:dignity.",
+     "keys": [
+      {
+       "at": "w:dignity.",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Hole number two. Subscriptions you forgot exist. That app you opened once last year? Still charging you.",
+   "caption": "Hole number two. **Subscriptions** you forgot exist. That app you opened once last year? **Still charging** you.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 620.0,
+     "w": 300,
+     "th": 302.0,
+     "alpha": 0.0,
+     "keys": [
+      {
+       "at": "w:Still",
+       "dur": 2.0,
+       "y": 655.1,
+       "w": 300,
+       "th": 231.79999999999995
+      }
+     ]
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 468.0,
+     "w": 400.57142857142844,
+     "th": 7,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:Still",
+       "dur": 2.0,
+       "y": 538.2,
+       "w": 378.84285714285716,
+       "th": 7
+      }
+     ]
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 16,
+     "rings": false
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 9,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:two.",
+       "dur": 0.4,
+       "r": 16
+      }
+     ]
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 9,
+     "rings": false
+    },
+    {
+     "type": "pill",
+     "text": "Subscriptions",
+     "x": 1400,
+     "y": 480,
+     "size": 20,
+     "at": "w:Subscriptions"
+    },
+    {
+     "type": "pill",
+     "text": "app you opened once",
+     "x": 1400,
+     "y": 560,
+     "size": 20,
+     "at": "w:app",
+     "invert": true
+    },
+    {
+     "type": "title",
+     "text": "still charging...",
+     "x": 1400,
+     "y": 630,
+     "size": 18,
+     "font": "mont",
+     "at": "w:Still"
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:Subscriptions",
+     "keys": [
+      {
+       "at": "w:Subscriptions",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:exist.",
+     "keys": [
+      {
+       "at": "w:exist.",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:once",
+     "keys": [
+      {
+       "at": "w:once",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:Still",
+     "keys": [
+      {
+       "at": "w:Still",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:you.",
+     "keys": [
+      {
+       "at": "w:you.",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:forgot",
+     "keys": [
+      {
+       "at": "w:forgot",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:year?",
+     "keys": [
+      {
+       "at": "w:year?",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Hole number three. The it's only five bucks hole. Coffee, snacks, random stuff by the register.",
+   "caption": "Hole number three. The **\"it's only $5\"** hole. Coffee, snacks, random stuff by the register.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 655.1,
+     "w": 300,
+     "th": 231.79999999999995,
+     "alpha": 0.0,
+     "keys": [
+      {
+       "at": "w:Coffee,",
+       "dur": 2.5,
+       "y": 688.25,
+       "w": 300,
+       "th": 165.5
+      }
+     ]
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 538.2,
+     "w": 378.84285714285716,
+     "th": 7,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:Coffee,",
+       "dur": 2.5,
+       "y": 604.5,
+       "w": 358.32142857142844,
+       "th": 7
+      }
+     ]
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 16,
+     "rings": false
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 16,
+     "rings": false
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 9,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:three.",
+       "dur": 0.4,
+       "r": 16
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "\"it's only $5\"",
+     "x": 1300,
+     "y": 700,
+     "size": 20,
+     "at": "w:only"
+    },
+    {
+     "type": "title",
+     "text": "coffee  \u2022  snacks  \u2022  random stuff",
+     "x": 1300,
+     "y": 770,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:Coffee,"
+    },
+    {
+     "type": "dot",
+     "x": 960,
+     "y": 786,
+     "r": 7,
+     "rings": false,
+     "at": "w:only",
+     "keys": [
+      {
+       "at": "w:only",
+       "dur": 1.1,
+       "x": 960,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 960,
+     "y": 786,
+     "r": 7,
+     "rings": false,
+     "at": "w:Coffee,",
+     "keys": [
+      {
+       "at": "w:Coffee,",
+       "dur": 1.1,
+       "x": 960,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 960,
+     "y": 786,
+     "r": 7,
+     "rings": false,
+     "at": "w:snacks,",
+     "keys": [
+      {
+       "at": "w:snacks,",
+       "dur": 1.1,
+       "x": 960,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 960,
+     "y": 786,
+     "r": 7,
+     "rings": false,
+     "at": "w:random",
+     "keys": [
+      {
+       "at": "w:random",
+       "dur": 1.1,
+       "x": 960,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 960,
+     "y": 786,
+     "r": 7,
+     "rings": false,
+     "at": "w:register.",
+     "keys": [
+      {
+       "at": "w:register.",
+       "dur": 1.1,
+       "x": 960,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:hole.",
+     "keys": [
+      {
+       "at": "w:hole.",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:stuff",
+     "keys": [
+      {
+       "at": "w:stuff",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "None of these holes look scary. That's the whole trick.",
+   "caption": "None of these holes look **scary.** That's the whole **trick.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 400,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 688.25,
+     "w": 300,
+     "th": 165.5,
+     "alpha": 0.0
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 604.5,
+     "w": 358.32142857142844,
+     "th": 7,
+     "alpha": 0.9
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 16,
+     "rings": false
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 16,
+     "rings": false
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 16,
+     "rings": false
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 400,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:trick.",
+       "dur": 0.5,
+       "pose_r": 90
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": 0.5,
+     "keys": [
+      {
+       "at": 0.5,
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": 1.6,
+     "keys": [
+      {
+       "at": 1.6,
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": 1.0,
+     "keys": [
+      {
+       "at": 1.0,
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 960,
+     "y": 786,
+     "r": 7,
+     "rings": false,
+     "at": 2.0,
+     "keys": [
+      {
+       "at": 2.0,
+       "dur": 1.1,
+       "x": 960,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "But add them up. Say forty dollars a day leaks out. That's twelve hundred dollars a month.",
+   "caption": "But add them up. Say **$40 a day** leaks out. That's **$1,200 a month.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket",
+     "opacity": 0.35
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 717.5,
+     "w": 300,
+     "th": 107.0,
+     "alpha": 0.0
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 663.0,
+     "w": 340.2142857142858,
+     "th": 7,
+     "alpha": 0.36000000000000004
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 16,
+     "rings": false,
+     "alpha": 0.4
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 16,
+     "rings": false,
+     "alpha": 0.4
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 16,
+     "rings": false,
+     "alpha": 0.4
+    },
+    {
+     "id": "leak",
+     "type": "number",
+     "x": 960,
+     "y": 300,
+     "size": 120,
+     "value": 40,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/day",
+     "label": "LEAKING",
+     "at": "w:$40",
+     "count_dur": 0.8,
+     "keys": [
+      {
+       "at": "w:$1200",
+       "dur": 1.4,
+       "value": 1200,
+       "suffix": "/mo"
+      }
+     ]
+    },
+    {
+     "type": "title",
+     "text": "Example numbers. Yours will differ.",
+     "x": 960,
+     "y": 400,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:$1200"
+    }
+   ]
+  },
+  {
+   "line": "Most people's fix? Work more hours. Pour in more water. The holes just get bigger.",
+   "caption": "Most people's fix? Work **more hours.** Pour in more water. The holes just get **bigger.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 400,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 717.5,
+     "w": 300,
+     "th": 107.0,
+     "alpha": 0.0,
+     "keys": [
+      {
+       "at": "w:Pour",
+       "dur": 1.0,
+       "y": 600.5,
+       "w": 300,
+       "th": 341.0
+      },
+      {
+       "at": "w:bigger.",
+       "dur": 1.5,
+       "y": 698.0,
+       "w": 300,
+       "th": 146.0
+      }
+     ]
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 663.0,
+     "w": 340.2142857142858,
+     "th": 7,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:Pour",
+       "dur": 1.0,
+       "y": 429.0,
+       "w": 412.64285714285734,
+       "th": 7
+      },
+      {
+       "at": "w:bigger.",
+       "dur": 1.5,
+       "y": 624.0,
+       "w": 352.2857142857142,
+       "th": 7
+      }
+     ]
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 16,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:bigger.",
+       "dur": 0.6,
+       "r": 26
+      }
+     ]
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 16,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:bigger.",
+       "dur": 0.6,
+       "r": 26
+      }
+     ]
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 16,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:bigger.",
+       "dur": 0.6,
+       "r": 26
+      }
+     ]
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 400,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.1,
+     "keys": [
+      {
+       "at": "w:Work",
+       "dur": 0.4,
+       "pose_l": 120,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "type": "clock",
+     "x": 400,
+     "y": 430,
+     "r": 60,
+     "speed": 6,
+     "at": "w:hours."
+    },
+    {
+     "type": "arrow",
+     "from": [
+      960,
+      150
+     ],
+     "to": [
+      960,
+      300
+     ],
+     "w": 3,
+     "at": "w:Pour",
+     "draw_dur": 0.6
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:bigger.",
+     "keys": [
+      {
+       "at": "w:bigger.",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 626,
+     "r": 7,
+     "rings": false,
+     "at": "w:holes",
+     "keys": [
+      {
+       "at": "w:holes",
+       "dur": 1.1,
+       "x": 700.2380952380952,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:bigger.",
+     "keys": [
+      {
+       "at": "w:bigger.",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 546,
+     "r": 7,
+     "rings": false,
+     "at": "w:get",
+     "keys": [
+      {
+       "at": "w:get",
+       "dur": 1.1,
+       "x": 1232.142857142857,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    },
+    {
+     "type": "dot",
+     "x": 960,
+     "y": 786,
+     "r": 7,
+     "rings": false,
+     "at": "w:bigger.",
+     "keys": [
+      {
+       "at": "w:bigger.",
+       "dur": 1.1,
+       "x": 960,
+       "y": 850,
+       "alpha": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Here's the move nobody wants to hear. Patch the holes before you pour.",
+   "caption": "Here's the move nobody wants to hear. **Patch the holes** before you pour.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 698.0,
+     "w": 300,
+     "th": 146.0,
+     "alpha": 0.0
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 624.0,
+     "w": 352.2857142857142,
+     "th": 7,
+     "alpha": 0.9
+    },
+    {
+     "id": "h_food",
+     "type": "dot",
+     "x": 770.2380952380952,
+     "y": 620,
+     "r": 26,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:Patch",
+       "dur": 0.6,
+       "r": 0.1
+      }
+     ]
+    },
+    {
+     "id": "h_subs",
+     "type": "dot",
+     "x": 1162.142857142857,
+     "y": 540,
+     "r": 26,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:holes",
+       "dur": 0.6,
+       "r": 0.1
+      }
+     ]
+    },
+    {
+     "id": "h_five",
+     "type": "dot",
+     "x": 960,
+     "y": 780,
+     "r": 26,
+     "rings": false,
+     "keys": [
+      {
+       "at": "w:before",
+       "dur": 0.6,
+       "r": 0.1
+      }
+     ]
+    },
+    {
+     "type": "hero",
+     "text": "**Patch** first",
+     "x": 960,
+     "y": 200,
+     "size": 70,
+     "at": "w:Patch"
+    }
+   ]
+  },
+  {
+   "line": "Pick the biggest leak. Cancel it, cap it, or give it a budget.",
+   "caption": "Pick the **biggest** leak. **Cancel** it, **cap** it, or give it a **budget.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "xbox",
+     "x": 560,
+     "y": 470,
+     "w": 300,
+     "h": 90,
+     "label": "Cancel it",
+     "crossed": 0,
+     "at": "w:Cancel"
+    },
+    {
+     "type": "xbox",
+     "x": 960,
+     "y": 470,
+     "w": 300,
+     "h": 90,
+     "label": "Cap it",
+     "crossed": 0,
+     "at": "w:cap"
+    },
+    {
+     "type": "xbox",
+     "x": 1360,
+     "y": 470,
+     "w": 300,
+     "h": 90,
+     "label": "Budget it",
+     "crossed": 0,
+     "at": "w:budget."
+    },
+    {
+     "type": "pill",
+     "text": "biggest leak first",
+     "x": 960,
+     "y": 300,
+     "size": 22,
+     "invert": true,
+     "at": "w:biggest"
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 170,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:Cancel",
+       "dur": 0.4,
+       "pose_l": 120
+      },
+      {
+       "at": "w:budget.",
+       "dur": 0.4,
+       "pose_r": 120
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Then set an automatic transfer on payday, so some water hits a second bucket first. That's paying yourself first.",
+   "caption": "Then set an **automatic transfer** on payday, so some water hits a **second bucket** first. That's **paying yourself first.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    },
+    {
+     "type": "glow",
+     "x": 1500,
+     "y": 600,
+     "r": 380,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket",
+     "at": 0,
+     "draw_dur": 0.6
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 668.75,
+     "w": 300,
+     "th": 204.5,
+     "alpha": 0.0,
+     "at": 0
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 565.5,
+     "w": 370.39285714285734,
+     "th": 7,
+     "alpha": 0.9,
+     "at": 0
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       1339.0,
+       486.0
+      ],
+      [
+       1384.5,
+       780
+      ],
+      [
+       1615.5,
+       780
+      ],
+      [
+       1661.0,
+       486.0
+      ]
+     ],
+     "w": 4,
+     "id": "b2",
+     "at": "w:second",
+     "draw_dur": 0.8
+    },
+    {
+     "id": "b2fill",
+     "type": "bar",
+     "x": 1500,
+     "y": 700,
+     "w": 240,
+     "th": 7,
+     "at": "w:first.",
+     "fade": 1.0
+    },
+    {
+     "type": "arrow",
+     "from": [
+      1080,
+      230
+     ],
+     "to": [
+      1310,
+      470
+     ],
+     "w": 3,
+     "at": "w:transfer",
+     "draw_dur": 0.8
+    },
+    {
+     "type": "pill",
+     "text": "auto-transfer on payday",
+     "x": 1230,
+     "y": 300,
+     "size": 20,
+     "at": "w:automatic"
+    },
+    {
+     "type": "pill",
+     "text": "Savings",
+     "x": 1500,
+     "y": 810,
+     "size": 20,
+     "at": "w:second",
+     "invert": true
+    },
+    {
+     "type": "title",
+     "text": "pay yourself first",
+     "x": 1500,
+     "y": 420,
+     "size": 20,
+     "at": "w:paying"
+    }
+   ]
+  },
+  {
+   "line": "Same paycheck. Fewer holes. And for once, the bucket actually stays full.",
+   "caption": "Same paycheck. **Fewer holes.** And for once, the bucket actually **stays full.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 560,
+     "i": 0.5
+    },
+    {
+     "type": "glow",
+     "x": 420,
+     "y": 680,
+     "r": 380,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 420,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 668.75,
+     "w": 300,
+     "th": 204.5,
+     "alpha": 0.0,
+     "keys": [
+      {
+       "at": "w:stays",
+       "dur": 1.2,
+       "y": 590.75,
+       "w": 300,
+       "th": 360.5
+      }
+     ]
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 565.5,
+     "w": 370.39285714285734,
+     "th": 7,
+     "alpha": 0.9,
+     "keys": [
+      {
+       "at": "w:stays",
+       "dur": 1.2,
+       "y": 409.5,
+       "w": 418.67857142857156,
+       "th": 7
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 420,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:stays",
+       "dur": 0.6,
+       "state": "blue",
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "no leaks",
+     "x": 960,
+     "y": 250,
+     "size": 20,
+     "at": "w:Fewer"
+    }
+   ]
+  },
+  {
+   "line": "Patch the bucket first. Then fill it. Follow for more money moves.",
+   "caption": "Patch the bucket first. Then fill it. Follow for more money moves.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 600,
+     "r": 500,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       730.0,
+       360.0
+      ],
+      [
+       795.0,
+       780
+      ],
+      [
+       1125.0,
+       780
+      ],
+      [
+       1190.0,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "id": "bucket"
+    },
+    {
+     "id": "wfill",
+     "type": "bar",
+     "x": 960,
+     "y": 590.75,
+     "w": 300,
+     "th": 360.5,
+     "alpha": 0.0
+    },
+    {
+     "id": "wsurf",
+     "type": "bar",
+     "x": 960,
+     "y": 409.5,
+     "w": 418.67857142857156,
+     "th": 7,
+     "alpha": 0.9
+    },
+    {
+     "type": "hero",
+     "text": "Patch **first.** Then fill.",
+     "x": 960,
+     "y": 200,
+     "size": 76,
+     "at": "w:Patch"
+    }
+   ]
+  }
+ ]
+}
