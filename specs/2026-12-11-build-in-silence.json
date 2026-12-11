@@ -1,0 +1,2067 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Building In Silence",
+ "topic": "Nobody claps for the guy building in silence. Until the building's done. | world: blocks stack + crowd",
+ "beat": "signature",
+ "seed": 171,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Nobody claps for the foundation \ud83e\uddf1 What block are you building right now? \ud83d\udc47\n#wealthmath #financetok #personalfinance #mindset #buildinsilence #moneytips #genz",
+ "scenes": [
+  {
+   "line": "Nobody claps for the guy building in silence. Until the building is done.",
+   "caption": "Nobody **claps** for the guy building in **silence.** Until the building is **done.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.6
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8,
+     "at": "w:claps"
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8,
+     "at": "w:claps"
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8,
+     "at": "w:claps"
+    },
+    {
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84,
+     "at": "w:building",
+     "dashed": true
+    },
+    {
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84,
+     "at": "w:building",
+     "dashed": true
+    },
+    {
+     "type": "card",
+     "x": 1300,
+     "y": 594.0,
+     "w": 360,
+     "h": 84,
+     "at": "w:building",
+     "dashed": true
+    },
+    {
+     "type": "pill",
+     "text": "( silence )",
+     "x": 330,
+     "y": 560,
+     "size": 20,
+     "at": "w:silence."
+    },
+    {
+     "type": "title",
+     "text": "building in silence",
+     "x": 960,
+     "y": 110,
+     "size": 28,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "line": "At nineteen, he stays in on Friday. Everyone else is out. He's working on something nobody can see yet.",
+   "caption": "At **19,** he stays in on **Friday.** Everyone else is out. He's working on something nobody can **see** yet.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 330,
+     "w0": 200,
+     "w1": 520,
+     "y1": 820,
+     "i": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:working",
+       "dur": 0.5,
+       "pose_r": 90
+      }
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "type": "pill",
+     "text": "Friday night",
+     "x": 330,
+     "y": 560,
+     "size": 20,
+     "at": "w:Everyone"
+    },
+    {
+     "type": "number",
+     "x": 920,
+     "y": 360,
+     "size": 100,
+     "value": 19,
+     "label": "AGE",
+     "at": "w:19,"
+    },
+    {
+     "type": "title",
+     "text": "?",
+     "x": 1300,
+     "y": 700,
+     "size": 60,
+     "at": "w:see"
+    }
+   ]
+  },
+  {
+   "line": "Block one. He saves his first thousand dollars. Nobody notices.",
+   "caption": "Block **one.** He saves his first **$1,000.** Nobody notices.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:saves",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84,
+     "at": "w:one."
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont",
+     "at": "w:one."
+    },
+    {
+     "type": "pill",
+     "text": "...",
+     "x": 330,
+     "y": 580,
+     "size": 20,
+     "at": "w:Nobody"
+    }
+   ]
+  },
+  {
+   "line": "Block two. He learns a skill people actually pay for. Still, nothing.",
+   "caption": "Block **two.** He learns a **skill** people actually pay for. Still, nothing.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:learns",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84,
+     "at": "w:two."
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont",
+     "at": "w:two."
+    }
+   ]
+  },
+  {
+   "line": "Meanwhile, the crowd has opinions. You're boring. You're cheap. Come out, bro.",
+   "caption": "Meanwhile, the crowd has **opinions.** You're boring. You're cheap. Come out, bro.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 330,
+     "w0": 200,
+     "w1": 520,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.3
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "type": "pill",
+     "text": "you're boring",
+     "x": 180,
+     "y": 560,
+     "size": 20,
+     "at": "w:boring."
+    },
+    {
+     "type": "pill",
+     "text": "you're cheap",
+     "x": 420,
+     "y": 490,
+     "size": 20,
+     "at": "w:cheap."
+    },
+    {
+     "type": "pill",
+     "text": "come out bro",
+     "x": 330,
+     "y": 420,
+     "size": 20,
+     "invert": true,
+     "at": "w:Come"
+    }
+   ]
+  },
+  {
+   "line": "Block three. He puts money into an index fund every month, even when it's small.",
+   "caption": "Block **three.** He puts money into an **index fund** every month, even when it's small.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:puts",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk2",
+     "type": "card",
+     "x": 1300,
+     "y": 594.0,
+     "w": 360,
+     "h": 84,
+     "at": "w:three."
+    },
+    {
+     "id": "bl2",
+     "type": "title",
+     "text": "Monthly investing",
+     "x": 1300,
+     "y": 594.0,
+     "size": 20,
+     "font": "mont",
+     "at": "w:three."
+    },
+    {
+     "type": "title",
+     "text": "No returns guaranteed. Not financial advice.",
+     "x": 1300,
+     "y": 400,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:index"
+    }
+   ]
+  },
+  {
+   "line": "Block four. A side income. A couple hundred a month, then more.",
+   "caption": "Block **four.** A **side income.** A couple hundred a month, then more.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:side",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk2",
+     "type": "card",
+     "x": 1300,
+     "y": 594.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl2",
+     "type": "title",
+     "text": "Monthly investing",
+     "x": 1300,
+     "y": 594.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk3",
+     "type": "card",
+     "x": 1300,
+     "y": 504.0,
+     "w": 360,
+     "h": 84,
+     "at": "w:four."
+    },
+    {
+     "id": "bl3",
+     "type": "title",
+     "text": "Side income",
+     "x": 1300,
+     "y": 504.0,
+     "size": 20,
+     "font": "mont",
+     "at": "w:four."
+    },
+    {
+     "type": "pill",
+     "text": "+$200/mo  ->  more",
+     "x": 1300,
+     "y": 360,
+     "size": 20,
+     "at": "w:couple"
+    }
+   ]
+  },
+  {
+   "line": "Here's what nobody tells you. For years, it looks like nothing is happening.",
+   "caption": "Here's what nobody tells you. For **years,** it looks like **nothing** is happening.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk2",
+     "type": "card",
+     "x": 1300,
+     "y": 594.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl2",
+     "type": "title",
+     "text": "Monthly investing",
+     "x": 1300,
+     "y": 594.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk3",
+     "type": "card",
+     "x": 1300,
+     "y": 504.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl3",
+     "type": "title",
+     "text": "Side income",
+     "x": 1300,
+     "y": 504.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "yrs",
+     "type": "number",
+     "x": 600,
+     "y": 300,
+     "size": 100,
+     "value": 1,
+     "prefix": "Year ",
+     "label": "STILL NO APPLAUSE",
+     "at": "w:years,",
+     "keys": [
+      {
+       "at": "w:looks",
+       "dur": 2.2,
+       "value": 4
+      }
+     ]
+    },
+    {
+     "type": "clock",
+     "x": 920,
+     "y": 470,
+     "r": 56,
+     "speed": 5,
+     "at": "w:years,"
+    }
+   ]
+  },
+  {
+   "line": "Because the foundation is the slow part. It's the part nobody sees, and the part everything stands on.",
+   "caption": "Because the **foundation** is the slow part. It's the part nobody sees, and the part **everything** stands on.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk2",
+     "type": "card",
+     "x": 1300,
+     "y": 594.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl2",
+     "type": "title",
+     "text": "Monthly investing",
+     "x": 1300,
+     "y": 594.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk3",
+     "type": "card",
+     "x": 1300,
+     "y": 504.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl3",
+     "type": "title",
+     "text": "Side income",
+     "x": 1300,
+     "y": 504.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       1080.0,
+       816
+      ],
+      [
+       1080.0,
+       456
+      ]
+     ],
+     "w": 3,
+     "at": "w:foundation",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "pill",
+     "text": "the foundation",
+     "x": 1300,
+     "y": 410,
+     "size": 20,
+     "invert": true,
+     "at": "w:foundation"
+    }
+   ]
+  },
+  {
+   "line": "Then one day, the building shows up all at once.",
+   "caption": "Then one day, the building shows up **all at once.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:once.",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk2",
+     "type": "card",
+     "x": 1300,
+     "y": 594.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl2",
+     "type": "title",
+     "text": "Monthly investing",
+     "x": 1300,
+     "y": 594.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk3",
+     "type": "card",
+     "x": 1300,
+     "y": 504.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl3",
+     "type": "title",
+     "text": "Side income",
+     "x": 1300,
+     "y": 504.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk4",
+     "type": "card",
+     "x": 1300,
+     "y": 414.0,
+     "w": 360,
+     "h": 84,
+     "at": "w:building"
+    },
+    {
+     "id": "bl4",
+     "type": "title",
+     "text": "Emergency fund",
+     "x": 1300,
+     "y": 414.0,
+     "size": 20,
+     "font": "mont",
+     "at": "w:building"
+    },
+    {
+     "id": "blk5",
+     "type": "card",
+     "x": 1300,
+     "y": 324.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl5",
+     "type": "title",
+     "text": "Real income",
+     "x": 1300,
+     "y": 324.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "type": "house",
+     "x": 1300,
+     "y": 276,
+     "w": 200,
+     "lit": 0,
+     "at": "w:shows",
+     "keys": [
+      {
+       "at": "w:once.",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "And suddenly the same crowd is clapping. Asking how he got so lucky. Asking if he can show them how.",
+   "caption": "And suddenly the same crowd is **clapping.** Asking how he got so **lucky.** Asking if he can show them how.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 330,
+     "w0": 200,
+     "w1": 520,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 150,
+     "pose_r": 150,
+     "state": "dim"
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 8,
+     "pose_r": 8,
+     "keys": [
+      {
+       "at": "w:clapping.",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 8,
+     "pose_r": 8,
+     "keys": [
+      {
+       "at": "w:clapping.",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 8,
+     "pose_r": 8,
+     "keys": [
+      {
+       "at": "w:clapping.",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk2",
+     "type": "card",
+     "x": 1300,
+     "y": 594.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl2",
+     "type": "title",
+     "text": "Monthly investing",
+     "x": 1300,
+     "y": 594.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk3",
+     "type": "card",
+     "x": 1300,
+     "y": 504.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl3",
+     "type": "title",
+     "text": "Side income",
+     "x": 1300,
+     "y": 504.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk4",
+     "type": "card",
+     "x": 1300,
+     "y": 414.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl4",
+     "type": "title",
+     "text": "Emergency fund",
+     "x": 1300,
+     "y": 414.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk5",
+     "type": "card",
+     "x": 1300,
+     "y": 324.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl5",
+     "type": "title",
+     "text": "Real income",
+     "x": 1300,
+     "y": 324.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "type": "house",
+     "x": 1300,
+     "y": 276,
+     "w": 200,
+     "lit": 1
+    },
+    {
+     "type": "pill",
+     "text": "how'd you get so lucky??",
+     "x": 330,
+     "y": 500,
+     "size": 20,
+     "at": "w:Asking"
+    }
+   ]
+  },
+  {
+   "line": "It wasn't luck. It was years of blocks nobody clapped for.",
+   "caption": "It wasn't **luck.** It was years of blocks nobody **clapped** for.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 330,
+     "w0": 200,
+     "w1": 520,
+     "y1": 820,
+     "i": 0.2
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 160,
+     "w1": 420,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "glow",
+     "x": 920,
+     "y": 680,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 920,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       80,
+       820
+      ],
+      [
+       1840,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 920,
+     "y": 820,
+     "h": 200,
+     "pose_l": 150,
+     "pose_r": 150,
+     "keys": [
+      {
+       "at": "w:luck.",
+       "dur": 0.6,
+       "state": "blue"
+      }
+     ]
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 180,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 330,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 480,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 8,
+     "pose_r": 8
+    },
+    {
+     "id": "blk0",
+     "type": "card",
+     "x": 1300,
+     "y": 774.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl0",
+     "type": "title",
+     "text": "First $1,000 saved",
+     "x": 1300,
+     "y": 774.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk1",
+     "type": "card",
+     "x": 1300,
+     "y": 684.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl1",
+     "type": "title",
+     "text": "A paid skill",
+     "x": 1300,
+     "y": 684.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk2",
+     "type": "card",
+     "x": 1300,
+     "y": 594.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl2",
+     "type": "title",
+     "text": "Monthly investing",
+     "x": 1300,
+     "y": 594.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk3",
+     "type": "card",
+     "x": 1300,
+     "y": 504.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl3",
+     "type": "title",
+     "text": "Side income",
+     "x": 1300,
+     "y": 504.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk4",
+     "type": "card",
+     "x": 1300,
+     "y": 414.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl4",
+     "type": "title",
+     "text": "Emergency fund",
+     "x": 1300,
+     "y": 414.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "id": "blk5",
+     "type": "card",
+     "x": 1300,
+     "y": 324.0,
+     "w": 360,
+     "h": 84
+    },
+    {
+     "id": "bl5",
+     "type": "title",
+     "text": "Real income",
+     "x": 1300,
+     "y": 324.0,
+     "size": 20,
+     "font": "mont"
+    },
+    {
+     "type": "house",
+     "x": 1300,
+     "y": 276,
+     "w": 200,
+     "lit": 1
+    },
+    {
+     "type": "xbox",
+     "x": 920,
+     "y": 330,
+     "w": 220,
+     "h": 70,
+     "label": "Luck",
+     "crossed": 0,
+     "at": "w:wasn't",
+     "keys": [
+      {
+       "at": "w:luck.",
+       "dur": 0.5,
+       "crossed": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Build in silence. Let the building do the talking. Follow for more money moves.",
+   "caption": "Build in silence. Let the building do the talking. Follow for more money moves.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 680,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 340,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "state": "blue",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "pose_l": 150,
+     "pose_r": 150,
+     "at": 0.2
+    },
+    {
+     "type": "hero",
+     "text": "Build in **silence.**",
+     "x": 960,
+     "y": 330,
+     "size": 88,
+     "at": "w:Build"
+    }
+   ]
+  }
+ ]
+}
