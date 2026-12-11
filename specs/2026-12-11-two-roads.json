@@ -1,0 +1,1448 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Two Roads at 18",
+ "topic": "Two roads at 18: the car payment or the quiet one. | world: split floor / fork",
+ "beat": "signature",
+ "seed": 143,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Two roads at 18. Only one of them pays you back \ud83d\ude97\ud83d\udcb8 Which road are you on right now? \ud83d\udc47\n#wealthmath #financetok #personalfinance #carpayment #moneytips #investing #genz",
+ "scenes": [
+  {
+   "line": "At eighteen, the road splits in two. One road has a car payment. The other one is quiet.",
+   "caption": "At **18,** the road splits in two. One road has a **car payment.** The other one is **quiet.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 600,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "type": "line",
+     "pts": [
+      [
+       960,
+       860
+      ],
+      [
+       960,
+       640
+      ]
+     ],
+     "w": 4,
+     "at": 0,
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       960,
+       640
+      ],
+      [
+       520,
+       360
+      ]
+     ],
+     "dashed": true,
+     "w": 2.4,
+     "opacity": 0.7,
+     "at": "w:splits",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       960,
+       640
+      ],
+      [
+       1400,
+       360
+      ]
+     ],
+     "dashed": true,
+     "w": 2.4,
+     "opacity": 0.7,
+     "at": "w:splits",
+     "draw_dur": 1.0
+    },
+    {
+     "type": "dot",
+     "x": 960,
+     "y": 860,
+     "r": 14,
+     "at": 0.1,
+     "keys": [
+      {
+       "at": "w:road",
+       "dur": 1.2,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "Age 18",
+     "x": 1080,
+     "y": 700,
+     "size": 18,
+     "at": "w:18,"
+    },
+    {
+     "type": "xbox",
+     "x": 520,
+     "y": 300,
+     "w": 300,
+     "h": 70,
+     "label": "Car payment",
+     "crossed": 0,
+     "at": "w:car"
+    },
+    {
+     "type": "xbox",
+     "x": 1400,
+     "y": 300,
+     "w": 300,
+     "h": 70,
+     "label": "The quiet one",
+     "crossed": 0,
+     "at": "w:quiet."
+    },
+    {
+     "type": "title",
+     "text": "two roads",
+     "x": 960,
+     "y": 110,
+     "size": 28,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "line": "Same age. Same job. Same five hundred bucks left over every month.",
+   "caption": "Same age. Same job. Same **$500** left over every month.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "split",
+     "type": "line",
+     "pts": [
+      [
+       960,
+       470
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.25,
+     "at": 0.2
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:age."
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:job."
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 500,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "x": 560,
+     "y": 300,
+     "size": 90,
+     "at": "w:$500",
+     "count_dur": 0.8
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 500,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "x": 1360,
+     "y": 300,
+     "size": 90,
+     "at": "w:$500",
+     "count_dur": 0.8
+    }
+   ]
+  },
+  {
+   "line": "Road one looks amazing. New ride, fresh rims, and everybody's hyped.",
+   "caption": "Road one looks **amazing.** New ride, fresh rims, and everybody's **hyped.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "split",
+     "type": "line",
+     "pts": [
+      [
+       960,
+       470
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.25
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:amazing.",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 500,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "x": 560,
+     "y": 300,
+     "size": 90,
+     "alpha": 0.35
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 500,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "x": 1360,
+     "y": 300,
+     "size": 90,
+     "alpha": 0.25
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "New ride",
+     "x": 330,
+     "y": 560,
+     "size": 20,
+     "at": "w:ride,"
+    },
+    {
+     "id": "p2",
+     "type": "pill",
+     "text": "Fresh rims",
+     "x": 790,
+     "y": 500,
+     "size": 20,
+     "at": "w:rims,"
+    },
+    {
+     "id": "p3",
+     "type": "pill",
+     "text": "lookin good bro",
+     "x": 560,
+     "y": 450,
+     "size": 18,
+     "at": "w:hyped."
+    }
+   ]
+  },
+  {
+   "line": "Then the bill shows up. Five hundred forty two dollars a month. That's the average used car payment right now.",
+   "caption": "Then the **bill** shows up. **$542** a month. That's the average **used car** payment right now.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "split",
+     "type": "line",
+     "pts": [
+      [
+       960,
+       470
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.25
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:bill",
+       "dur": 0.5,
+       "pose_l": 10,
+       "pose_r": 10
+      }
+     ]
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 542,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "x": 560,
+     "y": 300,
+     "size": 100,
+     "keys": [
+      {
+       "at": "w:$542",
+       "dur": 0.6,
+       "alpha": 1.0
+      }
+     ],
+     "count_at": 0,
+     "count_dur": 0.1
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 500,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "x": 1360,
+     "y": 300,
+     "size": 90,
+     "alpha": 0.25
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "New ride",
+     "x": 330,
+     "y": 560,
+     "size": 20,
+     "alpha": 0.35
+    },
+    {
+     "id": "p2",
+     "type": "pill",
+     "text": "Fresh rims",
+     "x": 790,
+     "y": 500,
+     "size": 20,
+     "alpha": 0.35
+    },
+    {
+     "type": "title",
+     "text": "Avg used-car payment, Experian Q2 2026",
+     "x": 560,
+     "y": 390,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:average"
+    }
+   ]
+  },
+  {
+   "line": "For almost six years. That's over thirty six thousand dollars, for a car that's worth less every damn day.",
+   "caption": "For almost **6 years.** That's over **$36,000,** for a car that's worth less every d*mn day.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "split",
+     "type": "line",
+     "pts": [
+      [
+       960,
+       470
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.25
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 36856,
+     "from": 542,
+     "prefix": "$",
+     "label": "TOTAL PAID",
+     "x": 560,
+     "y": 300,
+     "size": 100,
+     "count_at": 1.6,
+     "count_dur": 1.6
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 500,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "x": 1360,
+     "y": 300,
+     "size": 90,
+     "alpha": 0.25
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "68 payments",
+     "x": 560,
+     "y": 470,
+     "size": 20,
+     "at": "w:years."
+    },
+    {
+     "id": "p2",
+     "type": "pill",
+     "text": "Car value: dropping",
+     "x": 560,
+     "y": 540,
+     "size": 18,
+     "at": "w:worth"
+    },
+    {
+     "type": "title",
+     "text": "$542 x 68 months (avg used-car loan term)",
+     "x": 560,
+     "y": 390,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:$36000"
+    }
+   ]
+  },
+  {
+   "line": "Road two is boring as hell. A cheap used car, paid in cash. Nobody claps.",
+   "caption": "Road two is **boring** as h*ll. A cheap used car, paid in **cash.** Nobody claps.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "split",
+     "type": "line",
+     "pts": [
+      [
+       960,
+       470
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.25
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit"
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 36856,
+     "prefix": "$",
+     "label": "TOTAL PAID",
+     "x": 560,
+     "y": 300,
+     "size": 100,
+     "alpha": 0.3
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 500,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "LEFT OVER",
+     "x": 1360,
+     "y": 300,
+     "size": 90
+    },
+    {
+     "id": "q1",
+     "type": "pill",
+     "text": "Paid in cash",
+     "x": 1360,
+     "y": 470,
+     "size": 20,
+     "at": "w:cash."
+    },
+    {
+     "id": "q2",
+     "type": "title",
+     "text": "( silence )",
+     "x": 1360,
+     "y": 540,
+     "size": 18,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:Nobody"
+    }
+   ]
+  },
+  {
+   "line": "But that same five hundred goes into an index fund. Every single month.",
+   "caption": "But that same **$500** goes into an **index fund.** Every single month.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "split",
+     "type": "line",
+     "pts": [
+      [
+       960,
+       470
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.25
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:index",
+       "dur": 0.5,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 36856,
+     "prefix": "$",
+     "label": "TOTAL PAID",
+     "x": 560,
+     "y": 300,
+     "size": 100,
+     "alpha": 0.3
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 500,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "INVESTED",
+     "x": 1360,
+     "y": 300,
+     "size": 90
+    },
+    {
+     "id": "q1",
+     "type": "pill",
+     "text": "Index fund",
+     "x": 1360,
+     "y": 470,
+     "size": 20,
+     "at": "w:index"
+    },
+    {
+     "id": "grow",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1500,
+     "x1": 1760,
+     "y": 820,
+     "h": 200,
+     "w": 4,
+     "at": "w:Every",
+     "draw_dur": 1.4
+    }
+   ]
+  },
+  {
+   "line": "Here's what nobody tells you. Six years later, road two has about forty four thousand dollars.",
+   "caption": "Here's what nobody tells you. **6 years later,** road two has about **$44,000.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "type": "pill",
+     "text": "6 years later",
+     "x": 960,
+     "y": 95,
+     "at": "w:years"
+    },
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 560,
+     "y": 480,
+     "w": 600,
+     "h": 560,
+     "active": false,
+     "at": 0.2
+    },
+    {
+     "id": "cR",
+     "type": "card",
+     "x": 1360,
+     "y": 480,
+     "w": 600,
+     "h": 560,
+     "at": "w:road"
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "Road one",
+     "x": 560,
+     "y": 250,
+     "size": 26,
+     "alpha": 0.45,
+     "at": 0.3
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "Road two",
+     "x": 1360,
+     "y": 250,
+     "size": 26,
+     "at": "w:road"
+    },
+    {
+     "id": "cnL",
+     "type": "number",
+     "value": 0,
+     "prefix": "$",
+     "label": "INVESTED",
+     "x": 560,
+     "y": 370,
+     "size": 90,
+     "alpha": 0.45
+    },
+    {
+     "id": "cnR",
+     "type": "number",
+     "value": 44580,
+     "from": 0,
+     "prefix": "$",
+     "label": "INVESTED",
+     "x": 1360,
+     "y": 370,
+     "size": 90,
+     "at": "w:about",
+     "count_dur": 1.4
+    },
+    {
+     "id": "fL",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 560,
+     "y": 720,
+     "h": 160,
+     "pose_l": 5,
+     "pose_r": 5,
+     "at": 0.3
+    },
+    {
+     "id": "fR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 720,
+     "h": 160,
+     "pose_l": 140,
+     "pose_r": 140,
+     "at": "w:about"
+    },
+    {
+     "type": "title",
+     "text": "$500/mo for 6 yrs  \u2022  assumes ~7%/yr  \u2022  not guaranteed",
+     "x": 1360,
+     "y": 450,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:about"
+    }
+   ]
+  },
+  {
+   "line": "Road one has an old car, and probably another shitty payment lined up.",
+   "caption": "Road one has an **old car,** and probably another sh*tty **payment** lined up.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 560,
+     "y": 480,
+     "w": 600,
+     "h": 560,
+     "active": true
+    },
+    {
+     "id": "cR",
+     "type": "card",
+     "x": 1360,
+     "y": 480,
+     "w": 600,
+     "h": 560,
+     "active": false
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "Road one",
+     "x": 560,
+     "y": 250,
+     "size": 26
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "Road two",
+     "x": 1360,
+     "y": 250,
+     "size": 26,
+     "alpha": 0.45
+    },
+    {
+     "id": "cnL",
+     "type": "number",
+     "value": 0,
+     "prefix": "$",
+     "label": "INVESTED",
+     "x": 560,
+     "y": 370,
+     "size": 90
+    },
+    {
+     "id": "cnR",
+     "type": "number",
+     "value": 44580,
+     "prefix": "$",
+     "label": "INVESTED",
+     "x": 1360,
+     "y": 370,
+     "size": 90,
+     "alpha": 0.45
+    },
+    {
+     "id": "fL",
+     "type": "figure",
+     "kind": "suit",
+     "state": "lit",
+     "x": 560,
+     "y": 720,
+     "h": 160,
+     "pose_l": 5,
+     "pose_r": 5
+    },
+    {
+     "id": "fR",
+     "type": "figure",
+     "kind": "suit",
+     "state": "dim",
+     "x": 1360,
+     "y": 720,
+     "h": 160,
+     "pose_l": 140,
+     "pose_r": 140
+    },
+    {
+     "type": "pill",
+     "text": "Old car",
+     "x": 560,
+     "y": 460,
+     "size": 20,
+     "at": "w:old"
+    },
+    {
+     "type": "pill",
+     "text": "Next payment: $542/mo",
+     "x": 560,
+     "y": 530,
+     "size": 18,
+     "at": "w:payment"
+    }
+   ]
+  },
+  {
+   "line": "Now road two stops adding. Not one more dollar. By thirty, it's around sixty seven thousand. Just sitting there, growing.",
+   "caption": "Now road two **stops** adding. Not one more dollar. By **30,** it's around **$67,000.** Just sitting there, growing.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 1200,
+     "y": 600,
+     "r": 600,
+     "i": 0.5
+    }
+   ],
+   "elements": [
+    {
+     "id": "base",
+     "type": "line",
+     "pts": [
+      [
+       300,
+       820
+      ],
+      [
+       1700,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "big",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 300,
+     "x1": 1500,
+     "y": 820,
+     "h": 520,
+     "w": 4,
+     "at": "w:dollar.",
+     "draw_dur": 3.0
+    },
+    {
+     "id": "cnR",
+     "type": "number",
+     "value": 44580,
+     "prefix": "$",
+     "label": "AGE 30  \u2022  NO NEW MONEY",
+     "x": 760,
+     "y": 300,
+     "size": 100,
+     "keys": [
+      {
+       "at": "w:30,",
+       "dur": 1.8,
+       "value": 67767
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "Age 24",
+     "x": 300,
+     "y": 780,
+     "size": 18,
+     "at": "w:stops"
+    },
+    {
+     "type": "pill",
+     "text": "Age 30",
+     "x": 1500,
+     "y": 260,
+     "size": 18,
+     "at": "w:30,"
+    },
+    {
+     "id": "fR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1500,
+     "y": 820,
+     "h": 170,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:sitting"
+    },
+    {
+     "type": "title",
+     "text": "Assumes ~7%/yr average return. Not guaranteed.",
+     "x": 760,
+     "y": 380,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:30,"
+    }
+   ]
+  },
+  {
+   "line": "Same paycheck. Same city. The only difference was which road felt good at eighteen.",
+   "caption": "Same paycheck. Same city. The only difference was which road felt **good** at **18.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 680,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       160,
+       820
+      ],
+      [
+       1760,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "split",
+     "type": "line",
+     "pts": [
+      [
+       960,
+       470
+      ],
+      [
+       960,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.25,
+     "at": 0.1
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim",
+     "at": 0.2
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:difference",
+       "dur": 0.6,
+       "state": "blue",
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "Payments",
+     "x": 560,
+     "y": 400,
+     "size": 20,
+     "at": "w:only",
+     "alpha": 0.5
+    },
+    {
+     "type": "pill",
+     "text": "$67K growing",
+     "x": 1360,
+     "y": 400,
+     "size": 20,
+     "at": "w:difference"
+    }
+   ]
+  },
+  {
+   "line": "The quiet road isn't boring. It's the one that pays you back. Pick the quiet one. Follow for more money moves.",
+   "caption": "The quiet road isn't boring. It's the one that **pays you back.** Pick the quiet one. Follow for more money moves.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 680,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "state": "blue",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "pose_l": 150,
+     "pose_r": 150,
+     "at": 0.2
+    },
+    {
+     "type": "hero",
+     "text": "Pick the **quiet** one.",
+     "x": 960,
+     "y": 330,
+     "size": 84,
+     "at": "w:Pick"
+    }
+   ]
+  }
+ ]
+}
