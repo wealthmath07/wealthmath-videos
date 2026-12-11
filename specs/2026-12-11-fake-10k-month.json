@@ -1,0 +1,1362 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The Fake $10K Month",
+ "topic": "the fake $10,000 month (revenue vs profit vs taxes) | hook: Someone making $10,000 a month can still be one bad month away from panic.",
+ "beat": "signature",
+ "seed": 164,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "That $10K month? You kept $4,500 of it \ud83d\udcc9 Do you track revenue or profit? \ud83d\udc47\n#wealthmath #financetok #personalfinance #smallbusiness #sidehustle #taxes #entrepreneur",
+ "scenes": [
+  {
+   "line": "Someone making ten thousand dollars a month can still be one bad month away from panic.",
+   "caption": "Someone making **$10,000 a month** can still be one bad month away from **panic.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.1,
+     "keys": [
+      {
+       "at": "w:panic.",
+       "dur": 0.5,
+       "state": "dim"
+      }
+     ]
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "x": 960,
+     "y": 300,
+     "size": 120,
+     "value": 10000,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "MAKING",
+     "at": "w:$10000",
+     "count_dur": 1.0
+    },
+    {
+     "id": "tag",
+     "type": "pill",
+     "text": "one bad month away",
+     "x": 960,
+     "y": 450,
+     "size": 22,
+     "invert": true,
+     "at": "w:bad"
+    }
+   ]
+  },
+  {
+   "line": "Because ten K a month is usually revenue. The money that comes in. Not the money you keep.",
+   "caption": "Because $10K a month is usually **revenue.** The money that comes **in.** Not the money you **keep.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "x": 960,
+     "y": 300,
+     "size": 120,
+     "value": 10000,
+     "prefix": "$",
+     "suffix": "/mo",
+     "label": "REVENUE"
+    },
+    {
+     "id": "tagA",
+     "type": "pill",
+     "text": "comes in",
+     "x": 760,
+     "y": 450,
+     "size": 22,
+     "at": "w:in."
+    },
+    {
+     "id": "tag2",
+     "type": "pill",
+     "text": "you keep:  ?",
+     "x": 1160,
+     "y": 450,
+     "size": 22,
+     "invert": true,
+     "at": "w:keep."
+    }
+   ]
+  },
+  {
+   "line": "Say you run a small business. Ten thousand lands this month. Feels like you made it.",
+   "caption": "Say you run a small **business.** $10,000 lands this month. Feels like you **made it.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "you",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:made",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ],
+     "prop": "crown"
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "x": 960,
+     "y": 300,
+     "size": 120,
+     "value": 10000,
+     "prefix": "$",
+     "label": "THIS MONTH"
+    },
+    {
+     "type": "shop",
+     "x": 1400,
+     "y": 820,
+     "w": 230,
+     "label": "YOUR BIZ",
+     "at": "w:business."
+    }
+   ]
+  },
+  {
+   "line": "Now take out the costs. Software, ads, supplies, the guy who edits your shit. Four thousand, gone.",
+   "caption": "Now take out the **costs.** Software, ads, supplies, the guy who edits your sh*t. **$4,000,** gone.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 450,
+     "r": 650,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "b_rev",
+     "type": "bar",
+     "x": 1020.0,
+     "y": 260,
+     "w": 1000.0,
+     "th": 44,
+     "alpha": 1.0
+    },
+    {
+     "id": "l_rev",
+     "type": "title",
+     "text": "Revenue",
+     "x": 380,
+     "y": 260,
+     "size": 24
+    },
+    {
+     "id": "v_rev",
+     "type": "title",
+     "text": "$10,000",
+     "x": 1640.0,
+     "y": 260,
+     "size": 28
+    },
+    {
+     "id": "b_cost",
+     "type": "bar",
+     "x": 1320.0,
+     "y": 370,
+     "w": 400.0,
+     "th": 44,
+     "alpha": 0.3,
+     "at": "w:costs.",
+     "fade": 0.6
+    },
+    {
+     "id": "l_cost",
+     "type": "title",
+     "text": "Costs",
+     "x": 380,
+     "y": 370,
+     "size": 24,
+     "at": "w:costs."
+    },
+    {
+     "id": "v_cost",
+     "type": "title",
+     "text": "- $4,000",
+     "x": 1640.0,
+     "y": 370,
+     "size": 28,
+     "at": "w:costs."
+    },
+    {
+     "type": "title",
+     "text": "software  \u2022  ads  \u2022  supplies  \u2022  editor",
+     "x": 1060,
+     "y": 420,
+     "size": 15,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:Software,"
+    },
+    {
+     "type": "title",
+     "text": "the real month",
+     "x": 960,
+     "y": 110,
+     "size": 28,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "line": "That leaves six thousand. That's profit. Better, but we're not done.",
+   "caption": "That leaves **$6,000.** That's **profit.** Better, but we're not done.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 450,
+     "r": 650,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "b_rev",
+     "type": "bar",
+     "x": 1020.0,
+     "y": 260,
+     "w": 1000.0,
+     "th": 44,
+     "alpha": 0.4
+    },
+    {
+     "id": "l_rev",
+     "type": "title",
+     "text": "Revenue",
+     "x": 380,
+     "y": 260,
+     "size": 24,
+     "alpha": 0.4
+    },
+    {
+     "id": "v_rev",
+     "type": "title",
+     "text": "$10,000",
+     "x": 1640.0,
+     "y": 260,
+     "size": 28,
+     "alpha": 0.4
+    },
+    {
+     "id": "b_cost",
+     "type": "bar",
+     "x": 1320.0,
+     "y": 370,
+     "w": 400.0,
+     "th": 44,
+     "alpha": 0.3
+    },
+    {
+     "id": "l_cost",
+     "type": "title",
+     "text": "Costs",
+     "x": 380,
+     "y": 370,
+     "size": 24
+    },
+    {
+     "id": "v_cost",
+     "type": "title",
+     "text": "- $4,000",
+     "x": 1640.0,
+     "y": 370,
+     "size": 28
+    },
+    {
+     "id": "b_prof",
+     "type": "bar",
+     "x": 820.0,
+     "y": 480,
+     "w": 600.0,
+     "th": 44,
+     "alpha": 1.0,
+     "at": "w:leaves",
+     "fade": 0.6
+    },
+    {
+     "id": "l_prof",
+     "type": "title",
+     "text": "Profit",
+     "x": 380,
+     "y": 480,
+     "size": 24,
+     "at": "w:leaves"
+    },
+    {
+     "id": "v_prof",
+     "type": "title",
+     "text": "$6,000",
+     "x": 1240.0,
+     "y": 480,
+     "size": 28,
+     "at": "w:leaves"
+    }
+   ]
+  },
+  {
+   "line": "Then taxes. When you work for yourself, nobody withholds anything. A common rule is to set aside twenty five to thirty percent of profit.",
+   "caption": "Then **taxes.** When you work for yourself, nobody withholds anything. A common rule is to set aside **25 to 30%** of profit.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 450,
+     "r": 650,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "b_rev",
+     "type": "bar",
+     "x": 1020.0,
+     "y": 260,
+     "w": 1000.0,
+     "th": 44,
+     "alpha": 0.4
+    },
+    {
+     "id": "l_rev",
+     "type": "title",
+     "text": "Revenue",
+     "x": 380,
+     "y": 260,
+     "size": 24,
+     "alpha": 0.4
+    },
+    {
+     "id": "v_rev",
+     "type": "title",
+     "text": "$10,000",
+     "x": 1640.0,
+     "y": 260,
+     "size": 28,
+     "alpha": 0.4
+    },
+    {
+     "id": "b_cost",
+     "type": "bar",
+     "x": 1320.0,
+     "y": 370,
+     "w": 400.0,
+     "th": 44,
+     "alpha": 0.12
+    },
+    {
+     "id": "l_cost",
+     "type": "title",
+     "text": "Costs",
+     "x": 380,
+     "y": 370,
+     "size": 24,
+     "alpha": 0.4
+    },
+    {
+     "id": "v_cost",
+     "type": "title",
+     "text": "- $4,000",
+     "x": 1640.0,
+     "y": 370,
+     "size": 28,
+     "alpha": 0.4
+    },
+    {
+     "id": "b_prof",
+     "type": "bar",
+     "x": 820.0,
+     "y": 480,
+     "w": 600.0,
+     "th": 44,
+     "alpha": 1.0
+    },
+    {
+     "id": "l_prof",
+     "type": "title",
+     "text": "Profit",
+     "x": 380,
+     "y": 480,
+     "size": 24
+    },
+    {
+     "id": "v_prof",
+     "type": "title",
+     "text": "$6,000",
+     "x": 1240.0,
+     "y": 480,
+     "size": 28
+    },
+    {
+     "id": "b_tax",
+     "type": "bar",
+     "x": 1045.0,
+     "y": 590,
+     "w": 150.0,
+     "th": 44,
+     "alpha": 0.3,
+     "at": "w:25",
+     "fade": 0.6
+    },
+    {
+     "id": "l_tax",
+     "type": "title",
+     "text": "Taxes",
+     "x": 380,
+     "y": 590,
+     "size": 24,
+     "at": "w:25"
+    },
+    {
+     "id": "v_tax",
+     "type": "title",
+     "text": "- $1,500",
+     "x": 1240.0,
+     "y": 590,
+     "size": 28,
+     "at": "w:25"
+    },
+    {
+     "type": "pill",
+     "text": "nobody withholds",
+     "x": 1320,
+     "y": 480,
+     "size": 18,
+     "at": "w:withholds"
+    },
+    {
+     "type": "title",
+     "text": "Self-employment tax alone is 15.3% (on ~92% of profit), plus income tax.",
+     "x": 960,
+     "y": 820,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:common"
+    }
+   ]
+  },
+  {
+   "line": "Call it fifteen hundred dollars. Now you're at forty five hundred.",
+   "caption": "Call it **$1,500.** Now you're at **$4,500.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 450,
+     "r": 650,
+     "i": 0.45
+    },
+    {
+     "type": "cone",
+     "x": 745,
+     "w0": 100,
+     "w1": 380,
+     "y1": 760,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "b_rev",
+     "type": "bar",
+     "x": 1020.0,
+     "y": 260,
+     "w": 1000.0,
+     "th": 44,
+     "alpha": 0.4
+    },
+    {
+     "id": "l_rev",
+     "type": "title",
+     "text": "Revenue",
+     "x": 380,
+     "y": 260,
+     "size": 24,
+     "alpha": 0.4
+    },
+    {
+     "id": "v_rev",
+     "type": "title",
+     "text": "$10,000",
+     "x": 1640.0,
+     "y": 260,
+     "size": 28,
+     "alpha": 0.4
+    },
+    {
+     "id": "b_cost",
+     "type": "bar",
+     "x": 1320.0,
+     "y": 370,
+     "w": 400.0,
+     "th": 44,
+     "alpha": 0.12
+    },
+    {
+     "id": "l_cost",
+     "type": "title",
+     "text": "Costs",
+     "x": 380,
+     "y": 370,
+     "size": 24,
+     "alpha": 0.4
+    },
+    {
+     "id": "v_cost",
+     "type": "title",
+     "text": "- $4,000",
+     "x": 1640.0,
+     "y": 370,
+     "size": 28,
+     "alpha": 0.4
+    },
+    {
+     "id": "b_prof",
+     "type": "bar",
+     "x": 820.0,
+     "y": 480,
+     "w": 600.0,
+     "th": 44,
+     "alpha": 0.4
+    },
+    {
+     "id": "l_prof",
+     "type": "title",
+     "text": "Profit",
+     "x": 380,
+     "y": 480,
+     "size": 24,
+     "alpha": 0.4
+    },
+    {
+     "id": "v_prof",
+     "type": "title",
+     "text": "$6,000",
+     "x": 1240.0,
+     "y": 480,
+     "size": 28,
+     "alpha": 0.4
+    },
+    {
+     "id": "b_tax",
+     "type": "bar",
+     "x": 1045.0,
+     "y": 590,
+     "w": 150.0,
+     "th": 44,
+     "alpha": 0.3
+    },
+    {
+     "id": "l_tax",
+     "type": "title",
+     "text": "Taxes",
+     "x": 380,
+     "y": 590,
+     "size": 24
+    },
+    {
+     "id": "v_tax",
+     "type": "title",
+     "text": "- $1,500",
+     "x": 1240.0,
+     "y": 590,
+     "size": 28
+    },
+    {
+     "id": "b_keep",
+     "type": "bar",
+     "x": 745.0,
+     "y": 700,
+     "w": 450.0,
+     "th": 44,
+     "alpha": 1.0,
+     "at": "w:you're",
+     "fade": 0.6
+    },
+    {
+     "id": "l_keep",
+     "type": "title",
+     "text": "You keep",
+     "x": 380,
+     "y": 700,
+     "size": 24,
+     "at": "w:you're"
+    },
+    {
+     "id": "v_keep",
+     "type": "title",
+     "text": "$4,500",
+     "x": 1090.0,
+     "y": 700,
+     "size": 28,
+     "at": "w:you're"
+    }
+   ]
+  },
+  {
+   "line": "So the ten thousand dollar month was really a forty five hundred dollar month. Still good. Just not what the internet told you.",
+   "caption": "So the **$10,000** month was really a **$4,500** month. Still good. Just not what the internet told you.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 620,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 0.35
+    },
+    {
+     "type": "cone",
+     "x": 1300,
+     "w0": 140,
+     "w1": 420,
+     "y1": 860,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 620,
+     "y": 470,
+     "w": 560,
+     "h": 460,
+     "active": false,
+     "at": 0.1
+    },
+    {
+     "id": "cR",
+     "type": "card",
+     "x": 1300,
+     "y": 470,
+     "w": 560,
+     "h": 460,
+     "at": "w:really"
+    },
+    {
+     "type": "title",
+     "text": "What it looks like",
+     "x": 620,
+     "y": 300,
+     "size": 22,
+     "alpha": 0.5,
+     "at": 0.2
+    },
+    {
+     "type": "title",
+     "text": "What you keep",
+     "x": 1300,
+     "y": 300,
+     "size": 22,
+     "at": "w:really"
+    },
+    {
+     "type": "number",
+     "x": 620,
+     "y": 480,
+     "size": 100,
+     "value": 10000,
+     "prefix": "$",
+     "alpha": 0.5,
+     "at": "w:$10000"
+    },
+    {
+     "type": "number",
+     "x": 1300,
+     "y": 480,
+     "size": 100,
+     "value": 4500,
+     "from": 10000,
+     "prefix": "$",
+     "at": "w:really",
+     "count_dur": 1.2
+    },
+    {
+     "type": "pill",
+     "text": "still good",
+     "x": 1300,
+     "y": 610,
+     "size": 18,
+     "at": "w:Still"
+    },
+    {
+     "type": "title",
+     "text": "Example business. Your costs and tax rate will differ.",
+     "x": 960,
+     "y": 790,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:internet"
+    }
+   ]
+  },
+  {
+   "line": "Here's where the panic comes from. Business income isn't steady. Next month, maybe only three thousand comes in.",
+   "caption": "Here's where the **panic** comes from. Business income isn't **steady.** Next month, maybe only **$3,000** comes in.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 520,
+     "r": 650,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "zero",
+     "type": "line",
+     "pts": [
+      [
+       340,
+       600
+      ],
+      [
+       1600,
+       600
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.4,
+     "at": 0
+    },
+    {
+     "id": "zl",
+     "type": "title",
+     "text": "$0",
+     "x": 300,
+     "y": 600,
+     "size": 18,
+     "font": "mont",
+     "at": 0
+    },
+    {
+     "id": "path",
+     "type": "line",
+     "pts": [
+      [
+       420,
+       360.0
+      ],
+      [
+       640,
+       420.0
+      ],
+      [
+       860,
+       360.0
+      ]
+     ],
+     "w": 4,
+     "at": "w:income",
+     "draw_dur": 1.6
+    },
+    {
+     "id": "m1",
+     "type": "title",
+     "text": "Jan",
+     "x": 420,
+     "y": 720,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:income"
+    },
+    {
+     "id": "m2",
+     "type": "title",
+     "text": "Feb",
+     "x": 640,
+     "y": 720,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:isn't"
+    },
+    {
+     "id": "m3",
+     "type": "title",
+     "text": "Mar",
+     "x": 860,
+     "y": 720,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:steady."
+    },
+    {
+     "id": "m4",
+     "type": "title",
+     "text": "Apr",
+     "x": 1080,
+     "y": 720,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:Next"
+    },
+    {
+     "id": "inp",
+     "type": "pill",
+     "text": "only $3,000 in",
+     "x": 1080,
+     "y": 250,
+     "size": 20,
+     "at": "w:$3000"
+    },
+    {
+     "id": "dot",
+     "type": "dot",
+     "x": 860,
+     "y": 360.0,
+     "r": 13,
+     "at": "w:steady."
+    },
+    {
+     "type": "title",
+     "text": "money kept each month",
+     "x": 960,
+     "y": 110,
+     "size": 24,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "line": "But the costs don't care. Four thousand still goes out. That's a damn negative month.",
+   "caption": "But the costs don't care. **$4,000** still goes out. That's a d*mn **negative** month.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 520,
+     "r": 650,
+     "i": 0.45
+    },
+    {
+     "type": "cone",
+     "x": 1080,
+     "w0": 100,
+     "w1": 300,
+     "y1": 760,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "zero",
+     "type": "line",
+     "pts": [
+      [
+       340,
+       600
+      ],
+      [
+       1600,
+       600
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.4
+    },
+    {
+     "id": "zl",
+     "type": "title",
+     "text": "$0",
+     "x": 300,
+     "y": 600,
+     "size": 18,
+     "font": "mont"
+    },
+    {
+     "id": "path",
+     "type": "line",
+     "pts": [
+      [
+       420,
+       360.0
+      ],
+      [
+       640,
+       420.0
+      ],
+      [
+       860,
+       360.0
+      ]
+     ],
+     "w": 4
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       860,
+       360.0
+      ],
+      [
+       1080,
+       640.0
+      ]
+     ],
+     "w": 4,
+     "at": "w:negative",
+     "draw_dur": 0.8
+    },
+    {
+     "id": "m1",
+     "type": "title",
+     "text": "Jan",
+     "x": 420,
+     "y": 720,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "title",
+     "text": "Feb",
+     "x": 640,
+     "y": 720,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "title",
+     "text": "Mar",
+     "x": 860,
+     "y": 720,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "title",
+     "text": "Apr",
+     "x": 1080,
+     "y": 720,
+     "size": 16,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ]
+    },
+    {
+     "id": "inp",
+     "type": "pill",
+     "text": "only $3,000 in",
+     "x": 1080,
+     "y": 250,
+     "size": 20
+    },
+    {
+     "type": "pill",
+     "text": "$4,000 out",
+     "x": 1080,
+     "y": 310,
+     "size": 20,
+     "invert": true,
+     "at": "w:$4000"
+    },
+    {
+     "id": "dot",
+     "type": "dot",
+     "x": 860,
+     "y": 360.0,
+     "r": 13,
+     "keys": [
+      {
+       "at": "w:negative",
+       "dur": 0.8,
+       "x": 1080,
+       "y": 640.0
+      }
+     ]
+    },
+    {
+     "type": "number",
+     "x": 1310,
+     "y": 650.0,
+     "size": 60,
+     "value": "-$1,000",
+     "label": "THIS MONTH",
+     "at": "w:negative"
+    }
+   ]
+  },
+  {
+   "line": "The people who stay calm do three things. They watch profit, not revenue. They pay their quarterly taxes on time. And they keep a few months of costs in the bank.",
+   "caption": "The people who stay calm do **3 things.** They watch **profit,** not revenue. They pay their **quarterly taxes** on time. And they keep a few months of **costs** in the bank.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 160,
+     "w1": 700,
+     "y1": 860,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "type": "card",
+     "x": 480,
+     "y": 470,
+     "w": 400,
+     "h": 380,
+     "at": "w:profit,"
+    },
+    {
+     "type": "title",
+     "text": "Watch profit",
+     "x": 480,
+     "y": 400,
+     "size": 30,
+     "at": "w:profit,"
+    },
+    {
+     "type": "title",
+     "text": "not revenue",
+     "x": 480,
+     "y": 470,
+     "size": 19,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:revenue."
+    },
+    {
+     "type": "card",
+     "x": 960,
+     "y": 470,
+     "w": 400,
+     "h": 380,
+     "at": "w:quarterly"
+    },
+    {
+     "type": "title",
+     "text": "Pay quarterly",
+     "x": 960,
+     "y": 400,
+     "size": 30,
+     "at": "w:quarterly"
+    },
+    {
+     "type": "title",
+     "text": "estimated taxes, on time",
+     "x": 960,
+     "y": 470,
+     "size": 19,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:time."
+    },
+    {
+     "type": "card",
+     "x": 1440,
+     "y": 470,
+     "w": 400,
+     "h": 380,
+     "at": "w:costs"
+    },
+    {
+     "type": "title",
+     "text": "Cost buffer",
+     "x": 1440,
+     "y": 400,
+     "size": 30,
+     "at": "w:costs"
+    },
+    {
+     "type": "title",
+     "text": "a few months in the bank",
+     "x": 1440,
+     "y": 470,
+     "size": 19,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "at": "w:bank."
+    },
+    {
+     "type": "title",
+     "text": "the calm ones",
+     "x": 960,
+     "y": 170,
+     "size": 28,
+     "at": "w:calm"
+    },
+    {
+     "type": "title",
+     "text": "Tax rules vary. Not financial advice.",
+     "x": 960,
+     "y": 760,
+     "size": 14,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:quarterly"
+    }
+   ]
+  },
+  {
+   "line": "Revenue is the headline. Profit is the story. Know your real number. Follow for more money moves.",
+   "caption": "Revenue is the headline. Profit is the story. Know your **real number.** Follow for more money moves.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 680,
+     "r": 420,
+     "i": 0.7,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       460,
+       820
+      ],
+      [
+       1460,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.2,
+     "keys": [
+      {
+       "at": "w:Know",
+       "dur": 0.6,
+       "state": "blue",
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "type": "hero",
+     "text": "Know your **real** number.",
+     "x": 960,
+     "y": 330,
+     "size": 80,
+     "at": "w:Know"
+    }
+   ]
+  }
+ ]
+}
