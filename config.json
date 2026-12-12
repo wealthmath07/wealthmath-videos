@@ -45,21 +45,15 @@
   "build credit the right way",
   "5 money moves before 20"
  ],
- "posts_per_day": 6,
+ "posts_per_day": 3,
  "slot_sets": [
   [
-   "07:00",
-   "09:30",
-   "12:00",
-   "14:30",
-   "17:00",
-   "19:30"
+   "10:30",
+   "15:30",
+   "20:30"
   ],
   [
-   "08:00",
-   "10:30",
-   "13:00",
-   "15:30",
+   "09:30",
    "18:00",
    "21:00"
   ]
@@ -137,12 +131,11 @@
  ],
  "cuss_slot_sets": [
   [
-   2,
-   5
+   0
   ],
   [
-   0,
-   3
+   1,
+   2
   ]
  ],
  "voices_old_cartesia": [
@@ -271,5 +264,11 @@
    "short",
    "long"
   ]
+ },
+ "goal": {
+  "followers": 1000,
+  "by": "2027-02-01",
+  "start_followers": 16,
+  "start_date": "2026-12-12"
  }
 }

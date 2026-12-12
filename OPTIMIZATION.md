@@ -4,6 +4,10 @@ Every daily run reads this, decides (CLAUDE.md step 10b), and adds one dated ent
 Data sources: `wm/plan.py report` (log.csv) and TikTok analytics via Windsor (`tiktok_organic`: per-video
 new followers, For You share, retention by second).
 
+## Goal
+1,000 followers by 2027-02-01 (16 on 2026-12-12 → ~20/day). Budget-limited: Speko $7.64 on 12/12, Alfonso tops up only
+if followers grow. Priority: big wins fast (hooks, For You eligibility, breakout topics), not small polish.
+
 ## Running tests (mirror of config.json "experiments")
 - `format`: vertical (9:16 wrap + headline, wm/vertical.py) vs landscape (16:9). Started 12/12.
 - `length_arm`: short (35-50 s) vs long (62-80 s). Started 12/12.
@@ -16,7 +20,9 @@ new followers, For You share, retention by second).
 2. `topic_type`: money-mindset story vs concrete money math (e.g. via tone mix: drop the worse one from tones).
 3. `caption_cta`: either/or question vs "comment X and I'll …" vs no question (watch comments + followers).
 4. `slots`: try new posting windows if one slot set keeps winning (config.slot_sets).
-5. `posts_per_day`: 6 vs 3 better videos (run as alternating weeks, not within a day; compare followers per day).
+5. `posts_per_day`: now 3 (budget). If credit allows, try 4-6 again and compare followers per day.
+   Also double down: when a video clearly breaks out (≥ 5x median views or ≥ 10 new followers), make 2-3 follow-ups
+   on the same topic/hook ("part 2", same metaphor) within the next 2 days.
 6. `ultra_short`: 20-30 s single-idea clips (only if short beats long).
 7. `series`: "Part 1/2" cliffhangers (follow to see part 2) for the best-performing topics.
 8. `music_volume` / beat energy, `captions.style` (bold vs top) — low priority.
@@ -34,3 +40,7 @@ without Alfonso.
 - Changed: cold-open first frame + hero hook (studio `cold_open`), vertical wrapper, format + length tests,
   comment-bait captions, For You check + alert, config-driven experiments (config.json `experiments` / `locked`).
 - Expect: higher 3-s retention → more For You distribution; first read on format/length after ~4 days (12 posts per arm).
+### 2026-12-12 (later, manual session with Alfonso)
+- Alfonso: 1,000 followers by Feb 1 or he cancels; adds money only if followers grow. Speko $7.64.
+- Changed: 3 posts/day (slots 10:30/15:30/20:30 and 9:30/18:00/21:00, the best-performing windows so far), tones
+  rotate daily, cussing balanced over 2 days, runbook goal + runway rules, breakout follow-up rule.

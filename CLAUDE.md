@@ -1,6 +1,6 @@
 # Wealth Math — daily video runbook
 
-This repo makes and auto-posts six short money/finance videos per day for the TikTok
+This repo makes and auto-posts three short money/finance videos per day (config `posts_per_day`) for the TikTok
 account **@wealthmath.daily** (owner: Alfonso). Videos are faceless 16:9 LANDSCAPE motion graphics made with the STUDIO engine (`wm/studio.py`,
 rules in DESIGN_SYSTEM.md + STUDIO_SPEC.md, measured from Alfonso's viral reference videos), an AI voiceover (Speko), an original synthesized beat, and a faint
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
@@ -15,11 +15,20 @@ every day. Just let me know if you need more money." Every run optimizes for FOL
 pipeline, tests and runbook on its own, without asking. The only things that need Alfonso first are spending money
 and the "Never" list in GROWTH RULES.
 
+**THE GOAL (Alfonso, 12/12): 1,000 followers by Feb 1, 2027** (16 on 12/12, i.e. ~20/day needed). If it's missed he
+cancels everything. He only adds Speko money if followers grow. Everything optimizes for followers, within the budget:
+- Budget: Speko had $7.64 on 12/12 (incl. $5 plan credit expiring 2027-02-12). Cut to 3 posts/day on 12/12 to
+  stretch it. The pipeline must keep running to Feb 1: if projected runway (balance ÷ avg daily cost) ends before
+  Feb 1, cut cost first (fewer or shorter posts) instead of letting credit run out, and tell Alfonso the
+  follower progress and the amount that would cover the rest.
+- Every report starts with: followers now (Windsor `total_followers_count`) / 1,000, gained since the last run,
+  needed per day from here, and Speko runway in days.
+
 ## DAILY RUN (do every step, in order)
 
 1. **Plan:** `python3 -I wm/plan.py next` → gives `posts` (one plan per video for today:
    `n`, voice (+ id), beat, seed, post time / `due_at`) and the topics already used.
-   **Do steps 2-9 once for EACH post in `posts`** (6 per day), each with a different topic.
+   **Do steps 2-9 once for EACH post in `posts`** (3 per day as of 12/12), each with a different topic.
    Each post has a `tone` (hook-serious / hook-funny / edu-math / edu-serious / edu-funny), so write it
    that way (see "Two video types" + "Tone mix" in STORY_SPEC.md); edu videos need web research first,
    and follow the plan's `cussing` yes/no exactly (it's an A/B test)
@@ -105,9 +114,11 @@ and the "Never" list in GROWTH RULES.
       a whole day held back from For You).
     - Write one dated entry in OPTIMIZATION.md: what you saw (numbers + n), what you changed, and what you expect.
       Commit + push.
-    - **Credit check (every run):** Speko `credits_balance_get`. A day of 6 videos costs about $0.50-1.00 (Cartesia TTS +
-      transcription). If the balance is under $4 (about 4 days left), ask Alfonso to top up (suggest $20-30, about a month)
-      in the report AND in a PushNotification.
+    - **Credit check (every run):** Speko `credits_balance_get` and `usage_summary_get` (last 3 days) → daily cost and
+      runway. Roughly $0.10-0.17 per video (Cartesia TTS ~$0.07 per 1,000 characters + transcription). Alfonso tops up
+      only if followers grow, so when runway is under 7 days: say how many followers we've gained, what's working,
+      and the amount that covers the run to Feb 1, in the report AND in a PushNotification. Never let credit hit $0
+      mid-run (cut posts first).
     - **Money:** never spend it or sign up for anything paid (Speko top-up, Buffer upgrade, TikTok Promote/ads,
       paid tools). If spending would clearly help, or a service runs out of credit, tell Alfonso the amount and why,
       in the report AND in a PushNotification.

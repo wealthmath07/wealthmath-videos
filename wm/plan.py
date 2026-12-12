@@ -58,7 +58,7 @@ def nxt():
             due += datetime.timedelta(days=1)
         plans.append({'n': n, 'date': now.date().isoformat(), 'voice': v['name'], 'voice_id': v['id'],
                       'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
-                      'tone': CFG.get('tones', ['any'])[k % len(CFG.get('tones', ['any']))],
+                      'tone': CFG.get('tones', ['any'])[(k + now.date().toordinal() * CFG.get('posts_per_day', 1)) % len(CFG.get('tones', ['any']))],
                       'cussing': 'yes' if k in cuss else 'no',
 
                       'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
