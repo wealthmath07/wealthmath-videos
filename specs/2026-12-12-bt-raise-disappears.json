@@ -1,0 +1,410 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 192,
+ "beat": "slowed_dark",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where every raise upgrades your stuff automatically 😳 Be honest: would you split your raise or spend it? Comment SPLIT or SPEND 👇 #wealthmath #financetok #personalfinance #lifestylecreep #moneytok #storytime",
+ "cast": {
+  "me": {
+   "hair": "cap",
+   "cap_color": "#e53935",
+   "hair_color": "#5a3a22",
+   "shirt": "#ffca28",
+   "pants": "#37474f",
+   "skin": "#f3cfa9",
+   "logo": "PIZZA"
+  },
+  "marco": {
+   "hair": "short",
+   "hair_color": "#2b1b12",
+   "shirt": "#1e88e5",
+   "pants": "#263238",
+   "skin": "#d9a173",
+   "shoes": "#ffffff"
+  },
+  "priya": {
+   "hair": "long",
+   "hair_color": "#1a1a1a",
+   "shirt": "#8e24aa",
+   "pants": "#3e2723",
+   "skin": "#b47a52",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where every time you get a raise, your stuff gets a raise too,",
+   "place": "town"
+  },
+  {
+   "line": "my big brother Marco just got his first raise. Five thousand dollars.",
+   "caption": "my big brother Marco just got his first raise. **$5,000.**",
+   "place": "home",
+   "actors": [
+    {
+     "who": "me",
+     "face": "smile"
+    },
+    {
+     "who": "marco",
+     "face": "excited",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$5,000/yr",
+     "color": "green",
+     "at": "w:raise.",
+     "on": "marco",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "After taxes, that's only about three hundred bucks a month.",
+   "caption": "After taxes, that's only about **$300** a month.",
+   "place": "home",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "marco",
+     "face": "excited",
+     "then": [
+      {
+       "at": "w:only",
+       "face": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$300/mo",
+     "color": "gold",
+     "at": "w:about",
+     "on": "marco",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "But the second it hit his account, his apartment upgraded itself.",
+   "place": "street",
+   "shot": "medium",
+   "shake": "w:upgraded",
+   "actors": [
+    {
+     "who": "marco",
+     "face": "neutral",
+     "action": "phone",
+     "hold": "phone",
+     "then": [
+      {
+       "at": "w:upgraded",
+       "action": "shocked",
+       "face": "shocked",
+       "hold": null
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "sign",
+     "text": "NEW LEASE",
+     "at": "w:apartment",
+     "dx": 2.4
+    }
+   ]
+  },
+  {
+   "line": "Two hundred more in rent.",
+   "caption": "**+$200** in rent.",
+   "place": "home",
+   "time": "sunset",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "marco",
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$200 RENT",
+     "color": "red",
+     "at": 0.1,
+     "on": "marco",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Then his car upgraded. Another hundred and fifty a month.",
+   "caption": "Then his car upgraded. Another **$150** a month.",
+   "place": "street",
+   "shot": "low",
+   "actors": [
+    {
+     "who": "marco",
+     "face": "cool",
+     "action": "idle",
+     "x": -1.2
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#111111",
+     "dx": 2.6,
+     "dz": -1.4,
+     "ry": 0.5,
+     "at": "w:car"
+    },
+    {
+     "type": "float",
+     "text": "+$150/mo",
+     "color": "red",
+     "at": "w:Another",
+     "on": "marco",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "His gas station coffee turned into seven dollar lattes.",
+   "caption": "His gas station coffee turned into **$7** lattes.",
+   "place": "store",
+   "env": {
+    "sign": "LATTE BAR",
+    "store_color": "#6d4c41",
+    "awning": "#ffb300"
+   },
+   "actors": [
+    {
+     "who": "marco",
+     "face": "happy",
+     "action": "hold",
+     "hold": "coffee"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$80/mo",
+     "color": "red",
+     "at": "w:lattes.",
+     "on": "marco",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Three months later, Marco was making more, and somehow had less.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "who": "marco",
+     "face": "sad",
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "-$130/mo",
+     "color": "red",
+     "at": "w:somehow",
+     "on": "marco",
+     "size": 0.7
+    }
+   ],
+   "shot": "close"
+  },
+  {
+   "line": "Same week, our neighbor Priya got the exact same raise.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "priya",
+     "face": "smile",
+     "action": "walk",
+     "z": -5
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$5,000/yr",
+     "color": "green",
+     "at": "w:same",
+     "on": "priya",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "She let her life upgrade by half. The other half went to work.",
+   "place": "bank",
+   "actors": [
+    {
+     "who": "priya",
+     "face": "happy",
+     "action": "hold",
+     "hold": "cash"
+    }
+   ],
+   "props": [
+    {
+     "type": "coins",
+     "at": "w:work.",
+     "on": "priya",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "line": "A hundred and fifty a month, into an index fund.",
+   "caption": "**$150** a month, into an index fund.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "priya",
+     "face": "smile",
+     "action": "hold",
+     "hold": "cash"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$150/mo",
+     "color": "green",
+     "at": "w:month,",
+     "on": "priya",
+     "size": 0.7
+    },
+    {
+     "type": "float",
+     "text": "INDEX FUND",
+     "color": "gold",
+     "at": "w:index",
+     "on": "priya",
+     "size": 0.55,
+     "dy": -0.5
+    }
+   ]
+  },
+  {
+   "line": "In ten years, that's over twenty five thousand dollars.",
+   "caption": "In 10 years, that's over **$25,000**",
+   "place": "park",
+   "time": "sunset",
+   "shot": "close",
+   "shake": "w:that's",
+   "note": "Assumes ~7%/yr avg. Not guaranteed. Not financial advice.",
+   "actors": [
+    {
+     "who": "priya",
+     "face": "money"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$25,000+",
+     "color": "green",
+     "at": "w:over",
+     "on": "priya"
+    },
+    {
+     "type": "money_rain",
+     "at": "w:that's",
+     "n": 24
+    }
+   ]
+  },
+  {
+   "line": "And every raise after that, she does it again.",
+   "place": "street",
+   "actors": [
+    {
+     "who": "marco",
+     "face": "shocked",
+     "action": "shocked"
+    },
+    {
+     "who": "priya",
+     "face": "cool",
+     "action": "dance"
+    }
+   ]
+  },
+  {
+   "line": "Get the raise. Just don't let your lifestyle get it first.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "me",
+     "face": "smile",
+     "talk": true,
+     "action": "point"
+    }
+   ],
+   "shot": "close"
+  },
+  {
+   "line": "So when I got a raise at the pizza place, I split it. Half fun, half future.",
+   "place": "store",
+   "env": {
+    "sign": "PIZZA",
+    "store_color": "#c62828",
+    "awning": "#ffffff"
+   },
+   "actors": [
+    {
+     "who": "me",
+     "face": "happy",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "50/50",
+     "color": "green",
+     "at": "w:split",
+     "on": "me",
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "line": "Follow for more money moves.",
+   "place": "park",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "face": "excited",
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 30
+    }
+   ]
+  }
+ ]
+}
