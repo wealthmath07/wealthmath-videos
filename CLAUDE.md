@@ -18,7 +18,8 @@ Run all Python with `python3 -I`.
    Each post has a `tone` (hook-serious / hook-funny / edu-math / edu-serious / edu-funny), so write it
    that way (see "Two video types" + "Tone mix" in STORY_SPEC.md); edu videos need web research first,
    and follow the plan's `cussing` yes/no exactly (it's an A/B test)
-   and log it. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
+   and log it. Also follow the plan's two GROWTH TESTS exactly and log them: `format` (vertical / landscape)
+   and `length_arm` (short / long) — see "GROWTH RULES" below. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
    Finish and schedule each video before starting the next, so one failure doesn't block the rest.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
    that lineup). Otherwise pick one not in `used_topics` (see Topic bank below; you may invent new ones in
@@ -29,9 +30,13 @@ Run all Python with `python3 -I`.
    SCRIPT_FORMULA.md** (the references' storytelling moves). `examples/make_same_paycheck.py` is the APPROVED
    production sample (voice, music, mix, sync, look) — every video must feel like the same studio made it. Old renderers (story.py, story2.py,
    CINEMATIC_SPEC.md, SPEC.md) are retired; only use them if Alfonso asks:
-   - 10-14 scenes, 62-80 s total (≈ 170-210 spoken words). MUST be over 60 s (TikTok only pays for videos ≥1 min); check the preview total and add a scene if it is under 62 s. Strong hook in scene 1
+   - Length follows the plan's `length_arm`: **long** = 10-14 scenes, 62-80 s (≈ 170-210 words);
+     **short** = 7-9 scenes, 35-50 s (≈ 100-135 words). Check the preview total and fix it if it's outside the range.
+     (Alfonso, 12/12: "do whatever you need to optimize more followers". Creator Rewards needs 10K followers first, so
+     the >60 s rule is now one arm of a test instead of a hard rule.) Strong hook in scene 1
      (curiosity, a surprising number, or "most people get this wrong"). Second-person
      story framing, the viewer is the white figure. For hook videos, the hook IS the first line.
+   - Follow GROWTH RULES (below) for scene 1, the `headline`, and the caption.
    - Plain, punchy spoken lines. Numbers written as words in `line` (voice reads them),
      as digits on screen.
    - **Facts must be accurate.** Check any number you aren't sure of with a web search.
@@ -60,7 +65,10 @@ Run all Python with `python3 -I`.
 5. **Preview + QC (mandatory):** `python3 -I wm/studio.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`
    then Read `work/<slug>/pv/montage.png` and run the QC list at the end of STUDIO_SPEC.md (scale, overlaps with the
    caption band, every scene shows what its line says, nothing revealed early). Fix, re-preview until clean.
-6. **Render:** same command without `--preview`.
+6. **Render:** same command without `--preview`. If the plan's `format` is **vertical**, then also run
+   `python3 -I wm/vertical.py specs/<file>.json videos/<date>-<slug>.mp4 videos/<date>-<slug>-v.mp4 --preview work/<slug>/v.png`,
+   Read `v.png` (headline readable, fits above the video, nothing cut), then the same command without `--preview`.
+   Delete the 16:9 MP4 and post/log the `-v.mp4` file. Landscape posts use the 16:9 MP4 as before.
 7. **Publish file:** `git add specs videos log.csv && git commit` (end the message with the
    session's attribution lines) and `git -c push.negotiate=true push`.
 8. **Schedule post:** Buffer `create_post` with `channelId` from config, `schedulingType:
@@ -68,22 +76,48 @@ Run all Python with `python3 -I`.
    `assets: [{"video": {"url": <github_raw_base + filename>}}]`,
    `metadata: {"tiktok": {"isAiGenerated": true}}`. Check the response has no `error`.
    If `due_at` is less than 15 minutes away (or past), schedule for now + 20 minutes instead and log that time.
-9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"cussing":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
+9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"cussing":..,"format":..,"length_arm":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
    then commit + push log.csv.
 10. **Metrics:** for every log row older than 2 days whose `metrics_updated` is empty or
     older than 3 days, call Buffer `get_post` with `includeMetrics: true` and record views,
-    likes, comments, shares with `wm/plan.py metrics '<json>'`. Commit + push.
+    likes, comments, shares and `avg_watch_sec` (= "Avg. Watch Time (sec)") with `wm/plan.py metrics '<json>'`. Commit + push.
+    **For You check (every run):** Windsor `get_data` on connector `tiktok_organic`, fields
+    `video_id, video_create_datetime, video_views_count, video_new_followers` and
+    `video_impression_sources_impression_source, video_impression_sources_percentage` for the last 3 days.
+    If any video more than 12 h old has For You < 20 % of its views (or under 10 views total), TikTok held it back from
+    recommendation. That happened to EVERY post on 12/8 and 12/10. Put it at the top of the report and send a
+    PushNotification, so Alfonso can open that video in TikTok Studio and check the reason and his account status.
 11. **Cleanup:** delete MP4s in `videos/` older than 10 days (Buffer has already posted them).
 12. **Report to Alfonso** (final message, short, casual): a compact list of today's videos
     (time, tone, topic). Skip the full captions unless something is unusual.
     **Every Monday** (and whenever metrics exist for the first time) also run `python3 -I wm/chart.py`,
     commit + push `reports/results.png`, send it to Alfonso with SendUserFile if that tool exists
     (otherwise link https://github.com/wealthmath07/wealthmath-videos/blob/main/reports/results.png),
-    and summarize `python3 -I wm/plan.py report` in plain words: best post time, voice, male vs
-    female, beat, tone and cussing vs clean so far, and how confident that is given the sample sizes (n).
+    and summarize `python3 -I wm/plan.py report` in plain words: **format (vertical vs landscape), length (short vs
+    long)**, best post time, tone and cussing vs clean so far, followers gained per video (Windsor
+    `video_new_followers`), and how confident that is given the sample sizes (n). Exclude For You-blocked posts when
+    comparing arms (they measure the block, not the video).
 
 If something fails (Buffer error, push refused, Speko credit out), still finish what you
 can, and say plainly in the final message what failed and what Alfonso needs to do.
+
+## GROWTH RULES (12/12, from TikTok's own analytics via Windsor)
+Measured on Dec 7-11: ~50 % of viewers leave by second 3 (77 % at 1 s, ~48 % at 3 s, ~23 % at 10 s); full-watch rate
+2-6 %; on good days 97 % of views come from For You.
+1. **Cold open.** Scene 1 gets `"cold_open": true`: everything with `at` ≤ 1 s is on screen at frame 0 (no fade-in
+   from black). Scene 1 MUST show, at `"at": 0`, a `hero` hook line (top of frame, y ≈ 150-200, size 70-84) that states
+   the payoff/conflict in ≤ 7 words (e.g. "Your paycheck is **leaking.**"), plus the main subject already visible. The
+   first spoken words land within 0.3 s; never open on a slow setup line.
+2. **`headline`** (top-level spec field, ≤ 9 words, one `**word**` boxed) = the curiosity hook shown above the video in
+   the vertical format. Write a different phrase from the scene-1 hero line, e.g. "Two roads at 18. Only **one** pays you back."
+3. **Open loop.** Within the first 5 s, promise something that only pays off at the end ("...and the second one is the
+   one nobody checks"). Put the most surprising number before 15 s.
+4. **Short arm.** One idea, one metaphor, 2-3 structures. Cut setup, not the payoff. Keep the "Follow for more money
+   moves" close.
+5. **Comments.** End the post `caption` with an either/or or "comment X" question that's easy to answer in one word
+   ("Road 1 or Road 2? 👇", "Comment your biggest leak"). Every post so far has 0 comments.
+6. **Never** remove the `isAiGenerated` label, buy or swap engagement, or use other creators' audio/clips. TikTok
+   requires the AI label, and dropping it risks the account.
 
 ## Topic bank (pick unused; rephrase freely)
 why rich people rent · $5/day for 40 years · build credit the right way · 5 money moves before 20 ·

@@ -21,6 +21,8 @@ Keep the main composition between y 80 and y 880. Characters 120-220 px tall (ne
  "camera": {"zoom": 1, "x": 960, "y": 540}, "drift": 0.025,
  "scenes": [ {line, caption, lights?, camera?, cam_dur?, cap_style?, elements: [...]}, ... ]}
 ```
+- `"cold_open": true` (scene 1, required): elements due in the first second are fully visible at frame 0.
+  `"headline"` (top level): hook text for the 9:16 wrapper (`wm/vertical.py`). See GROWTH RULES in CLAUDE.md.
 - `line` = what the voice says (numbers as words). `caption` = on-screen words (digits); `**word**` = highlighted
   (white box in bold style, blue in top style); `*word*` = serif italic (soft style). `"caption": false` hides captions.
 - Scene length = its voice line + 0.5 s. `min_dur` forces a minimum.

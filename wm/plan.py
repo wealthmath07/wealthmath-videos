@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
 LOG = os.path.join(ROOT, 'log.csv')
 COLS = ['n', 'date', 'post_time', 'voice', 'gender', 'beat', 'tone', 'cussing', 'topic', 'length_sec', 'video_file',
-        'buffer_post_id', 'views', 'likes', 'comments', 'shares', 'metrics_updated']
+        'buffer_post_id', 'views', 'likes', 'comments', 'shares', 'metrics_updated', 'format', 'length_arm', 'avg_watch_sec']
 
 
 def rows():
@@ -55,6 +55,9 @@ def nxt():
                       'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
                       'tone': CFG.get('tones', ['any'])[k % len(CFG.get('tones', ['any']))],
                       'cussing': 'yes' if k in cuss else 'no',
+                      # growth experiments (12/12): 9:16 wrap vs plain 16:9, short (35-50 s) vs long (62-80 s); balanced, flips daily
+                      'format': 'vertical' if (k + now.date().toordinal()) % 2 == 0 else 'landscape',
+                      'length_arm': 'short' if ((k + 1) // 2 + now.date().toordinal()) % 2 == 0 else 'long',
                       'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
                       'suggested_topic': None})
         t = CFG.get('tts')
@@ -76,13 +79,16 @@ def report():
     if not rs:
         print('No metrics yet.')
         return
-    for key in ('post_time', 'voice', 'gender', 'beat', 'tone', 'cussing'):
+    for key in ('date', 'format', 'length_arm', 'post_time', 'voice', 'gender', 'beat', 'tone', 'cussing'):
         agg = {}
         for r in rs:
-            agg.setdefault(r[key], []).append(float(r['views'] or 0))
-        print(f'\n== avg views by {key} ==')
-        for k, v in sorted(agg.items(), key=lambda kv: -sum(kv[1]) / len(kv[1])):
-            print(f'  {k:12s} {sum(v) / len(v):10.0f}  (n={len(v)})')
+            agg.setdefault(r.get(key) or '?', []).append(r)
+        print(f'\n== by {key}: avg views / likes per 100 views / avg watch sec ==')
+        for k, v in sorted(agg.items(), key=lambda kv: -sum(float(r['views'] or 0) for r in kv[1]) / len(kv[1])):
+            views = sum(float(r['views'] or 0) for r in v)
+            likes = sum(float(r['likes'] or 0) for r in v)
+            w = [float(r['avg_watch_sec']) for r in v if r.get('avg_watch_sec')]
+            print(f'  {k:14s} {views / len(v):8.0f}  {100 * likes / max(views, 1):5.1f}  {(sum(w) / len(w)) if w else 0:5.1f}s  (n={len(v)})')
 
 
 if __name__ == '__main__':

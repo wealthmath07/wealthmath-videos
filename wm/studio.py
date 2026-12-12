@@ -865,7 +865,16 @@ def scene_elements(scenes, i, t):
             out.append((pe, 1.0, t))
             continue
         a0 = resolve_at(e.get('at', 0), sc)
-        ap = prog(t, a0, e.get('fade', 0.4))
+        fade = e.get('fade', 0.4)
+        # cold open (growth rule 12/12): in a scene with "cold_open": true, anything due in the first second is already
+        # fully on screen at frame 0 (half of viewers swipe within 3 s; a dark frame that fades in loses them)
+        if sc.get('cold_open') and isinstance(e.get('at', 0), (int, float)) and a0 <= 1.0 and not e.get('keep_reveal'):
+            a0, fade = 0.0, 0.001
+            if e['type'] in ('line', 'curve', 'spiral', 'arrow') and 'draw' not in e:
+                pe['draw'] = 1.0
+                out.append((pe, 1.0, t))
+                continue
+        ap = prog(t, a0, fade)
         if e.get('until') is not None:
             ap *= 1 - prog(t, resolve_at(e['until'], sc), 0.35)
         # line-type reveal draws on instead of fading
