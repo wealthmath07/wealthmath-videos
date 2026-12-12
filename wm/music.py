@@ -464,6 +464,48 @@ STYLES = {'lux_trap': lux_trap, 'lofi': lofi, 'hype': hype,
           'signature': lambda s, r: signature(s, r)}
 
 
+# ---------- "slowed" family (original; 12/12): the slowed + reverb vibe of the beats Alfonso likes ----------
+def slowed(base, seconds, rng, rate=0.82, wet=0.55, cutoff=7000):
+    """Render `base` a bit longer, then play it back slower (pitch + tempo drop together, like 'slowed' edits),
+    add a big wet reverb and a gentle top-end roll-off."""
+    src = base(seconds * rate + 1, rng)
+    n = int(seconds * SR)
+    x = np.interp(np.arange(n) * rate, np.arange(len(src)), src)
+    x = x + wet * reverb(x, rng, 3.2, 1.3)
+    return lp(x, cutoff)
+
+
+def dreamy(seconds, rng):
+    """Original dreamy felt-piano + warm pad ('nostalgic game soundtrack' mood). ~66 BPM, no drums at first."""
+    beat = 60 / 66
+    bar = beat * 4
+    n = int((seconds + 4) * SR)
+    pno, pd, low, drums = np.zeros(n), np.zeros(n), np.zeros(n), np.zeros(n)
+    prog = [[50, 54, 57, 61], [47, 50, 54, 57], [43, 47, 50, 54], [45, 49, 52, 57]]   # Dmaj7 - Bm7 - Gmaj7 - A
+    arp = [0, 2, 1, 3, 2, 1, 3, 2]
+    for b in range(int(seconds / bar) + 2):
+        t0, ch = b * bar, prog[b % 4]
+        add(pd, pad([midi(x) for x in ch], bar + 0.6, 700), t0, 0.45)
+        add(low, bass808(midi(ch[0] - 24), bar * 0.9, 1.1), t0, 0.35)
+        for q in range(8):
+            if (b * 8 + q) % 7 == 5:
+                continue                                   # leave little gaps, like a person playing
+            add(pno, piano([midi(ch[arp[q]] + 12)], beat * 1.6, 1.6), t0 + q * beat / 2 + rng.uniform(0, 0.02), 0.32)
+        if b >= 2:
+            add(drums, kick(soft=True), t0, 0.35)
+            add(drums, rim(rng), t0 + 2 * beat, 0.18)
+    pno = pno + 0.7 * reverb(pno, rng, 3.0, 1.2)
+    return 0.8 * pno + 0.6 * pd + 0.5 * low + 0.6 * drums
+
+
+STYLES.update({
+    'slowed_phonk': lambda s, r: slowed(lambda a, b: larp(a, b, 'phonk'), s, r, 0.8, 0.5, 6500),
+    'slowed_dark': lambda s, r: slowed(lambda a, b: larp(a, b, 'dark'), s, r, 0.84, 0.6, 7000),
+    'dreamy_piano': lambda s, r: slowed(dreamy, s, r, 0.92, 0.35, 8000),
+    'slowed_signature': lambda s, r: slowed(signature, s, r, 0.85, 0.45, 7500),
+})
+
+
 def make(style, seconds, seed=0):
     rng = np.random.default_rng(seed)
     mix = STYLES[style](seconds, rng)[:int(seconds * SR)]
