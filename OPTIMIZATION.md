@@ -54,3 +54,5 @@ without Alfonso.
 - Alfonso: spend the credit to win, don't save it; "worst case we fail". +$10 coming now.
 - Changed: back to 6 posts/day (original slot sets), surge rules (up to 10/day on a breakout), afternoon SURGE scheduled
   run that reacts to breakouts the same day, ~$1 reserve only.
+- Alfonso: real target is 1K by Jan 1 (deadline still Feb 1). Approved the afternoon SURGE task (daily 1:37 pm MT,
+  trig_01Tb2t5Qjo6xWinxyMSAVV7S): reacts to breakouts the same day with 2-4 follow-ups.

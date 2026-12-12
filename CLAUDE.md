@@ -15,8 +15,8 @@ every day. Just let me know if you need more money." Every run optimizes for FOL
 pipeline, tests and runbook on its own, without asking. The only things that need Alfonso first are spending money
 and the "Never" list in GROWTH RULES.
 
-**THE GOAL (Alfonso, 12/12): 1,000 followers by Feb 1, 2027** (16 on 12/12, i.e. ~20/day needed). If it's missed he
-cancels everything. He only adds Speko money if followers grow. Everything optimizes for followers, within the budget:
+**THE GOAL (Alfonso, 12/12): 1,000 followers by Feb 1, 2027 — real target JAN 1, 2027** (~55/day from 16 on 12/12) (16 on 12/12, i.e. ~20/day needed). If it's missed he
+cancels everything. Pace every report against Jan 1. He only adds Speko money if followers grow. Everything optimizes for followers, within the budget:
 - **AGGRESSIVE MODE (Alfonso, 12/12): "Your goal shouldn't be to have money left over... gamble this money... push it
   to the limit while you're testing... worst case we fail."** Credit is ammunition, not savings:
   - Default 6 posts/day (~8¢ of Speko per video). Never cut volume just to stretch the runway to Feb 1.
