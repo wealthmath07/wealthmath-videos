@@ -11,8 +11,7 @@ if followers grow. Priority: big wins fast (hooks, For You eligibility, breakout
 ## Running tests (mirror of config.json "experiments")
 - `format`: vertical (9:16 wrap + headline, wm/vertical.py) vs landscape (16:9). Started 12/12.
 - `length_arm`: short (35-50 s) vs long (62-80 s). Started 12/12.
-- `voice_arm`: skylar vs fish_friendly (default challenger: best blind-test score + cheapest). Alfonso can pick another
-  from the sound test (A=skylar B=fish_friendly C=eleven_chloe D=eleven_birdie E=minimax_radiant) → swap the challenger.
+- `voice_arm`: Skylar stays the main voice (Alfonso 12/12); ~1 in 3 posts uses minimax_radiant (his pick) as a light test.
 - `loops`: chain (every line answers the last question and opens a new one) vs standard. Started 12/12 (Alfonso's pick).
 
 ## Locked (winners)
@@ -73,3 +72,4 @@ without Alfonso.
   $0.088, MiniMax $0.110. Balance $17.57 after his +$10.
 - Started `voice_arm` test (skylar vs fish_friendly) until Alfonso picks. When he names a beat, add
   `"beat_arm": ["signature", "<style>"]` to experiments (styles in wm/music.py STYLES).
+- Alfonso: keep Skylar, try Radiant Girl on a few videos -> voice_arm = skylar x2 : minimax_radiant x1.
