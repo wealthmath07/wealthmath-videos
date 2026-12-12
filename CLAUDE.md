@@ -43,7 +43,7 @@ cancels everything. Pace every report against Jan 1. He only adds Speko money if
    that way (see "Two video types" + "Tone mix" in STORY_SPEC.md); edu videos need web research first,
    and follow the plan's `cussing` yes/no exactly (it's an A/B test)
    and log it. Also follow the plan's two GROWTH TESTS exactly and log them: `format` (vertical / landscape)
-   and `length_arm` (short / long), plus `loops` (chain / standard) — see "GROWTH RULES" below. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
+   and `length_arm` (short / long), plus `loops` (chain / standard), `voice_arm`, and `beat_arm` when running — see "GROWTH RULES" below. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
    Finish and schedule each video before starting the next, so one failure doesn't block the rest.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
    that lineup). Otherwise pick one not in `used_topics` (see Topic bank below; you may invent new ones in
@@ -72,18 +72,20 @@ cancels everything. Pace every report against Jan 1. He only adds Speko money if
      subject of each line, big glowing characters (120-220 px), reveals synced to words (`"at": "w:word"`), 3-4
      different scene structures per video, a different main metaphor for each of the day's 6 videos.
      `aspect` "16:9", `captions.style` "bold" (use "top" + blue accent for one-vs-the-crowd stories, "soft" rarely).
-     `beat` is LOCKED to `signature` and `music_volume` 0.55 for every video — our own music stays in the file; posting is FULLY automatic (Alfonso, 12/10). `gap` 0.3. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
+     `beat` = the plan's `beat` (signature unless a `beat_arm` test is running) and `music_volume` 0.55 for every video — our own music stays in the file; posting is FULLY automatic (Alfonso, 12/10). `gap` 0.3. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
-4. **Voice (LOCKED narrator: Cartesia `Skylar`, FEMALE — the reference videos use a female narrator; never change it):** for each scene,
-   in order, call Speko `audio_synthesize` with the plan's `speko_body`, replacing only `<line>` with the scene's `line`
-   (keep `speed` 1.12 and the "Happy, upbeat, energized, smiling while talking" instructions — Alfonso's chosen delivery).
+4. **Voice (female narrator; WHICH voice is now a test, `voice_arm`, Alfonso 12/12: "a better voice... try the premium
+   features if they'd help"):** for each scene, in order, call Speko `audio_synthesize` with the plan's `speko_body`
+   (already set for the post's `voice_arm` from config `voice_arms`), replacing only `<line>` with the scene's `line`.
+   Use the same voice for every line of a video. Arms: skylar (Cartesia, ~7¢/video), fish_friendly (Fish Audio S2.1
+   Pro, ~1.7¢), eleven_chloe (ElevenLabs v3, ~9¢), eleven_birdie (ElevenLabs v4, ~9¢), minimax_radiant (~11¢).
    Each result says where the WAV was saved; copy it to `work/<slug>/vo/l<i>.wav` (`work/` is git-ignored).
    **Then immediately** (the download link expires in 15 min) call Speko `audio_transcribe` with that result's
    download link as `audio_url` and `word_timestamps: true`, and save the returned JSON (`{"words": [...]}`) as
    `work/<slug>/vo/l<i>.json`. The renderer uses these REAL word times for captions and every `"at": "w:word"`
    reveal. If a transcription fails, retry once; if it still fails the renderer falls back to estimated timing.
-   Do NOT use ElevenLabs (paid). If a voice errors, use the next voice in `config.json` and log that one;
+   ElevenLabs is fine THROUGH SPEKO (billed to Speko credit). If a voice errors, retry once, then use `skylar` and log that;
    If Cartesia fails, retry once; then fall back to OpenAI `sage` (model gpt-4o-mini-tts, speed 1.05, calm young woman
    storyteller instructions) and log it.
 5. **Preview + QC (mandatory):** `python3 -I wm/studio.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4 --preview work/<slug>/pv`
@@ -100,7 +102,7 @@ cancels everything. Pace every report against Jan 1. He only adds Speko money if
    `assets: [{"video": {"url": <github_raw_base + filename>}}]`,
    `metadata: {"tiktok": {"isAiGenerated": true}}`. Check the response has no `error`.
    If `due_at` is less than 15 minutes away (or past), schedule for now + 20 minutes instead and log that time.
-9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"cussing":..,"format":..,"length_arm":..,"loops":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
+9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"cussing":..,"format":..,"length_arm":..,"loops":..,"voice_arm":..,"beat_arm":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
    then commit + push log.csv.
 10. **Metrics:** for every log row older than 2 days whose `metrics_updated` is empty or
     older than 3 days, call Buffer `get_post` with `includeMetrics: true` and record views,
@@ -118,7 +120,7 @@ cancels everything. Pace every report against Jan 1. He only adds Speko money if
       new followers per post AND avg views by ≥ 30 %. Move it from `experiments` to `locked` in config.json. If it's
       still close after 30 posts per arm, lock the simpler/cheaper arm.
     - **Start the next test** from the backlog in OPTIMIZATION.md, so there are always 1-2 tests running (never more
-      than 3). Add it to `experiments` in config.json (arms are balanced automatically). If a test needs new code or
+      than 5). Add it to `experiments` in config.json (arms are balanced automatically). If a test needs new code or
       new rules (a new spec field, a runbook rule), build it, preview it, and update this file.
     - **Fix right away, without a test,** anything the data shows is broken (e.g. a QC problem, captions cut off,
       a whole day held back from For You).

@@ -11,6 +11,8 @@ if followers grow. Priority: big wins fast (hooks, For You eligibility, breakout
 ## Running tests (mirror of config.json "experiments")
 - `format`: vertical (9:16 wrap + headline, wm/vertical.py) vs landscape (16:9). Started 12/12.
 - `length_arm`: short (35-50 s) vs long (62-80 s). Started 12/12.
+- `voice_arm`: skylar vs fish_friendly (default challenger: best blind-test score + cheapest). Alfonso can pick another
+  from the sound test (A=skylar B=fish_friendly C=eleven_chloe D=eleven_birdie E=minimax_radiant) → swap the challenger.
 - `loops`: chain (every line answers the last question and opens a new one) vs standard. Started 12/12 (Alfonso's pick).
 
 ## Locked (winners)
@@ -66,3 +68,8 @@ without Alfonso.
 - 3D look is BLOCKED: this environment can't download three.js (network allowlist). Needs Alfonso to allow
   cdnjs.cloudflare.com (or registry.npmjs.org) in claude.ai Settings > Capabilities. Then: vendor three.min.js into
   wm/three/, render frames with Playwright's Chromium, encode with ffmpeg.
+### 2026-12-12 (sound)
+- Sent Alfonso a sound test (5 voices A-E, 6 beats 1-6). Costs per ~1k chars: Fish $0.017, Cartesia $0.072, ElevenLabs
+  $0.088, MiniMax $0.110. Balance $17.57 after his +$10.
+- Started `voice_arm` test (skylar vs fish_friendly) until Alfonso picks. When he names a beat, add
+  `"beat_arm": ["signature", "<style>"]` to experiments (styles in wm/music.py STYLES).

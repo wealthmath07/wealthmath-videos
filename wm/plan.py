@@ -81,6 +81,13 @@ def nxt():
     for name, win in LOCKED.items():
         for p in plans:
             p[name] = win
+    for p in plans:      # voice / beat arms (config "voice_arms" = Speko bodies; "beat_arm" = a wm/music.py style)
+        va = p.get('voice_arm')
+        if va and va in CFG.get('voice_arms', {}):
+            p['voice'], p['voice_id'] = va, CFG['voice_arms'][va].get('voice')
+            p['speko_body'] = {'text': '<line>', **json.loads(json.dumps(CFG['voice_arms'][va]))}
+        if p.get('beat_arm'):
+            p['beat'] = p['beat_arm']
     for p in plans:
         q = hooks if p['tone'].startswith('hook') else queue
         p['suggested_topic'] = q.pop(0) if q else None

@@ -274,6 +274,10 @@
   "loops": [
    "chain",
    "standard"
+  ],
+  "voice_arm": [
+   "skylar",
+   "fish_friendly"
   ]
  },
  "goal": {
@@ -286,5 +290,74 @@
   61,
   220,
   132
- ]
+ ],
+ "voice_arms": {
+  "skylar": {
+   "intent": {
+    "language": "en-US"
+   },
+   "speed": 1.12,
+   "instructions": "Happy, upbeat, energized, smiling while talking, confident.",
+   "constraints": {
+    "allowedProviders": {
+     "tts": [
+      "cartesia"
+     ]
+    }
+   },
+   "voice": "db6b0ed5-d5d3-463d-ae85-518a07d3c2b4"
+  },
+  "fish_friendly": {
+   "intent": {
+    "language": "en-US"
+   },
+   "constraints": {
+    "allowedProviders": {
+     "tts": [
+      "fishaudio:s2.1-pro"
+     ]
+    }
+   },
+   "voice": "b545c585f631496c914815291da4e893"
+  },
+  "eleven_chloe": {
+   "intent": {
+    "language": "en-US"
+   },
+   "constraints": {
+    "allowedProviders": {
+     "tts": [
+      "elevenlabs:eleven_v3"
+     ]
+    }
+   },
+   "voice": "1RgOAZT1cscKjTFOVVW6"
+  },
+  "eleven_birdie": {
+   "intent": {
+    "language": "en-US"
+   },
+   "constraints": {
+    "allowedProviders": {
+     "tts": [
+      "elevenlabs:eleven_v4"
+     ]
+    }
+   },
+   "voice": "u9S1djswpRLiSH9spMMC"
+  },
+  "minimax_radiant": {
+   "intent": {
+    "language": "en-US"
+   },
+   "constraints": {
+    "allowedProviders": {
+     "tts": [
+      "minimax:speech-2.8-hd"
+     ]
+    }
+   },
+   "voice": "English_radiant_girl"
+  }
+ }
 }
