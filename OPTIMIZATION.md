@@ -82,3 +82,16 @@ without Alfonso.
 - Built wm/blocktown.py + wm/blocktown/engine.js: own raw-WebGL2 3D engine in headless Chrome (three.js still blocked),
   original blocky characters, 9 places, ~20 actions, faces, props, one-word yellow captions. Sample: balance-over-head (52 s).
 - `format` test retired (locked vertical). Watch whether BLOCKTOWN beats the studio look on avg views / follows.
+### 2026-12-12 (daily run, first all-BLOCKTOWN day)
+- Saw: 17 followers (Windsor), +1 since the 16 baseline. 26 posts Dec 7-11, all with metrics. For You alternates by day:
+  Dec 7/9/11 ~96-99 % For You (85-660 views), Dec 8/10 ~0 % (0-5 views). No new block (all Dec 11 posts 98-99 %).
+  Views are sliding on good days (avg 394 → 219 → 84) and followers per post ~0.7-0.8 (n=6/day). Short vs long:
+  2 short posts only (2.5 follows/post) vs 12 long (0.8) — far too early. Cussing yes 0.8 vs no 1.1 follows/post (n=4/10).
+- Changed: (1) every video is now BLOCKTOWN (Alfonso's switch) — 6 today, each a different town rule, cast and places.
+  (2) Voice pipeline: ONE synth + ONE transcription per video (wm/vo_extract.py, vo_last_transcript.py, vo_split.py)
+  instead of 2 calls per line: ~25 fewer tool calls per video, one natural read across lines, same word-level sync.
+  Runbook updated. (3) No new test: 4 are running (length, loops, voice, beat) — enough for 6 posts/day.
+- Watch: if Dec 12 is a dead day again (every other day pattern, 3rd time), the trigger is likely the volume/rhythm of
+  posting from a young account, not content: next step would be 4-5/day with wider gaps for 2 days and compare.
+- Expect: BLOCKTOWN story format to lift 3-s retention and views vs the studio look (compare Dec 12-14 vs Dec 9/11).
+- Credit: $17.07 (Dec 12), ~7.5¢/video with Skylar, ~11¢ with MiniMax → ~35 days at 6/day. Not the bottleneck.

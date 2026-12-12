@@ -1,0 +1,313 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 206,
+ "beat": "signature",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where cash shrinks every night 📉 Where's your savings sitting right now: SHOEBOX, BIG BANK or HIGH-YIELD? 👇 #wealthmath #financetok #personalfinance #inflation #moneytok #storytime",
+ "cast": {
+  "me": {
+   "hair": "spiky",
+   "hair_color": "#1b1b1b",
+   "shirt": "#26a69a",
+   "stripes": "#ffffff",
+   "pants": "#37474f",
+   "skin": "#d9a173"
+  },
+  "grandpa": {
+   "hair": "bald",
+   "beard": true,
+   "beard_color": "#eeeeee",
+   "glasses": true,
+   "shirt": "#8d6e63",
+   "pants": "#4e342e",
+   "skin": "#f1c9a5",
+   "shoes": "#3e2723"
+  },
+  "rosa": {
+   "hair": "long",
+   "hair_color": "#5d2e0c",
+   "shirt": "#ec407a",
+   "pants": "#263238",
+   "skin": "#d9a173",
+   "glasses": false
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where cash shrinks a little every single night,",
+   "place": "town"
+  },
+  {
+   "line": "my grandpa kept ten thousand dollars in a shoebox under his bed.",
+   "caption": "my grandpa kept **$10,000** in a shoebox under his bed.",
+   "place": "bedroom",
+   "actors": [
+    {
+     "who": "grandpa",
+     "face": "smile",
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$10,000",
+     "color": "gold",
+     "at": "w:shoebox",
+     "on": "grandpa",
+     "size": 0.7
+    },
+    {
+     "type": "cash_pile",
+     "at": "w:shoebox",
+     "on": "grandpa",
+     "dx": 1.2
+    }
+   ]
+  },
+  {
+   "line": "Safe, right? Nobody can steal it.",
+   "place": "home",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "grandpa",
+     "face": "smug",
+     "talk": true
+    }
+   ]
+  },
+  {
+   "line": "Except something was stealing it, every single night.",
+   "place": "bedroom",
+   "time": "night",
+   "shot": "bed",
+   "shake": "w:stealing",
+   "actors": [
+    {
+     "who": "grandpa",
+     "action": "sleep",
+     "face": "sleep"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "-$",
+     "color": "red",
+     "at": "w:stealing",
+     "on": "grandpa",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "line": "It's called inflation. Over the last year, prices went up about three point seven percent.",
+   "caption": "It's called inflation. Over the last year, prices went up about **3.7%**",
+   "place": "store",
+   "note": "US CPI, Nov 2025 to Nov 2026 (BLS).",
+   "actors": [
+    {
+     "who": "me",
+     "face": "shocked",
+     "action": "shocked",
+     "hold": null
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "PRICES +3.7%",
+     "color": "red",
+     "at": "w:inflation.",
+     "on": "me",
+     "size": 0.6
+    }
+   ],
+   "shot": "close",
+   "env": {
+    "sign": "GROCERY"
+   }
+  },
+  {
+   "line": "So his ten thousand now buys what about nine thousand six hundred did a year ago.",
+   "caption": "So his $10,000 now buys what about **$9,600** did a year ago.",
+   "place": "home",
+   "time": "sunset",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "grandpa",
+     "face": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$9,600",
+     "color": "red",
+     "at": "w:about",
+     "on": "grandpa"
+    }
+   ]
+  },
+  {
+   "line": "So he moved it to his big bank's savings account. Problem solved?",
+   "place": "bank",
+   "actors": [
+    {
+     "who": "grandpa",
+     "face": "happy",
+     "action": "hold",
+     "hold": "cash"
+    }
+   ]
+  },
+  {
+   "line": "Nope. Most big bank savings accounts pay under one percent.",
+   "caption": "Nope. Most big bank savings accounts pay under **1%**",
+   "place": "bank",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "grandpa",
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "< 1%",
+     "color": "red",
+     "at": "w:under",
+     "on": "grandpa"
+    }
+   ]
+  },
+  {
+   "line": "So it was still shrinking, just slower. Then my aunt Rosa showed him her setup.",
+   "place": "street",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "grandpa",
+     "face": "sad",
+     "action": "sad"
+    },
+    {
+     "who": "rosa",
+     "face": "smile",
+     "action": "phone",
+     "hold": "phone"
+    }
+   ]
+  },
+  {
+   "line": "Her emergency money sits in a high yield savings account, paying way more than the big banks.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "rosa",
+     "face": "happy",
+     "action": "point"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "HIGH-YIELD",
+     "color": "green",
+     "at": "w:high",
+     "on": "rosa",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "And her long term money goes into index funds, which have historically beaten inflation over decades.",
+   "place": "park",
+   "note": "Past returns don't guarantee future results. Not financial advice.",
+   "actors": [
+    {
+     "who": "rosa",
+     "face": "cool",
+     "action": "walk",
+     "z": -5
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "INDEX FUNDS",
+     "color": "gold",
+     "at": "w:index",
+     "on": "rosa",
+     "size": 0.6
+    },
+    {
+     "type": "coins",
+     "at": "w:beaten",
+     "on": "rosa",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "line": "Cash under a bed isn't safe. It's just losing slowly.",
+   "place": "store",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "me",
+     "face": "talk",
+     "talk": true
+    }
+   ]
+  },
+  {
+   "line": "Grandpa's shoebox? Now it just holds shoes.",
+   "place": "home",
+   "actors": [
+    {
+     "who": "grandpa",
+     "face": "laugh",
+     "action": "dance"
+    },
+    {
+     "who": "me",
+     "face": "laugh",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": "w:shoebox?",
+     "on": "grandpa"
+    }
+   ]
+  },
+  {
+   "line": "Follow for more money moves.",
+   "place": "park",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "face": "excited",
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 30
+    }
+   ]
+  }
+ ]
+}
