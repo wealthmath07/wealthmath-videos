@@ -1,0 +1,269 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 213,
+ "beat": "slowed_phonk",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "Your friend who stopped going out isn't boring. He's building 🧱 Be honest: are you Leo or the pizza crew? 👇 #wealthmath #financetok #personalfinance #sidehustle #moneytok #storytime",
+ "cast": {
+  "me": {
+   "hair": "short",
+   "hair_color": "#6d4c41",
+   "shirt": "#5c6bc0",
+   "pants": "#263238",
+   "skin": "#f3cfa9"
+  },
+  "leo": {
+   "hair": "beanie",
+   "cap_color": "#212121",
+   "hair_color": "#1b1b1b",
+   "shirt": "#212121",
+   "logo": "BUILD",
+   "pants": "#455a64",
+   "skin": "#8d5a3b",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where every dollar you don't spend turns into a brick,",
+   "place": "town",
+   "time": "sunset"
+  },
+  {
+   "line": "my friend Leo stopped coming out on Fridays.",
+   "place": "street",
+   "time": "night",
+   "crowd": 4,
+   "crowd_action": "dance",
+   "crowd_face": "laugh",
+   "actors": [
+    {
+     "who": "me",
+     "face": "happy",
+     "action": "dance"
+    }
+   ]
+  },
+  {
+   "line": "Everyone said he got boring. So I went to check on him.",
+   "place": "street",
+   "time": "night",
+   "shot": "medium",
+   "actors": [
+    {
+     "who": "me",
+     "face": "worried",
+     "action": "walk",
+     "z": -5
+    }
+   ]
+  },
+  {
+   "line": "He wasn't sleeping. He was building.",
+   "place": "office",
+   "time": "night",
+   "shake": "w:building.",
+   "actors": [
+    {
+     "who": "leo",
+     "face": "cool",
+     "action": "type"
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": "w:building.",
+     "on": "leo"
+    }
+   ]
+  },
+  {
+   "line": "Every Friday he skipped was about eighty bucks he kept.",
+   "caption": "Every Friday he skipped was about **$80** he kept.",
+   "place": "office",
+   "time": "night",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "leo",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$80",
+     "color": "green",
+     "at": "w:about",
+     "on": "leo"
+    }
+   ]
+  },
+  {
+   "line": "Eighty bucks a week, for a year? Over four thousand dollars.",
+   "caption": "$80 a week, for a year? Over **$4,000**",
+   "place": "home",
+   "shot": "medium",
+   "actors": [
+    {
+     "who": "leo",
+     "face": "money",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$4,160",
+     "color": "green",
+     "at": "w:Over",
+     "on": "leo"
+    },
+    {
+     "type": "money_rain",
+     "at": "w:Over",
+     "n": 20
+    },
+    {
+     "type": "cash_pile",
+     "at": "w:year?",
+     "on": "leo",
+     "dx": 1.2
+    }
+   ]
+  },
+  {
+   "line": "He spent part of it on a used laptop and learned video editing.",
+   "place": "bedroom",
+   "actors": [
+    {
+     "who": "leo",
+     "face": "happy",
+     "action": "type"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "NEW SKILL",
+     "color": "gold",
+     "at": "w:learned",
+     "on": "leo",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Now he edits for three clients. Twelve hundred extra a month.",
+   "caption": "Now he edits for 3 clients. **+$1,200** extra a month.",
+   "place": "park",
+   "time": "sunset",
+   "shake": "w:extra",
+   "actors": [
+    {
+     "who": "leo",
+     "face": "excited",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$1,200/mo",
+     "color": "green",
+     "at": "w:extra",
+     "on": "leo",
+     "size": 0.7
+    },
+    {
+     "type": "coins",
+     "at": "w:extra",
+     "on": "leo",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "line": "Meanwhile, we're still splitting the same pizza every Friday.",
+   "place": "store",
+   "time": "night",
+   "env": {
+    "sign": "PIZZA",
+    "store_color": "#c62828",
+    "awning": "#ffffff"
+   },
+   "crowd": 3,
+   "crowd_face": "bored",
+   "actors": [
+    {
+     "who": "me",
+     "face": "bored",
+     "action": "shrug"
+    }
+   ]
+  },
+  {
+   "line": "He's not boring. He's just early.",
+   "place": "street",
+   "shot": "low",
+   "actors": [
+    {
+     "who": "leo",
+     "face": "cool",
+     "action": "idle"
+    }
+   ]
+  },
+  {
+   "line": "So now I skip one Friday a month, and build too.",
+   "place": "home",
+   "time": "night",
+   "actors": [
+    {
+     "who": "me",
+     "face": "smile",
+     "action": "phone",
+     "hold": "phone"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+1 BRICK",
+     "color": "green",
+     "at": "w:build",
+     "on": "me",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Follow for more money moves.",
+   "place": "park",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "face": "excited",
+     "action": "jump"
+    },
+    {
+     "who": "leo",
+     "face": "happy",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 30
+    }
+   ]
+  }
+ ]
+}
