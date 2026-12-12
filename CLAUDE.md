@@ -15,7 +15,7 @@ every day. Just let me know if you need more money." Every run optimizes for FOL
 pipeline, tests and runbook on its own, without asking. The only things that need Alfonso first are spending money
 and the "Never" list in GROWTH RULES.
 
-**THE GOAL (Alfonso, 12/12): 1,000 followers by Feb 1, 2027 — real target JAN 1, 2027** (~55/day from 16 on 12/12) (16 on 12/12, i.e. ~20/day needed). If it's missed he
+**THE GOAL (Alfonso, 12/12): 1,000 followers by Feb 1, 2027 — real target JAN 1, 2027** (16 on 12/12: ~55/day for Jan 1, ~20/day for Feb 1). If it's missed he
 cancels everything. Pace every report against Jan 1. He only adds Speko money if followers grow. Everything optimizes for followers, within the budget:
 - **AGGRESSIVE MODE (Alfonso, 12/12): "Your goal shouldn't be to have money left over... gamble this money... push it
   to the limit while you're testing... worst case we fail."** Credit is ammunition, not savings:
@@ -30,7 +30,7 @@ cancels everything. Pace every report against Jan 1. He only adds Speko money if
   before Feb 1 (116, 216, 316, …, counting from 16 on 12/12). When a run sees a new milestone crossed (Windsor
   `total_followers_count`), create a fresh top-up link with Speko `billing_top_up_link_create`, and send it in a
   PushNotification and at the top of the report: "Hit N followers. Deal: $25 → <link>". Record each milestone + payout
-  in OPTIMIZATION.md so it's only asked once. With more credit, the runway rule may raise posts_per_day (max 6).
+  in OPTIMIZATION.md so it's only asked once. More credit = more posts/surges (AGGRESSIVE MODE, max 10/day).
 - Every report starts with: followers now (Windsor `total_followers_count`) / 1,000, gained since the last run,
   needed per day from here, and Speko runway in days.
 

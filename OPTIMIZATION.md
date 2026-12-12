@@ -25,7 +25,10 @@ if followers grow. Priority: big wins fast (hooks, For You eligibility, breakout
    on the same topic/hook ("part 2", same metaphor) within the next 2 days.
 6. `ultra_short`: 20-30 s single-idea clips (only if short beats long).
 7. `series`: "Part 1/2" cliffhangers (follow to see part 2) for the best-performing topics.
-8. `music_volume` / beat energy, `captions.style` (bold vs top) — low priority.
+8. `look_3d`: a three.js 3D look (headless Chromium + Playwright, frames → ffmpeg) vs the 2D studio look, on THIS
+   account (a second account would split followers away from the 1K goal). Build only after the first two tests read
+   out, and only if render time stays under ~10 min per video.
+9. `music_volume` / beat energy, `captions.style` (bold vs top) — low priority.
 
 ## Never
 Remove the AI label, buy/trade engagement, reuse others' audio/clips, invent facts, promise returns, spend money
