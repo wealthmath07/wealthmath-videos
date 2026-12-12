@@ -50,3 +50,7 @@ without Alfonso.
   violation, try spacing posts further apart and varying the first frame/look more between posts.
 - Deal with Alfonso (12/12): +$10 now; +$25 Speko credit per +100 followers before Feb 1 (milestones 116, 216, …).
   Milestones paid out: none yet.
+### 2026-12-12 (AGGRESSIVE MODE)
+- Alfonso: spend the credit to win, don't save it; "worst case we fail". +$10 coming now.
+- Changed: back to 6 posts/day (original slot sets), surge rules (up to 10/day on a breakout), afternoon SURGE scheduled
+  run that reacts to breakouts the same day, ~$1 reserve only.
