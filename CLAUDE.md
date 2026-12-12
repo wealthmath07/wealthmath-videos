@@ -21,6 +21,11 @@ cancels everything. He only adds Speko money if followers grow. Everything optim
   stretch it. The pipeline must keep running to Feb 1: if projected runway (balance ÷ avg daily cost) ends before
   Feb 1, cut cost first (fewer or shorter posts) instead of letting credit run out, and tell Alfonso the
   follower progress and the amount that would cover the rest.
+- **Milestone deal (Alfonso, 12/12):** he adds $10 now, then **$25 to Speko for every +100 followers** reached
+  before Feb 1 (116, 216, 316, …, counting from 16 on 12/12). When a run sees a new milestone crossed (Windsor
+  `total_followers_count`), create a fresh top-up link with Speko `billing_top_up_link_create`, and send it in a
+  PushNotification and at the top of the report: "Hit N followers. Deal: $25 → <link>". Record each milestone + payout
+  in OPTIMIZATION.md so it's only asked once. With more credit, the runway rule may raise posts_per_day (max 6).
 - Every report starts with: followers now (Windsor `total_followers_count`) / 1,000, gained since the last run,
   needed per day from here, and Speko runway in days.
 

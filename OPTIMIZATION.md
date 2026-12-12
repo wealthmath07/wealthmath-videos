@@ -48,3 +48,5 @@ without Alfonso.
   zero-For-You days were not a penalty. Most likely TikTok's distribution tested the batch and didn't push it (6 similar
   posts in a day from a new account). Watch whether it repeats at 3/day; if a whole day goes dead again with no
   violation, try spacing posts further apart and varying the first frame/look more between posts.
+- Deal with Alfonso (12/12): +$10 now; +$25 Speko credit per +100 followers before Feb 1 (milestones 116, 216, …).
+  Milestones paid out: none yet.
