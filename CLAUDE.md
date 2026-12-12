@@ -105,6 +105,9 @@ and the "Never" list in GROWTH RULES.
       a whole day held back from For You).
     - Write one dated entry in OPTIMIZATION.md: what you saw (numbers + n), what you changed, and what you expect.
       Commit + push.
+    - **Credit check (every run):** Speko `credits_balance_get`. A day of 6 videos costs about $0.50-1.00 (Cartesia TTS +
+      transcription). If the balance is under $4 (about 4 days left), ask Alfonso to top up (suggest $20-30, about a month)
+      in the report AND in a PushNotification.
     - **Money:** never spend it or sign up for anything paid (Speko top-up, Buffer upgrade, TikTok Promote/ads,
       paid tools). If spending would clearly help, or a service runs out of credit, tell Alfonso the amount and why,
       in the report AND in a PushNotification.
