@@ -44,3 +44,7 @@ without Alfonso.
 - Alfonso: 1,000 followers by Feb 1 or he cancels; adds money only if followers grow. Speko $7.64.
 - Changed: 3 posts/day (slots 10:30/15:30/20:30 and 9:30/18:00/21:00, the best-performing windows so far), tones
   rotate daily, cussing balanced over 2 days, runbook goal + runway rules, breakout follow-up rule.
+- Alfonso checked TikTok Safety Center (12/12 1:17 am): **No issues, 0 violations, 0 restrictions.** So the Dec 8 / Dec 10
+  zero-For-You days were not a penalty. Most likely TikTok's distribution tested the batch and didn't push it (6 similar
+  posts in a day from a new account). Watch whether it repeats at 3/day; if a whole day goes dead again with no
+  violation, try spacing posts further apart and varying the first frame/look more between posts.
