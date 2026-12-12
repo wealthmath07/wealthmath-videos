@@ -12,6 +12,9 @@ if followers grow. Priority: big wins fast (hooks, For You eligibility, breakout
 - `format`: vertical (9:16 wrap + headline, wm/vertical.py) vs landscape (16:9). Started 12/12.
 - `length_arm`: short (35-50 s) vs long (62-80 s). Started 12/12.
 - `voice_arm`: Skylar stays the main voice (Alfonso 12/12); ~1 in 3 posts uses minimax_radiant (his pick) as a light test.
+- `beat_arm`: signature vs 4 original slowed-style beats (slowed_phonk, dreamy_piano, slowed_dark, slowed_signature),
+  started 12/12. Alfonso's saved TikTok sounds are NOT used (other artists' tracks; mute/strike risk). Drop the weakest
+  beats as data comes in; keep the best 1-2.
 - `loops`: chain (every line answers the last question and opens a new one) vs standard. Started 12/12 (Alfonso's pick).
 
 ## Locked (winners)
@@ -73,3 +76,4 @@ without Alfonso.
 - Started `voice_arm` test (skylar vs fish_friendly) until Alfonso picks. When he names a beat, add
   `"beat_arm": ["signature", "<style>"]` to experiments (styles in wm/music.py STYLES).
 - Alfonso: keep Skylar, try Radiant Girl on a few videos -> voice_arm = skylar x2 : minimax_radiant x1.
+- Beat test started (5 arms). Declined to bake Alfonso's saved TikTok sounds into files; he can add them in-app.
