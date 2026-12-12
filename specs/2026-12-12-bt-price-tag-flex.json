@@ -1,0 +1,304 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 199,
+ "beat": "slowed_signature",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where every flex shows its price tag 🏷️😭 Which friend are you: Tyler or Ben? 👇 #wealthmath #financetok #personalfinance #moneytok #brokefriend #storytime",
+ "cast": {
+  "me": {
+   "hair": "beanie",
+   "cap_color": "#00897b",
+   "hair_color": "#3b2416",
+   "shirt": "#ff7043",
+   "pants": "#1f2f4a",
+   "skin": "#e9b98f"
+  },
+  "tyler": {
+   "hair": "flat",
+   "hair_color": "#f2d16b",
+   "shirt": "#fafafa",
+   "logo": "DRIP",
+   "chain": true,
+   "glasses": true,
+   "pants": "#90a4ae",
+   "shoes": "#e53935",
+   "skin": "#f6d2ae"
+  },
+  "ben": {
+   "hair": "curly",
+   "hair_color": "#1b1b1b",
+   "shirt": "#546e7a",
+   "pants": "#3e2723",
+   "skin": "#7a4a2e",
+   "shoes": "#424242"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where every time you flex, the price tag pops up over your head,",
+   "place": "town"
+  },
+  {
+   "line": "my friend Tyler was the first one in our group to look rich.",
+   "place": "street",
+   "shot": "low",
+   "actors": [
+    {
+     "who": "tyler",
+     "face": "cool",
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "RICH?",
+     "color": "gold",
+     "at": "w:rich.",
+     "on": "tyler",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "New watch. Pop! Nine hundred bucks, on a credit card.",
+   "caption": "New watch. Pop! **$900** on a credit card.",
+   "place": "home",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "tyler",
+     "face": "smug",
+     "hold": "card",
+     "action": "hold"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$900 (CARD)",
+     "color": "red",
+     "at": "w:Pop!",
+     "on": "tyler",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "New car. Pop! Seven hundred a month, for six years.",
+   "caption": "New car. Pop! **$700** a month, for 6 years.",
+   "place": "street",
+   "time": "sunset",
+   "shot": "medium",
+   "actors": [
+    {
+     "who": "tyler",
+     "face": "cool",
+     "action": "cheer",
+     "x": -1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#e53935",
+     "dx": 2.4,
+     "dz": -1.2,
+     "ry": 0.5,
+     "at": 0
+    },
+    {
+     "type": "float",
+     "text": "$700/mo x 6 YRS",
+     "color": "red",
+     "at": "w:Pop!",
+     "on": "tyler",
+     "size": 0.55
+    }
+   ]
+  },
+  {
+   "line": "Bottle service at the club. Pop! That was his rent money.",
+   "place": "store",
+   "time": "sunset",
+   "env": {
+    "sign": "CLUB",
+    "store_color": "#311b92",
+    "awning": "#e040fb"
+   },
+   "actors": [
+    {
+     "who": "tyler",
+     "face": "excited",
+     "action": "dance"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "RENT MONEY",
+     "color": "red",
+     "at": "w:Pop!",
+     "on": "tyler",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Meanwhile, Ben drove a twenty eleven Civic, and nobody looked at him twice.",
+   "caption": "Meanwhile, Ben drove a 2011 Civic, and nobody looked at him twice.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "ben",
+     "face": "neutral",
+     "action": "walk",
+     "z": -5
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#9e9e9e",
+     "dx": -3.4,
+     "dz": -2.4,
+     "ry": -0.4
+    }
+   ]
+  },
+  {
+   "line": "Until Ben flexed once. Pop! Zero debt. Ten grand saved.",
+   "caption": "Until Ben flexed once. Pop! **$0 debt. $10K saved.**",
+   "place": "park",
+   "shot": "close",
+   "shake": "w:Pop!",
+   "actors": [
+    {
+     "who": "ben",
+     "face": "neutral",
+     "then": [
+      {
+       "at": "w:Pop!",
+       "face": "cool"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$0 DEBT",
+     "color": "green",
+     "at": "w:Pop!",
+     "on": "ben",
+     "size": 0.7
+    },
+    {
+     "type": "coins",
+     "at": "w:saved.",
+     "on": "ben",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "line": "Tyler's price tags got so damn long they hit the ground.",
+   "place": "bedroom",
+   "actors": [
+    {
+     "who": "tyler",
+     "face": "cry",
+     "action": "cry"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$900",
+     "color": "red",
+     "at": "w:price",
+     "on": "tyler",
+     "size": 0.45,
+     "dy": -0.2,
+     "dx": -1.0
+    },
+    {
+     "type": "float",
+     "text": "$700/mo",
+     "color": "red",
+     "at": "w:long",
+     "on": "tyler",
+     "size": 0.45,
+     "dy": 0.25,
+     "dx": 0
+    },
+    {
+     "type": "float",
+     "text": "RENT",
+     "color": "red",
+     "at": "w:ground.",
+     "on": "tyler",
+     "size": 0.45,
+     "dy": -0.2,
+     "dx": 1.0
+    }
+   ],
+   "time": "sunset"
+  },
+  {
+   "line": "Looking rich costs money. Being rich is quiet as hell.",
+   "place": "office",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "me",
+     "face": "smug",
+     "talk": true
+    }
+   ]
+  },
+  {
+   "line": "So yeah, now I'm the friend with the boring car.",
+   "place": "street",
+   "actors": [
+    {
+     "who": "me",
+     "face": "happy",
+     "action": "shrug",
+     "x": -1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#8d6e63",
+     "dx": 2.2,
+     "dz": -1.2,
+     "ry": 0.5
+    }
+   ]
+  },
+  {
+   "line": "Follow for more money moves.",
+   "place": "park",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "face": "excited",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 30
+    }
+   ]
+  }
+ ]
+}

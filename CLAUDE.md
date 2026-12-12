@@ -11,7 +11,14 @@ from this repo's public raw URL.
 > different topic every time." Rules + spec format: **BLOCKTOWN_SPEC.md** (read it every run; copy
 > `specs/2026-12-12-bt-balance-over-head.json`). This OVERRIDES the studio/landscape parts below:
 > - Step 3: write the spec per BLOCKTOWN_SPEC.md (story writing formula there; tone/cussing/hook rules below still apply).
->   Voice + word timestamps exactly as step 4, but use `"gap": 0.12`.
+>   Voice (12/12 pm, faster + more natural): ONE `audio_synthesize` call with the plan's `speko_body` and `text` = all
+>   scene `line`s joined with spaces → `python3 -I wm/vo_extract.py <saved result .txt> work/<slug>/full.wav` (prints the
+>   synthesis_id) → ONE `audio_transcribe` with that `synthesis_id` + `word_timestamps: true` →
+>   `python3 -I wm/vo_last_transcript.py <this session's .jsonl under ~/.claude/projects/...> work/<slug>/tr.json` →
+>   `python3 -I wm/vo_split.py specs/<file>.json work/<slug>/full.wav work/<slug>/tr.json work/<slug>/vo` (writes
+>   l<i>.wav/json per scene; check its printout: every line must start/end on the right words). Use `"gap": 0.12`.
+>   `"at": "w:word"` anchors match the scene's `caption` words when a caption is set (digits, not spelled numbers).
+>   Render the next video in the background (`nohup … &`) while writing/voicing the following one.
 > - Step 5: `python3 -I wm/blocktown.py specs/<file>.json work/<slug>/vo x --preview work/<slug>/pv`, Read the montage, QC.
 > - Step 6: `python3 -I wm/blocktown.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4` (already vertical;
 >   skip wm/vertical.py). ~5 min render per minute of video, so render one video at a time.
