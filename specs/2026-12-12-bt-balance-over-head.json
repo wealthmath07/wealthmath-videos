@@ -1,0 +1,377 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 12,
+ "beat": "signature",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where your bank balance floats over your head... who's actually rich? \ud83d\udc40 Would you check yours? #wealthmath #financetok #personalfinance #moneytok #investing #storytime",
+ "cast": {
+  "me": {
+   "hair": "spiky",
+   "hair_color": "#d2581f",
+   "shirt": "#3aa655",
+   "stripes": "#f2e14b",
+   "pants": "#2b4a8b",
+   "skin": "#f6d2ae"
+  },
+  "dad": {
+   "hair": "short",
+   "hair_color": "#2b1b12",
+   "beard": true,
+   "shirt": "#b03a2e",
+   "pants": "#1f2f4a",
+   "skin": "#e0ac7e"
+  },
+  "rick": {
+   "suit": "#1c1c24",
+   "tie": "#d4af37",
+   "hair": "flat",
+   "hair_color": "#e0b050",
+   "chain": true,
+   "skin": "#f6d2ae",
+   "pants": "#1c1c24",
+   "shoes": "#f2f2f2"
+  },
+  "walter": {
+   "hair": "cap",
+   "cap_color": "#2e5e8a",
+   "hair_color": "#bfbfbf",
+   "beard": true,
+   "beard_color": "#d9d9d9",
+   "shirt": "#5b7fa6",
+   "pants": "#4a4a4a",
+   "skin": "#eab88e",
+   "shoes": "#5d4037"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where everyone's bank balance floats over their head,",
+   "place": "town"
+  },
+  {
+   "line": "my dad always said the richest guy on our street was Mr. Rick.",
+   "place": "home",
+   "actors": [
+    {
+     "who": "me",
+     "face": "smile"
+    },
+    {
+     "who": "dad",
+     "face": "smile",
+     "talk": true,
+     "then": [
+      {
+       "at": "w:Rick",
+       "action": "point",
+       "face": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "New car every year. Gold chain. Designer everything.",
+   "place": "street",
+   "shot": "low",
+   "actors": [
+    {
+     "who": "rick",
+     "face": "cool",
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#e8b923",
+     "dx": 3.2,
+     "dz": -1.5,
+     "ry": 0.5,
+     "at": 0
+    },
+    {
+     "type": "float",
+     "text": "NEW!",
+     "color": "gold",
+     "at": "w:car",
+     "on": "rick",
+     "dx": 1.4,
+     "size": 0.7,
+     "fade": true
+    }
+   ]
+  },
+  {
+   "line": "But one morning, the numbers finally showed up.",
+   "place": "street",
+   "time": "sunset",
+   "shake": "w:numbers",
+   "actors": [
+    {
+     "who": "me",
+     "face": "neutral",
+     "then": [
+      {
+       "at": "w:numbers",
+       "action": "shocked",
+       "face": "shocked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Mr. Rick? Negative forty seven thousand dollars.",
+   "caption": "Mr. Rick? **-$47,000**",
+   "place": "street",
+   "shot": "close",
+   "shake": "w:2",
+   "actors": [
+    {
+     "who": "rick",
+     "face": "cool",
+     "then": [
+      {
+       "at": "w:2",
+       "face": "shocked",
+       "action": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "-$47,000",
+     "color": "red",
+     "at": "w:2",
+     "on": "rick"
+    }
+   ]
+  },
+  {
+   "line": "The car was a loan. The chain was on a credit card. Even his couch had a payment plan.",
+   "place": "home",
+   "actors": [
+    {
+     "who": "rick",
+     "face": "worried",
+     "hold": "card",
+     "action": "hold",
+     "then": [
+      {
+       "at": "w:couch",
+       "action": "cry",
+       "face": "cry",
+       "hold": null
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "LOAN",
+     "color": "red",
+     "at": "w:loan",
+     "on": "rick",
+     "size": 0.7,
+     "dx": 0,
+     "dy": 0.45
+    },
+    {
+     "type": "float",
+     "text": "24.99% APR",
+     "color": "red",
+     "at": "w:card",
+     "on": "rick",
+     "size": 0.55,
+     "dx": 0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "line": "Then I looked at old Mr. Walter. The janitor. Same rusty truck since forever.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "walter",
+     "face": "smile",
+     "action": "walk",
+     "z": -5
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#8a6d4b",
+     "dx": -3.6,
+     "dz": -2.5,
+     "ry": -0.4
+    }
+   ]
+  },
+  {
+   "line": "One point two million dollars.",
+   "caption": "**$1,200,000**",
+   "place": "park",
+   "shot": "close",
+   "shake": 0.9,
+   "actors": [
+    {
+     "who": "walter",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$1,200,000",
+     "color": "green",
+     "at": 0.1,
+     "on": "walter"
+    },
+    {
+     "type": "coins",
+     "at": 0.9,
+     "on": "walter",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "line": "Everybody started asking him how.",
+   "place": "bank",
+   "crowd": 9,
+   "crowd_action": "idle",
+   "crowd_face": "shocked",
+   "actors": [
+    {
+     "who": "walter",
+     "face": "smile",
+     "action": "shrug"
+    }
+   ]
+  },
+  {
+   "line": "He just shrugged and said, I never bought stuff to look rich. I bought stuff that makes money.",
+   "place": "bank",
+   "actors": [
+    {
+     "who": "walter",
+     "face": "smile",
+     "action": "shrug",
+     "talk": true,
+     "then": [
+      {
+       "at": "w:makes",
+       "action": "hold",
+       "hold": "bigcash",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "cash_pile",
+     "at": "w:makes",
+     "on": "walter"
+    }
+   ]
+  },
+  {
+   "line": "Every paycheck, he put some into index funds, and just left it there for forty years.",
+   "place": "office",
+   "note": "Assumes ~7%/yr avg. Not guaranteed. Not financial advice.",
+   "actors": [
+    {
+     "who": "walter",
+     "face": "smile",
+     "action": "point",
+     "x": -1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "values": [
+      1,
+      2,
+      4,
+      8,
+      16
+     ],
+     "at": "w:index",
+     "dx": 2.3,
+     "dz": 0.2,
+     "h": 3.6,
+     "w": 0.5,
+     "gap": 0.18
+    }
+   ],
+   "fx": 1.1,
+   "cam": "static"
+  },
+  {
+   "line": "That night, I checked my own number.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "who": "me",
+     "face": "worried",
+     "action": "phone",
+     "hold": "phone"
+    }
+   ]
+  },
+  {
+   "line": "Twelve dollars.",
+   "caption": "**$12.**",
+   "place": "bedroom",
+   "time": "night",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "me",
+     "face": "sad",
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$12",
+     "color": "red",
+     "at": 0.1,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "line": "Okay. Starting tomorrow. Follow for more money moves.",
+   "place": "street",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "face": "happy",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 30
+    }
+   ]
+  }
+ ]
+}

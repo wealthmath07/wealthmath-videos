@@ -245,7 +245,9 @@
   "cinematic_piano",
   "larp_phonk"
  ],
- "locked": {},
+ "locked": {
+  "format": "vertical"
+ },
  "tts_body": {
   "intent": {
    "language": "en-US"
@@ -263,10 +265,6 @@
  "tts_text_prefix": "",
  "posting": "automatic",
  "experiments": {
-  "format": [
-   "vertical",
-   "landscape"
-  ],
   "length_arm": [
    "short",
    "long"
@@ -367,5 +365,6 @@
    },
    "voice": "English_radiant_girl"
   }
- }
+ },
+ "style": "blocktown"
 }

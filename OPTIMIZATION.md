@@ -77,3 +77,8 @@ without Alfonso.
   `"beat_arm": ["signature", "<style>"]` to experiments (styles in wm/music.py STYLES).
 - Alfonso: keep Skylar, try Radiant Girl on a few videos -> voice_arm = skylar x2 : minimax_radiant x1.
 - Beat test started (5 arms). Declined to bake Alfonso's saved TikTok sounds into files; he can add them in-app.
+### 2026-12-12 (BLOCKTOWN style)
+- Alfonso sent 3 viral blocky-3D story TikToks and asked for the same look on every video, new topic each time.
+- Built wm/blocktown.py + wm/blocktown/engine.js: own raw-WebGL2 3D engine in headless Chrome (three.js still blocked),
+  original blocky characters, 9 places, ~20 actions, faces, props, one-word yellow captions. Sample: balance-over-head (52 s).
+- `format` test retired (locked vertical). Watch whether BLOCKTOWN beats the studio look on avg views / follows.

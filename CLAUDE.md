@@ -6,6 +6,18 @@ rules in DESIGN_SYSTEM.md + STUDIO_SPEC.md, measured from Alfonso's viral refere
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
 from this repo's public raw URL.
 
+> **STYLE SWITCH (Alfonso, 12/12/2026): EVERY video is now BLOCKTOWN** — blocky-3D "In a town where…" story videos,
+> vertical 9:16, one-word yellow captions — "same animation, same illustration and captions, same everything, just a
+> different topic every time." Rules + spec format: **BLOCKTOWN_SPEC.md** (read it every run; copy
+> `specs/2026-12-12-bt-balance-over-head.json`). This OVERRIDES the studio/landscape parts below:
+> - Step 3: write the spec per BLOCKTOWN_SPEC.md (story writing formula there; tone/cussing/hook rules below still apply).
+>   Voice + word timestamps exactly as step 4, but use `"gap": 0.12`.
+> - Step 5: `python3 -I wm/blocktown.py specs/<file>.json work/<slug>/vo x --preview work/<slug>/pv`, Read the montage, QC.
+> - Step 6: `python3 -I wm/blocktown.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4` (already vertical;
+>   skip wm/vertical.py). ~5 min render per minute of video, so render one video at a time.
+> - The `format` test is over (locked vertical in config). Log `format: "vertical"`. All other tests keep running.
+> - Old STUDIO files stay for reference only.
+
 Tools a daily run needs: Speko connector (`audio_synthesize`), Buffer connector
 (`create_post`, `get_post`), and push access to `wealthmath07/wealthmath-videos`.
 Run all Python with `python3 -I`.
