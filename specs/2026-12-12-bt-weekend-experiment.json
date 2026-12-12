@@ -1,0 +1,319 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 220,
+ "beat": "dreamy_piano",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "You don't need to quit your job to test your side hustle 😂 Team DRE or team KIM? 👇 #wealthmath #financetok #personalfinance #sidehustle #moneytok #storytime",
+ "cast": {
+  "me": {
+   "hair": "long",
+   "hair_color": "#e0b050",
+   "shirt": "#29b6f6",
+   "pants": "#37474f",
+   "skin": "#f6d2ae"
+  },
+  "dre": {
+   "hair": "cap",
+   "cap_color": "#ff7043",
+   "hair_color": "#1b1b1b",
+   "shirt": "#ffffff",
+   "stripes": "#ff7043",
+   "pants": "#1f2f4a",
+   "skin": "#6d4128",
+   "shoes": "#ff7043"
+  },
+  "kim": {
+   "hair": "bun",
+   "hair_color": "#111111",
+   "shirt": "#66bb6a",
+   "pants": "#4e342e",
+   "skin": "#f1c9a5",
+   "glasses": true
+  },
+  "boss": {
+   "suit": "#37474f",
+   "tie": "#c62828",
+   "hair": "bald",
+   "beard": true,
+   "beard_color": "#5d4037",
+   "skin": "#e0ac7e"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where you can't quit your job until your side hustle pays your rent,",
+   "place": "town"
+  },
+  {
+   "line": "my cousin Dre quit anyway. On a Tuesday. In front of his boss.",
+   "place": "office",
+   "shake": "w:quit",
+   "actors": [
+    {
+     "who": "dre",
+     "face": "excited",
+     "action": "cheer"
+    },
+    {
+     "who": "boss",
+     "face": "neutral",
+     "then": [
+      {
+       "at": "w:Tuesday.",
+       "action": "shocked",
+       "face": "shocked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "His big plan? Custom sneakers. He had zero customers.",
+   "place": "home",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "dre",
+     "face": "cool",
+     "hold": "bag",
+     "action": "hold",
+     "then": [
+      {
+       "at": "w:zero",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "0 CUSTOMERS",
+     "color": "red",
+     "at": "w:zero",
+     "on": "dre",
+     "size": 0.55
+    }
+   ]
+  },
+  {
+   "line": "Two months later, he was broke as hell, eating ramen in his car.",
+   "place": "street",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "dre",
+     "face": "cry",
+     "action": "sad",
+     "x": -1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#8d6e63",
+     "dx": 2.2,
+     "dz": -1.2,
+     "ry": 0.5
+    },
+    {
+     "type": "float",
+     "text": "$0",
+     "color": "red",
+     "at": "w:broke",
+     "on": "dre"
+    }
+   ]
+  },
+  {
+   "line": "Meanwhile, my sister Kim tried the same idea, but only on weekends.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "kim",
+     "face": "smile",
+     "action": "walk",
+     "z": -5
+    }
+   ]
+  },
+  {
+   "line": "She called it the weekend experiment. Eight weekends. One question. Will strangers pay?",
+   "caption": "She called it the weekend experiment. 8 weekends. One question. **Will strangers pay?**",
+   "place": "store",
+   "env": {
+    "sign": "MARKET",
+    "store_color": "#00897b",
+    "awning": "#ffeb3b"
+   },
+   "actors": [
+    {
+     "who": "kim",
+     "face": "smile",
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "8 WEEKENDS",
+     "color": "gold",
+     "at": "w:8",
+     "on": "kim",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Weekend one, she painted three pairs and posted them online.",
+   "caption": "Weekend 1, she painted 3 pairs and posted them online.",
+   "place": "bedroom",
+   "actors": [
+    {
+     "who": "kim",
+     "face": "happy",
+     "action": "phone",
+     "hold": "phone"
+    }
+   ]
+  },
+  {
+   "line": "Two sold. Forty bucks profit. Not rich, but real.",
+   "caption": "2 sold. **$40** profit. Not rich, but real.",
+   "place": "bedroom",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "kim",
+     "face": "excited"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$40",
+     "color": "green",
+     "at": "w:profit.",
+     "on": "kim"
+    }
+   ]
+  },
+  {
+   "line": "By weekend eight, she was making about three hundred bucks a weekend.",
+   "caption": "By weekend 8, she was making about **$300** a weekend.",
+   "place": "street",
+   "shake": "w:about",
+   "actors": [
+    {
+     "who": "kim",
+     "face": "money",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$300/WEEKEND",
+     "color": "green",
+     "at": "w:about",
+     "on": "kim",
+     "size": 0.55
+    },
+    {
+     "type": "money_rain",
+     "at": "w:about",
+     "n": 20
+    }
+   ],
+   "shot": "low"
+  },
+  {
+   "line": "And she still had her paycheck. Rent paid. Zero panic.",
+   "place": "home",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "kim",
+     "face": "cool",
+     "action": "dance"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "RENT PAID",
+     "color": "green",
+     "at": "w:Rent",
+     "on": "kim",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "That's the move. Test your idea with your weekends, not your rent money.",
+   "place": "office",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "me",
+     "face": "smug",
+     "talk": true
+    }
+   ]
+  },
+  {
+   "line": "If strangers pay, grow it. If they don't, you lost a few weekends, not your damn apartment.",
+   "place": "park",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "face": "happy",
+     "action": "shrug"
+    }
+   ]
+  },
+  {
+   "line": "And Dre? He got his old job back. Now he does weekends too.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "dre",
+     "face": "bored",
+     "action": "type"
+    },
+    {
+     "who": "boss",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "line": "Follow for more money moves.",
+   "place": "street",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "face": "excited",
+     "action": "cheer"
+    },
+    {
+     "who": "kim",
+     "face": "happy",
+     "action": "jump"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 30
+    }
+   ]
+  }
+ ]
+}
