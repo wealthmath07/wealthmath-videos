@@ -11,8 +11,13 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
 LOG = os.path.join(ROOT, 'log.csv')
-COLS = ['n', 'date', 'post_time', 'voice', 'gender', 'beat', 'tone', 'cussing', 'topic', 'length_sec', 'video_file',
-        'buffer_post_id', 'views', 'likes', 'comments', 'shares', 'metrics_updated', 'format', 'length_arm', 'avg_watch_sec']
+BASE_COLS = ['n', 'date', 'post_time', 'voice', 'gender', 'beat', 'tone', 'cussing', 'topic', 'length_sec', 'video_file',
+             'buffer_post_id', 'views', 'likes', 'comments', 'shares', 'metrics_updated', 'format', 'length_arm',
+             'avg_watch_sec', 'new_followers', 'fyp_pct']
+# experiments live in config.json: "experiments" = {name: [arm, arm, ...]} (balanced daily), "locked" = {name: winner}
+EXP = CFG.get('experiments', {})
+LOCKED = CFG.get('locked', {})
+COLS = BASE_COLS + [k for k in list(EXP) + list(LOCKED) if k not in BASE_COLS]
 
 
 def rows():
@@ -55,9 +60,7 @@ def nxt():
                       'gender': v['gender'], 'beat': CFG['beats'][n % len(CFG['beats'])], 'post_time': slot,
                       'tone': CFG.get('tones', ['any'])[k % len(CFG.get('tones', ['any']))],
                       'cussing': 'yes' if k in cuss else 'no',
-                      # growth experiments (12/12): 9:16 wrap vs plain 16:9, short (35-50 s) vs long (62-80 s); balanced, flips daily
-                      'format': 'vertical' if (k + now.date().toordinal()) % 2 == 0 else 'landscape',
-                      'length_arm': 'short' if ((k + 1) // 2 + now.date().toordinal()) % 2 == 0 else 'long',
+
                       'due_at': due.isoformat(timespec='seconds'), 'seed': n * 7 + 3,
                       'suggested_topic': None})
         t = CFG.get('tts')
@@ -68,6 +71,16 @@ def nxt():
             plans[-1]['speko_body'] = {'text': CFG.get('tts_text_prefix', '') + '<line>', 'intent': {'language': 'en-US'}, 'voice': v['id'],
                                        'model': t['model'], 'speed': t['speed'], 'instructions': ins,
                                        'constraints': {'allowedProviders': {'tts': [t['provider']]}}}
+    # growth experiments: each experiment's arms spread evenly over the day, offset per experiment, rotated daily
+    day = now.date().toordinal()
+    for j, (name, arms) in enumerate(EXP.items()):
+        m = len(arms)
+        for k, p in enumerate(plans):
+            idx = k if j == 0 else (k + j) // (j + 1)          # j=1 -> 0,1,1,2,2,3: balanced against experiment 0
+            p[name] = arms[(idx + day) % m]
+    for name, win in LOCKED.items():
+        for p in plans:
+            p[name] = win
     for p in plans:
         q = hooks if p['tone'].startswith('hook') else queue
         p['suggested_topic'] = q.pop(0) if q else None
@@ -79,16 +92,21 @@ def report():
     if not rs:
         print('No metrics yet.')
         return
-    for key in ('date', 'format', 'length_arm', 'post_time', 'voice', 'gender', 'beat', 'tone', 'cussing'):
+    fyp_ok = [r for r in rs if not r.get('fyp_pct') or float(r['fyp_pct']) >= 20]
+    print(f'(arms below exclude {len(rs) - len(fyp_ok)} For You-blocked posts)')
+    for key in ['date'] + list(EXP) + ['post_time', 'tone', 'cussing']:
+        src = rs if key == 'date' else fyp_ok
         agg = {}
-        for r in rs:
+        for r in src:
             agg.setdefault(r.get(key) or '?', []).append(r)
-        print(f'\n== by {key}: avg views / likes per 100 views / avg watch sec ==')
+        print(f'\n== by {key}: avg views / likes per 100 views / avg watch sec / new followers per post ==')
         for k, v in sorted(agg.items(), key=lambda kv: -sum(float(r['views'] or 0) for r in kv[1]) / len(kv[1])):
             views = sum(float(r['views'] or 0) for r in v)
             likes = sum(float(r['likes'] or 0) for r in v)
             w = [float(r['avg_watch_sec']) for r in v if r.get('avg_watch_sec')]
-            print(f'  {k:14s} {views / len(v):8.0f}  {100 * likes / max(views, 1):5.1f}  {(sum(w) / len(w)) if w else 0:5.1f}s  (n={len(v)})')
+            nf = [float(r['new_followers']) for r in v if r.get('new_followers')]
+            print(f'  {k:14s} {views / len(v):8.0f}  {100 * likes / max(views, 1):5.1f}  {(sum(w) / len(w)) if w else 0:5.1f}s  '
+                  f'{(sum(nf) / len(nf)) if nf else 0:4.1f}  (n={len(v)})')
 
 
 if __name__ == '__main__':

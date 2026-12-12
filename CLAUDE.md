@@ -10,6 +10,11 @@ Tools a daily run needs: Speko connector (`audio_synthesize`), Buffer connector
 (`create_post`, `get_post`), and push access to `wealthmath07/wealthmath-videos`.
 Run all Python with `python3 -I`.
 
+**Standing instruction (Alfonso, 12/12):** "Just do whatever you need to do, don't need my permission, just optimize it
+every day. Just let me know if you need more money." Every run optimizes for FOLLOWERS (step 10b) and changes the
+pipeline, tests and runbook on its own, without asking. The only things that need Alfonso first are spending money
+and the "Never" list in GROWTH RULES.
+
 ## DAILY RUN (do every step, in order)
 
 1. **Plan:** `python3 -I wm/plan.py next` → gives `posts` (one plan per video for today:
@@ -87,9 +92,26 @@ Run all Python with `python3 -I`.
     If any video more than 12 h old has For You < 20 % of its views (or under 10 views total), TikTok held it back from
     recommendation. That happened to EVERY post on 12/8 and 12/10. Put it at the top of the report and send a
     PushNotification, so Alfonso can open that video in TikTok Studio and check the reason and his account status.
+10b. **Optimize (every run, no permission needed):** read `OPTIMIZATION.md`, then `python3 -I wm/plan.py report`
+    (it already leaves out For You-blocked posts). Also record `new_followers` and `fyp_pct` (For You share, 0-100;
+    use 0 if under 10 views) for each post you checked in step 10, with `wm/plan.py metrics`. Then decide:
+    - **Adopt a winner** when each arm of a test has ≥ 12 unblocked posts that are ≥ 48 h old, and one arm leads on
+      new followers per post AND avg views by ≥ 30 %. Move it from `experiments` to `locked` in config.json. If it's
+      still close after 30 posts per arm, lock the simpler/cheaper arm.
+    - **Start the next test** from the backlog in OPTIMIZATION.md, so there are always 1-2 tests running (never more
+      than 3). Add it to `experiments` in config.json (arms are balanced automatically). If a test needs new code or
+      new rules (a new spec field, a runbook rule), build it, preview it, and update this file.
+    - **Fix right away, without a test,** anything the data shows is broken (e.g. a QC problem, captions cut off,
+      a whole day held back from For You).
+    - Write one dated entry in OPTIMIZATION.md: what you saw (numbers + n), what you changed, and what you expect.
+      Commit + push.
+    - **Money:** never spend it or sign up for anything paid (Speko top-up, Buffer upgrade, TikTok Promote/ads,
+      paid tools). If spending would clearly help, or a service runs out of credit, tell Alfonso the amount and why,
+      in the report AND in a PushNotification.
 11. **Cleanup:** delete MP4s in `videos/` older than 10 days (Buffer has already posted them).
 12. **Report to Alfonso** (final message, short, casual): a compact list of today's videos
-    (time, tone, topic). Skip the full captions unless something is unusual.
+    (time, tone, topic, format, length) plus one or two lines: "What I changed today: … because …". Skip the full
+    captions unless something is unusual.
     **Every Monday** (and whenever metrics exist for the first time) also run `python3 -I wm/chart.py`,
     commit + push `reports/results.png`, send it to Alfonso with SendUserFile if that tool exists
     (otherwise link https://github.com/wealthmath07/wealthmath-videos/blob/main/reports/results.png),
