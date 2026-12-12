@@ -76,7 +76,7 @@ def nxt():
     for j, (name, arms) in enumerate(EXP.items()):
         m = len(arms)
         for k, p in enumerate(plans):
-            idx = k if j == 0 else (k + j) // (j + 1)          # j=1 -> 0,1,1,2,2,3: balanced against experiment 0
+            idx = k if (j == 0 or m > 2) else (k + j) // (j + 1)   # 2-arm tests offset per test; 3+ arms spread over the day
             p[name] = arms[(idx + day) % m]
     for name, win in LOCKED.items():
         for p in plans:
