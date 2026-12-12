@@ -1,0 +1,324 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 185,
+ "beat": "dreamy_piano",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where your money is a real fire 🔥 Which fire are you feeding? Comment JAY or JUNE 👇 #wealthmath #financetok #personalfinance #moneytok #creditcarddebt #storytime",
+ "cast": {
+  "me": {
+   "hair": "curly",
+   "hair_color": "#3b2416",
+   "shirt": "#e2574c",
+   "stripes": "#ffffff",
+   "pants": "#2b4a8b",
+   "skin": "#c98b5e"
+  },
+  "jay": {
+   "hair": "spiky",
+   "hair_color": "#111111",
+   "suit": "#6a2c91",
+   "tie": "#f2c14b",
+   "chain": true,
+   "glasses": true,
+   "pants": "#2a1a3a",
+   "shoes": "#ffffff",
+   "skin": "#f1c9a5"
+  },
+  "june": {
+   "hair": "bun",
+   "hair_color": "#9a9a9a",
+   "shirt": "#7fb7a4",
+   "pants": "#5a4a3a",
+   "glasses": true,
+   "skin": "#8d5a3b",
+   "shoes": "#6d4c41"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where your money is a real fire, you either feed it, or it burns you.",
+   "caption": "In a town where your money is a real **fire**, you either feed it, or it burns you.",
+   "place": "town"
+  },
+  {
+   "line": "My neighbor Jay had the biggest flames on our street.",
+   "place": "street",
+   "shot": "low",
+   "actors": [
+    {
+     "who": "jay",
+     "face": "cool",
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#d32f2f",
+     "dx": 3.0,
+     "dz": -1.6,
+     "ry": 0.5,
+     "at": 0
+    },
+    {
+     "type": "float",
+     "text": "🔥🔥🔥",
+     "at": "w:flames",
+     "on": "jay",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "line": "Everyone thought he was rich, until his roof caught.",
+   "place": "street",
+   "time": "sunset",
+   "shake": "w:caught",
+   "crowd": 5,
+   "crowd_face": "shocked",
+   "actors": [
+    {
+     "who": "jay",
+     "face": "smug",
+     "then": [
+      {
+       "at": "w:caught",
+       "action": "shocked",
+       "face": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "🔥🔥",
+     "at": "w:caught",
+     "on": "jay",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "line": "His fire was credit card debt, growing over twenty percent a year.",
+   "caption": "His fire was credit card debt, growing **20%+** a year.",
+   "place": "home",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "jay",
+     "face": "worried",
+     "hold": "card",
+     "action": "hold"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "-20%+/yr",
+     "color": "red",
+     "at": "w:debt",
+     "on": "jay",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "So why was quiet Miss June's fire so tiny?",
+   "place": "park",
+   "actors": [
+    {
+     "who": "june",
+     "face": "smile",
+     "action": "walk",
+     "z": -5
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "🔥",
+     "at": "w:fire",
+     "on": "june",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Because she fed it a little every single payday.",
+   "place": "bank",
+   "actors": [
+    {
+     "who": "june",
+     "face": "happy",
+     "action": "hold",
+     "hold": "cash"
+    }
+   ],
+   "props": [
+    {
+     "type": "coins",
+     "at": "w:payday",
+     "on": "june",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "line": "Fifty bucks a week, into an index fund.",
+   "caption": "**$50** a week, into an index fund.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "june",
+     "face": "smile",
+     "action": "hold",
+     "hold": "cash"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$50/wk",
+     "color": "green",
+     "at": "w:bucks",
+     "on": "june",
+     "size": 0.7
+    },
+    {
+     "type": "float",
+     "text": "INDEX FUND",
+     "color": "gold",
+     "at": "w:index",
+     "on": "june",
+     "size": 0.55,
+     "dy": -0.5
+    }
+   ]
+  },
+  {
+   "line": "After thirty years, that's about two hundred forty five thousand dollars.",
+   "caption": "After 30 years, that's about **$245,000**",
+   "place": "park",
+   "shot": "close",
+   "shake": "w:dollars",
+   "note": "Assumes ~7%/yr avg. Not guaranteed. Not financial advice.",
+   "actors": [
+    {
+     "who": "june",
+     "face": "money"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$245,000",
+     "color": "green",
+     "at": "w:about",
+     "on": "june"
+    },
+    {
+     "type": "money_rain",
+     "at": "w:dollars",
+     "n": 24
+    }
+   ]
+  },
+  {
+   "line": "Same interest. His works against him. Hers works for her.",
+   "place": "street",
+   "actors": [
+    {
+     "who": "jay",
+     "face": "sad",
+     "action": "sad"
+    },
+    {
+     "who": "june",
+     "face": "smile",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "-20%",
+     "color": "red",
+     "at": "w:against",
+     "on": "jay",
+     "size": 0.6
+    },
+    {
+     "type": "float",
+     "text": "+7%",
+     "color": "green",
+     "at": "w:Hers",
+     "on": "june",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "So that night, I checked my own fire.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "who": "me",
+     "face": "worried",
+     "action": "phone",
+     "hold": "phone"
+    }
+   ]
+  },
+  {
+   "line": "A match. But every big fire starts with a match.",
+   "place": "bedroom",
+   "time": "night",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "me",
+     "face": "sad",
+     "then": [
+      {
+       "at": "w:But",
+       "face": "smile"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$40",
+     "color": "gold",
+     "at": 0.1,
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "line": "Follow for more money moves.",
+   "place": "park",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "face": "happy",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 30
+    }
+   ]
+  }
+ ]
+}
