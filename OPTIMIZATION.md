@@ -11,6 +11,7 @@ if followers grow. Priority: big wins fast (hooks, For You eligibility, breakout
 ## Running tests (mirror of config.json "experiments")
 - `format`: vertical (9:16 wrap + headline, wm/vertical.py) vs landscape (16:9). Started 12/12.
 - `length_arm`: short (35-50 s) vs long (62-80 s). Started 12/12.
+- `loops`: chain (every line answers the last question and opens a new one) vs standard. Started 12/12 (Alfonso's pick).
 
 ## Locked (winners)
 - none yet
@@ -25,7 +26,7 @@ if followers grow. Priority: big wins fast (hooks, For You eligibility, breakout
    on the same topic/hook ("part 2", same metaphor) within the next 2 days.
 6. `ultra_short`: 20-30 s single-idea clips (only if short beats long).
 7. `series`: "Part 1/2" cliffhangers (follow to see part 2) for the best-performing topics.
-8. `look_3d`: a three.js 3D look (headless Chromium + Playwright, frames → ffmpeg) vs the 2D studio look, on THIS
+8. `look_3d` (Alfonso loves the demo: https://claude.ai/artifact/GtZqRBVF72WdsTCvyx48uX): a three.js 3D look (headless Chromium + Playwright, frames → ffmpeg) vs the 2D studio look, on THIS
    account (a second account would split followers away from the 1K goal). Build only after the first two tests read
    out, and only if render time stays under ~10 min per video.
 9. `music_volume` / beat energy, `captions.style` (bold vs top) — low priority.
@@ -59,3 +60,9 @@ without Alfonso.
   run that reacts to breakouts the same day, ~$1 reserve only.
 - Alfonso: real target is 1K by Jan 1 (deadline still Feb 1). Approved the afternoon SURGE task (daily 1:37 pm MT,
   trig_01Tb2t5Qjo6xWinxyMSAVV7S): reacts to breakouts the same day with 2-4 follow-ups.
+### 2026-12-12 (brand + loops)
+- Brand green #3DDC84 added as the money-win accent (1-3 moments per video; vertical headline box is green).
+- New test `loops` (chain vs standard), 3 tests now running (max).
+- 3D look is BLOCKED: this environment can't download three.js (network allowlist). Needs Alfonso to allow
+  cdnjs.cloudflare.com (or registry.npmjs.org) in claude.ai Settings > Capabilities. Then: vendor three.min.js into
+  wm/three/, render frames with Playwright's Chromium, encode with ffmpeg.

@@ -13,6 +13,7 @@ W, H = 1080, 1920
 VY = 640                       # top of the video band
 VH = 729                       # 16:9 frame cropped to 1600x1080 (side margins only) then scaled to 1080 wide
 BG = (5, 5, 7)
+GREEN = (61, 220, 132)            # brand green #3DDC84 (profile picture)
 FONT_DIR = '/usr/share/fonts/truetype/google-fonts/ofl/'
 
 
@@ -73,7 +74,7 @@ def overlay(spec, path):
         x = (W - tw) / 2
         for w, hi, ww in ln:
             if hi:
-                d.rounded_rectangle([x, y - size * 0.08, x + ww, y + size * 1.08], radius=int(size * 0.14), fill=(246, 246, 246, 255))
+                d.rounded_rectangle([x, y - size * 0.08, x + ww, y + size * 1.08], radius=int(size * 0.14), fill=GREEN + (255,))
                 d.text((x + pad, y), w.upper(), font=f, fill=(10, 10, 12, 255))
             else:
                 d.text((x, y), w.upper(), font=f, fill=(246, 246, 246, 255))

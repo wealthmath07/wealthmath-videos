@@ -600,7 +600,7 @@ def draw_el(img, d, e, t, a):
         y = Y(e['y'])
         for (w, m), ww in zip(toks, widths):
             if m == 'hi':
-                d.rounded_rectangle([x, y - 0.62 * size, x + ww, y + 0.6 * size], radius=int(0.14 * size), fill=A(WHITE, al))
+                d.rounded_rectangle([x, y - 0.62 * size, x + ww, y + 0.6 * size], radius=int(0.14 * size), fill=A(tuple(e.get('box', WHITE)), al))
                 draw_spaced(d, x + 0.25 * size, y, w.upper(), f, A((10, 10, 12), al), tr, 'left')
             else:
                 draw_spaced(d, x, y, w.upper(), f, A(WHITE, al), tr, 'left')

@@ -270,6 +270,10 @@
   "length_arm": [
    "short",
    "long"
+  ],
+  "loops": [
+   "chain",
+   "standard"
   ]
  },
  "goal": {
@@ -277,5 +281,10 @@
   "by": "2027-02-01",
   "start_followers": 16,
   "start_date": "2026-12-12"
- }
+ },
+ "brand_green": [
+  61,
+  220,
+  132
+ ]
 }

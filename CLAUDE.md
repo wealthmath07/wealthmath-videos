@@ -43,7 +43,7 @@ cancels everything. Pace every report against Jan 1. He only adds Speko money if
    that way (see "Two video types" + "Tone mix" in STORY_SPEC.md); edu videos need web research first,
    and follow the plan's `cussing` yes/no exactly (it's an A/B test)
    and log it. Also follow the plan's two GROWTH TESTS exactly and log them: `format` (vertical / landscape)
-   and `length_arm` (short / long) — see "GROWTH RULES" below. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
+   and `length_arm` (short / long), plus `loops` (chain / standard) — see "GROWTH RULES" below. When `suggested_topic` runs out, invent fresh topics in the spirit of the topic bank.
    Finish and schedule each video before starting the next, so one failure doesn't block the rest.
 2. **Pick a topic:** use the plan's `suggested_topic` when it has one (Alfonso has seen
    that lineup). Otherwise pick one not in `used_topics` (see Topic bank below; you may invent new ones in
@@ -100,7 +100,7 @@ cancels everything. Pace every report against Jan 1. He only adds Speko money if
    `assets: [{"video": {"url": <github_raw_base + filename>}}]`,
    `metadata: {"tiktok": {"isAiGenerated": true}}`. Check the response has no `error`.
    If `due_at` is less than 15 minutes away (or past), schedule for now + 20 minutes instead and log that time.
-9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"cussing":..,"format":..,"length_arm":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
+9. **Log** (use the suggested topic text exactly as `topic` so the queue advances): `python3 -I wm/plan.py log '{"n":..,"date":..,"post_time":..,"voice":..,"gender":..,"beat":..,"tone":..,"cussing":..,"format":..,"length_arm":..,"loops":..,"topic":..,"length_sec":..,"video_file":..,"buffer_post_id":..}'`
    then commit + push log.csv.
 10. **Metrics:** for every log row older than 2 days whose `metrics_updated` is empty or
     older than 3 days, call Buffer `get_post` with `includeMetrics: true` and record views,
@@ -161,7 +161,19 @@ Measured on Dec 7-11: ~50 % of viewers leave by second 3 (77 % at 1 s, ~48 % at 
    moves" close.
 5. **Comments.** End the post `caption` with an either/or or "comment X" question that's easy to answer in one word
    ("Road 1 or Road 2? 👇", "Comment your biggest leak"). Every post so far has 0 comments.
-6. **Never** remove the `isAiGenerated` label, buy or swap engagement, or use other creators' audio/clips. TikTok
+6. **Brand green `#3DDC84` = [61, 220, 132]** (the logo's "MATH." green, Alfonso 12/12: "keep our little green theme,
+   a little spark every now and then"). It marks the MONEY WIN, 1-3 times per video, never everywhere: the payoff
+   number (`number` `"color": [61,220,132]`), the final hero's boxed word (`hero` `"box": [61,220,132]`), or a green
+   `glow` light on the winning moment. Blue stays for "the one who does it differently". The vertical headline's boxed
+   word is green automatically.
+7. **Loops test (`loops` arm, from @theseomethod's "open and close loops").**
+   - **chain:** every line CLOSES the question the previous line opened AND OPENS a new one, so there's never a
+     resting point. Example: "Your bank is paying you to stay broke." (wait, what?) → "Your savings earns 0.4%."
+     (so?) → "Prices rise 3% a year." (meaning?) → "So your $1,000 quietly becomes $970." (what do I do?) → "Unless you
+     move it here..." (where?). Each scene line = answer + new hook; the last real question pays off at the end.
+   - **standard:** the normal SCRIPT_FORMULA story (one open loop up front, payoff at the end).
+   Log the arm (`"loops": "chain"`) like the other tests.
+8. **Never** remove the `isAiGenerated` label, buy or swap engagement, or use other creators' audio/clips. TikTok
    requires the AI label, and dropping it risks the account.
 
 ## Topic bank (pick unused; rephrase freely)
