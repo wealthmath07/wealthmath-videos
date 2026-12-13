@@ -94,7 +94,7 @@ cancels everything. Pace every report against Jan 1. He only adds Speko money if
      `beat` = the plan's `beat` (signature unless a `beat_arm` test is running) and `music_volume` 0.55 for every video — our own music stays in the file; posting is FULLY automatic (Alfonso, 12/10). `gap` 0.3. STORY_SPEC.md is still the guide for hook vs edu WRITING and tone.
    - Set `beat` and `seed` from the plan. Write `caption`: 1 hook line + a question to drive
      comments + 5-7 hashtags (always include #wealthmath #financetok #personalfinance).
-4. **Voice (female narrator; WHICH voice is now a test, `voice_arm`, Alfonso 12/12: "a better voice... try the premium
+4. **Voice: Skylar (Cartesia) ONLY — the scheduled task forbids other voices; `voice_arm` locked 12/13. (Old note: female narrator; WHICH voice was a test, `voice_arm`, Alfonso 12/12: "a better voice... try the premium
    features if they'd help"):** for each scene, in order, call Speko `audio_synthesize` with the plan's `speko_body`
    (already set for the post's `voice_arm` from config `voice_arms`), replacing only `<line>` with the scene's `line`.
    Use the same voice for every line of a video. Arms: skylar (Cartesia, ~7¢/video), fish_friendly (Fish Audio S2.1

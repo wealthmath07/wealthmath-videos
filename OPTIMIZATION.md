@@ -95,3 +95,21 @@ without Alfonso.
   posting from a young account, not content: next step would be 4-5/day with wider gaps for 2 days and compare.
 - Expect: BLOCKTOWN story format to lift 3-s retention and views vs the studio look (compare Dec 12-14 vs Dec 9/11).
 - Credit: $17.07 (Dec 12), ~7.5¢/video with Skylar, ~11¢ with MiniMax → ~35 days at 6/day. Not the bottleneck.
+### 2026-12-13 (daily run)
+- Saw: 16 followers (Windsor), -1 vs yesterday's 17. **Dec 12 was dead again: all 6 posts 0 views, 100 % Personal
+  Profile, 0 % For You** (oldest ~22 h old). Dead days are now Dec 8, 10, 12; live days Dec 7, 9, 11 (~97 % For You).
+  Pattern found in log.csv: every dead day used slot set A (07:00/09:30/12:00/14:30/17:00/19:30) and every live day
+  slot set B (08:00/10:30/13:00/15:30/18:00/21:00), because plan.py alternated the sets by date. Slot set and day parity
+  are fully confounded (3 vs 3), so either could be the trigger. Also: every dead day followed a 21:00 post with a
+  07:00 post (10 h gap).
+- Changed: (1) slot_sets = set B only (08:00 … 21:00) from today on. If Dec 14 (an "even" day, now on set B) comes
+  back alive → the slot set/first-post time was the trigger; if it's dead again → it's day parity / account-level
+  rhythm, and the next step is 3-4 posts on even days with ≥ 3 h gaps. (2) voice_arm test ended: the scheduled run's
+  standing instruction is Skylar only (Cartesia); a MiniMax synth was refused by the run's safety check, so #33 used
+  Skylar. Locked voice_arm = skylar. (3) Topic dedupe: #35's suggested "car payment trap" would have been the 2nd car
+  video of the day → made "emergency fund first" instead; #37 "lifestyle creep" repeated yesterday's raise video →
+  made "how a credit score is calculated" instead. Their queue items stay for later days.
+  (4) BLOCKTOWN cast: the engine gives a random beard to 12 % of looks unless `"beard": false` is set; female/kid
+  characters got beards. Always set `beard` explicitly (added to BLOCKTOWN_SPEC.md).
+- Arms: n is still tiny (short 2 vs long 12 unblocked; loops/beat no unblocked data yet). No adoption.
+- Credit: $16.62, ~$0.67/day over the last 3 days → ~25 days at 6/day. Not the bottleneck.

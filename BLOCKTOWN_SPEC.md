@@ -39,7 +39,7 @@ Copy its structure for every video.
 ```
 **Look** (all optional): `skin`, `hair` (short, spiky, curly, long, bun, flat, cap, beanie, crown, tophat, bald),
 `hair_color`, `cap_color`, `shirt`, `stripes` (stripe color), `suit` (suit color → jacket + tie), `tie`, `pants`, `shoes`,
-`beard` (true), `beard_color`, `chain` (gold chain), `glasses`, `logo` (text on the shirt). Unknown names get a random look.
+`beard` (true/false — ALWAYS set it: unset = random 12 % beard, so women/kids got beards), `beard_color`, `chain` (gold chain), `glasses`, `logo` (text on the shirt). Unknown names get a random look.
 
 **Scene keys**
 - `place`: `town` (aerial flyover, use for scene 1), `street`, `home`, `bank`, `store`, `park`, `bedroom`, `office`, `studio`.
@@ -66,6 +66,9 @@ Copy its structure for every video.
 ## Commands
 - Preview (mandatory, Read the montage): `python3 -I wm/blocktown.py specs/<file>.json work/<slug>/vo x --preview work/<slug>/pv`
   - Specific moments: add `--frames 12.5,20.1`.
+  - `"at": "w:<digits>"` is a WORD INDEX, not a number: for a caption like "Chase? **-$31,000**" use `"w:1"` (or the
+    exact token `"w:$31,000"` style only if it matches a caption word). Floats near store/bank signs overlap them:
+    give `"dy": -0.5` or skip the float there. `**word**` turns green = money WIN only (never for a loss).
   - QC: faces visible (not hidden by floats or the caption), floats not cut off at the top, the prop/word on screen matches
     what the line says, no two neighbouring scenes look the same, total length inside the plan's length arm.
 - Render (≈5 min per minute of video on this machine): `python3 -I wm/blocktown.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4`

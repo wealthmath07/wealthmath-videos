@@ -48,14 +48,6 @@
  "posts_per_day": 6,
  "slot_sets": [
   [
-   "07:00",
-   "09:30",
-   "12:00",
-   "14:30",
-   "17:00",
-   "19:30"
-  ],
-  [
    "08:00",
    "10:30",
    "13:00",
@@ -246,7 +238,8 @@
   "larp_phonk"
  ],
  "locked": {
-  "format": "vertical"
+  "format": "vertical",
+  "voice_arm": "skylar"
  },
  "tts_body": {
   "intent": {
@@ -272,11 +265,6 @@
   "loops": [
    "chain",
    "standard"
-  ],
-  "voice_arm": [
-   "skylar",
-   "skylar",
-   "minimax_radiant"
   ],
   "beat_arm": [
    "signature",
