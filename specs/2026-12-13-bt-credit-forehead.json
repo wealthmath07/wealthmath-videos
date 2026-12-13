@@ -1,0 +1,263 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 262,
+ "beat": "slowed_dark",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where your credit score is printed on your forehead \ud83d\ude33 What would yours say? Drop it \ud83d\udc47 #wealthmath #financetok #personalfinance #creditscore #moneytok #storytime",
+ "cast": {
+  "me": {
+   "beard": false,
+   "hair": "beanie",
+   "cap_color": "#5e60ce",
+   "hair_color": "#2b1b12",
+   "shirt": "#ffb703",
+   "pants": "#023047",
+   "skin": "#a86b4c"
+  },
+  "marco": {
+   "beard": false,
+   "hair": "spiky",
+   "hair_color": "#3b2416",
+   "shirt": "#219ebc",
+   "logo": "GYM",
+   "pants": "#333333",
+   "skin": "#e0ac7e"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where your credit score is printed on your forehead,",
+   "place": "town"
+  },
+  {
+   "line": "my brother Marco's said six forty. Why?",
+   "caption": "my brother Marco's said 640. Why?",
+   "place": "street",
+   "shot": "close",
+   "shake": "w:640.",
+   "actors": [
+    {
+     "who": "marco",
+     "face": "neutral",
+     "then": [
+      {
+       "at": "w:640.",
+       "face": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "640",
+     "color": "red",
+     "at": "w:640.",
+     "on": "marco"
+    }
+   ]
+  },
+  {
+   "line": "He never missed a payment. So what was killing it?",
+   "place": "home",
+   "actors": [
+    {
+     "who": "marco",
+     "action": "shrug",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "line": "He maxed out his card every month, then paid it off.",
+   "place": "store",
+   "env": {
+    "sign": "SUPPLEMENTS",
+    "store_color": "#fb8500"
+   },
+   "actors": [
+    {
+     "who": "marco",
+     "action": "hold",
+     "hold": "card",
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "MAXED",
+     "color": "red",
+     "at": "w:maxed",
+     "on": "marco",
+     "size": 0.55,
+     "dx": 0.9,
+     "dy": -0.6
+    }
+   ]
+  },
+  {
+   "line": "But the score sees your balance before you pay. And that counts for a lot.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "marco",
+     "action": "hold",
+     "hold": "card",
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$980 OF $1,000",
+     "color": "red",
+     "at": "w:balance",
+     "on": "marco",
+     "size": 0.5
+    }
+   ]
+  },
+  {
+   "line": "How much? Thirty percent of your score is how much you owe.",
+   "caption": "How much? **30%** of your score is how much you owe.",
+   "place": "home",
+   "time": "night",
+   "note": "FICO score factors. Results vary. Not financial advice.",
+   "actors": [
+    {
+     "who": "marco",
+     "action": "shocked",
+     "face": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "30%",
+     "color": "gold",
+     "at": "w:30%",
+     "on": "marco",
+     "dy": -0.45
+    }
+   ]
+  },
+  {
+   "line": "So what did he change? He paid his card before the statement closed.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "who": "marco",
+     "action": "phone",
+     "hold": "phone",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "And kept it under thirty percent of his limit. Under ten is even better.",
+   "caption": "And kept it under 30% of his limit. Under 10% is even better.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "marco",
+     "action": "walk",
+     "face": "happy",
+     "z": -5
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "UNDER 10%",
+     "color": "green",
+     "at": "w:10%",
+     "on": "marco",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Two months later? Seven ten.",
+   "caption": "Two months later? **710.**",
+   "place": "street",
+   "shot": "low",
+   "shake": "w:710.",
+   "actors": [
+    {
+     "who": "marco",
+     "action": "cheer",
+     "face": "excited"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "710",
+     "color": "green",
+     "at": "w:710.",
+     "on": "marco"
+    },
+    {
+     "type": "coins",
+     "at": "w:710.",
+     "on": "marco",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "line": "Now everybody at the gym asks him for advice.",
+   "place": "studio",
+   "crowd": 6,
+   "crowd_action": "idle",
+   "crowd_face": "excited",
+   "actors": [
+    {
+     "who": "marco",
+     "action": "point",
+     "face": "cool",
+     "talk": true
+    }
+   ]
+  },
+  {
+   "line": "Mine? Still loading. Follow for more money moves.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "who": "me",
+     "action": "shrug",
+     "face": "worried",
+     "then": [
+      {
+       "at": "w:Follow",
+       "action": "cheer",
+       "face": "laugh"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "LOADING...",
+     "color": "white",
+     "at": "w:loading.",
+     "on": "me",
+     "size": 0.6
+    },
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 24
+    }
+   ]
+  }
+ ]
+}
