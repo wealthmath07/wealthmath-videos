@@ -1,0 +1,380 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 227,
+ "beat": "slowed_dark",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where your yearbook photo shows what you're worth... the quiet kid wins \ud83d\udc40 Chase or Nate? \ud83d\udc47 #wealthmath #financetok #personalfinance #moneytok #storytime #glowup",
+ "cast": {
+  "me": {
+   "hair": "curly",
+   "hair_color": "#3b2416",
+   "shirt": "#e07a2e",
+   "pants": "#33415c",
+   "skin": "#c98e62"
+  },
+  "chase": {
+   "hair": "spiky",
+   "hair_color": "#f0c75e",
+   "shirt": "#d62f4d",
+   "logo": "KING",
+   "chain": true,
+   "pants": "#222831",
+   "skin": "#f6d2ae",
+   "shoes": "#ffffff"
+  },
+  "nate": {
+   "hair": "short",
+   "hair_color": "#1a1a1a",
+   "glasses": true,
+   "shirt": "#6c7a89",
+   "pants": "#3c4a3e",
+   "skin": "#8d5a3b"
+  },
+  "nate2": {
+   "suit": "#20324d",
+   "tie": "#3DDC84",
+   "hair": "short",
+   "hair_color": "#1a1a1a",
+   "glasses": true,
+   "pants": "#20324d",
+   "skin": "#8d5a3b"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where your yearbook photo updates every year with what you're worth,",
+   "place": "town"
+  },
+  {
+   "line": "everybody bet the richest one would be Chase. Prom king. Party every weekend.",
+   "place": "street",
+   "crowd": 6,
+   "crowd_action": "cheer",
+   "crowd_face": "happy",
+   "actors": [
+    {
+     "who": "chase",
+     "action": "dance",
+     "face": "cool"
+    }
+   ]
+  },
+  {
+   "line": "Bottle service every Friday, and a new fit every Monday.",
+   "place": "store",
+   "env": {
+    "sign": "DRIP",
+    "store_color": "#d62f4d"
+   },
+   "actors": [
+    {
+     "who": "chase",
+     "action": "hold",
+     "hold": "bag",
+     "face": "cool"
+    }
+   ]
+  },
+  {
+   "line": "Then there was Nate. He graduated, and just disappeared.",
+   "place": "park",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "nate",
+     "action": "walk",
+     "face": "neutral",
+     "z": -5
+    }
+   ]
+  },
+  {
+   "line": "No parties. No posts. Nobody heard from him for five years.",
+   "place": "office",
+   "time": "night",
+   "actors": [
+    {
+     "who": "nate",
+     "action": "type",
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "line": "Everybody said he fell off.",
+   "place": "street",
+   "time": "sunset",
+   "crowd": 5,
+   "crowd_action": "point",
+   "crowd_face": "laugh",
+   "actors": [
+    {
+     "who": "chase",
+     "action": "point",
+     "face": "laugh"
+    }
+   ]
+  },
+  {
+   "line": "Then year five hit, and the yearbook updated.",
+   "place": "street",
+   "shake": "w:updated",
+   "actors": [
+    {
+     "who": "me",
+     "face": "neutral",
+     "then": [
+      {
+       "at": "w:updated",
+       "action": "shocked",
+       "face": "shocked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Chase? Negative thirty one thousand dollars.",
+   "caption": "Chase? **-$31,000**",
+   "place": "street",
+   "shot": "close",
+   "shake": "w:1",
+   "actors": [
+    {
+     "who": "chase",
+     "face": "cool",
+     "then": [
+      {
+       "at": "w:1",
+       "face": "shocked",
+       "action": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "-$31,000",
+     "color": "red",
+     "at": "w:1",
+     "on": "chase"
+    }
+   ]
+  },
+  {
+   "line": "Car note. Three credit cards. A damn apartment he couldn't even afford.",
+   "place": "home",
+   "actors": [
+    {
+     "who": "chase",
+     "action": "hold",
+     "hold": "card",
+     "face": "worried",
+     "then": [
+      {
+       "at": "w:apartment",
+       "action": "cry",
+       "face": "cry",
+       "hold": null
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "CAR NOTE",
+     "color": "red",
+     "at": "w:Car",
+     "on": "chase",
+     "size": 0.6,
+     "dy": 0.45
+    },
+    {
+     "type": "float",
+     "text": "3 CARDS",
+     "color": "red",
+     "at": "w:Three",
+     "on": "chase",
+     "size": 0.55,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "line": "Nate? Three hundred forty thousand.",
+   "caption": "Nate? **$340,000**",
+   "place": "park",
+   "shot": "low",
+   "shake": "w:1",
+   "actors": [
+    {
+     "who": "nate2",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$340,000",
+     "color": "green",
+     "at": "w:1",
+     "on": "nate2"
+    },
+    {
+     "type": "coins",
+     "at": "w:1",
+     "on": "nate2",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "line": "Turns out he spent those five years learning one skill and building a business with it.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "nate",
+     "action": "type",
+     "face": "smile",
+     "x": -1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "values": [
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "at": "w:business",
+     "dx": 2.3,
+     "dz": 0.2,
+     "h": 3.4,
+     "w": 0.5,
+     "gap": 0.18
+    }
+   ],
+   "fx": 1.1,
+   "cam": "static"
+  },
+  {
+   "line": "Every dollar it made, he put back in, instead of on his wrist.",
+   "place": "store",
+   "env": {
+    "sign": "WATCHES",
+    "store_color": "#8a5cc2"
+   },
+   "actors": [
+    {
+     "who": "nate2",
+     "action": "shrug",
+     "face": "smile",
+     "then": [
+      {
+       "at": "w:back",
+       "action": "hold",
+       "hold": "cash",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "cash_pile",
+     "at": "w:back",
+     "on": "nate2"
+    }
+   ]
+  },
+  {
+   "line": "Last week, Chase applied for a job.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "who": "chase",
+     "action": "walk",
+     "face": "worried",
+     "z": -5
+    }
+   ]
+  },
+  {
+   "line": "Guess who was doing the interview.",
+   "place": "office",
+   "shot": "close",
+   "shake": "w:interview",
+   "actors": [
+    {
+     "who": "nate2",
+     "face": "smug",
+     "talk": true
+    }
+   ]
+  },
+  {
+   "line": "He didn't even bring it up. He just smiled and said, welcome aboard.",
+   "place": "office",
+   "shot": "wide",
+   "actors": [
+    {
+     "who": "nate2",
+     "action": "wave",
+     "face": "smile",
+     "talk": true
+    },
+    {
+     "who": "chase",
+     "action": "sad",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "Going quiet isn't losing. It's building where nobody's watching.",
+   "place": "park",
+   "time": "sunset",
+   "shot": "wide",
+   "actors": [
+    {
+     "who": "nate2",
+     "action": "idle",
+     "face": "smile"
+    },
+    {
+     "who": "me",
+     "action": "think",
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "line": "So if you disappear for a while, let them talk. Follow for more money moves.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "who": "me",
+     "action": "cheer",
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 30
+    }
+   ]
+  }
+ ]
+}
