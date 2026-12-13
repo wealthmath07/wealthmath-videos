@@ -1,0 +1,329 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 234,
+ "beat": "slowed_signature",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where your car shows what it REALLY cost you \ud83d\ude97\ud83d\udcb8 Mia or Leo? \ud83d\udc47 #wealthmath #financetok #personalfinance #carpayment #moneytok #storytime",
+ "cast": {
+  "me": {
+   "beard": false,
+   "hair": "bun",
+   "hair_color": "#5a3220",
+   "shirt": "#4fb0c6",
+   "pants": "#3b3b58",
+   "skin": "#f1c7a0"
+  },
+  "mia": {
+   "beard": false,
+   "hair": "curly",
+   "hair_color": "#7b3f1d",
+   "shirt": "#f06292",
+   "pants": "#ffffff",
+   "skin": "#d9a27a",
+   "shoes": "#f06292"
+  },
+  "leo": {
+   "beard": false,
+   "hair": "beanie",
+   "cap_color": "#f2a541",
+   "hair_color": "#6b4226",
+   "shirt": "#3f7d58",
+   "pants": "#4a5560",
+   "skin": "#f6d2ae"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where your car shows what it really cost you,",
+   "place": "town"
+  },
+  {
+   "line": "my cousin Mia rolled up in a brand new SUV.",
+   "place": "street",
+   "shot": "low",
+   "actors": [
+    {
+     "who": "mia",
+     "face": "cool",
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#2c3e66",
+     "dx": 3.0,
+     "dz": -1.5,
+     "ry": 0.5,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "Her payment? Seven hundred eighty seven a month. That's the average right now.",
+   "caption": "Her payment? **$787** a month. That's the average right now.",
+   "place": "home",
+   "note": "Avg new-car payment Q3 2026: Edmunds.",
+   "actors": [
+    {
+     "who": "mia",
+     "action": "phone",
+     "hold": "phone",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$787/mo",
+     "color": "red",
+     "at": "w:2",
+     "on": "mia",
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "line": "For how long? Seventy two months. Six whole years.",
+   "caption": "For how long? 72 months. Six whole years.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "who": "me",
+     "action": "shocked",
+     "face": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "72 MONTHS",
+     "color": "white",
+     "at": "w:72",
+     "on": "me",
+     "size": 0.65
+    }
+   ]
+  },
+  {
+   "line": "So the sticker over her car said fifty six thousand dollars.",
+   "caption": "So the sticker over her car said **$56,664**",
+   "place": "street",
+   "time": "sunset",
+   "shake": "w:$56,664",
+   "actors": [
+    {
+     "who": "mia",
+     "face": "cool",
+     "then": [
+      {
+       "at": "w:$56,664",
+       "face": "shocked",
+       "action": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#2c3e66",
+     "dx": -2.6,
+     "dz": -1.5,
+     "ry": -0.5,
+     "at": 0
+    },
+    {
+     "type": "float",
+     "text": "$56,664",
+     "color": "red",
+     "at": "w:$56,664",
+     "on": "mia"
+    }
+   ]
+  },
+  {
+   "line": "And by the time it's paid off? It's worth less than half that.",
+   "place": "store",
+   "env": {
+    "sign": "USED CARS",
+    "store_color": "#7a6a55"
+   },
+   "actors": [
+    {
+     "who": "mia",
+     "action": "sad",
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "values": [
+      8,
+      6,
+      4.5,
+      3.5,
+      3
+     ],
+     "down": true,
+     "at": "w:worth",
+     "dx": 2.2,
+     "dz": 0.2,
+     "h": 3.2,
+     "w": 0.5,
+     "gap": 0.18
+    }
+   ],
+   "fx": 1.0,
+   "cam": "static"
+  },
+  {
+   "line": "Then there's my neighbor Leo. Ten year old Honda.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "leo",
+     "action": "walk",
+     "face": "smile",
+     "z": -5
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#9aa3a8",
+     "dx": -3.4,
+     "dz": -2.5,
+     "ry": -0.4
+    }
+   ]
+  },
+  {
+   "line": "He paid eight thousand, cash. So how does he afford it?",
+   "caption": "He paid **$8,000** cash. So how does he afford it?",
+   "place": "street",
+   "actors": [
+    {
+     "who": "leo",
+     "action": "hold",
+     "hold": "cash",
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#9aa3a8",
+     "dx": 3.0,
+     "dz": -1.5,
+     "ry": 0.5,
+     "at": 0
+    },
+    {
+     "type": "float",
+     "text": "PAID OFF",
+     "color": "green",
+     "at": "w:cash",
+     "on": "leo",
+     "size": 0.65
+    }
+   ]
+  },
+  {
+   "line": "No payment. So every month, he moves that same seven eighty seven into savings.",
+   "caption": "No payment. So every month, he moves that same $787 into savings.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "leo",
+     "action": "phone",
+     "hold": "phone",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "piggy",
+     "at": "w:savings",
+     "on": "leo"
+    },
+    {
+     "type": "coins",
+     "at": "w:savings",
+     "on": "leo",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "line": "Six years later? Fifty six thousand dollars saved, before any interest.",
+   "caption": "Six years later? **$56,664** saved, before any interest.",
+   "place": "bank",
+   "shot": "medium",
+   "shake": "w:$56,664",
+   "actors": [
+    {
+     "who": "leo",
+     "face": "excited",
+     "action": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$56,664",
+     "color": "green",
+     "at": "w:$56,664",
+     "on": "leo"
+    },
+    {
+     "type": "money_rain",
+     "at": "w:$56,664",
+     "n": 24
+    }
+   ]
+  },
+  {
+   "line": "Mia has an old SUV. Leo has an old Honda and fifty six grand.",
+   "caption": "Mia has an old SUV. Leo has an old Honda and **$56K**",
+   "place": "street",
+   "shot": "wide",
+   "actors": [
+    {
+     "who": "mia",
+     "action": "sad",
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "action": "shrug",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "line": "Me? I've got a bike. Follow for more money moves.",
+   "place": "street",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "action": "cheer",
+     "face": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 24
+    }
+   ]
+  }
+ ]
+}
