@@ -1,0 +1,372 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 255,
+ "beat": "dreamy_piano",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where your bank account is a guy who follows you around... Dante's was NOT okay \ud83d\ude2d Is your Kevin okay? Yes or no \ud83d\udc47 #wealthmath #financetok #personalfinance #moneytok #storytime #fashion",
+ "cast": {
+  "me": {
+   "beard": false,
+   "hair": "long",
+   "hair_color": "#e9c46a",
+   "shirt": "#ff8fab",
+   "pants": "#4361ee",
+   "skin": "#f6d2ae"
+  },
+  "dante": {
+   "beard": false,
+   "hair": "flat",
+   "hair_color": "#111111",
+   "shirt": "#111111",
+   "logo": "DRIP",
+   "chain": true,
+   "pants": "#6c757d",
+   "skin": "#8d5a3b",
+   "shoes": "#ffffff"
+  },
+  "kevin": {
+   "beard": false,
+   "hair": "bald",
+   "shirt": "#3DDC84",
+   "logo": "BANK",
+   "pants": "#2b2d42",
+   "skin": "#f1c7a0"
+  },
+  "jada": {
+   "beard": false,
+   "hair": "bun",
+   "hair_color": "#2b1b12",
+   "shirt": "#adb5bd",
+   "pants": "#495057",
+   "skin": "#c68b5e"
+  },
+  "vault": {
+   "beard": false,
+   "hair": "spiky",
+   "hair_color": "#2b9348",
+   "shirt": "#3DDC84",
+   "logo": "BANK",
+   "pants": "#1b4332",
+   "skin": "#e0ac7e"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where your bank account is a little guy who follows you everywhere,",
+   "place": "town"
+  },
+  {
+   "line": "my friend Dante's bank account was named Kevin.",
+   "place": "street",
+   "actors": [
+    {
+     "who": "dante",
+     "face": "cool"
+    },
+    {
+     "who": "kevin",
+     "face": "smile",
+     "action": "wave"
+    }
+   ]
+  },
+  {
+   "line": "Kevin used to be healthy. Twelve hundred dollars, jogging right behind him.",
+   "caption": "Kevin used to be healthy. **$1,200**, jogging right behind him.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "kevin",
+     "action": "run",
+     "face": "happy",
+     "z": -5
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$1,200",
+     "color": "green",
+     "at": "w:$1,200,",
+     "on": "kevin",
+     "size": 0.75
+    }
+   ]
+  },
+  {
+   "line": "Then Dante saw a hoodie. Nine hundred dollars.",
+   "caption": "Then Dante saw a hoodie. $900.",
+   "place": "store",
+   "env": {
+    "sign": "DESIGNER",
+    "store_color": "#111111",
+    "awning": "#d4af37"
+   },
+   "shake": "w:$900.",
+   "actors": [
+    {
+     "who": "dante",
+     "face": "neutral",
+     "then": [
+      {
+       "at": "w:hoodie.",
+       "face": "money",
+       "action": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$900",
+     "color": "gold",
+     "at": "w:$900.",
+     "on": "dante",
+     "dy": -0.5
+    }
+   ]
+  },
+  {
+   "line": "He said he needed it to look successful.",
+   "place": "store",
+   "shot": "close",
+   "env": {
+    "sign": "DESIGNER",
+    "store_color": "#111111",
+    "awning": "#d4af37"
+   },
+   "actors": [
+    {
+     "who": "dante",
+     "face": "smug",
+     "talk": true
+    }
+   ]
+  },
+  {
+   "line": "He bought it, and Kevin dropped to his knees.",
+   "place": "street",
+   "time": "sunset",
+   "shake": "w:dropped",
+   "actors": [
+    {
+     "who": "kevin",
+     "face": "shocked",
+     "then": [
+      {
+       "at": "w:dropped",
+       "action": "fall",
+       "face": "cry"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$300",
+     "color": "red",
+     "at": "w:dropped",
+     "on": "kevin"
+    }
+   ]
+  },
+  {
+   "line": "Then rent came out. Kevin started coughing.",
+   "place": "home",
+   "actors": [
+    {
+     "who": "kevin",
+     "action": "sad",
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "RENT DUE",
+     "color": "red",
+     "at": "w:rent",
+     "on": "kevin",
+     "size": 0.65
+    }
+   ]
+  },
+  {
+   "line": "Then his phone bill hit. Kevin passed out on the sidewalk.",
+   "place": "street",
+   "shot": "high",
+   "actors": [
+    {
+     "who": "kevin",
+     "action": "fall",
+     "face": "sleep"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$12",
+     "color": "red",
+     "at": "w:passed",
+     "on": "kevin"
+    }
+   ]
+  },
+  {
+   "line": "At the party, everybody said, bro, that hoodie is fire.",
+   "place": "home",
+   "time": "night",
+   "crowd": 6,
+   "crowd_action": "cheer",
+   "crowd_face": "excited",
+   "actors": [
+    {
+     "who": "dante",
+     "action": "dance",
+     "face": "cool"
+    }
+   ]
+  },
+  {
+   "line": "Nobody saw Kevin outside, fighting for his life in the parking lot.",
+   "place": "street",
+   "time": "night",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "kevin",
+     "action": "cry",
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "line": "Meanwhile, my cousin Jada wore the same plain gray hoodie for three years.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "who": "jada",
+     "action": "walk",
+     "face": "smile",
+     "z": -5
+    }
+   ]
+  },
+  {
+   "line": "Her bank account? Huge. Doing push ups. Eighteen thousand dollars.",
+   "caption": "Her bank account? Huge. Doing push ups. **$18,000.**",
+   "place": "bank",
+   "shake": "w:$18,000.",
+   "actors": [
+    {
+     "who": "jada",
+     "face": "smile"
+    },
+    {
+     "who": "vault",
+     "action": "cheer",
+     "face": "excited"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$18,000",
+     "color": "green",
+     "at": "w:$18,000.",
+     "on": "vault",
+     "dy": -0.45
+    },
+    {
+     "type": "coins",
+     "at": "w:$18,000.",
+     "on": "vault",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "line": "Because looking successful costs money. Being successful makes it.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "jada",
+     "action": "type",
+     "face": "smile",
+     "x": -1.0
+    }
+   ],
+   "props": [
+    {
+     "type": "chart",
+     "values": [
+      1,
+      2,
+      3,
+      5,
+      7
+     ],
+     "at": "w:Being",
+     "dx": 2.3,
+     "dz": 0.2,
+     "h": 3.4,
+     "w": 0.5,
+     "gap": 0.18
+    }
+   ],
+   "fx": 1.1,
+   "cam": "static"
+  },
+  {
+   "line": "Dante returned the hoodie. Kevin is in recovery.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "who": "dante",
+     "action": "shrug",
+     "face": "smile"
+    },
+    {
+     "who": "kevin",
+     "action": "cheer",
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "line": "So go check on your Kevin. Follow for more money moves.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "who": "me",
+     "action": "phone",
+     "hold": "phone",
+     "face": "worried",
+     "then": [
+      {
+       "at": "w:Follow",
+       "action": "cheer",
+       "face": "happy",
+       "hold": null
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 26
+    }
+   ]
+  }
+ ]
+}
