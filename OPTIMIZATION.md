@@ -113,3 +113,7 @@ without Alfonso.
   characters got beards. Always set `beard` explicitly (added to BLOCKTOWN_SPEC.md).
 - Arms: n is still tiny (short 2 vs long 12 unblocked; loops/beat no unblocked data yet). No adoption.
 - Credit: $16.62, ~$0.67/day over the last 3 days → ~25 days at 6/day. Not the bottleneck.
+### 2026-12-13 (afternoon surge check)
+- No breakout: 17 followers (+1 since morning). Dec 13's first 3 posts (set B slots, first BLOCKTOWN posts with reach)
+  got 84/124/79 views at 100 % For You vs 7-day median 79 — Dec 12's 6 posts stayed at 0. Posts #35-37 scheduled OK.
+  No surge videos made.
