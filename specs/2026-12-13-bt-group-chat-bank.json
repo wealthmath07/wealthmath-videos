@@ -1,0 +1,397 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 241,
+ "beat": "signature",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where every group chat has its own bank account... ours had $4 \ud83d\udc80 Tag the friend who'd post zero \ud83d\udc47 #wealthmath #financetok #personalfinance #groupchat #moneytok #storytime",
+ "cast": {
+  "me": {
+   "beard": false,
+   "hair": "cap",
+   "cap_color": "#e63946",
+   "hair_color": "#2b1b12",
+   "shirt": "#f4f1de",
+   "stripes": "#e63946",
+   "pants": "#264653",
+   "skin": "#e0ac7e"
+  },
+  "marcus": {
+   "beard": false,
+   "hair": "flat",
+   "hair_color": "#111111",
+   "shirt": "#7b2cbf",
+   "pants": "#1d3557",
+   "skin": "#6f4429",
+   "chain": true
+  },
+  "tj": {
+   "beard": false,
+   "hair": "spiky",
+   "hair_color": "#e9c46a",
+   "shirt": "#2a9d8f",
+   "pants": "#3d405b",
+   "skin": "#f6d2ae"
+  },
+  "dee": {
+   "beard": false,
+   "hair": "bun",
+   "hair_color": "#2b1b12",
+   "shirt": "#3DDC84",
+   "pants": "#2b2d42",
+   "skin": "#a86b4c",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where every group chat has its own bank account,",
+   "place": "town"
+  },
+  {
+   "line": "ours was called The Boys. Balance? Four dollars.",
+   "caption": "ours was called The Boys. Balance? **$4.**",
+   "place": "bedroom",
+   "time": "night",
+   "shake": "w:$4.",
+   "actors": [
+    {
+     "who": "me",
+     "action": "phone",
+     "hold": "phone",
+     "face": "neutral",
+     "then": [
+      {
+       "at": "w:$4.",
+       "face": "shocked",
+       "action": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$4",
+     "color": "red",
+     "at": "w:$4.",
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "line": "Why so broke? Because every message was about girls. Six hundred texts a day.",
+   "caption": "Why so broke? Because every message was about girls. 600 texts a day.",
+   "place": "street",
+   "actors": [
+    {
+     "who": "marcus",
+     "action": "phone",
+     "hold": "phone",
+     "face": "laugh"
+    },
+    {
+     "who": "tj",
+     "action": "phone",
+     "hold": "phone",
+     "face": "excited"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "600 TEXTS",
+     "color": "white",
+     "at": "w:600",
+     "on": "tj",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "And money? It came up once. TJ asked to borrow twenty bucks.",
+   "caption": "And money? It came up once. TJ asked to borrow $20.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "tj",
+     "action": "shrug",
+     "face": "smile",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$20?",
+     "color": "gold",
+     "at": "w:borrow",
+     "on": "tj",
+     "size": 0.65
+    }
+   ]
+  },
+  {
+   "line": "Then my cousin Dee added me to her group chat. And I saw their balance.",
+   "place": "home",
+   "actors": [
+    {
+     "who": "me",
+     "action": "phone",
+     "hold": "phone",
+     "face": "neutral",
+     "then": [
+      {
+       "at": "w:balance",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "who": "dee",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "Ninety thousand dollars. Between five people.",
+   "caption": "**$90,000.** Between five people.",
+   "place": "bank",
+   "shot": "close",
+   "shake": "w:0",
+   "actors": [
+    {
+     "who": "dee",
+     "face": "smug"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$90,000",
+     "color": "green",
+     "at": "w:0",
+     "on": "dee"
+    },
+    {
+     "type": "coins",
+     "at": "w:0",
+     "on": "dee",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "line": "Same age as us. Same jobs. Same terrible jokes. So what was different?",
+   "place": "office",
+   "crowd": 4,
+   "crowd_action": "idle",
+   "crowd_face": "smile",
+   "actors": [
+    {
+     "who": "dee",
+     "action": "type",
+     "face": "laugh"
+    }
+   ]
+  },
+  {
+   "line": "Every Sunday, everyone posts one number. What they saved that week.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "who": "dee",
+     "action": "phone",
+     "hold": "phone",
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "SAVED: $120",
+     "color": "green",
+     "at": "w:number",
+     "on": "dee",
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Skip it and the whole chat sees. And nobody wants to be the one who posts zero.",
+   "caption": "Skip it and the whole chat sees. And nobody wants to be the one who posts $0.",
+   "place": "street",
+   "time": "sunset",
+   "crowd": 5,
+   "crowd_action": "point",
+   "crowd_face": "laugh",
+   "actors": [
+    {
+     "who": "tj",
+     "action": "sad",
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$0",
+     "color": "red",
+     "at": "w:$0.",
+     "on": "tj"
+    }
+   ]
+  },
+  {
+   "line": "One friend dropped a job link. Another got roasted out of a car payment.",
+   "place": "store",
+   "env": {
+    "sign": "CAR LOT",
+    "store_color": "#e76f51"
+   },
+   "actors": [
+    {
+     "who": "marcus",
+     "action": "point",
+     "face": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#e63946",
+     "dx": 2.8,
+     "dz": -1.5,
+     "ry": 0.5,
+     "at": 0
+    },
+    {
+     "type": "float",
+     "text": "NOPE",
+     "color": "red",
+     "at": "w:roasted",
+     "on": "marcus",
+     "size": 0.7,
+     "dy": -0.5
+    }
+   ]
+  },
+  {
+   "line": "So I tried it in our chat. Posted my savings. Fifty dollars.",
+   "caption": "So I tried it in our chat. Posted my savings. **$50.**",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "who": "me",
+     "action": "phone",
+     "hold": "phone",
+     "face": "worried",
+     "then": [
+      {
+       "at": "w:$50.",
+       "face": "smile"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$50",
+     "color": "green",
+     "at": "w:$50.",
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "line": "Silence. Then Marcus posted sixty. Then TJ posted a hundred, just to win.",
+   "caption": "Silence. Then Marcus posted $60. Then TJ posted $100, just to win.",
+   "place": "home",
+   "shot": "wide",
+   "actors": [
+    {
+     "who": "marcus",
+     "action": "phone",
+     "hold": "phone",
+     "face": "smug"
+    },
+    {
+     "who": "tj",
+     "action": "cheer",
+     "face": "excited"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$60",
+     "color": "green",
+     "at": "w:$60.",
+     "on": "marcus",
+     "size": 0.65
+    },
+    {
+     "type": "float",
+     "text": "$100",
+     "color": "green",
+     "at": "w:$100,",
+     "on": "tj",
+     "size": 0.65
+    }
+   ]
+  },
+  {
+   "line": "Two months later? The Boys have eleven hundred dollars.",
+   "caption": "Two months later? The Boys have **$1,100.**",
+   "place": "bank",
+   "shot": "medium",
+   "shake": "w:$1,100.",
+   "actors": [
+    {
+     "who": "me",
+     "action": "cheer",
+     "face": "excited"
+    },
+    {
+     "who": "marcus",
+     "action": "dance",
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:$1,100.",
+     "n": 26
+    }
+   ]
+  },
+  {
+   "line": "We still talk about girls. Just less. Follow for more money moves, and send this to your group chat.",
+   "place": "park",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "me",
+     "action": "dance",
+     "face": "laugh"
+    },
+    {
+     "who": "tj",
+     "action": "wave",
+     "face": "happy"
+    },
+    {
+     "who": "marcus",
+     "action": "cheer",
+     "face": "happy"
+    }
+   ]
+  }
+ ]
+}
