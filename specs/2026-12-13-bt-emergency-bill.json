@@ -1,0 +1,262 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 248,
+ "beat": "slowed_phonk",
+ "music_volume": 0.55,
+ "gap": 0.12,
+ "caption": "In a town where every emergency shows up with a bill on its back \ud83e\uddfe Do you have a cushion? Yes or no \ud83d\udc47 #wealthmath #financetok #personalfinance #emergencyfund #moneytok #storytime",
+ "cast": {
+  "me": {
+   "beard": false,
+   "hair": "short",
+   "hair_color": "#c0662b",
+   "shirt": "#577590",
+   "pants": "#3a3a3a",
+   "skin": "#f6d2ae"
+  },
+  "ana": {
+   "beard": false,
+   "hair": "long",
+   "hair_color": "#4a2c1a",
+   "shirt": "#f9c74f",
+   "pants": "#277da1",
+   "skin": "#c68b5e"
+  }
+ },
+ "scenes": [
+  {
+   "line": "In a town where every emergency shows up with a bill on its back,",
+   "place": "town",
+   "time": "sunset"
+  },
+  {
+   "line": "my car broke down on a Tuesday. Nine hundred dollars.",
+   "caption": "my car broke down on a Tuesday. $900.",
+   "place": "street",
+   "shake": "w:$900.",
+   "actors": [
+    {
+     "who": "me",
+     "face": "worried",
+     "then": [
+      {
+       "at": "w:$900.",
+       "action": "shocked",
+       "face": "shocked"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#6c757d",
+     "dx": 3.0,
+     "dz": -1.5,
+     "ry": 0.5,
+     "at": 0
+    },
+    {
+     "type": "float",
+     "text": "-$900",
+     "color": "red",
+     "at": "w:$900.",
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "line": "My checking account? Two hundred.",
+   "caption": "My checking account? $200.",
+   "place": "bedroom",
+   "time": "night",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "me",
+     "action": "phone",
+     "hold": "phone",
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$200",
+     "color": "red",
+     "at": "w:$200.",
+     "on": "me"
+    }
+   ]
+  },
+  {
+   "line": "So it went on a credit card. At over twenty percent interest.",
+   "caption": "So it went on a credit card. At over 20% interest.",
+   "place": "store",
+   "env": {
+    "sign": "AUTO SHOP",
+    "store_color": "#495057"
+   },
+   "actors": [
+    {
+     "who": "me",
+     "action": "hold",
+     "hold": "card",
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "20%+ APR",
+     "color": "red",
+     "at": "w:20%",
+     "on": "me",
+     "size": 0.65,
+     "dy": -0.5
+    }
+   ]
+  },
+  {
+   "line": "Then my phone cracked. Then my tooth. That shit just stacks up.",
+   "place": "home",
+   "actors": [
+    {
+     "who": "me",
+     "action": "cry",
+     "face": "cry"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "-$180",
+     "color": "red",
+     "at": "w:cracked",
+     "on": "me",
+     "size": 0.55,
+     "dy": 0.45
+    },
+    {
+     "type": "float",
+     "text": "-$350",
+     "color": "red",
+     "at": "w:tooth.",
+     "on": "me",
+     "size": 0.55,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "line": "My neighbor Ana got hit with the same bills that month.",
+   "place": "park",
+   "actors": [
+    {
+     "who": "ana",
+     "action": "walk",
+     "face": "neutral",
+     "z": -5
+    }
+   ]
+  },
+  {
+   "line": "She just shrugged, and paid it from her emergency fund. Done.",
+   "place": "bank",
+   "actors": [
+    {
+     "who": "ana",
+     "action": "shrug",
+     "face": "smile",
+     "then": [
+      {
+       "at": "w:emergency",
+       "action": "hold",
+       "hold": "cash",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "PAID",
+     "color": "green",
+     "at": "w:Done.",
+     "on": "ana"
+    }
+   ]
+  },
+  {
+   "line": "No debt. No panic. No interest.",
+   "place": "bedroom",
+   "time": "day",
+   "shot": "close",
+   "actors": [
+    {
+     "who": "ana",
+     "face": "cool"
+    }
+   ]
+  },
+  {
+   "line": "And almost half of Americans couldn't cover a surprise thousand dollar bill from savings.",
+   "caption": "And almost half of Americans couldn't cover a surprise **$1,000** bill from savings.",
+   "place": "street",
+   "time": "sunset",
+   "crowd": 7,
+   "crowd_action": "sad",
+   "crowd_face": "worried",
+   "note": "2026 surveys (Bankrate and others)."
+  },
+  {
+   "line": "Ana started with twenty bucks a paycheck, in an account she never touches.",
+   "caption": "Ana started with $20 a paycheck, in an account she never touches.",
+   "place": "office",
+   "actors": [
+    {
+     "who": "ana",
+     "action": "phone",
+     "hold": "phone",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "piggy",
+     "at": "w:account",
+     "on": "ana"
+    },
+    {
+     "type": "coins",
+     "at": "w:account",
+     "on": "ana",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "line": "So step one isn't investing. It's a cushion. Follow for more money moves.",
+   "place": "street",
+   "time": "day",
+   "shot": "low",
+   "actors": [
+    {
+     "who": "me",
+     "action": "cheer",
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "type": "money_rain",
+     "at": "w:Follow",
+     "n": 26
+    }
+   ]
+  }
+ ]
+}
