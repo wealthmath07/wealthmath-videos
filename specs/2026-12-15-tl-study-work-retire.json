@@ -3,13 +3,12 @@
  "bg": "clip",
  "beat": "larp_phonk",
  "seed": 77,
- "size": 76,
  "lines": [
-  "School for 16 years.",
-  "Work for 45 years.",
-  "Retire at 67.",
-  "Or...",
-  "**Build something.**"
+  "school for 16 years.",
+  "work for 45 years.",
+  "retire at 67.",
+  "or...",
+  "**build something.**"
  ],
  "caption": "Are you following the script or writing your own? Type SCRIPT or BUILD \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #entrepreneur",
  "slot": "21:00",
@@ -17,5 +16,7 @@
  "premade": true,
  "clip": "assets/bg/city-sunset-window.mp4",
  "clip_start": 6,
- "darken": 0.3
+ "filter": false,
+ "font": "native",
+ "stroke": 5
 }

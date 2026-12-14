@@ -116,7 +116,9 @@ def frame_lines(spec, t, on):
 def frame_fact(spec, t, total, bg):
     im = bg.copy()
     d = ImageDraw.Draw(im)
-    f = ImageFont.truetype(F_SEMI, spec.get('size', 64))
+    native = spec.get('font') == 'native'
+    f = ImageFont.truetype(F_NATIVE if native else F_SEMI, spec.get('size', 62 if native else 64))
+    stroke = spec.get('stroke', 3 if native else 0)
     rows = wrap(tokens(spec['text']), f, W - 180, d)
     tot = len(rows) * f.size * 1.25
     y = spec['text_y'] if 'text_y' in spec else (H * 0.33 - tot / 2 if spec.get('bg') == 'skyline' else (H - tot) / 2 - 80)
@@ -125,7 +127,7 @@ def frame_fact(spec, t, total, bg):
     ds = ImageDraw.Draw(sh)
     draw_rows(ds, rows, f, y + 4, 255, green_on=False, lh=1.25)
     im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(8)))
-    draw_rows(d, rows, f, y, WHITE, lh=1.25)
+    draw_rows(d, rows, f, y, WHITE, lh=1.25, stroke=stroke)
     chrome(d, spec)
     return im
 

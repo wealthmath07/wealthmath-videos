@@ -24,7 +24,10 @@ from this repo's public raw URL.
 > - **REAL FOOTAGE (12/14): Alfonso sent his own trip clips** (camera roll / Snapchat memories), muted + metadata-stripped in
 >   assets/bg/: highrise-night-view (26 s), coast-city-night (16 s), city-sunset-window (16 s; window view from ~6 s),
 >   rooftop-pool-night (9 s), boat-yacht (7 s; a person's legs at ~3-4 s, use 5-7 s = yacht at night). DEFAULT background for
->   lines / fact / list = `"bg":"clip","clip":"assets/bg/<file>.mp4","clip_start":<s>,"darken":0.3` (0.55 for list).
+>   lines / fact / list = `"bg":"clip","clip":"assets/bg/<file>.mp4","clip_start":<s>`. Text look (Alfonso 12/14: Inter text
+>   "looks super AI"): lines + fact use `"font":"native"` (Poppins, white, black outline, TikTok-like), all lowercase,
+>   `"filter": false` (raw footage, no darkening); `"stroke": 5` on bright skies. Lists keep `"filter": true, "darken": 0.55`.
+>   Preview a frame in the middle of the clip: if text sits on a bright or busy part (palm tree, sky), change clip/start.
 >   Rotate clips and start points so neighbouring posts look different. Never use footage that isn't Alfonso's own.
 > - Alfonso 12/14: "use a real city and/or the same thing where it shows up one line by one": the default is now `lines` with
 >   `"bg": "skyline"` (city backdrop + one line at a time). A real city photo/clip we own can be used with `"bg": "photo",

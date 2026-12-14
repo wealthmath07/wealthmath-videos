@@ -3,13 +3,12 @@
  "bg": "clip",
  "beat": "larp_phonk",
  "seed": 44,
- "size": 74,
  "lines": [
-  "Nobody is coming to save you.",
-  "Not your boss.",
-  "Not your parents.",
-  "Not the lottery.",
-  "**You are.**"
+  "nobody is coming to save you.",
+  "not your boss.",
+  "not your parents.",
+  "not the lottery.",
+  "**you are.**"
  ],
  "caption": "Read it twice. Type YES if 2027 is your year \ud83c\udfd9\ufe0f\ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
  "slot": "11:45",
@@ -17,5 +16,6 @@
  "premade": true,
  "clip": "assets/bg/coast-city-night.mp4",
  "clip_start": 0,
- "darken": 0.3
+ "filter": false,
+ "font": "native"
 }

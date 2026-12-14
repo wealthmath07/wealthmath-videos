@@ -21,5 +21,6 @@
  "premade": true,
  "clip": "assets/bg/coast-city-night.mp4",
  "clip_start": 8,
+ "filter": true,
  "darken": 0.55
 }

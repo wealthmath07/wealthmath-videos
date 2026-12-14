@@ -4,18 +4,18 @@
  "seed": 52,
  "lines": [
   "2027 is a money year.",
-  "Less scrolling.",
-  "More building.",
-  "Smaller circle. Bigger goals.",
-  "Get rich **quietly.**"
+  "less scrolling.",
+  "more building.",
+  "smaller circle. bigger goals.",
+  "get rich **quietly.**"
  ],
  "caption": "Which one are you working on? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
  "bg": "clip",
- "size": 74,
  "slot": "08:00",
  "format_arm": "lines",
  "premade": true,
  "clip": "assets/bg/highrise-night-view.mp4",
  "clip_start": 2,
- "darken": 0.3
+ "filter": false,
+ "font": "native"
 }

@@ -3,19 +3,19 @@
  "bg": "clip",
  "beat": "larp_phonk",
  "seed": 61,
- "size": 70,
  "lines": [
-  "Things I quit to get rich:",
-  "Buying clothes to impress people.",
-  "Eating out 5 times a week.",
-  "Friends who laugh at my goals.",
-  "**Waiting.**"
+  "things I quit to get rich:",
+  "buying clothes to impress people.",
+  "eating out 5 times a week.",
+  "friends who laugh at my goals.",
+  "**waiting.**"
  ],
  "caption": "Which one is hardest to quit? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
  "slot": "16:45",
  "format_arm": "lines",
  "premade": true,
- "clip": "assets/bg/rooftop-pool-night.mp4",
- "clip_start": 0,
- "darken": 0.3
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 6,
+ "filter": false,
+ "font": "native"
 }

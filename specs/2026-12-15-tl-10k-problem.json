@@ -4,13 +4,14 @@
  "beat": "larp_phonk",
  "seed": 88,
  "dur": 6.5,
- "size": 72,
- "text": "Name one problem in your life that **$10,000** in savings wouldn't make easier.",
+ "text": "name one problem in your life that **$10,000** in savings wouldn't make easier.",
  "caption": "I'll wait \ud83d\udc40 Comment yours \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #savingmoney",
  "slot": "18:00",
  "format_arm": "fact",
  "premade": true,
- "clip": "assets/bg/highrise-night-view.mp4",
- "clip_start": 14,
- "darken": 0.3
+ "clip": "assets/bg/rooftop-pool-night.mp4",
+ "clip_start": 0,
+ "filter": false,
+ "font": "native",
+ "stroke": 4
 }
