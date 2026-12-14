@@ -175,3 +175,6 @@ without Alfonso.
 - Credit: Speko $16.58, ~$0.45/day over the last 3.5 days; text videos cost $0 → runway > 30 days. Not the bottleneck.
 - Expect: today's text posts (5-12 s) to show avg watch ≥ 100 % of length vs 15-20 % for the 40-64 s BLOCKTOWN posts.
   If Dec 14 is dead again while Dec 13 was live, the cause is account-level day rhythm, not content.
+- 12/14 pm surge check: no breakout (7-day median 38 views; best 128, needs 190), followers 17 (+0), no milestone.
+  All 4 of today's Buffer posts so far sent with no error (08:00 studio, 10:30 lines, 11:45 race, 13:00 fact); 5 more queued.
+  Windsor still shows 0 views on them (0.5-5.5 h old, likely data lag), so For You is judged in the next run. No videos made.
