@@ -146,8 +146,18 @@ def render(spec_path, vdir, out_path, preview=None, frames_at=None):
         import render as R
         R.mix_and_mux(spec, vdir, [sc['_start'] for sc in scenes], total, [os.path.abspath(tmp)], work, out_path)
     else:
-        os.replace(tmp, out_path)
-        print('rendered (no voice)', out_path, round(total, 1))
+        # no-voice formats (split): our own beat + SFX only
+        beat = spec.get('beat', 'signature')
+        subprocess.run([sys.executable, '-I', os.path.join(HERE, 'music.py'), beat, str(total), f'{work}/music.wav',
+                        str(spec.get('seed', 0))], check=True)
+        mv = spec.get('music_volume', 0.8)
+        sv = spec.get('sfx_volume', 0.6)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{work}/music.wav', '-i', f'{work}/sfx.wav', '-filter_complex',
+                        f'[0:a]loudnorm=I=-16:TP=-2,volume={mv}[m];[1:a]volume={sv}[s];[m][s]amix=inputs=2:normalize=0,'
+                        f'atrim=0:{total},loudnorm=I=-14:TP=-1.5[a]', '-map', '[a]', '-ar', '44100', f'{work}/audio.wav'], check=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp, '-i', f'{work}/audio.wav', '-map', '0:v', '-map', '1:a',
+                        '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out_path], check=True)
+        print('rendered (no voice, music+sfx)', out_path, round(total, 1))
 
 
 if __name__ == '__main__':

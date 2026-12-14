@@ -1,0 +1,218 @@
+{
+ "style": "blocktown",
+ "aspect": "9:16",
+ "time": "day",
+ "seed": 41,
+ "beat": "slowed_phonk",
+ "music_volume": 0.85,
+ "gap": 0.0,
+ "headline": "Same paycheck. **Different** life.",
+ "caption": "Same $3,000 paycheck. 5 years later... \ud83d\udc40 Which one are you right now: LEFT or RIGHT? \ud83d\udc47 #wealthmath #financetok #personalfinance #moneytok #savingmoney #genz",
+ "cast": {
+  "jay": {
+   "hair": "spiky",
+   "hair_color": "#2b1b12",
+   "shirt": "#d64545",
+   "pants": "#2b2b35",
+   "skin": "#e0ac7e",
+   "beard": false,
+   "chain": true
+  },
+  "nia": {
+   "hair": "bun",
+   "hair_color": "#3a2416",
+   "shirt": "#3aa655",
+   "pants": "#2b4a8b",
+   "skin": "#c68a5e",
+   "beard": false
+  }
+ },
+ "scenes": [
+  {
+   "line": "Same paycheck.",
+   "dur": 2.4,
+   "place": "home",
+   "shot": "medium",
+   "cam": "static",
+   "actors": [
+    {
+     "who": "jay",
+     "action": "hold",
+     "hold": "cash",
+     "face": "excited",
+     "x": -1.3
+    },
+    {
+     "who": "nia",
+     "action": "hold",
+     "hold": "cash",
+     "face": "smile",
+     "x": 1.3
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$3,000",
+     "color": "white",
+     "on": "jay",
+     "at": 0,
+     "size": 0.8
+    },
+    {
+     "type": "float",
+     "text": "$3,000",
+     "color": "white",
+     "on": "nia",
+     "at": 0,
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "line": "He spends it.",
+   "dur": 2.3,
+   "place": "store",
+   "shot": "medium",
+   "actors": [
+    {
+     "who": "jay",
+     "action": "hold",
+     "hold": "bag",
+     "face": "money",
+     "then": [
+      {
+       "at": 0.8,
+       "action": "dance",
+       "face": "cool"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "-$600 drip",
+     "color": "red",
+     "on": "jay",
+     "at": 0.4,
+     "size": 0.7,
+     "dy": -0.6
+    }
+   ]
+  },
+  {
+   "line": "She invests first.",
+   "dur": 2.3,
+   "place": "bank",
+   "shot": "medium",
+   "actors": [
+    {
+     "who": "nia",
+     "action": "hold",
+     "hold": "phone",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "+$600 invested",
+     "color": "green",
+     "on": "nia",
+     "at": 0.4,
+     "size": 0.7,
+     "dy": -0.6
+    },
+    {
+     "type": "coins",
+     "n": 12,
+     "on": "nia",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Every month.",
+   "dur": 2.0,
+   "place": "street",
+   "shot": "wide",
+   "time": "sunset",
+   "actors": [
+    {
+     "who": "jay",
+     "action": "walk",
+     "hold": "bag",
+     "face": "cool",
+     "x": -1.3
+    },
+    {
+     "who": "nia",
+     "action": "walk",
+     "face": "smile",
+     "x": 1.3
+    }
+   ],
+   "props": [
+    {
+     "type": "car",
+     "color": "#e8b923",
+     "drive": true,
+     "at": 0.2,
+     "dz": -2
+    }
+   ]
+  },
+  {
+   "line": "5 years later.",
+   "dur": 1.6,
+   "place": "town",
+   "time": "night"
+  },
+  {
+   "line": "He has old clothes. She has **$43,000.**",
+   "dur": 3.6,
+   "place": "home",
+   "shot": "medium",
+   "cam": "static",
+   "note": "Assumes ~7%/yr avg. Not guaranteed.",
+   "actors": [
+    {
+     "who": "jay",
+     "action": "sad",
+     "face": "sad",
+     "x": -1.3
+    },
+    {
+     "who": "nia",
+     "action": "cheer",
+     "face": "happy",
+     "x": 1.3
+    }
+   ],
+   "props": [
+    {
+     "type": "float",
+     "text": "$0",
+     "color": "red",
+     "on": "jay",
+     "at": 0.3,
+     "size": 0.9
+    },
+    {
+     "type": "float",
+     "text": "$43,000",
+     "color": "green",
+     "on": "nia",
+     "at": "w:She",
+     "size": 0.9
+    },
+    {
+     "type": "money_rain",
+     "n": 30,
+     "at": "w:She"
+    }
+   ]
+  }
+ ]
+}

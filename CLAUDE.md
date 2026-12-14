@@ -25,6 +25,24 @@ from this repo's public raw URL.
 > - The `format` test is over (locked vertical in config). Log `format: "vertical"`. All other tests keep running.
 > - Old STUDIO files stay for reference only.
 
+> **FORMAT TEST + HOOK FIX (12/14, Alfonso: "actually test some shit... find something that works, repeat it, scale it"):**
+> Diagnosis from 41 posts: TikTok shows each video to a ~80-250 view test pool and none ever escaped it, because viewers
+> leave early (avg watch 7-12 s on 40-75 s videos, full-watch 2-6 %, likes ~1 %, profile views 1-4/day). Our openings
+> were an EMPTY town flyover for the first 3 s (no character, nothing happening). Every video since 12/7 was the same
+> shape (40-75 s narrated explainer), so the old arms (beat, loops, cussing) were too small to matter. Locked them
+> (length short, loops standard, beat signature) and replaced them with ONE big test, `format_arm` (logged like the others):
+> - **split** (modeled on @moneyinmono, 169K followers, 9.2M views on a 13 s faceless video): 12-16 s, NO voice, our beat
+>   + SFX, two characters making opposite choices with the same money, 5-7 hard cuts of ~2-2.5 s, `$` floats over heads,
+>   ends on the contrast + green payoff number so it loops. Spec: `"gap": 0`, every scene has `"dur"`, `line` = 2-6 words
+>   (shown as captions), vo dir `-` when rendering. Copy `specs/2026-12-14-split-same-paycheck.json`. Skip all voice steps.
+> - **list** (modeled on the 18-24 age + small-number outliers): 20-30 s, Skylar voice, hook names the viewer's age + a
+>   number ("3 accounts every 18-year-old should open"), one item per 1-2 scenes, BLOCKTOWN look, no "In a town where".
+> - **story**: the BLOCKTOWN story, short arm (35-50 s).
+> HOOK FIX for every voiced video: scene 1 is NEVER `place: town`. It opens on a character with the weird rule/conflict
+> already visible at frame 0 (float over the head, prop, shocked face), with the hook line spoken from 0 s.
+> Judge the arms on avg watch %, full-watch rate, likes/view and follows/post (Windsor `video_full_watched_rate`,
+> `video_average_time_watched`, `video_duration`), not raw views. After ~6 unblocked posts per arm, put the extra posts
+> into the leading arm; when a format wins clearly, make it 4-6 of the day's posts and keep testing variants of it.
 > **vidIQ RESEARCH (Alfonso, 12/13: "use vidIQ for this"):** start every DAILY RUN with ONE
 > `vidiq_instagram_tiktok_outlier_search` (platforms ["tiktok"], audienceQuery "Culture/Region: US/American; Global: false;
 > Demographics: 16-25 year olds starting out with money;", 10-15 results), alternating days between a finance topic query

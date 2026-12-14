@@ -17,7 +17,7 @@ Copy its structure for every video.
 - Faint `@wealthmath.daily` watermark bottom-right (automatic).
 
 ## Writing formula (what made the references work)
-1. Scene 1 = "In a town where <one weird money rule>," over the `town` flyover. The rule is the hook, e.g.
+1. Scene 1 = "In a town where <one weird money rule>," shown ON a character at frame 0 (12/14: never the empty `town` flyover — viewers left in the first 3 s). The rule is the hook, e.g.
    "everyone's bank balance floats over their head", "your rent is whatever your neighbor guesses",
    "you get paid in time instead of money", "every purchase shows up on a billboard", "credit scores are tattooed on your hand".
 2. Cast: a kid narrator (`me`) + family/neighbors with clear archetypes (show-off, quiet saver, broke friend…).
