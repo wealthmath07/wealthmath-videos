@@ -25,6 +25,14 @@ from this repo's public raw URL.
 > - The `format` test is over (locked vertical in config). Log `format: "vertical"`. All other tests keep running.
 > - Old STUDIO files stay for reference only.
 
+> **FOLLOW FIX (12/13 pm, Alfonso unhappy: ~0.4 follows/video):** what converted best so far was concrete, useful,
+> numbered content (5 money moves before 20: 4 follows; Rule of 72: 3; $1M = 1,000 people paying $1,000: 3), not
+> vibes. From 12/14: (1) every video is an episode of ONE named series, "Money rules nobody taught you — #N"
+> (N = log n), said in the hero/headline area and the caption, so a viewer has a reason to follow for the next one;
+> (2) at least 4 of 6 daily videos teach one concrete rule with a real number the viewer can use today;
+> (3) the close names the NEXT episode ("Tomorrow: the 1 credit card mistake that costs $4,000. Follow so you
+> don't miss it.") instead of a generic "follow for more"; (4) still BLOCKTOWN, still all other rules.
+
 Tools a daily run needs: Speko connector (`audio_synthesize`), Buffer connector
 (`create_post`, `get_post`), and push access to `wealthmath07/wealthmath-videos`.
 Run all Python with `python3 -I`.

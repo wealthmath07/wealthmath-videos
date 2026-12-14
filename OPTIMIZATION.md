@@ -117,3 +117,6 @@ without Alfonso.
 - No breakout: 17 followers (+1 since morning). Dec 13's first 3 posts (set B slots, first BLOCKTOWN posts with reach)
   got 84/124/79 views at 100 % For You vs 7-day median 79 — Dec 12's 6 posts stayed at 0. Posts #35-37 scheduled OK.
   No surge videos made.
+- 12/13 pm: Alfonso frustrated with growth (17 followers, ~0.4 follows/video). Added FOLLOW FIX to CLAUDE.md:
+  numbered series, concrete-rule videos (what converted best), close that names the next episode. Dec 14 also tests
+  whether the slot-set change ends the every-other-day For You block; if Dec 14 is dead, cut to 3-4/day with 3 h gaps.
