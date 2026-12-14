@@ -27,6 +27,7 @@ WHITE, DIM, GREEN = (245, 245, 245), (58, 58, 58), (61, 220, 132)
 F_SEMI = '/usr/share/fonts/opentype/inter/Inter-SemiBold.otf'
 F_MED = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 F_REG = '/usr/share/fonts/opentype/inter/Inter-Regular.otf'
+F_BOLD = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
 BEAT = {'larp_phonk': 60 / 70 / 2, 'larp_dark': 60 / 70 / 2, 'hype': 60 / 150, 'lux_trap': 60 / 140}
 
 
@@ -81,7 +82,9 @@ def timeline(spec):
         on = [round(i * step, 3) for i in range(n)]
         total = on[-1] + spec.get('tail', 1.6)
         return on, total
-    return [0.0], spec.get('dur', 6.0)
+    if spec['style'] == 'race':
+        return [0.0], spec.get('dur', 12.0)
+    return [0.0], spec.get('dur', 7.0 if spec['style'] == 'list' else 6.0)
 
 
 def frame_lines(spec, t, on):
@@ -94,7 +97,9 @@ def frame_lines(spec, t, on):
     y = (H - tot) / 2 - 60
     for i, b in enumerate(blocks):
         lit = t >= on[i]
-        y = draw_rows(d, b, f, y, WHITE if lit else DIM, green_on=lit) + gap
+        if lit or spec.get('show_upcoming'):   # Alfonso 12/14: hidden until its turn = suspense
+            draw_rows(d, b, f, y, WHITE if lit else DIM, green_on=lit)
+        y += len(b) * f.size * 1.22 + gap
     chrome(d, spec)
     return im
 
@@ -112,6 +117,111 @@ def frame_fact(spec, t, total, bg):
     draw_rows(ds, rows, f, y + 4, 255, green_on=False, lh=1.25)
     im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(8)))
     draw_rows(d, rows, f, y, WHITE, lh=1.25)
+    chrome(d, spec)
+    return im
+
+
+def frame_list(spec, t, total, bg):
+    """Static list (@clearthinkingclub 4.3M, @the.one.income.met 496K): big title + numbered rows, all on screen at 0 s."""
+    im = bg.copy()
+    d = ImageDraw.Draw(im)
+    ft = ImageFont.truetype(F_BOLD, spec.get('title_size', 76))
+    fr = ImageFont.truetype(F_SEMI, spec.get('size', 50))
+    rows_t = wrap(tokens(spec['title']), ft, W - 160, d)
+    items = spec['items']
+    lh = fr.size * 1.55
+    tot = len(rows_t) * ft.size * 1.15 + 50 + len(items) * lh
+    y = (H - tot) / 2 - 90
+    y = draw_rows(d, rows_t, ft, y, WHITE, lh=1.15) + 50
+    left = spec.get('left', 120)
+    for i, it in enumerate(items):
+        num = f"{i + 1}." if spec.get('numbered', True) else ''
+        if num:
+            d.text((left, y), num, font=fr, fill=(150, 150, 150))
+        x = left + (d.textlength('10. ', font=fr) if num else 0)
+        for w, g in tokens(it):
+            d.text((x, y), w, font=fr, fill=GREEN if g else WHITE)
+            x += d.textlength(w + ' ', font=fr)
+        y += lh
+    chrome(d, spec)
+    return im
+
+
+def stick(d, cx, cy, h, color, glow_img=None):
+    """Simple white glowing stick figure (our old STUDIO look) standing at (cx, cy=feet)."""
+    r = h * 0.13
+    w = max(4, int(h * 0.045))
+    hy = cy - h + r
+    d.ellipse([cx - r, hy - r, cx + r, hy + r], fill=color)
+    d.line([cx, hy + r, cx, cy - h * 0.38], fill=color, width=w)
+    d.line([cx, cy - h * 0.38, cx - h * 0.16, cy], fill=color, width=w)
+    d.line([cx, cy - h * 0.38, cx + h * 0.16, cy], fill=color, width=w)
+    d.line([cx - h * 0.2, cy - h * 0.55, cx, hy + r * 1.6], fill=color, width=w)
+    d.line([cx + h * 0.2, cy - h * 0.55, cx, hy + r * 1.6], fill=color, width=w)
+
+
+def money(v):
+    return f"${v:,.0f}"
+
+
+def frame_race(spec, t, total):
+    """Same money, different choices (@smarterchoicevs 2M, @mindsettherapy36 460K): lanes with a stick figure, a label,
+    a growing bar and a counter that ticks up along TRUE computed values; the winner turns green at the end."""
+    im = Image.new('RGB', (W, H), (0, 0, 0))
+    glow = Image.new('L', (W, H), 0)
+    dg = ImageDraw.Draw(glow)
+    d = ImageDraw.Draw(im)
+    steps = spec['steps']
+    lanes = spec['lanes']
+    run = total - spec.get('hold', 2.2)
+    u = min(1.0, max(0.0, (t - 0.4) / max(run - 0.4, 0.1)))
+    pos = u * (len(steps) - 1)
+    k = int(min(pos, len(steps) - 2))
+    fr = pos - k
+    ft = ImageFont.truetype(F_BOLD, spec.get('title_size', 70))
+    rows_t = wrap(tokens(spec['title']), ft, W - 140, d)
+    y = 190
+    y = draw_rows(d, rows_t, ft, y, WHITE, lh=1.12)
+    fs = ImageFont.truetype(F_SEMI, 48)
+    st = steps[min(int(round(pos)), len(steps) - 1)]
+    d.text(((W - d.textlength(st, font=fs)) / 2, y + 20), st, font=fs, fill=(150, 150, 150))
+    n = len(lanes)
+    vmax = max(max(l['values']) for l in lanes)
+    finals = [l['values'][-1] for l in lanes]
+    win = finals.index(max(finals))
+    done = u >= 1.0
+    lane_w = (W - 120) / n
+    base_y = H - 520
+    bar_h_max = 620
+    fl = ImageFont.truetype(F_SEMI, 34 if n > 2 else 40)
+    fn = ImageFont.truetype(F_BOLD, 58 if n > 2 else 66)
+    for i, l in enumerate(lanes):
+        cx = 60 + lane_w * (i + 0.5)
+        v = l['values'][k] + (l['values'][k + 1] - l['values'][k]) * fr if not done else l['values'][-1]
+        bh = bar_h_max * v / vmax
+        col = GREEN if (done and i == win) else (235, 235, 235)
+        bw = lane_w * 0.42
+        d.rounded_rectangle([cx - bw / 2, base_y - bh, cx + bw / 2, base_y], radius=14,
+                            fill=(28, 90, 60) if (done and i == win) else (55, 55, 55))
+        stick(d, cx, base_y - bh - 12, 150, col)
+        stick(dg, cx, base_y - bh - 12, 150, 255)
+        txt = money(v)
+        d.text((cx - d.textlength(txt, font=fn) / 2, base_y + 30), txt, font=fn, fill=col)
+        for j, row in enumerate(wrap(tokens(l['label']), fl, lane_w - 20, d)):
+            line = ' '.join(w for w, _ in row)
+            d.text((cx - d.textlength(line, font=fl) / 2, base_y + 120 + j * fl.size * 1.2), line, font=fl, fill=(170, 170, 170))
+    d.line([60, base_y, W - 60, base_y], fill=(80, 80, 80), width=3)
+    if done and spec.get('punch'):
+        fp = ImageFont.truetype(F_BOLD, 54)
+        rows = wrap(tokens(spec['punch']), fp, W - 160, d)
+        draw_rows(d, rows, fp, H - 330 - (len(rows) - 1) * 60, WHITE, lh=1.15)
+    g = glow.filter(ImageFilter.GaussianBlur(14))
+    im = Image.composite(Image.new('RGB', (W, H), (90, 90, 90)), im, g.point(lambda x: x // 3)).copy()
+    d = ImageDraw.Draw(im)
+    for i, l in enumerate(lanes):   # redraw crisp figures over the glow
+        cx = 60 + lane_w * (i + 0.5)
+        v = l['values'][k] + (l['values'][k + 1] - l['values'][k]) * fr if not done else l['values'][-1]
+        stick(d, cx, base_y - bar_h_max * v / vmax - 12, 150, GREEN if (done and i == win) else (240, 240, 240))
     chrome(d, spec)
     return im
 
@@ -141,6 +251,10 @@ def audio(spec, on, total, work):
         flt = (f"[0:a]atrim=0:{total},loudnorm=I=-16:TP=-2,asplit=2[a][b];[a]atrim=0:{drop},lowpass=f=700,volume=0.5[pre];"
                f"[b]atrim={drop}:{total},asetpts=PTS-STARTPTS,volume=1.5[post];[pre][post]concat=n=2:v=0:a=1[m];"
                f"[1:a]volume=0.9[s];[m][s]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]")
+    elif spec['style'] == 'race':
+        run = total - spec.get('hold', 2.2)
+        SFX.build([(run, 'ching', 0.5), (0.4, 'riser', 0.15)], total, f'{work}/sfx.wav')
+        flt = f"[0:a]atrim=0:{total},loudnorm=I=-15:TP=-2[m];[1:a]volume=0.9[s];[m][s]amix=inputs=2:normalize=0,alimiter=limit=0.89[out]"
     else:
         SFX.build([], total, f'{work}/sfx.wav')
         flt = f"[0:a]atrim=0:{total},afade=t=in:d=0.05,loudnorm=I=-14:TP=-1.5[m];[1:a]volume=0[s];[m][s]amix=inputs=2:normalize=0[out]"
@@ -148,14 +262,23 @@ def audio(spec, on, total, work):
                     '-filter_complex', flt, '-map', '[out]', '-ar', '44100', f'{work}/audio.wav'], check=True)
 
 
+def draw_frame(spec, t, on, total):
+    st = spec['style']
+    if st == 'lines':
+        return frame_lines(spec, t, on)
+    if st == 'race':
+        return frame_race(spec, t, total)
+    bg = fact_bg(spec, t, total)
+    return frame_list(spec, t, total, bg) if st == 'list' else frame_fact(spec, t, total, bg)
+
+
 def render(spec_path, out, preview=None):
     spec = json.load(open(spec_path))
     on, total = timeline(spec)
     if preview:
-        ts = on + [total - 0.05] if spec['style'] == 'lines' else [0.1, total / 2]
-        ims = []
-        for t in ts:
-            ims.append(frame_lines(spec, t, on) if spec['style'] == 'lines' else frame_fact(spec, t, total, fact_bg(spec, t, total)))
+        ts = on + [total - 0.05] if spec['style'] == 'lines' else (
+            [0.2, total * 0.35, total * 0.6, total - 0.1] if spec['style'] == 'race' else [0.1, total / 2])
+        ims = [draw_frame(spec, t, on, total) for t in ts]
         tw = 270
         m = Image.new('RGB', (len(ims) * (tw + 6), int(tw * H / W)), (60, 60, 60))
         for i, im in enumerate(ims):
@@ -176,9 +299,11 @@ def render(spec_path, out, preview=None):
             key = sum(t >= x for x in on)
             if key != last_key:
                 last, last_key = frame_lines(spec, t, on).tobytes(), key
+        elif spec['style'] == 'race':
+            last = frame_race(spec, t, total).tobytes()
         else:
             if i % 2 == 0 or last is None:   # background breathes slowly; 15 fps redraw is plenty
-                last = frame_fact(spec, t, total, fact_bg(spec, t, total)).tobytes()
+                last = draw_frame(spec, t, on, total).tobytes()
         p.stdin.write(last)
     p.stdin.close()
     p.wait()
