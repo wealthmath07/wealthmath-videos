@@ -1,0 +1,8 @@
+{"style":"race","beat":"lux_trap","seed":21,"dur":12.0,"hold":2.6,
+ "title":"Same **$200** a month.",
+ "steps":["AGE 25","AGE 30","AGE 35","AGE 40","AGE 45","AGE 50","AGE 55","AGE 60","AGE 65"],
+ "lanes":[{"label":"Starts at 25. Stops at 35. Puts in $24K.","values":[0,14319,34617,49074,69568,98622,139809,198197,280968]},
+          {"label":"Starts at 35. Never stops. Puts in $72K.","values":[0,0,0,14319,34617,63392,104185,162014,243994]}],
+ "punch":"10 years early beat 30 years late.",
+ "note":"Assumes ~7%/yr avg. Not guaranteed.",
+ "caption":"Same $200 a month. Who ends up with more? 👀 Comment 25 or 35 👇 #wealthmath #financetok #personalfinance #investing #compoundinterest #moneytok"}

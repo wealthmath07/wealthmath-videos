@@ -183,7 +183,7 @@ def frame_race(spec, t, total):
     y = 190
     y = draw_rows(d, rows_t, ft, y, WHITE, lh=1.12)
     fs = ImageFont.truetype(F_SEMI, 48)
-    st = steps[min(int(round(pos)), len(steps) - 1)]
+    st = steps[min(int(pos), len(steps) - 1)]
     d.text(((W - d.textlength(st, font=fs)) / 2, y + 20), st, font=fs, fill=(150, 150, 150))
     n = len(lanes)
     vmax = max(max(l['values']) for l in lanes)
@@ -191,8 +191,8 @@ def frame_race(spec, t, total):
     win = finals.index(max(finals))
     done = u >= 1.0
     lane_w = (W - 120) / n
-    base_y = H - 520
-    bar_h_max = 620
+    base_y = H - 660
+    bar_h_max = 560
     fl = ImageFont.truetype(F_SEMI, 34 if n > 2 else 40)
     fn = ImageFont.truetype(F_BOLD, 58 if n > 2 else 66)
     for i, l in enumerate(lanes):
@@ -203,8 +203,8 @@ def frame_race(spec, t, total):
         bw = lane_w * 0.42
         d.rounded_rectangle([cx - bw / 2, base_y - bh, cx + bw / 2, base_y], radius=14,
                             fill=(28, 90, 60) if (done and i == win) else (55, 55, 55))
-        stick(d, cx, base_y - bh - 12, 150, col)
-        stick(dg, cx, base_y - bh - 12, 150, 255)
+        stick(d, cx, base_y - bh - 12, 190, col)
+        stick(dg, cx, base_y - bh - 12, 190, 255)
         txt = money(v)
         d.text((cx - d.textlength(txt, font=fn) / 2, base_y + 30), txt, font=fn, fill=col)
         for j, row in enumerate(wrap(tokens(l['label']), fl, lane_w - 20, d)):
@@ -214,14 +214,14 @@ def frame_race(spec, t, total):
     if done and spec.get('punch'):
         fp = ImageFont.truetype(F_BOLD, 54)
         rows = wrap(tokens(spec['punch']), fp, W - 160, d)
-        draw_rows(d, rows, fp, H - 330 - (len(rows) - 1) * 60, WHITE, lh=1.15)
+        draw_rows(d, rows, fp, y + 110, WHITE, lh=1.15)
     g = glow.filter(ImageFilter.GaussianBlur(14))
     im = Image.composite(Image.new('RGB', (W, H), (90, 90, 90)), im, g.point(lambda x: x // 3)).copy()
     d = ImageDraw.Draw(im)
     for i, l in enumerate(lanes):   # redraw crisp figures over the glow
         cx = 60 + lane_w * (i + 0.5)
         v = l['values'][k] + (l['values'][k + 1] - l['values'][k]) * fr if not done else l['values'][-1]
-        stick(d, cx, base_y - bar_h_max * v / vmax - 12, 150, GREEN if (done and i == win) else (240, 240, 240))
+        stick(d, cx, base_y - bar_h_max * v / vmax - 12, 190, GREEN if (done and i == win) else (240, 240, 240))
     chrome(d, spec)
     return im
 
