@@ -1,3 +1,15 @@
-{"style":"lines","beat":"larp_phonk","seed":13,
- "lines":["2027 is a money year.","Less scrolling.","More building.","Smaller circle. Bigger goals.","Get rich **quietly.**"],
- "caption":"Which one are you working on? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline"}
+{
+ "style": "lines",
+ "beat": "larp_phonk",
+ "seed": 52,
+ "lines": [
+  "2027 is a money year.",
+  "Less scrolling.",
+  "More building.",
+  "Smaller circle. Bigger goals.",
+  "Get rich **quietly.**"
+ ],
+ "caption": "Which one are you working on? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
+ "bg": "skyline",
+ "size": 74
+}

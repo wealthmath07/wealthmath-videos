@@ -1,0 +1,43 @@
+{
+ "style": "race",
+ "beat": "lux_trap",
+ "seed": 23,
+ "dur": 12.0,
+ "hold": 2.6,
+ "title": "Same **$300** a month at 22.",
+ "steps": [
+  "AGE 22",
+  "AGE 26",
+  "AGE 30",
+  "AGE 34",
+  "AGE 38",
+  "AGE 42"
+ ],
+ "lanes": [
+  {
+   "label": "Invests it.",
+   "values": [
+    0,
+    16563,
+    38460,
+    67408,
+    105680,
+    156278
+   ]
+  },
+  {
+   "label": "Pays a car note.",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "punch": "One built wealth. One bought a car that lost value.",
+ "note": "Assumes ~7%/yr avg. Not guaranteed.",
+ "caption": "Same money. Different life. Which one are you? INVEST or CAR \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #investing"
+}

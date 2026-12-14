@@ -88,13 +88,18 @@ def timeline(spec):
 
 
 def frame_lines(spec, t, on):
-    im = Image.new('RGB', (W, H), (0, 0, 0))
+    im = fact_bg(spec, t, spec.get('_total', 8.0)) if spec.get('bg') else Image.new('RGB', (W, H), (0, 0, 0))
     d = ImageDraw.Draw(im)
     f = ImageFont.truetype(F_SEMI, spec.get('size', 72))
     blocks = [wrap(tokens(s), f, W - 200, d) for s in spec['lines']]
     gap = f.size * 0.75
     tot = sum(len(b) * f.size * 1.22 for b in blocks) + gap * (len(blocks) - 1)
-    y = (H - tot) / 2 - 60
+    y = spec['text_y'] if 'text_y' in spec else ((H * 0.40 - tot / 2) if spec.get('bg') in ('skyline', 'photo') else (H - tot) / 2 - 60)
+    if spec.get('bg'):   # soft shadow behind the text block for contrast on busy backgrounds
+        sh = Image.new('L', (W, H), 0)
+        ImageDraw.Draw(sh).rectangle([60, y - 40, W - 60, y + tot + 40], fill=120)
+        im = Image.composite(Image.new('RGB', (W, H), (0, 0, 0)), im, sh.filter(ImageFilter.GaussianBlur(60)))
+        d = ImageDraw.Draw(im)
     for i, b in enumerate(blocks):
         lit = t >= on[i]
         if lit or spec.get('show_upcoming'):   # Alfonso 12/14: hidden until its turn = suspense
@@ -282,9 +287,31 @@ def skyline_bg(spec, t, total):
     return im
 
 
+_PHOTO = {}
+
+
+def photo_bg(spec, t, total):
+    """A real photo/frame we own (assets/bg/...), cover-cropped to 9:16, slow push-in, darkened a little."""
+    path = spec['photo']
+    if path not in _PHOTO:
+        src = Image.open(path).convert('RGB')
+        sc = max(W / src.width, H / src.height) * 1.12
+        src = src.resize((int(src.width * sc), int(src.height * sc)), Image.LANCZOS)
+        _PHOTO[path] = src
+    src = _PHOTO[path]
+    z = 1.0 + 0.08 * (t / max(total, 0.1))
+    cw, ch = W / z * (src.width / (W * 1.12)) * 1.0, H / z * (src.height / (H * 1.12))
+    cw, ch = min(src.width, W * 1.12 / z), min(src.height, H * 1.12 / z)
+    x0, y0 = (src.width - cw) / 2, (src.height - ch) / 2
+    im = src.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR)
+    return Image.blend(im, Image.new('RGB', (W, H), (0, 0, 0)), spec.get('darken', 0.35))
+
+
 def fact_bg(spec, t, total):
     if spec.get('bg') == 'skyline':
         return skyline_bg(spec, t, total)
+    if spec.get('bg') == 'photo':
+        return photo_bg(spec, t, total)
     """Very slow breathing dark gradient with a soft green-teal glow (the brand spark), no busy motion."""
     yy, xx = np.mgrid[0:H:4, 0:W:4].astype(np.float32)
     ph = 2 * np.pi * t / total
@@ -333,6 +360,7 @@ def draw_frame(spec, t, on, total):
 def render(spec_path, out, preview=None):
     spec = json.load(open(spec_path))
     on, total = timeline(spec)
+    spec['_total'] = total
     if preview:
         ts = on + [total - 0.05] if spec['style'] == 'lines' else (
             [0.2, total * 0.35, total * 0.6, total - 0.1] if spec['style'] == 'race' else [0.1, total / 2])
@@ -353,7 +381,9 @@ def render(spec_path, out, preview=None):
     last_key, last = None, None
     for i in range(n):
         t = i / FPS
-        if spec['style'] == 'lines':
+        if spec['style'] == 'lines' and spec.get('bg') and (i % 2 == 0 or last is None):
+            last = frame_lines(spec, t, on).tobytes()
+        elif spec['style'] == 'lines' and not spec.get('bg'):
             key = sum(t >= x for x in on)
             if key != last_key:
                 last, last_key = frame_lines(spec, t, on).tobytes(), key
