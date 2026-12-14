@@ -16,11 +16,21 @@ from this repo's public raw URL.
 >    lasts, so people rewatch (watch time > 100 %).
 > 2. Our OLD look (black background, white glowing stick figures, grid lines = STUDIO) is the same look as @1percentdaily12
 >    (3.7M views) and @moneyinmono (9.2M). Our old-look posts also beat the 3D ones (5-15 likes vs ~1).
-> So `format_arm` = **lines / fact / studio** (2 each per day, assigned by plan.py):
+> Alfonso liked the text videos (12/14: "you're cooking... definitely put those in the test, make more"). posts_per_day = 8
+> (text videos cost no Speko). `format_arm` = **lines / fact / list / race / studio**, assigned by plan.py:
 > - **lines**: `python3 -I wm/textloop.py specs/<date>-tl-<slug>.json videos/<date>-tl-<slug>.mp4` with
 >   `{"style":"lines","beat":"larp_phonk","seed":N,"lines":[5 short lines],"caption":"..."}`. Line 1 = the hook
 >   ("2027 is coming...", "Broke at 25 starts at 19.", "Things rich 22-year-olds don't buy:"), lines 2-5 = punchy rules or
->   items (≤ 5 words each), `**word**` green only on a money WIN in the last line. ~8.5 s. Copy specs/2026-12-14-tl-2027-rules.json.
+>   items (≤ 5 words each), `**word**` green only on a money WIN in the last line. ~8.5 s. Each line stays INVISIBLE until
+>   its beat (Alfonso: suspense), already the default. Copy specs/2026-12-14-tl-2027-rules-v2's spec (specs/2026-12-14-tl-2027-rules.json).
+> - **list** (@clearthinkingclub 4.3M, @the.one.income.met 496K on 428 followers, @goodmoneystewards 273K): the whole list
+>   on screen from frame 0, 7 s, `{"style":"list","title":"6 money rules I'd give my 18-year-old self","items":[5-7 items,
+>   each ≤ 32 characters]}`. Also savings plans ("$1,000 by March: week by week") — people SAVE these. Copy
+>   specs/2026-12-14-tl-list-18-self.json; check the preview that no item runs off the right edge.
+> - **race** (@smarterchoicevs 2M on 3.3K followers, @mindsettherapy36 460K): 12 s, two (max 4) glowing stick figures on
+>   bars, counters ticking up along TRUE values you compute in Python, winner turns green, `punch` line at the end.
+>   `{"style":"race","title":"Same **$200** a month.","steps":["AGE 25",...],"lanes":[{"label":"...","values":[...]}],
+>   "punch":"...","note":"Assumes ~7%/yr avg. Not guaranteed."}`. Copy specs/2026-12-14-tl-race-25-vs-35.json.
 > - **fact**: same tool, `{"style":"fact","beat":"slowed_dark","dur":6.0,"text":"...","note":"Assumes ~7%/yr avg. Not
 >   guaranteed." (when it assumes a return)}`. 30-45 words, ONE surprising, TRUE money comparison with real numbers you
 >   computed in Python (show the math in the commit message), green `**$number**` on the payoff. Copy

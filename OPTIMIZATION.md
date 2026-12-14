@@ -140,3 +140,7 @@ without Alfonso.
 - Built wm/textloop.py (lines + fact styles, our own beats, drop on the last line). format_arm = lines / fact / studio.
   Made + scheduled 4 text videos for today (#39, #40, #42, #43); the daily run makes the 2 studio posts (#38, #41).
 - Expect: text loops get watch time ≥ 100 % of length (vs 15-20 % now) and escape the 100-250 view test pool.
+- 12/14 late: Alfonso likes the text videos. Lines now hide each line until its beat (his note). More research (3 more
+  searches + 2 watches): static money lists (4.3M, 496K, 273K) and animated "same money, who wins" races (2M, 460K) also
+  break out for tiny accounts. Added `list` + `race` styles; posts_per_day 6 → 8; format_arm = lines/fact/list/race/studio.
+  Today: 6 text posts scheduled by hand (#39 #40 #41(13:00 fact) #43 #44 #45), daily run makes 08:00 studio + 15:30 race.

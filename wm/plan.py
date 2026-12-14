@@ -93,9 +93,12 @@ def nxt():
     for p in plans:
         q = hooks if p['tone'].startswith('hook') else queue
         p['suggested_topic'] = q.pop(0) if q else None
+    nxt_n = max([int(r['n']) for r in rows() if str(r.get('n', '')).isdigit()] + [base - 1]) + 1
     for p in plans:
         if p['post_time'] in done_slots:
             p['done'] = True     # already made + scheduled + logged: skip it
+        else:
+            p['n'], nxt_n = nxt_n, nxt_n + 1   # unique numbers even when some slots were made by hand
     print(json.dumps({'posts': plans, 'used_topics': used}, indent=2))
 
 
