@@ -143,4 +143,4 @@ without Alfonso.
 - 12/14 late: Alfonso likes the text videos. Lines now hide each line until its beat (his note). More research (3 more
   searches + 2 watches): static money lists (4.3M, 496K, 273K) and animated "same money, who wins" races (2M, 460K) also
   break out for tiny accounts. Added `list` + `race` styles; posts_per_day 6 → 8; format_arm = lines/fact/list/race/studio.
-  Today: 6 text posts scheduled by hand (#39 #40 #41(13:00 fact) #43 #44 #45), daily run makes 08:00 studio + 15:30 race.
+  Today: 6 text posts scheduled by hand (#39 10:30 lines, #44 11:45 race, #40 13:00 fact, #45 16:45 list, #42 18:00 lines, #43 21:00 fact), daily run makes 08:00 studio + 15:30 race.
