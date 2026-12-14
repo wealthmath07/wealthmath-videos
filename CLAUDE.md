@@ -6,59 +6,39 @@ rules in DESIGN_SYSTEM.md + STUDIO_SPEC.md, measured from Alfonso's viral refere
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
 from this repo's public raw URL.
 
-> **STYLE SWITCH (Alfonso, 12/12/2026): EVERY video is now BLOCKTOWN** — blocky-3D "In a town where…" story videos,
-> vertical 9:16, one-word yellow captions — "same animation, same illustration and captions, same everything, just a
-> different topic every time." Rules + spec format: **BLOCKTOWN_SPEC.md** (read it every run; copy
-> `specs/2026-12-12-bt-balance-over-head.json`). This OVERRIDES the studio/landscape parts below:
-> - Step 3: write the spec per BLOCKTOWN_SPEC.md (story writing formula there; tone/cussing/hook rules below still apply).
->   Voice (12/12 pm, faster + more natural): ONE `audio_synthesize` call with the plan's `speko_body` and `text` = all
->   scene `line`s joined with spaces → `python3 -I wm/vo_extract.py <saved result .txt> work/<slug>/full.wav` (prints the
->   synthesis_id) → ONE `audio_transcribe` with that `synthesis_id` + `word_timestamps: true` →
->   `python3 -I wm/vo_last_transcript.py <this session's .jsonl under ~/.claude/projects/...> work/<slug>/tr.json` →
->   `python3 -I wm/vo_split.py specs/<file>.json work/<slug>/full.wav work/<slug>/tr.json work/<slug>/vo` (writes
->   l<i>.wav/json per scene; check its printout: every line must start/end on the right words). Use `"gap": 0.12`.
->   `"at": "w:word"` anchors match the scene's `caption` words when a caption is set (digits, not spelled numbers).
->   Render the next video in the background (`nohup … &`) while writing/voicing the following one.
-> - Step 5: `python3 -I wm/blocktown.py specs/<file>.json work/<slug>/vo x --preview work/<slug>/pv`, Read the montage, QC.
-> - Step 6: `python3 -I wm/blocktown.py specs/<file>.json work/<slug>/vo videos/<date>-<slug>.mp4` (already vertical;
->   skip wm/vertical.py). ~5 min render per minute of video, so render one video at a time.
-> - The `format` test is over (locked vertical in config). Log `format: "vertical"`. All other tests keep running.
-> - Old STUDIO files stay for reference only.
-
-> **FORMAT TEST + HOOK FIX (12/14, Alfonso: "actually test some shit... find something that works, repeat it, scale it"):**
-> Diagnosis from 41 posts: TikTok shows each video to a ~80-250 view test pool and none ever escaped it, because viewers
-> leave early (avg watch 7-12 s on 40-75 s videos, full-watch 2-6 %, likes ~1 %, profile views 1-4/day). Our openings
-> were an EMPTY town flyover for the first 3 s (no character, nothing happening). Every video since 12/7 was the same
-> shape (40-75 s narrated explainer), so the old arms (beat, loops, cussing) were too small to matter. Locked them
-> (length short, loops standard, beat signature) and replaced them with ONE big test, `format_arm` (logged like the others):
-> - **split** (modeled on @moneyinmono, 169K followers, 9.2M views on a 13 s faceless video): 12-16 s, NO voice, our beat
->   + SFX, two characters making opposite choices with the same money, 5-7 hard cuts of ~2-2.5 s, `$` floats over heads,
->   ends on the contrast + green payoff number so it loops. Spec: `"gap": 0`, every scene has `"dur"`, `line` = 2-6 words
->   (shown as captions), vo dir `-` when rendering. Copy `specs/2026-12-14-split-same-paycheck.json`. Skip all voice steps.
-> - **list** (modeled on the 18-24 age + small-number outliers): 20-30 s, Skylar voice, hook names the viewer's age + a
->   number ("3 accounts every 18-year-old should open"), one item per 1-2 scenes, BLOCKTOWN look, no "In a town where".
-> - **story**: the BLOCKTOWN story, short arm (35-50 s).
-> HOOK FIX for every voiced video: scene 1 is NEVER `place: town`. It opens on a character with the weird rule/conflict
-> already visible at frame 0 (float over the head, prop, shocked face), with the hook line spoken from 0 s.
-> Judge the arms on avg watch %, full-watch rate, likes/view and follows/post (Windsor `video_full_watched_rate`,
-> `video_average_time_watched`, `video_duration`), not raw views. After ~6 unblocked posts per arm, put the extra posts
-> into the leading arm; when a format wins clearly, make it 4-6 of the day's posts and keep testing variants of it.
-> **vidIQ RESEARCH (Alfonso, 12/13: "use vidIQ for this"):** start every DAILY RUN with ONE
-> `vidiq_instagram_tiktok_outlier_search` (platforms ["tiktok"], audienceQuery "Culture/Region: US/American; Global: false;
-> Demographics: 16-25 year olds starting out with money;", 10-15 results), alternating days between a finance topic query
-> and a `format` query for animated money stories. Save the findings to `research/<date>-vidiq.md` and base at least 3 of the
-> day's 6 videos on a proven outlier's hook/premise (rewritten in our own words and BLOCKTOWN look, our own facts; never copy
-> their video, audio or exact script). Budget: the free plan has 150 credits/month (a search = 5, watching one video
-> = 10), so ONE search per day, no "watch" calls unless credits are above 60. Findings 12/13 (research/2026-12-13-vidiq.md):
-> hooks that name the viewer's age + a small list ("3 bank accounts every 18-year-old needs", "4 things to do at 18"),
-> "my dad taught me this at 16", and "What if YOU..." animated premises with Part N series.
-> **FOLLOW FIX (12/13 pm, Alfonso unhappy: ~0.4 follows/video):** what converted best so far was concrete, useful,
-> numbered content (5 money moves before 20: 4 follows; Rule of 72: 3; $1M = 1,000 people paying $1,000: 3), not
-> vibes. From 12/14: (1) every video is an episode of ONE named series, "Money rules nobody taught you — #N"
-> (N = log n), said in the hero/headline area and the caption, so a viewer has a reason to follow for the next one;
-> (2) at least 4 of 6 daily videos teach one concrete rule with a real number the viewer can use today;
-> (3) the close names the NEXT episode ("Tomorrow: the 1 credit card mistake that costs $4,000. Follow so you
-> don't miss it.") instead of a generic "follow for more"; (4) still BLOCKTOWN, still all other rules.
+> **NEW DIRECTION (Alfonso, 12/14: "skip the whole 3-D animation... go back to the old look or find a new look... do
+> research, a lot of it... then test").** BLOCKTOWN (3D) is RETIRED — never use wm/blocktown.py again. Research
+> (research/2026-12-13-vidiq.md, 9 outliers watched/searched with vidIQ) found two things:
+> 1. The format breaking out for SMALL faceless accounts right now is a 5-9 s, music-only, text-on-screen loop:
+>    @midnight_memo_ 1M views (7.5 s black screen, 5 stacked lines lighting up white on the beat, drop on the last line),
+>    @moneywithkatana 437K on 2K followers (5 s, one money fact as text), @oscardonproperty 113K (6 s, one money rule),
+>    @kaylainvests5 383K on 148 followers (6 s, one relatable money confession). Text takes longer to read than the video
+>    lasts, so people rewatch (watch time > 100 %).
+> 2. Our OLD look (black background, white glowing stick figures, grid lines = STUDIO) is the same look as @1percentdaily12
+>    (3.7M views) and @moneyinmono (9.2M). Our old-look posts also beat the 3D ones (5-15 likes vs ~1).
+> So `format_arm` = **lines / fact / studio** (2 each per day, assigned by plan.py):
+> - **lines**: `python3 -I wm/textloop.py specs/<date>-tl-<slug>.json videos/<date>-tl-<slug>.mp4` with
+>   `{"style":"lines","beat":"larp_phonk","seed":N,"lines":[5 short lines],"caption":"..."}`. Line 1 = the hook
+>   ("2027 is coming...", "Broke at 25 starts at 19.", "Things rich 22-year-olds don't buy:"), lines 2-5 = punchy rules or
+>   items (≤ 5 words each), `**word**` green only on a money WIN in the last line. ~8.5 s. Copy specs/2026-12-14-tl-2027-rules.json.
+> - **fact**: same tool, `{"style":"fact","beat":"slowed_dark","dur":6.0,"text":"...","note":"Assumes ~7%/yr avg. Not
+>   guaranteed." (when it assumes a return)}`. 30-45 words, ONE surprising, TRUE money comparison with real numbers you
+>   computed in Python (show the math in the commit message), green `**$number**` on the payoff. Copy
+>   specs/2026-12-14-tl-200-a-month.json. Never exaggerate a number to make it viral.
+> - **studio**: the old STUDIO look (wm/studio.py + wm/vertical.py, steps 3-6 below), short (25-40 s), Skylar voice,
+>   in the @1percentdaily12 style: big bold CAPS phrase at the top of the frame for each line (captions "top"), a
+>   provocative second-person question as line 1 ("If someone else spent money the way you do, would you call them broke?"),
+>   1-2 s per shot, glowing stick figures acting out each line.
+> - Preview every textloop with `--preview work/<slug>.png` and Read it (nothing cut off, ≤ 9 lines of text for fact).
+> - Text videos skip all voice steps (no Speko cost). Captions end with an easy one-word answer question.
+> - plan.py marks slots already made by hand as `"done": true` — skip those posts entirely.
+> - Judge arms on views, avg watch time vs length, likes/view, follows/post (Windsor). After 3 days, the leading arm gets
+>   4 of 6 slots; keep testing new variants of the winner (different hooks/backgrounds) in the other 2.
+> **RESEARCH EVERY RUN:** spend the run's research budget first (vidIQ outlier search with `durationMax` 15 and
+> `sort` "outlier_score", plus `vidiq_tiktok_trending_sound_search` when credits allow), write findings to
+> research/<date>-vidiq.md, and base at least half the day's posts on hooks/structures that are breaking out NOW.
+> vidIQ credits: 40 left until Jan 14 (free plan). Alfonso said to use them, not save them.
+> **FOLLOW FIX (still applies):** concrete numbered money rules convert best; the close/caption asks a one-word question.
 
 Tools a daily run needs: Speko connector (`audio_synthesize`), Buffer connector
 (`create_post`, `get_post`), and push access to `wealthmath07/wealthmath-videos`.

@@ -132,3 +132,11 @@ without Alfonso.
   (BLOCKTOWN short). Hook fix: no empty flyover openings. Built a no-voice music+SFX path in wm/blocktown.py.
   First split video #38 posted 11:45 today.
 - Expect: split to win on full-watch rate (>30 % vs our 2-6 %) and views; if it does, make it 4-6/day and test variants.
+### 2026-12-14 night (Alfonso: drop 3D, research a lot, test)
+- Deleted the 3D split video from Buffer before it posted. 3D retired.
+- Research (vidIQ, ~100 credits): 4 outlier searches, 5 videos watched, account discovery, trending sounds. Winning
+  formats for small faceless accounts: 5-9 s music-only text loops (1M / 437K / 383K / 113K views) and the black +
+  glowing stick-figure look (3.7M, 9.2M) = our old STUDIO look.
+- Built wm/textloop.py (lines + fact styles, our own beats, drop on the last line). format_arm = lines / fact / studio.
+  Made + scheduled 4 text videos for today (#39, #40, #42, #43); the daily run makes the 2 studio posts (#38, #41).
+- Expect: text loops get watch time ≥ 100 % of length (vs 15-20 % now) and escape the 100-250 view test pool.
