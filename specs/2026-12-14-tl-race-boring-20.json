@@ -1,0 +1,52 @@
+{
+ "style": "race",
+ "beat": "lux_trap",
+ "seed": 276,
+ "dur": 12.0,
+ "hold": 2.6,
+ "title": "Boring at 20. **Rich** at 60.",
+ "steps": [
+  "AGE 20",
+  "AGE 25",
+  "AGE 30",
+  "AGE 35",
+  "AGE 40",
+  "AGE 45",
+  "AGE 50",
+  "AGE 55",
+  "AGE 60"
+ ],
+ "lanes": [
+  {
+   "label": "Boring at 20. $300/mo.",
+   "values": [
+    0,
+    21478,
+    51925,
+    95089,
+    156278,
+    243022,
+    365991,
+    540316,
+    787444
+   ]
+  },
+  {
+   "label": "Fun till 30. Then $600/mo.",
+   "values": [
+    0,
+    0,
+    0,
+    42956,
+    103851,
+    190177,
+    312556,
+    486043,
+    731983
+   ]
+  }
+ ],
+ "punch": "Half the money. 10 years earlier. Still wins.",
+ "note": "Assumes ~7%/yr avg. Not guaranteed.",
+ "caption": "Everyone wants to be rich at 30. Nobody wants to be boring at 20 \ud83d\ude34\ud83d\udcb8 Which one are you? BORING or FUN \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #investing #2027goals"
+}
