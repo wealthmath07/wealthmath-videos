@@ -147,3 +147,7 @@ without Alfonso.
 - 12/14 late: Alfonso: make the account get-rich MOTIVATION. Researched it (2 searches): one aspirational line over a
   night-city backdrop + phonk, 5-17 s, loops. Built an original procedural night-skyline background (`"bg":"skyline"`).
   21:00 post swapped to "Nobody is coming to make you rich... You are." Runbook: all formats now carry motivation words.
+- 12/14 late: Alfonso: "use a real city and/or one line at a time, do a bunch". Lines now work over the city backdrop;
+  added a `photo` background mode for real city footage/photos we own. Made 7 motivation videos for 12/15 (pre-made,
+  in videos/). A real-looking AI city photo needs 12 vidIQ credits (10 left), so not possible yet.
+  Buffer's plan caps the queue at 10 scheduled posts: unscheduled 12/15's posts again; the 12/15 run schedules them.

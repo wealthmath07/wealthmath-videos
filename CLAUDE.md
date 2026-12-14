@@ -6,6 +6,11 @@ rules in DESIGN_SYSTEM.md + STUDIO_SPEC.md, measured from Alfonso's viral refere
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
 from this repo's public raw URL.
 
+> **PRE-MADE VIDEOS + BUFFER LIMIT (12/14):** Buffer's plan allows only 10 scheduled posts at once, so never schedule more
+> than ~1 day ahead. Before making anything, look for `specs/<today>-tl-*.json` with `"premade": true`: their MP4s are
+> already rendered and pushed in videos/ (same name). Schedule each at its `"slot"` (caption = spec `caption`), log it
+> (format_arm from the spec), and only make new videos for the remaining slots (12/15 has 7 pre-made: only 15:30 is open,
+> make it a `studio` motivation video). If create_post says the limit is reached, schedule what fits and say so.
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.
@@ -16,6 +21,9 @@ from this repo's public raw URL.
 > "Study 20 years, work 40, live 5" (154K) · "I started chasing money because I was tired of depending on my parents" (675K) ·
 > "If you had 24 hours to make $1,000, what would you do?" (221K) · "You lose friends when you get serious about your goals" (2M).
 > How to apply:
+> - Alfonso 12/14: "use a real city and/or the same thing where it shows up one line by one": the default is now `lines` with
+>   `"bg": "skyline"` (city backdrop + one line at a time). A real city photo/clip we own can be used with `"bg": "photo",
+>   "photo": "assets/bg/<file>.jpg"` (slow push-in); none exists yet (Alfonso may send his own night-city footage).
 > - `fact` with `"bg": "skyline"` = a ONE-QUOTE motivation video over our own night-city backdrop (wm/textloop.py, original,
 >   procedural). Copy specs/2026-12-14-tl-nobody-coming.json. 1-3 short sentences, green on the win word.
 > - `lines` = motivation lists ("2027 is a money year." / "Less scrolling." / "More building." ...). Copy

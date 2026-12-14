@@ -6,5 +6,8 @@
  "dur": 6.5,
  "size": 72,
  "text": "Name one problem in your life that **$10,000** in savings wouldn't make easier.",
- "caption": "I'll wait \ud83d\udc40 Comment yours \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #savingmoney"
+ "caption": "I'll wait \ud83d\udc40 Comment yours \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #savingmoney",
+ "slot": "18:00",
+ "format_arm": "fact",
+ "premade": true
 }

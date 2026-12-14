@@ -15,5 +15,8 @@
  ],
  "caption": "Which rule are you breaking right now? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #moneytips",
  "size": 44,
- "left": 90
+ "left": 90,
+ "slot": "13:00",
+ "format_arm": "list",
+ "premade": true
 }

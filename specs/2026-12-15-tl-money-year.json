@@ -11,5 +11,8 @@
  ],
  "caption": "Which one are you working on? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
  "bg": "skyline",
- "size": 74
+ "size": 74,
+ "slot": "08:00",
+ "format_arm": "lines",
+ "premade": true
 }
