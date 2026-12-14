@@ -37,9 +37,11 @@ def write(rs):
 
 def nxt():
     """Plans today's posts: posts_per_day videos, slots alternate between the two slot sets daily."""
-    base = len(rows())
     tz = ZoneInfo(CFG['timezone'])
     now = datetime.datetime.now(tz)
+    # posts already made by hand today keep their slot: number from rows before today, mark logged slots done
+    base = len([r for r in rows() if r.get('date', '') < now.date().isoformat()])
+    done_slots = {r.get('post_time') for r in rows() if r.get('date') == now.date().isoformat()}
     sets = CFG['slot_sets']
     day_set = sets[now.date().toordinal() % len(sets)]
     cs = CFG.get('cuss_slot_sets', [[]])
@@ -91,6 +93,9 @@ def nxt():
     for p in plans:
         q = hooks if p['tone'].startswith('hook') else queue
         p['suggested_topic'] = q.pop(0) if q else None
+    for p in plans:
+        if p['post_time'] in done_slots:
+            p['done'] = True     # already made + scheduled + logged: skip it
     print(json.dumps({'posts': plans, 'used_topics': used}, indent=2))
 
 

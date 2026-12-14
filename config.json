@@ -262,9 +262,9 @@
   "posting": "automatic",
   "experiments": {
     "format_arm": [
-      "split",
-      "story",
-      "list"
+      "lines",
+      "fact",
+      "studio"
     ]
   },
   "goal": {
