@@ -85,7 +85,7 @@ from this repo's public raw URL.
 > **RESEARCH EVERY RUN:** spend the run's research budget first (vidIQ outlier search with `durationMax` 15 and
 > `sort` "outlier_score", plus `vidiq_tiktok_trending_sound_search` when credits allow), write findings to
 > research/<date>-vidiq.md, and base at least half the day's posts on hooks/structures that are breaking out NOW.
-> vidIQ credits: 40 left until Jan 14 (free plan). Alfonso said to use them, not save them.
+> vidIQ credits: 5 left until Jan 14 (free plan; 1 outlier search = 5). Alfonso said to use them, not save them.
 > **FOLLOW FIX (still applies):** concrete numbered money rules convert best; the close/caption asks a one-word question.
 
 Tools a daily run needs: Speko connector (`audio_synthesize`), Buffer connector

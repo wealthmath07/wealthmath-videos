@@ -158,3 +158,20 @@ without Alfonso.
   Inter text looked AI. 12/15 08:00 + 10:30 already scheduled/logged (#48, #49); the rest are pre-made in videos/.
   Accounts checked: Speko = prepaid only ($15 in top-ups, no auto top-up, no card saved), Buffer = free plan (10 queued
   posts max), Windsor = free TRIAL (not paid; data stops when it ends), vidIQ = free plan (150 credits/month).
+### 2026-12-14 (morning daily run)
+- Followers 17 / 1,000 (+0 since the 12/13 pm check). Jan 1 pace needs ~55/day; we're at ~0.3/day. No milestone.
+- For You check (Windsor, last 3 days): Dec 13 = LIVE (all 6 BLOCKTOWN posts 80-128 views, 97-99 % For You, 1 follow);
+  Dec 12 = DEAD (all 6 at 0-1 views, 0 % For You). The alternating live/dead pattern continued (8 dead, 9 live, 10 dead,
+  11 live, 12 dead, 13 live). Dec 14 is the test: first day of motivation text videos AND an "even" day on slot set B.
+  Three posts at 00:51-01:05 Denver today (not in log.csv, posted directly) got 74-90 views at 95-99 % For You, so
+  the account is not blocked right now.
+- Made: #50 08:00 studio "leased BMW vs paid-off 2009 Corolla" (35 s, Skylar, vertical, top captions, motivation close
+  "Type COROLLA if you're locked in"); #51 15:30 race "boring at 20 ($300/mo) vs fun till 30 ($600/mo)" (12 s,
+  787K vs 732K at 7 %). Buffer queue now at its 10-post cap (8 already queued + these 2).
+- Research: 1 outlier search (research/2026-12-13-vidiq.md). 2027 "money run" hooks lead; a single static night-city
+  shot + one line is enough (194K on 2.4K followers). vidIQ credits: 5 left until Jan 14 (runbook said 40 — fixed).
+- No arm adoption: format_arm text posts have no data yet (first ones post today). Buffer metrics for 12/13 not
+  refreshed yet (all zeros), so 12/13 metrics are left for the next run.
+- Credit: Speko $16.58, ~$0.45/day over the last 3.5 days; text videos cost $0 → runway > 30 days. Not the bottleneck.
+- Expect: today's text posts (5-12 s) to show avg watch ≥ 100 % of length vs 15-20 % for the 40-64 s BLOCKTOWN posts.
+  If Dec 14 is dead again while Dec 13 was live, the cause is account-level day rhythm, not content.
