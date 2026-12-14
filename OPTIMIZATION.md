@@ -154,3 +154,7 @@ without Alfonso.
 - 12/14 late: Alfonso sent 5 of his own trip clips (Nashville high-rise, Gold Coast at night, rooftop infinity pool, yacht).
   Added `"bg":"clip"` (real moving footage behind the text, muted, darkened). Re-rendered 6 of the 7 pre-made 12/15 videos
   on his footage. Expect: real footage + line-by-line text to hold viewers better than drawn backgrounds.
+- 12/14 late: text style switched to TikTok-like (Poppins + outline, lowercase, no filter on footage) after Alfonso said the
+  Inter text looked AI. 12/15 08:00 + 10:30 already scheduled/logged (#48, #49); the rest are pre-made in videos/.
+  Accounts checked: Speko = prepaid only ($15 in top-ups, no auto top-up, no card saved), Buffer = free plan (10 queued
+  posts max), Windsor = free TRIAL (not paid; data stops when it ends), vidIQ = free plan (150 credits/month).
