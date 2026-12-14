@@ -123,3 +123,12 @@ without Alfonso.
 - 12/13 pm: vidIQ connected (free plan, 140 credits until Jan 14). First outlier search saved in
   research/2026-12-13-vidiq.md. Runbook: one search per daily run, ≥ 3 of 6 videos built on a proven outlier hook.
   Backlog test: "micro" arm — a 7-10 s looped relatable text-on-screen video (the 348x outlier was 6 s).
+### 2026-12-14 (Alfonso: real research + real tests)
+- Research: 3 outliers watched with vidIQ (research/2026-12-13-vidiq.md). Diagnosis: our videos never leave TikTok's
+  first test pool because retention is low (avg watch 7-12 s of 40-75 s, full-watch 2-6 %) and the first 3 s show an
+  empty town flyover. Old tests (beat 5 arms, loops, cussing) were too small to move anything.
+- Changed: locked length short / loops standard / beat signature; new 3-arm `format_arm` test: split (12-16 s, no voice,
+  two people / same money / opposite choices — the @moneyinmono format) vs list (20-30 s, age + number hook) vs story
+  (BLOCKTOWN short). Hook fix: no empty flyover openings. Built a no-voice music+SFX path in wm/blocktown.py.
+  First split video #38 posted 11:45 today.
+- Expect: split to win on full-watch rate (>30 % vs our 2-6 %) and views; if it does, make it 4-6/day and test variants.
