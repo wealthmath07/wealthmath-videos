@@ -1,0 +1,1101 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Leased BMW vs 2009 Corolla",
+ "topic": "The guy flexing the leased BMW and the guy driving the 2009 Corolla. Guess who actually has money.",
+ "headline": "Guess who's **actually** rich.",
+ "beat": "signature",
+ "seed": 269,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "top"
+ },
+ "caption": "Leased BMW or paid-off 2009 Corolla? Only one of them is getting rich \ud83d\ude97 Type COROLLA if you're locked in \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #carpayment #2027goals",
+ "scenes": [
+  {
+   "line": "Be honest. Which one of these guys actually has money?",
+   "caption": false,
+   "cold_open": true,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Leased BMW vs **2009 Corolla.**",
+     "x": 960,
+     "y": 180,
+     "size": 76,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "LEASED BMW",
+     "x": 600,
+     "y": 470,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "2009 COROLLA",
+     "x": 1320,
+     "y": 470,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "q",
+     "type": "title",
+     "text": "WHO ACTUALLY HAS MONEY?",
+     "x": 960,
+     "y": 390,
+     "size": 30,
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "line": "He drives a leased BMW. Seven hundred a month. Forever.",
+   "caption": "He drives a **leased BMW.** $700 a month. **Forever.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:drives",
+       "dur": 0.6,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "LEASED BMW",
+     "x": 600,
+     "y": 470,
+     "size": 22
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "2009 COROLLA",
+     "x": 1320,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.35
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 600,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 700,
+     "from": 0,
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "at": "w:$700",
+     "count_dur": 0.7
+    },
+    {
+     "id": "forever",
+     "type": "pill",
+     "text": "NEVER ENDS",
+     "x": 600,
+     "y": 548,
+     "size": 18,
+     "at": "w:Forever."
+    }
+   ]
+  },
+  {
+   "line": "He drives a 2009 Corolla. Paid off. Zero a month.",
+   "caption": "He drives a **2009 Corolla.** Paid off. **$0** a month.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:Paid",
+       "dur": 0.6,
+       "pose_l": 120
+      }
+     ]
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "LEASED BMW",
+     "x": 600,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.35
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "2009 COROLLA",
+     "x": 1320,
+     "y": 470,
+     "size": 22
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 600,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 700,
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "alpha": 0.35
+    },
+    {
+     "id": "forever",
+     "type": "pill",
+     "text": "NEVER ENDS",
+     "x": 600,
+     "y": 548,
+     "size": 18,
+     "alpha": 0.35
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1320,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 0,
+     "from": 0,
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "at": "w:$0"
+    },
+    {
+     "id": "paid",
+     "type": "pill",
+     "text": "PAID OFF",
+     "x": 1320,
+     "y": 548,
+     "size": 18,
+     "at": "w:Paid"
+    }
+   ]
+  },
+  {
+   "line": "Everyone thinks the BMW guy made it.",
+   "caption": "Everyone thinks the **BMW guy** made it.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.2
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "prop": "crown",
+     "keys": [
+      {
+       "at": "w:made",
+       "dur": 0.6,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "LEASED BMW",
+     "x": 600,
+     "y": 470,
+     "size": 22
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "2009 COROLLA",
+     "x": 1320,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.3
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 600,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 700,
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "alpha": 0.5
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1320,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 0,
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "alpha": 0.3
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "x": 230,
+     "y": 820,
+     "h": 130,
+     "state": "outline",
+     "at": "w:Everyone"
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 130,
+     "state": "outline",
+     "at": "w:Everyone"
+    },
+    {
+     "type": "figure",
+     "kind": "bust",
+     "x": 1640,
+     "y": 820,
+     "h": 130,
+     "state": "outline",
+     "at": "w:Everyone"
+    }
+   ]
+  },
+  {
+   "line": "But here's what nobody sees.",
+   "caption": "But here's what **nobody** sees.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "glow",
+     "x": 1320,
+     "y": 680,
+     "r": 420,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit"
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "LEASED BMW",
+     "x": 600,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.3
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "2009 COROLLA",
+     "x": 1320,
+     "y": 470,
+     "size": 22
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 600,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 700,
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "alpha": 0.3
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1320,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 0,
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "alpha": 0.6
+    }
+   ]
+  },
+  {
+   "line": "The Corolla guy invests that seven hundred. Every single month.",
+   "caption": "The Corolla guy **invests** that $700. Every single month.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "glow",
+     "x": 1320,
+     "y": 680,
+     "r": 420,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:invests",
+       "dur": 0.5,
+       "state": "blue"
+      }
+     ]
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "LEASED BMW",
+     "x": 600,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.3
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "2009 COROLLA",
+     "x": 1320,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.6
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 600,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 700,
+     "suffix": "/mo",
+     "label": "CAR PAYMENT",
+     "alpha": 0.3
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1320,
+     "y": 330,
+     "size": 96,
+     "prefix": "+$",
+     "value": 700,
+     "from": 0,
+     "suffix": "/mo",
+     "label": "INVESTED",
+     "at": "w:invests",
+     "count_dur": 0.7
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1460,
+     "x1": 1740,
+     "y": 820,
+     "h": 260,
+     "w": 4,
+     "at": "w:Every",
+     "draw_dur": 1.4
+    }
+   ]
+  },
+  {
+   "line": "Five years later, he has about fifty thousand dollars. The BMW guy has to give the car back.",
+   "caption": "**5 years later,** he has about **$50,000.** The BMW guy has to **give the car back.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    },
+    {
+     "type": "glow",
+     "x": 1320,
+     "y": 680,
+     "r": 460,
+     "i": 0.7,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim",
+     "keys": [
+      {
+       "at": "w:give",
+       "dur": 0.6,
+       "pose_l": 60,
+       "pose_r": 60
+      }
+     ]
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "blue"
+    },
+    {
+     "id": "tagL",
+     "type": "xbox",
+     "x": 600,
+     "y": 470,
+     "w": 300,
+     "h": 64,
+     "label": "LEASED BMW",
+     "crossed": 0,
+     "keys": [
+      {
+       "at": "w:back.",
+       "dur": 0.6,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "2009 COROLLA",
+     "x": 1320,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.6
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 600,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 0,
+     "from": 0,
+     "label": "OWNS",
+     "alpha": 0.6,
+     "at": "w:give"
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1320,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 50113,
+     "from": 700,
+     "suffix": "",
+     "label": "INVESTED",
+     "count_at": 0,
+     "count_dur": 1.6,
+     "at": "w:about",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1460,
+     "x1": 1740,
+     "y": 820,
+     "h": 460,
+     "w": 4
+    },
+    {
+     "type": "title",
+     "text": "$700/mo for 5 yrs  \u2022  assumes ~7%/yr  \u2022  not guaranteed",
+     "x": 1320,
+     "y": 430,
+     "size": 13,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:about"
+    }
+   ]
+  },
+  {
+   "line": "Looking rich and being rich are two different races.",
+   "caption": "Looking rich and **being rich** are two different races.",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 600,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "hero",
+     "text": "LOOK RICH  vs  **BE RICH**",
+     "x": 960,
+     "y": 470,
+     "size": 92,
+     "at": "w:being",
+     "box": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       420,
+       600
+      ],
+      [
+       1500,
+       600
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.5,
+     "at": "w:races.",
+     "draw_dur": 0.8
+    }
+   ]
+  },
+  {
+   "line": "Drive the Corolla. Build the money. Follow for more money moves.",
+   "caption": "Drive the **Corolla.** Build the **money.** Follow for more money moves.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 600,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "glow",
+     "x": 1320,
+     "y": 680,
+     "r": 460,
+     "i": 0.7,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "suit",
+     "x": 600,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim",
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1320,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "blue",
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:Build",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "2009 COROLLA",
+     "x": 1320,
+     "y": 470,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1320,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 50113,
+     "suffix": "",
+     "label": "INVESTED",
+     "at": "w:Build",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1460,
+     "x1": 1740,
+     "y": 820,
+     "h": 460,
+     "w": 4,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
