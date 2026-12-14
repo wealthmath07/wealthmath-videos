@@ -1,6 +1,6 @@
 {
  "style": "lines",
- "bg": "skyline",
+ "bg": "clip",
  "beat": "larp_phonk",
  "seed": 77,
  "size": 76,
@@ -14,5 +14,8 @@
  "caption": "Are you following the script or writing your own? Type SCRIPT or BUILD \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #entrepreneur",
  "slot": "21:00",
  "format_arm": "lines",
- "premade": true
+ "premade": true,
+ "clip": "assets/bg/city-sunset-window.mp4",
+ "clip_start": 6,
+ "darken": 0.3
 }

@@ -21,6 +21,11 @@ from this repo's public raw URL.
 > "Study 20 years, work 40, live 5" (154K) · "I started chasing money because I was tired of depending on my parents" (675K) ·
 > "If you had 24 hours to make $1,000, what would you do?" (221K) · "You lose friends when you get serious about your goals" (2M).
 > How to apply:
+> - **REAL FOOTAGE (12/14): Alfonso sent his own trip clips** (camera roll / Snapchat memories), muted + metadata-stripped in
+>   assets/bg/: highrise-night-view (26 s), coast-city-night (16 s), city-sunset-window (16 s; window view from ~6 s),
+>   rooftop-pool-night (9 s), boat-yacht (7 s; a person's legs at ~3-4 s, use 5-7 s = yacht at night). DEFAULT background for
+>   lines / fact / list = `"bg":"clip","clip":"assets/bg/<file>.mp4","clip_start":<s>,"darken":0.3` (0.55 for list).
+>   Rotate clips and start points so neighbouring posts look different. Never use footage that isn't Alfonso's own.
 > - Alfonso 12/14: "use a real city and/or the same thing where it shows up one line by one": the default is now `lines` with
 >   `"bg": "skyline"` (city backdrop + one line at a time). A real city photo/clip we own can be used with `"bg": "photo",
 >   "photo": "assets/bg/<file>.jpg"` (slow push-in); none exists yet (Alfonso may send his own night-city footage).

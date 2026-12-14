@@ -1,6 +1,6 @@
 {
  "style": "fact",
- "bg": "skyline",
+ "bg": "clip",
  "beat": "larp_phonk",
  "seed": 88,
  "dur": 6.5,
@@ -9,5 +9,8 @@
  "caption": "I'll wait \ud83d\udc40 Comment yours \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #savingmoney",
  "slot": "18:00",
  "format_arm": "fact",
- "premade": true
+ "premade": true,
+ "clip": "assets/bg/highrise-night-view.mp4",
+ "clip_start": 14,
+ "darken": 0.3
 }

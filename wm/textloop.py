@@ -94,7 +94,7 @@ def frame_lines(spec, t, on):
     blocks = [wrap(tokens(s), f, W - 200, d) for s in spec['lines']]
     gap = f.size * 0.75
     tot = sum(len(b) * f.size * 1.22 for b in blocks) + gap * (len(blocks) - 1)
-    y = spec['text_y'] if 'text_y' in spec else ((H * 0.40 - tot / 2) if spec.get('bg') in ('skyline', 'photo') else (H - tot) / 2 - 60)
+    y = spec['text_y'] if 'text_y' in spec else ((H * 0.40 - tot / 2) if spec.get('bg') in ('skyline', 'photo', 'clip') else (H - tot) / 2 - 60)
     if spec.get('bg'):   # soft shadow behind the text block for contrast on busy backgrounds
         sh = Image.new('L', (W, H), 0)
         ImageDraw.Draw(sh).rectangle([60, y - 40, W - 60, y + tot + 40], fill=120)
@@ -287,6 +287,43 @@ def skyline_bg(spec, t, total):
     return im
 
 
+class ClipBG:
+    """Alfonso's own trip footage (assets/bg/*.mp4, muted, 1080x1920, 30 fps) as a moving background. Frames are read in
+    order from one ffmpeg pipe (looping if the clip is shorter than the video); `clip_start` picks the part to use."""
+    def __init__(self, path, start=0.0, preview=False):
+        self.path, self.start, self.i, self.last = path, start, -1, None
+        self.p = None if preview else subprocess.Popen(
+            ['ffmpeg', '-loglevel', 'error', '-stream_loop', '-1', '-ss', str(start), '-i', path, '-f', 'rawvideo',
+             '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+
+    def at(self, t):
+        if self.p is None:   # preview: grab one frame directly
+            out = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(self.start + t), '-i', self.path, '-frames:v', '1',
+                                  '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-'], capture_output=True).stdout
+            if len(out) < W * H * 3:   # past the end: wrap
+                out = subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', '0', '-i', self.path, '-frames:v', '1', '-f',
+                                      'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-'], capture_output=True).stdout
+            return Image.frombytes('RGB', (W, H), out[:W * H * 3])
+        k = int(round(t * FPS))
+        while self.i < k:
+            buf = self.p.stdout.read(W * H * 3)
+            if len(buf) < W * H * 3:
+                break
+            self.last, self.i = Image.frombytes('RGB', (W, H), buf), self.i + 1
+        return self.last
+
+
+_CLIP = {}
+
+
+def clip_bg(spec, t, total):
+    key = (spec['clip'], spec.get('clip_start', 0), spec.get('_preview', False))
+    if key not in _CLIP:
+        _CLIP[key] = ClipBG(spec['clip'], spec.get('clip_start', 0), spec.get('_preview', False))
+    im = _CLIP[key].at(t)
+    return Image.blend(im, Image.new('RGB', (W, H), (0, 0, 0)), spec.get('darken', 0.35))
+
+
 _PHOTO = {}
 
 
@@ -312,6 +349,8 @@ def fact_bg(spec, t, total):
         return skyline_bg(spec, t, total)
     if spec.get('bg') == 'photo':
         return photo_bg(spec, t, total)
+    if spec.get('bg') == 'clip':
+        return clip_bg(spec, t, total)
     """Very slow breathing dark gradient with a soft green-teal glow (the brand spark), no busy motion."""
     yy, xx = np.mgrid[0:H:4, 0:W:4].astype(np.float32)
     ph = 2 * np.pi * t / total
@@ -362,6 +401,7 @@ def render(spec_path, out, preview=None):
     on, total = timeline(spec)
     spec['_total'] = total
     if preview:
+        spec['_preview'] = True
         ts = on + [total - 0.05] if spec['style'] == 'lines' else (
             [0.2, total * 0.35, total * 0.6, total - 0.1] if spec['style'] == 'race' else [0.1, total / 2])
         ims = [draw_frame(spec, t, on, total) for t in ts]
@@ -381,7 +421,7 @@ def render(spec_path, out, preview=None):
     last_key, last = None, None
     for i in range(n):
         t = i / FPS
-        if spec['style'] == 'lines' and spec.get('bg') and (i % 2 == 0 or last is None):
+        if spec['style'] == 'lines' and spec.get('bg') and (spec.get('bg') == 'clip' or i % 2 == 0 or last is None):
             last = frame_lines(spec, t, on).tobytes()
         elif spec['style'] == 'lines' and not spec.get('bg'):
             key = sum(t >= x for x in on)
@@ -390,7 +430,7 @@ def render(spec_path, out, preview=None):
         elif spec['style'] == 'race':
             last = frame_race(spec, t, total).tobytes()
         else:
-            if i % 2 == 0 or last is None:   # background breathes slowly; 15 fps redraw is plenty
+            if spec.get('bg') == 'clip' or i % 2 == 0 or last is None:   # footage moves every frame; drawn bgs at 15 fps
                 last = draw_frame(spec, t, on, total).tobytes()
         p.stdin.write(last)
     p.stdin.close()

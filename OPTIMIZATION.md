@@ -151,3 +151,6 @@ without Alfonso.
   added a `photo` background mode for real city footage/photos we own. Made 7 motivation videos for 12/15 (pre-made,
   in videos/). A real-looking AI city photo needs 12 vidIQ credits (10 left), so not possible yet.
   Buffer's plan caps the queue at 10 scheduled posts: unscheduled 12/15's posts again; the 12/15 run schedules them.
+- 12/14 late: Alfonso sent 5 of his own trip clips (Nashville high-rise, Gold Coast at night, rooftop infinity pool, yacht).
+  Added `"bg":"clip"` (real moving footage behind the text, muted, darkened). Re-rendered 6 of the 7 pre-made 12/15 videos
+  on his footage. Expect: real footage + line-by-line text to hold viewers better than drawn backgrounds.

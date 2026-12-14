@@ -1,6 +1,6 @@
 {
  "style": "lines",
- "bg": "skyline",
+ "bg": "clip",
  "beat": "larp_phonk",
  "seed": 61,
  "size": 70,
@@ -14,5 +14,8 @@
  "caption": "Which one is hardest to quit? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
  "slot": "16:45",
  "format_arm": "lines",
- "premade": true
+ "premade": true,
+ "clip": "assets/bg/rooftop-pool-night.mp4",
+ "clip_start": 0,
+ "darken": 0.3
 }
