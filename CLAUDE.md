@@ -25,6 +25,15 @@ from this repo's public raw URL.
 > - The `format` test is over (locked vertical in config). Log `format: "vertical"`. All other tests keep running.
 > - Old STUDIO files stay for reference only.
 
+> **vidIQ RESEARCH (Alfonso, 12/13: "use vidIQ for this"):** start every DAILY RUN with ONE
+> `vidiq_instagram_tiktok_outlier_search` (platforms ["tiktok"], audienceQuery "Culture/Region: US/American; Global: false;
+> Demographics: 16-25 year olds starting out with money;", 10-15 results), alternating days between a finance topic query
+> and a `format` query for animated money stories. Save the findings to `research/<date>-vidiq.md` and base at least 3 of the
+> day's 6 videos on a proven outlier's hook/premise (rewritten in our own words and BLOCKTOWN look, our own facts; never copy
+> their video, audio or exact script). Budget: the free plan has 150 credits/month (a search = 5, watching one video
+> = 10), so ONE search per day, no "watch" calls unless credits are above 60. Findings 12/13 (research/2026-12-13-vidiq.md):
+> hooks that name the viewer's age + a small list ("3 bank accounts every 18-year-old needs", "4 things to do at 18"),
+> "my dad taught me this at 16", and "What if YOU..." animated premises with Part N series.
 > **FOLLOW FIX (12/13 pm, Alfonso unhappy: ~0.4 follows/video):** what converted best so far was concrete, useful,
 > numbered content (5 money moves before 20: 4 follows; Rule of 72: 3; $1M = 1,000 people paying $1,000: 3), not
 > vibes. From 12/14: (1) every video is an episode of ONE named series, "Money rules nobody taught you — #N"

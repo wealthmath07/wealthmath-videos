@@ -120,3 +120,6 @@ without Alfonso.
 - 12/13 pm: Alfonso frustrated with growth (17 followers, ~0.4 follows/video). Added FOLLOW FIX to CLAUDE.md:
   numbered series, concrete-rule videos (what converted best), close that names the next episode. Dec 14 also tests
   whether the slot-set change ends the every-other-day For You block; if Dec 14 is dead, cut to 3-4/day with 3 h gaps.
+- 12/13 pm: vidIQ connected (free plan, 140 credits until Jan 14). First outlier search saved in
+  research/2026-12-13-vidiq.md. Runbook: one search per daily run, ≥ 3 of 6 videos built on a proven outlier hook.
+  Backlog test: "micro" arm — a 7-10 s looped relatable text-on-screen video (the 348x outlier was 6 s).
