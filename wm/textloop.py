@@ -110,7 +110,7 @@ def frame_fact(spec, t, total, bg):
     f = ImageFont.truetype(F_SEMI, spec.get('size', 64))
     rows = wrap(tokens(spec['text']), f, W - 180, d)
     tot = len(rows) * f.size * 1.25
-    y = (H - tot) / 2 - 80
+    y = spec['text_y'] if 'text_y' in spec else (H * 0.33 - tot / 2 if spec.get('bg') == 'skyline' else (H - tot) / 2 - 80)
     # soft shadow for depth
     sh = Image.new('L', (W, H), 0)
     ds = ImageDraw.Draw(sh)
@@ -226,7 +226,65 @@ def frame_race(spec, t, total):
     return im
 
 
+_SKY = {}
+
+
+def skyline_bg(spec, t, total):
+    """Original night-city backdrop (the 'city at night' look of the get-rich motivation outliers), drawn procedurally:
+    deep blue sky, two parallax rows of towers with lit windows, slow drift, soft street glow, film grain."""
+    seed = spec.get('seed', 0)
+    if seed not in _SKY:
+        rng = np.random.default_rng(seed)
+        layers = []
+        for depth, (hmin, hmax, col, wcol) in enumerate([(560, 980, (16, 20, 34), (110, 105, 85)),
+                                                          (360, 720, (5, 7, 12), (255, 210, 130))]):
+            Wl = W * 2
+            im = Image.new('RGBA', (Wl, H), (0, 0, 0, 0))
+            d = ImageDraw.Draw(im)
+            x = 0
+            while x < Wl:
+                bw = int(rng.integers(90, 220))
+                bh = int(rng.integers(hmin, hmax))
+                top = H - bh
+                d.rectangle([x, top, x + bw, H], fill=col + (255,))
+                if rng.random() < 0.3:   # antenna
+                    d.rectangle([x + bw // 2 - 3, top - 60, x + bw // 2 + 3, top], fill=col + (255,))
+                lit_p = rng.uniform(0.08, 0.35)
+                for wy in range(top + 20, H - 30, 24):
+                    for wx in range(x + 10, x + bw - 12, 18):
+                        if rng.random() < lit_p:
+                            a = int(rng.integers(70, 230))
+                            d.rectangle([wx, wy, wx + 7, wy + 11], fill=wcol + (a,))
+                x += bw + int(rng.integers(0, 14))
+            layers.append(im)
+        yy = np.linspace(0, 1, H)[:, None]
+        sky = np.zeros((H, W, 3))
+        sky[..., 0] = 4 + 16 * yy
+        sky[..., 1] = 6 + 22 * yy
+        sky[..., 2] = 18 + 40 * yy
+        skyim = Image.fromarray(sky.astype(np.uint8))
+        ds = ImageDraw.Draw(skyim)
+        for _ in range(140):
+            sx, sy = int(rng.integers(0, W)), int(rng.integers(0, H // 2))
+            ds.point((sx, sy), fill=(200, 200, 220))
+        glow = Image.new('L', (W, H), 0)
+        ImageDraw.Draw(glow).ellipse([-200, H - 380, W + 200, H + 300], fill=120)
+        _SKY[seed] = (skyim, layers, glow.filter(ImageFilter.GaussianBlur(120)))
+    skyim, layers, glow = _SKY[seed]
+    im = skyim.copy()
+    for depth, ly in enumerate(layers):
+        off = int((t / max(total, 1)) * (25 + 45 * depth))
+        im.paste(ly.crop((off, 0, off + W, H)), (0, 0), ly.crop((off, 0, off + W, H)))
+    im = Image.composite(Image.new('RGB', (W, H), (60, 52, 40)), im, glow.point(lambda v: v // 2))
+    shade = Image.new('L', (W, H), 0)   # darken the middle so white text reads
+    ImageDraw.Draw(shade).rectangle([0, int(H * 0.28), W, int(H * 0.68)], fill=110)
+    im = Image.composite(Image.new('RGB', (W, H), (0, 0, 0)), im, shade.filter(ImageFilter.GaussianBlur(90)))
+    return im
+
+
 def fact_bg(spec, t, total):
+    if spec.get('bg') == 'skyline':
+        return skyline_bg(spec, t, total)
     """Very slow breathing dark gradient with a soft green-teal glow (the brand spark), no busy motion."""
     yy, xx = np.mgrid[0:H:4, 0:W:4].astype(np.float32)
     ph = 2 * np.pi * t / total
