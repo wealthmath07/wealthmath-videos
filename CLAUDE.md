@@ -6,6 +6,28 @@ rules in DESIGN_SYSTEM.md + STUDIO_SPEC.md, measured from Alfonso's viral refere
 `@wealthmath.daily` watermark. Posting goes through **Buffer**, which downloads the MP4
 from this repo's public raw URL.
 
+> **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
+> just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
+> ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.
+> Research (research/2026-12-13-vidiq.md, "motivation" section): the get-rich motivation outliers on small accounts are
+> 5-17 s, music only (phonk / bass), ONE line of text over a night-city / car / luxury backdrop, and they loop. Proven hooks
+> (rewrite, never copy): "2027 is going to be nothing but a money run." (1M on 1.1K followers) · "What job's gonna buy you
+> this? Exactly." (355K) · "a 9-5 will never get you here" (485K) · "Name a problem $1B can't fix" (1.5M, comment bait) ·
+> "Study 20 years, work 40, live 5" (154K) · "I started chasing money because I was tired of depending on my parents" (675K) ·
+> "If you had 24 hours to make $1,000, what would you do?" (221K) · "You lose friends when you get serious about your goals" (2M).
+> How to apply:
+> - `fact` with `"bg": "skyline"` = a ONE-QUOTE motivation video over our own night-city backdrop (wm/textloop.py, original,
+>   procedural). Copy specs/2026-12-14-tl-nobody-coming.json. 1-3 short sentences, green on the win word.
+> - `lines` = motivation lists ("2027 is a money year." / "Less scrolling." / "More building." ...). Copy
+>   specs/2026-12-15-tl-money-year.json (ready-made, use it for one of 12/15's lines slots).
+> - `list` = "rules rich people follow", "things I stopped buying to get rich", savings plans. `race` = the motivating
+>   math (same money, who wins). `studio` = @1percentdaily12-style stick-figure motivation with Skylar voice.
+> - Captions: hashtags #wealthmath #motivation #moneymindset #getrich + 2 topical; end with a one-word answer prompt
+>   ("Type YES if you're locked in", "Comment the number").
+> - Guardrails (never break): no quotes attributed to real people unless verified word for word (the "Bill Gates Ferrari"
+>   quote is fake: don't use it); no trading/crypto/"retired at 19" get-rich-quick claims, no income promises, no luxury
+>   footage we don't own; keep the AI label. Motivation = effort, discipline, saving, investing, skills, business.
+
 > **NEW DIRECTION (Alfonso, 12/14: "skip the whole 3-D animation... go back to the old look or find a new look... do
 > research, a lot of it... then test").** BLOCKTOWN (3D) is RETIRED — never use wm/blocktown.py again. Research
 > (research/2026-12-13-vidiq.md, 9 outliers watched/searched with vidIQ) found two things:
