@@ -28,6 +28,7 @@ F_SEMI = '/usr/share/fonts/opentype/inter/Inter-SemiBold.otf'
 F_MED = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 F_REG = '/usr/share/fonts/opentype/inter/Inter-Regular.otf'
 F_BOLD = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
+F_NATIVE = '/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf'   # closest to TikTok's own in-app text
 BEAT = {'larp_phonk': 60 / 70 / 2, 'larp_dark': 60 / 70 / 2, 'hype': 60 / 150, 'lux_trap': 60 / 140}
 
 
@@ -55,12 +56,13 @@ def wrap(toks, f, maxw, d):
     return rows
 
 
-def draw_rows(d, rows, f, y, color, green_on=True, lh=1.22):
+def draw_rows(d, rows, f, y, color, green_on=True, lh=1.22, stroke=0):
     for r in rows:
         line = ' '.join(w for w, _ in r)
         x = (W - d.textlength(line, font=f)) / 2
         for w, g in r:
-            d.text((x, y), w, font=f, fill=GREEN if (g and green_on and not isinstance(color, int)) else color)
+            kw = {'stroke_width': stroke, 'stroke_fill': (0, 0, 0)} if stroke and not isinstance(color, int) else {}
+            d.text((x, y), w, font=f, fill=GREEN if (g and green_on and not isinstance(color, int)) else color, **kw)
             x += d.textlength(w + ' ', font=f)
         y += f.size * lh
     return y
@@ -90,12 +92,14 @@ def timeline(spec):
 def frame_lines(spec, t, on):
     im = fact_bg(spec, t, spec.get('_total', 8.0)) if spec.get('bg') else Image.new('RGB', (W, H), (0, 0, 0))
     d = ImageDraw.Draw(im)
-    f = ImageFont.truetype(F_SEMI, spec.get('size', 72))
+    native = spec.get('font') == 'native'
+    f = ImageFont.truetype(F_NATIVE if native else F_SEMI, spec.get('size', 58 if native else 72))
+    stroke = spec.get('stroke', 3 if native else 0)
     blocks = [wrap(tokens(s), f, W - 200, d) for s in spec['lines']]
     gap = f.size * 0.75
     tot = sum(len(b) * f.size * 1.22 for b in blocks) + gap * (len(blocks) - 1)
     y = spec['text_y'] if 'text_y' in spec else ((H * 0.40 - tot / 2) if spec.get('bg') in ('skyline', 'photo', 'clip') else (H - tot) / 2 - 60)
-    if spec.get('bg'):   # soft shadow behind the text block for contrast on busy backgrounds
+    if spec.get('bg') and spec.get('filter', True):   # soft shadow behind the text block for contrast on busy backgrounds
         sh = Image.new('L', (W, H), 0)
         ImageDraw.Draw(sh).rectangle([60, y - 40, W - 60, y + tot + 40], fill=120)
         im = Image.composite(Image.new('RGB', (W, H), (0, 0, 0)), im, sh.filter(ImageFilter.GaussianBlur(60)))
@@ -103,7 +107,7 @@ def frame_lines(spec, t, on):
     for i, b in enumerate(blocks):
         lit = t >= on[i]
         if lit or spec.get('show_upcoming'):   # Alfonso 12/14: hidden until its turn = suspense
-            draw_rows(d, b, f, y, WHITE if lit else DIM, green_on=lit)
+            draw_rows(d, b, f, y, WHITE if lit else DIM, green_on=lit, stroke=stroke)
         y += len(b) * f.size * 1.22 + gap
     chrome(d, spec)
     return im
@@ -321,6 +325,8 @@ def clip_bg(spec, t, total):
     if key not in _CLIP:
         _CLIP[key] = ClipBG(spec['clip'], spec.get('clip_start', 0), spec.get('_preview', False))
     im = _CLIP[key].at(t)
+    if not spec.get('filter', True):
+        return im.copy()
     return Image.blend(im, Image.new('RGB', (W, H), (0, 0, 0)), spec.get('darken', 0.35))
 
 
