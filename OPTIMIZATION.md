@@ -200,3 +200,8 @@ without Alfonso.
   unblocked text posts ≥ 48 h old yet (12/14 was blocked).
 - Credit: Speko $16.53; $1.11 used over 12/12-12/15 (~$0.32/day) → runway ~50 days. Not the bottleneck.
 - Expect: today's 8 posts live (odd date). Lines/fact loops should beat 30 % full-watch if the first line lands.
+- 12/15 pm surge check: no breakout. Followers 17 (+0), no milestone. Last 3 days' best = 12/14 11:45 race (99 views,
+  0 follows); 7-day median of all posts is 2.5 views (dead even days drag it down), live-day posts sit at 76-128, none ≥ 5x.
+  Buffer: 08:00, 10:30, 11:45, 13:00 sent with no error; 15:30 studio + 16:45/18:00/21:00 still queued fine.
+  Windsor (cached, free trial) shows 0-1 views on today's 4 sent posts (0.5-5.5 h old), same lag as the 12/14 pm check,
+  so 12/15's For You share is judged in the 12/16 morning run. Speko $16.53. No videos made.
