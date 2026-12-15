@@ -1,0 +1,1292 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The party or the double",
+ "topic": "Nobody's checking on the guy who skipped the party to work a double. They will be in five years.",
+ "headline": "Nobody checks on him **yet.**",
+ "beat": "signature",
+ "seed": 353,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "top"
+ },
+ "caption": "Party or the double shift? Only one of them is building something \ud83c\udfd7\ufe0f Type DOUBLE if you're locked in \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #discipline #2027goals",
+ "scenes": [
+  {
+   "line": "Be honest. Last Friday, were you at the party, or working the double?",
+   "caption": false,
+   "cold_open": true,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "The party or **the double?**",
+     "x": 960,
+     "y": 180,
+     "size": 78,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "THE PARTY",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "THE DOUBLE SHIFT",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "q",
+     "type": "title",
+     "text": "WHERE WERE YOU FRIDAY?",
+     "x": 960,
+     "y": 390,
+     "size": 30,
+     "at": 2.7
+    }
+   ]
+  },
+  {
+   "line": "He went to the party. Spent eighty bucks. Posted it everywhere.",
+   "caption": "He went to the **party.** Spent **$80.** Posted it everywhere.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    },
+    {
+     "type": "glow",
+     "x": 560,
+     "y": 640,
+     "r": 420,
+     "i": 0.35
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:Posted",
+       "dur": 0.6,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "THE PARTY",
+     "x": 560,
+     "y": 480,
+     "size": 22
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "THE DOUBLE SHIFT",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.35
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 560,
+     "y": 330,
+     "size": 96,
+     "prefix": "-$",
+     "value": 80,
+     "from": 0,
+     "label": "ONE NIGHT",
+     "at": "w:Spent",
+     "count_dur": 0.6
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 300,
+     "y": 820,
+     "h": 140,
+     "state": "outline",
+     "at": "w:Posted"
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 430,
+     "y": 820,
+     "h": 140,
+     "state": "outline",
+     "at": "w:Posted"
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 690,
+     "y": 820,
+     "h": 140,
+     "state": "outline",
+     "at": "w:Posted"
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 820,
+     "y": 820,
+     "h": 140,
+     "state": "outline",
+     "at": "w:Posted"
+    }
+   ]
+  },
+  {
+   "line": "He worked a double. Made an extra two hundred. Posted nothing.",
+   "caption": "He worked a **double.** Made an extra **$200.** Posted **nothing.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.2
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:Made",
+       "dur": 0.6,
+       "pose_r": 120
+      }
+     ]
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "THE PARTY",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "alpha": 0.35
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "THE DOUBLE SHIFT",
+     "x": 1360,
+     "y": 470,
+     "size": 22
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 560,
+     "y": 330,
+     "size": 96,
+     "prefix": "-$",
+     "value": 80,
+     "label": "ONE NIGHT",
+     "alpha": 0.35
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 300,
+     "y": 820,
+     "h": 140,
+     "state": "outline",
+     "alpha": 0.3
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 430,
+     "y": 820,
+     "h": 140,
+     "state": "outline",
+     "alpha": 0.3
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 690,
+     "y": 820,
+     "h": 140,
+     "state": "outline",
+     "alpha": 0.3
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 820,
+     "y": 820,
+     "h": 140,
+     "state": "outline",
+     "alpha": 0.3
+    },
+    {
+     "id": "clock",
+     "type": "clock",
+     "x": 1580,
+     "y": 560,
+     "r": 70,
+     "speed": 3,
+     "at": "w:double."
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "prefix": "+$",
+     "value": 200,
+     "from": 0,
+     "label": "ONE SHIFT",
+     "at": "w:extra",
+     "count_dur": 0.7
+    }
+   ]
+  },
+  {
+   "line": "Nobody's checking on the guy who skipped the party.",
+   "caption": "**Nobody's** checking on the guy who skipped the party.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "glow",
+     "x": 560,
+     "y": 640,
+     "r": 460,
+     "i": 0.3
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "THE PARTY",
+     "x": 560,
+     "y": 480,
+     "size": 22
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "THE DOUBLE SHIFT",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.3
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 560,
+     "y": 330,
+     "size": 96,
+     "prefix": "-$",
+     "value": 80,
+     "label": "ONE NIGHT",
+     "alpha": 0.5
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "prefix": "+$",
+     "value": 200,
+     "label": "ONE SHIFT",
+     "alpha": 0.3
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 300,
+     "y": 820,
+     "h": 140,
+     "state": "ghost"
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 430,
+     "y": 820,
+     "h": 140,
+     "state": "ghost"
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 690,
+     "y": 820,
+     "h": 140,
+     "state": "ghost"
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 820,
+     "y": 820,
+     "h": 140,
+     "state": "ghost"
+    },
+    {
+     "id": "alone",
+     "type": "pill",
+     "text": "0 LIKES",
+     "x": 1360,
+     "y": 548,
+     "size": 18,
+     "at": "w:skipped"
+    }
+   ]
+  },
+  {
+   "line": "But watch what happens when he does it every month.",
+   "caption": "But watch what happens when he does it **every month.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.12
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 680,
+     "r": 420,
+     "i": 0.6,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "keys": [
+      {
+       "at": "w:watch",
+       "dur": 0.5,
+       "state": "blue"
+      }
+     ]
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "THE PARTY",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "alpha": 0.3
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "THE DOUBLE SHIFT",
+     "x": 1360,
+     "y": 470,
+     "size": 22
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "prefix": "+$",
+     "value": 200,
+     "suffix": "/mo",
+     "label": "INVESTED",
+     "at": 0
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 300,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "alpha": 0.25
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 430,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "alpha": 0.25
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 690,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "alpha": 0.25
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 820,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "alpha": 0.25
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1500,
+     "x1": 1760,
+     "y": 820,
+     "h": 220,
+     "w": 4,
+     "at": "w:every",
+     "draw_dur": 1.2
+    }
+   ]
+  },
+  {
+   "line": "Two hundred a month, invested from twenty. By twenty-five, that's about fourteen thousand dollars.",
+   "caption": "**$200** a month from **20.** By **25,** that's about **$14,300.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.3
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 680,
+     "r": 460,
+     "i": 0.7,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim"
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "blue",
+     "keys": [
+      {
+       "at": "w:$14,300.",
+       "dur": 0.6,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "THE PARTY",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "alpha": 0.3
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "THE DOUBLE SHIFT",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.6
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 14300,
+     "from": 200,
+     "label": "AT 25",
+     "count_at": 0,
+     "count_dur": 1.6,
+     "at": "w:By",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "type": "title",
+     "text": "$200/mo from age 20 to 25  \u2022  assumes ~7%/yr  \u2022  not guaranteed",
+     "x": 1360,
+     "y": 430,
+     "size": 13,
+     "font": "mont",
+     "color": [
+      160,
+      160,
+      166
+     ],
+     "track": 0.1,
+     "at": "w:By"
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 300,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "alpha": 0.25
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 430,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "alpha": 0.25
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 690,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "alpha": 0.25
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 820,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "alpha": 0.25
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1500,
+     "x1": 1760,
+     "y": 820,
+     "h": 420,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": "The party guy spent about five thousand on nights he can't remember.",
+   "caption": "The party guy spent about **$4,800** on nights he **can't remember.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "lit",
+     "keys": [
+      {
+       "at": "w:remember.",
+       "dur": 0.6,
+       "pose_l": 60,
+       "pose_r": 60
+      }
+     ]
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "blue"
+    },
+    {
+     "id": "tagL",
+     "type": "xbox",
+     "x": 560,
+     "y": 480,
+     "w": 280,
+     "h": 64,
+     "label": "THE PARTY",
+     "crossed": 0,
+     "keys": [
+      {
+       "at": "w:remember.",
+       "dur": 0.6,
+       "crossed": 1
+      }
+     ]
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "THE DOUBLE SHIFT",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "alpha": 0.5
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "x": 560,
+     "y": 330,
+     "size": 96,
+     "prefix": "-$",
+     "value": 4800,
+     "from": 80,
+     "label": "5 YEARS OF FRIDAYS",
+     "at": "w:spent",
+     "count_dur": 1.2
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 14300,
+     "label": "AT 25",
+     "alpha": 0.5,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1500,
+     "x1": 1760,
+     "y": 820,
+     "h": 420,
+     "w": 4,
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "line": "Quiet now. Loud later.",
+   "caption": "Quiet now. **Loud later.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 600,
+     "i": 0.45
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "type": "hero",
+     "text": "QUIET NOW.  **LOUD LATER.**",
+     "x": 960,
+     "y": 470,
+     "size": 92,
+     "at": "w:Quiet",
+     "box": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "type": "line",
+     "pts": [
+      [
+       420,
+       600
+      ],
+      [
+       1500,
+       600
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.5,
+     "at": "w:later.",
+     "draw_dur": 0.8
+    }
+   ]
+  },
+  {
+   "line": "Skip one party. Build one thing. Follow for more money moves.",
+   "caption": "Skip **one party.** Build **one thing.** Follow for more money moves.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 680,
+     "r": 460,
+     "i": 0.7,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "dim",
+     "at": 0
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 300,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 430,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 690,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 820,
+     "y": 820,
+     "h": 140,
+     "state": "ghost",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "pose_l": 10,
+     "pose_r": 10,
+     "state": "blue",
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:Build",
+       "dur": 0.5,
+       "pose_l": 150,
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "THE DOUBLE SHIFT",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "prefix": "$",
+     "value": 14300,
+     "label": "AT 25",
+     "at": "w:Build",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "growth",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 1500,
+     "x1": 1760,
+     "y": 820,
+     "h": 420,
+     "w": 4,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
