@@ -9,8 +9,11 @@ from this repo's public raw URL.
 > **PRE-MADE VIDEOS + BUFFER LIMIT (12/14):** Buffer's plan allows only 10 scheduled posts at once, so never schedule more
 > than ~1 day ahead. Before making anything, look for `specs/<today>-tl-*.json` with `"premade": true`: their MP4s are
 > already rendered and pushed in videos/ (same name). Schedule each at its `"slot"` (caption = spec `caption`), log it
-> (format_arm from the spec), and only make new videos for the remaining slots (12/15 has 7 pre-made; 08:00 and 10:30 are already scheduled + logged; only 15:30 is open,
-> make it a `studio` motivation video). If create_post says the limit is reached, schedule what fits and say so.
+> (format_arm from the spec), and only make new videos for the remaining slots (12/15: all 8 done + scheduled by the 12/15 run.)
+> **12/16 = DEAD-DAY TEST (12/15 run):** For You blocked every EVEN Denver date so far (12/8, 10, 12, 14: 0-1 views)
+> while odd dates are live (80-130 views, 96-98 % For You). On 12/16 make and schedule only 4 posts, at 08:00, 11:45,
+> 15:30 and 19:00 (≥ 3.5 h apart), log the skipped slots nowhere, and say so in the report. If 12/16 is live → volume
+> was the trigger: keep ≤ 5/day on even dates. If it's still dead → it's account-level rhythm: go back to 8/day. If create_post says the limit is reached, schedule what fits and say so.
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.

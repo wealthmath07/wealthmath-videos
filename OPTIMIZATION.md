@@ -178,3 +178,25 @@ without Alfonso.
 - 12/14 pm surge check: no breakout (7-day median 38 views; best 128, needs 190), followers 17 (+0), no milestone.
   All 4 of today's Buffer posts so far sent with no error (08:00 studio, 10:30 lines, 11:45 race, 13:00 fact); 5 more queued.
   Windsor still shows 0 views on them (0.5-5.5 h old, likely data lag), so For You is judged in the next run. No videos made.
+### 2026-12-15 (morning daily run)
+- Followers 17 / 1,000 (+0 since 12/14). 983 to go in 17 days to Jan 1 = ~58/day (~21/day for Feb 1). No milestone.
+- For You check (Windsor): Dec 14 = DEAD again. 7 of 8 logged posts got 0-1 views, 0 % For You (08:00 studio, 10:30
+  lines, 13:00 fact, 15:30 race, 16:45 list, 18:00 lines, 21:00 fact); only the 11:45 race got 99 views (100 % For You,
+  14 % full-watch, 4.7 s avg on 12 s). Dec 13 = LIVE (6 BLOCKTOWN posts 80-128 views, 96-98 % For You, 1 follow).
+  Pattern now 4 for 4: even Denver dates dead (8, 10, 12, 14), odd dates live (9, 11, 13). Content changed completely
+  between 12/13 and 12/14 (3D → text loops) and the pattern didn't move, so it isn't the content.
+  The 12/14 00:51 manual text posts (lines 95 views / 9 likes / 1 comment, race 80 views / 5 likes / 1 share) are the
+  best like-rates we've had (9.5 % and 6 % of views vs ~1 % for BLOCKTOWN), but avg watch on the 9.7 s lines video was
+  only 2 s — the hook line isn't holding yet.
+- Changed: 12/16 (next even date) = DEAD-DAY TEST, 4 posts spaced ≥ 3.5 h instead of 8 (runbook note in CLAUDE.md).
+  Cheap test: a dead day's posts get ~1 view each, so skipping 4 costs nothing. Today (odd, expected live) keeps all 8.
+- Made: #54 15:30 studio "the party vs the double shift" (37 s, Skylar, vertical, top captions, $200/mo from 20 →
+  ~$14,300 at 25 at 7 %, vs $4,800 spent on Fridays). Scheduled + logged the 5 remaining pre-made text posts
+  (#52, #53, #55, #56, #57). All 8 of today's posts are queued in Buffer (8 of 10 slots).
+- Research (5 vidIQ credits, the last ones until Jan 14): 8 TikTok outliers, all one line over one slow shot, 6-12 s,
+  music only. Hottest: @midnight_memo_ "2027 is coming... reset your life" 2.9M (655x). Hooks for 12/16 in
+  research/2026-12-13-vidiq.md.
+- Metrics recorded for 12/12 (all ~1 view, blocked) and 12/13 (80-128 views). No arm adoption: format_arm has 0
+  unblocked text posts ≥ 48 h old yet (12/14 was blocked).
+- Credit: Speko $16.53; $1.11 used over 12/12-12/15 (~$0.32/day) → runway ~50 days. Not the bottleneck.
+- Expect: today's 8 posts live (odd date). Lines/fact loops should beat 30 % full-watch if the first line lands.
