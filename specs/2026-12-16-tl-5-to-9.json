@@ -1,0 +1,25 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 423,
+ "dur": 7.0,
+ "title": "My 5 to 9 after the 9 to 5",
+ "items": [
+  "Cook at home. No delivery.",
+  "1 hour on a skill that pays.",
+  "Work on the side hustle.",
+  "Gym. 45 minutes.",
+  "Phone off by 10.",
+  "Plan tomorrow's **money moves.**"
+ ],
+ "caption": "Your 9 to 5 isn't the problem. Your 5 to 9 is. Which one do you skip? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #sidehustle",
+ "size": 46,
+ "left": 90,
+ "slot": "19:00",
+ "format_arm": "list",
+ "clip": "assets/bg/city-sunset-window.mp4",
+ "clip_start": 10,
+ "filter": true,
+ "darken": 0.55
+}

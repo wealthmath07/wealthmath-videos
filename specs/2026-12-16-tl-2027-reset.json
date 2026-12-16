@@ -1,0 +1,21 @@
+{
+ "style": "lines",
+ "bg": "clip",
+ "beat": "larp_phonk",
+ "seed": 409,
+ "lines": [
+  "your 2027 reset:",
+  "delete what wastes you.",
+  "learn one paid skill.",
+  "save before you spend.",
+  "**finish what you start.**"
+ ],
+ "caption": "Which step are you starting tonight? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
+ "slot": "15:30",
+ "format_arm": "lines",
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 2,
+ "filter": false,
+ "font": "native",
+ "stroke": 4
+}

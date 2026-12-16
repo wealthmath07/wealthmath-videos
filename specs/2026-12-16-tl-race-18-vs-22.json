@@ -1,0 +1,45 @@
+{
+ "style": "race",
+ "beat": "lux_trap",
+ "seed": 395,
+ "dur": 12.0,
+ "hold": 2.6,
+ "title": "Same **40** hours a week.",
+ "steps": [
+  "YEAR 0",
+  "YEAR 1",
+  "YEAR 2",
+  "YEAR 3",
+  "YEAR 4",
+  "YEAR 5"
+ ],
+ "lanes": [
+  {
+   "label": "Gets paid $22/hr.",
+   "values": [
+    0,
+    45760,
+    91520,
+    137280,
+    183040,
+    228800
+   ]
+  },
+  {
+   "label": "Stays at $18/hr.",
+   "values": [
+    0,
+    37440,
+    74880,
+    112320,
+    149760,
+    187200
+   ]
+  }
+ ],
+ "punch": "Same work. $41,600 apart. Ask for the raise.",
+ "note": "Before taxes. Full time = 2,080 hrs/yr.",
+ "caption": "Staying underpaid is the most expensive habit nobody talks about. Are you asking for the raise in 2027? YES or NO 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #careeradvice",
+ "slot": "11:45",
+ "format_arm": "race"
+}

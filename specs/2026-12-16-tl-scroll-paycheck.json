@@ -1,0 +1,16 @@
+{
+ "style": "fact",
+ "bg": "clip",
+ "beat": "larp_phonk",
+ "seed": 381,
+ "dur": 6.5,
+ "text": "every night you spend scrolling, someone your age is learning how to **replace their paycheck.**",
+ "caption": "Which one were you last night? Type SCROLL or BUILD 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
+ "slot": "08:00",
+ "format_arm": "fact",
+ "clip": "assets/bg/highrise-night-view.mp4",
+ "clip_start": 10,
+ "filter": false,
+ "font": "native",
+ "stroke": 4
+}
