@@ -205,3 +205,17 @@ without Alfonso.
   Buffer: 08:00, 10:30, 11:45, 13:00 sent with no error; 15:30 studio + 16:45/18:00/21:00 still queued fine.
   Windsor (cached, free trial) shows 0-1 views on today's 4 sent posts (0.5-5.5 h old), same lag as the 12/14 pm check,
   so 12/15's For You share is judged in the 12/16 morning run. Speko $16.53. No videos made.
+### 2026-12-16 (morning daily run)
+- Followers 17 / 1,000 (+0 since 12/15). 983 to go in 16 days to Jan 1 = ~61/day (~21/day for Feb 1). No milestone.
+- For You check (Windsor, cached free trial, no refresh): Dec 15 = DEAD. All 8 posts (08:00-21:00, 8-20 h old) at 0-1
+  views; Buffer says all 8 were sent with no error. That breaks the even/odd theory (15 was supposed to be live).
+  Every Buffer post since 12/14 11:45 is dead (14 in a row). Last reach: 12/14 00:51 manual posts (76-98 views) and
+  the 12/14 11:45 race (99 views, 100 % For You, 4.7 s avg on 12 s).
+- Made + scheduled 4 (dead-day/volume test, ≥ 3.5 h apart): #58 08:00 fact "every night you spend scrolling..."
+  (highrise clip, 6.5 s); #60 11:45 race "$22/hr vs $18/hr, same 40 h" ($228,800 vs $187,200 after 5 yrs = $41,600,
+  before tax, 12 s); #62 15:30 lines "your 2027 reset" (coast clip, 8.5 s, from the 12/15 research: 2027 reset is the
+  hottest hook); #64 19:00 list "my 5 to 9 after the 9 to 5" (sunset-window clip, 7 s). Skipped slots not logged.
+- Metrics recorded for the 8 12/14 posts (only the 11:45 race unblocked). No arm adoption: 1 unblocked text post.
+- Changed: runbook 12/17 rule (CLAUDE.md): 12/16 live → volume trigger, stay at 4-5/day; dead → account restriction,
+  stay at 4/day and ask Alfonso to check TikTok Studio + post one by hand with a trending sound.
+- Credit: Speko $16.53, $0.54 used 12/13-12/16 (~$0.15/day) → runway > 60 days. Not the bottleneck.

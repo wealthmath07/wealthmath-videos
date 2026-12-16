@@ -14,6 +14,12 @@ from this repo's public raw URL.
 > while odd dates are live (80-130 views, 96-98 % For You). On 12/16 make and schedule only 4 posts, at 08:00, 11:45,
 > 15:30 and 19:00 (≥ 3.5 h apart), log the skipped slots nowhere, and say so in the report. If 12/16 is live → volume
 > was the trigger: keep ≤ 5/day on even dates. If it's still dead → it's account-level rhythm: go back to 8/day. If create_post says the limit is reached, schedule what fits and say so.
+> **UPDATE 12/16 run: the even/odd theory broke.** 12/15 (odd) was ALSO dead: all 8 posts 0-1 views (Windsor, 8-20 h
+> old). Since 12/14 11:45 every Buffer post is dead (14 in a row). The last posts that got reach were the 12/14 00:51
+> manual posts (76-98 views) and the 12/14 11:45 race (99). 12/16 = 4 posts (done). **12/17 rule:** if 12/16's posts
+> got ≥ 30 views → volume was the trigger: stay at 4-5/day, ≥ 3 h apart. If 12/16 is dead too → treat it as an account
+> restriction: keep 4/day (don't burn content), push Alfonso again to check TikTok Studio (account status + any
+> "not eligible for For You" note on a video) and to post ONE video by hand from the TikTok app with a trending sound.
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.
