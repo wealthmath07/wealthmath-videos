@@ -219,3 +219,8 @@ without Alfonso.
 - Changed: runbook 12/17 rule (CLAUDE.md): 12/16 live → volume trigger, stay at 4-5/day; dead → account restriction,
   stay at 4/day and ask Alfonso to check TikTok Studio + post one by hand with a trending sound.
 - Credit: Speko $16.53, $0.54 used 12/13-12/16 (~$0.15/day) → runway > 60 days. Not the bottleneck.
+- 12/16 pm surge check: no breakout. Followers 17 (+0), no milestone. Last-7-day median views = 1 (only 0-1 view posts
+  since 12/14 18:45 UTC; best of the last 3 days is still the 12/14 11:45 race at 99). Buffer: 08:00 fact + 11:45 race
+  sent with no error; 15:30 lines + 19:00 list queued fine. Windsor shows 0 views on the two sent posts (0.5-5.5 h old,
+  same lag as the last pm checks), so 12/16's live/dead verdict for the 12/17 rule is judged in the 12/17 morning run.
+  No videos made.
