@@ -1,0 +1,25 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 465,
+ "dur": 7.0,
+ "title": "My 6 to 8 before the 9-5",
+ "items": [
+  "Up at 6. No snooze.",
+  "No phone for the first hour.",
+  "Read 10 pages.",
+  "1 hour on the side hustle.",
+  "Check my money. Every day.",
+  "Leave the house **already ahead.**"
+ ],
+ "caption": "Everyone talks about the 5 to 9. The 6 to 8 is where it starts. Which one do you already do? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #morningroutine",
+ "size": 46,
+ "left": 90,
+ "slot": "09:30",
+ "format_arm": "list",
+ "clip": "assets/bg/highrise-night-view.mp4",
+ "clip_start": 14,
+ "filter": true,
+ "darken": 0.55
+}

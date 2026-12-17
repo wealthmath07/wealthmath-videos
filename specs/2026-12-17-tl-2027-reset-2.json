@@ -1,0 +1,21 @@
+{
+ "style": "lines",
+ "bg": "clip",
+ "beat": "larp_phonk",
+ "seed": 472,
+ "lines": [
+  "your 2027 reset, part 2:",
+  "stop announcing your plans.",
+  "stop buying to impress.",
+  "start saving 20% first.",
+  "**let the results talk.**"
+ ],
+ "caption": "Part 2 of the 2027 reset. Which one is hardest for you? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
+ "slot": "12:30",
+ "format_arm": "lines",
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 8,
+ "filter": false,
+ "font": "native",
+ "stroke": 4
+}

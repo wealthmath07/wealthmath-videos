@@ -204,6 +204,10 @@ def frame_race(spec, t, total):
     lane_w = (W - 120) / n
     base_y = H - 660
     bar_h_max = 560
+    if spec.get('punch'):   # keep the winner's figure below the punch line (2-line titles pushed it into the text)
+        fp0 = ImageFont.truetype(F_BOLD, 54)
+        p_bottom = y + 110 + len(wrap(tokens(spec['punch']), fp0, W - 160, d)) * 54 * 1.15 + 30
+        bar_h_max = min(bar_h_max, base_y - 12 - 190 - p_bottom)
     fl = ImageFont.truetype(F_SEMI, 34 if n > 2 else 40)
     fn = ImageFont.truetype(F_BOLD, 58 if n > 2 else 66)
     for i, l in enumerate(lanes):

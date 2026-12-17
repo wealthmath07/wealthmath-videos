@@ -1,0 +1,25 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 486,
+ "dur": 7.0,
+ "title": "Things I stopped buying to get rich",
+ "items": [
+  "Food delivery.",
+  "Clothes to impress people.",
+  "Subscriptions I forget about.",
+  "A car I can't pay cash for.",
+  "Energy drinks. Every day.",
+  "Now I buy **assets.**"
+ ],
+ "caption": "Which one is the hardest to quit? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #savingmoney",
+ "size": 46,
+ "left": 90,
+ "slot": "19:00",
+ "format_arm": "list",
+ "clip": "assets/bg/city-sunset-window.mp4",
+ "clip_start": 7,
+ "filter": true,
+ "darken": 0.55
+}

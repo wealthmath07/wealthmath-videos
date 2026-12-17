@@ -1,0 +1,45 @@
+{
+ "style": "race",
+ "beat": "lux_trap",
+ "seed": 493,
+ "dur": 12.0,
+ "hold": 2.6,
+ "title": "Same **paycheck.** Different car note.",
+ "steps": [
+  "YEAR 0",
+  "YEAR 1",
+  "YEAR 2",
+  "YEAR 3",
+  "YEAR 4",
+  "YEAR 5"
+ ],
+ "lanes": [
+  {
+   "label": "$300 car. Invests $400/mo.",
+   "values": [
+    0,
+    4957,
+    10272,
+    15972,
+    22084,
+    28637
+   ]
+  },
+  {
+   "label": "$700 car payment.",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "punch": "$28,637 vs $0. Same paycheck.",
+ "note": "Invested money only. Assumes ~7%/yr avg. Not guaranteed.",
+ "caption": "That $700 car payment isn't costing you $700. It's costing you options. Which car are you driving in 2027? 300 or 700 \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #carpayment",
+ "slot": "22:00",
+ "format_arm": "race"
+}

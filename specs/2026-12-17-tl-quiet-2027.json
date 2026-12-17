@@ -1,0 +1,21 @@
+{
+ "style": "lines",
+ "bg": "clip",
+ "beat": "larp_phonk",
+ "seed": 479,
+ "lines": [
+  "2027 is a quiet year for me.",
+  "less going out.",
+  "more stacking.",
+  "no one sees the work.",
+  "**everyone sees the results.**"
+ ],
+ "caption": "Who else is going quiet in 2027? Type YES if you're locked in \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #lockedin",
+ "slot": "15:30",
+ "format_arm": "lines",
+ "clip": "assets/bg/highrise-night-view.mp4",
+ "clip_start": 0,
+ "filter": false,
+ "font": "native",
+ "stroke": 4
+}
