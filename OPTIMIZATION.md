@@ -244,3 +244,10 @@ without Alfonso.
 - Credit: Speko $16.53, unchanged since 12/15 (text videos cost $0) → runway effectively unlimited.
 - Expect: with 5/day, at least 3 of 5 posts live; part 2 + 6-to-8 ride the winners' hooks. If 12/17 is dead at 5/day,
   drop to 4 tomorrow. Biggest gap: 555 views, 0 follows → captions/hook need a reason to follow (series "part 2/3").
+- 12/17 pm surge check: no surge made. Followers 17 (+0), no milestone. Today is LIVE at 5/day: #65 09:30 list
+  "6 to 8" 291 views, 100 % For You (3.5 h old), #66 12:30 "2027 reset pt 2" 87 views, 100 % For You (0.5 h old).
+  7-day median = 1 only because 12/14-12/15 were dead, so 291 = "5x median" on paper but it's the same level as
+  12/16's winners (267/288), which the morning run already surged on. Adding surge posts would push today past 5,
+  and volume is what killed reach on 12/14-15, so no extra posts. Rule for surge checks: compare against the median
+  of LIVE posts (For You ≥ 20 %, ≥ 10 views), currently ~90-130; a breakout is ≥ 5x that (~500+) or ≥ 10 follows.
+  Buffer: #65 + #66 sent, no error; #67-69 queued fine. Still 0 follows on ~930 views of hits → profile funnel gap.
