@@ -224,3 +224,23 @@ without Alfonso.
   sent with no error; 15:30 lines + 19:00 list queued fine. Windsor shows 0 views on the two sent posts (0.5-5.5 h old,
   same lag as the last pm checks), so 12/16's live/dead verdict for the 12/17 rule is judged in the 12/17 morning run.
   No videos made.
+### 2026-12-17 (morning daily run)
+- Followers 17 / 1,000 (+0 since 12/16). 983 to go in 15 days to Jan 1 = ~66/day (~21/day for Feb 1). No milestone.
+- For You check (Windsor, fresh, no cache): **12/16 was LIVE.** #62 15:30 lines "your 2027 reset" (coast clip, native
+  font) 267 views, 99 % For You; #64 19:00 list "5 to 9 after the 9 to 5" (sunset-window clip) 288 views, 100 % For
+  You. Best reach since 12/9 and ~2-3x a typical live day. #58 08:00 fact (highrise clip) 0 views and #60 11:45 race
+  1 view (held back). 12/15 stays dead (all 0-1). 0 follows on the two hits (no profile funnel yet).
+- Verdict on the 12/17 rule: ≥ 30 views → volume was the trigger. 8/day (12/14-15) killed reach; 4/day ≥ 3.5 h apart
+  brought it back. Not an account restriction.
+- Changed: posts_per_day 8 → 5, one slot set 09:30 / 12:30 / 15:30 / 19:00 / 22:00 (≥ 3 h apart). Runbook note added.
+  Surge rule (≥ 5x median) → today is 4 follow-ups to the two winners + 1 race test, all text (no Speko):
+  #65 09:30 list "my 6 to 8 before the 9-5" (highrise, darkened), #66 12:30 lines "your 2027 reset, part 2" (coast,
+  new start), #67 15:30 lines "2027 is a quiet year for me" (highrise, raw), #68 19:00 list "things I stopped buying
+  to get rich" (sunset-window), #69 22:00 race "$300 car + invest $400/mo vs $700 car note" ($28,637 vs $0 after 5 yrs
+  at 7 %, monthly compounding; invested money only).
+- Fixed: textloop race bars grew into the punch line when the title wraps to 2 lines (bar height now capped).
+- Buffer: upload_asset now needs a reconnect (extra permission), but create_post with a video URL still works — used that.
+- No arm adoption (format_arm: lines 1, list 1, race 1 unblocked text posts; need 12 each).
+- Credit: Speko $16.53, unchanged since 12/15 (text videos cost $0) → runway effectively unlimited.
+- Expect: with 5/day, at least 3 of 5 posts live; part 2 + 6-to-8 ride the winners' hooks. If 12/17 is dead at 5/day,
+  drop to 4 tomorrow. Biggest gap: 555 views, 0 follows → captions/hook need a reason to follow (series "part 2/3").

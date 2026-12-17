@@ -20,6 +20,12 @@ from this repo's public raw URL.
 > got ≥ 30 views → volume was the trigger: stay at 4-5/day, ≥ 3 h apart. If 12/16 is dead too → treat it as an account
 > restriction: keep 4/day (don't burn content), push Alfonso again to check TikTok Studio (account status + any
 > "not eligible for For You" note on a video) and to post ONE video by hand from the TikTok app with a trending sound.
+> **12/17 VERDICT: 12/16 was LIVE → volume was the trigger.** 4 posts ≥ 3.5 h apart: 15:30 lines "your 2027 reset"
+> (coast clip) 267 views, 99 % For You; 19:00 list "my 5 to 9 after the 9 to 5" (sunset-window clip) 288 views, 100 %
+> For You = the best reach since 12/9. 08:00 fact + 11:45 race stayed at 0-1. **Rule from now: 5 posts/day, ≥ 3 h apart
+> (config: 09:30 / 12:30 / 15:30 / 19:00 / 22:00), never 8.** If a day goes dead again at 5, drop to 4. Lean on what
+> got reach: real-clip `lines` with the native font and real-clip `list` (3-4 of 5 slots), 1 slot for race/fact/studio.
+> plan.py still names studio/edu topics per slot: the format_arm and topic are a suggestion, the winners come first.
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.
