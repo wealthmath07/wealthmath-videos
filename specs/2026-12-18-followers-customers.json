@@ -1,0 +1,855 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "100K followers vs 100 customers",
+ "topic": "The guy with 100,000 followers might be making less than the guy with 100 customers.",
+ "headline": "Followers are not a **paycheck.**",
+ "beat": "signature",
+ "seed": 444,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "top"
+ },
+ "caption": "100,000 followers or 100 customers? Only one pays rent. Which would you pick? 👇 #wealthmath #motivation #moneymindset #getrich #sidehustle #2027goals",
+ "scenes": [
+  {
+   "line": "The guy with a hundred thousand followers might be making less than the guy with a hundred customers.",
+   "caption": false,
+   "cold_open": true,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Followers don't **pay rent.**",
+     "x": 960,
+     "y": 180,
+     "size": 78,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "100,000 FOLLOWERS",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "100 CUSTOMERS",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "line": "Here's the math. And the last part changes how you look at your phone.",
+   "caption": "Here's the **math.** The last part changes how you see your phone.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 420,
+     "r": 420,
+     "i": 0.3
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "100,000 FOLLOWERS",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "100 CUSTOMERS",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "t2",
+     "type": "title",
+     "text": "FOLLOWERS VS CUSTOMERS",
+     "x": 960,
+     "y": 260,
+     "size": 34,
+     "at": "w:math."
+    }
+   ]
+  },
+  {
+   "line": "Guy one posts every single day. A hundred thousand people follow him.",
+   "caption": "Guy one posts **every day.** 100,000 people follow him.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "100,000 FOLLOWERS",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "value": 100000,
+     "from": 0,
+     "x": 560,
+     "y": 300,
+     "size": 100,
+     "label": "FOLLOWERS",
+     "at": "w:100,000",
+     "count_dur": 1.1
+    }
+   ]
+  },
+  {
+   "line": "But followers aren't money. Most of them will never buy a thing.",
+   "caption": "But followers aren't **money.** Most will never buy a thing.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "100,000 FOLLOWERS",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "at": 0
+    },
+    {
+     "id": "numL",
+     "type": "number",
+     "value": 0,
+     "from": 100000,
+     "prefix": "$",
+     "x": 560,
+     "y": 300,
+     "size": 100,
+     "label": "PAID BY MOST FOLLOWERS",
+     "at": "w:money.",
+     "count_dur": 0.9
+    }
+   ]
+  },
+  {
+   "line": "Guy two has a skill. Cutting hair. Editing videos. Detailing cars.",
+   "caption": "Guy two has a **skill.** Cutting hair. Editing videos. Detailing cars.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 90,
+     "at": 0
+    },
+    {
+     "id": "s1",
+     "type": "pill",
+     "text": "CUTTING HAIR",
+     "x": 1360,
+     "y": 300,
+     "size": 22,
+     "at": "w:cutting"
+    },
+    {
+     "id": "s2",
+     "type": "pill",
+     "text": "EDITING VIDEOS",
+     "x": 1360,
+     "y": 365,
+     "size": 22,
+     "at": "w:editing"
+    },
+    {
+     "id": "s3",
+     "type": "pill",
+     "text": "DETAILING CARS",
+     "x": 1360,
+     "y": 430,
+     "size": 22,
+     "at": "w:detailing"
+    }
+   ]
+  },
+  {
+   "line": "A hundred customers pay him fifty dollars a month.",
+   "caption": "**100** customers pay him **$50** a month.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "value": 100,
+     "from": 0,
+     "x": 1360,
+     "y": 300,
+     "size": 100,
+     "label": "CUSTOMERS",
+     "at": "w:hundred",
+     "count_dur": 0.8
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "$50 / MONTH EACH",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "at": "w:$50"
+    }
+   ]
+  },
+  {
+   "line": "That's five thousand dollars a month. Sixty thousand a year.",
+   "caption": "That's **$5,000** a month. **$60,000** a year.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.1
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.2
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 520,
+     "r": 460,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "pose_l": 150,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "numR",
+     "type": "number",
+     "value": 5000,
+     "from": 100,
+     "prefix": "$",
+     "x": 1360,
+     "y": 250,
+     "size": 96,
+     "label": "PER MONTH",
+     "at": "w:$5,000",
+     "count_dur": 0.9
+    },
+    {
+     "id": "numY",
+     "type": "number",
+     "value": 60000,
+     "from": 0,
+     "prefix": "$",
+     "x": 1360,
+     "y": 430,
+     "size": 96,
+     "label": "PER YEAR",
+     "color": [
+      61,
+      220,
+      132
+     ],
+     "at": "w:$60,000",
+     "count_dur": 1.0
+    }
+   ]
+  },
+  {
+   "line": "Nobody knows his name. He doesn't care. He gets paid.",
+   "caption": "Nobody knows his name. He gets **paid.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.1
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 600,
+     "r": 500,
+     "i": 0.5,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "ghost",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 210,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "t8",
+     "type": "title",
+     "text": "NO FAME. JUST INCOME.",
+     "x": 1360,
+     "y": 380,
+     "size": 32,
+     "at": "w:paid."
+    }
+   ]
+  },
+  {
+   "line": "So next time you scroll, ask yourself: am I building an audience, or building customers? Follow for more money moves.",
+   "caption": "Am I building an audience, or building **customers?**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Build **customers.**",
+     "x": 960,
+     "y": 290,
+     "size": 84,
+     "box": [
+      61,
+      220,
+      132
+     ],
+     "at": "w:customers?"
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 760,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1160,
+     "y": 820,
+     "h": 210,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 450,
+     "size": 24,
+     "at": 5.8
+    }
+   ]
+  }
+ ]
+}
