@@ -268,3 +268,8 @@ without Alfonso.
 - Speko: $16.53 before today's voice (~$0.08 for 9 lines) → runway effectively unlimited at 1 studio/day.
 - Expect: series pt 2/3 + studio get follows (target ≥ 3 today). If the series gets follows, make every list a series;
   if studio gets follows again and text doesn't, go 2 studio / 3 text.
+- 12/18 pm surge check: no surge made. Followers 18 (+1 since morning; Windsor cache, no refresh on our plan), no milestone.
+  Today live, 100 % For You: #70 09:30 series pt 1 "2027 money rules" 213 views, **1 follow** (first text-loop follow ever,
+  the series/cta mechanic), #71 12:30 studio "100K followers vs 100 customers" 131 views at ~0.5 h, 5.4 s avg. Live median
+  ~130 → no ≥ 5x video, no ≥ 10 follows. Buffer: #72 15:30 race, #73 19:00 pt 2, #74 22:00 lines, #75 12/19 09:30 pt 3
+  all scheduled, no error. Note: Buffer API credits balance shows 0 (rate limit still fine, 146/150 left).
