@@ -251,3 +251,20 @@ without Alfonso.
   and volume is what killed reach on 12/14-15, so no extra posts. Rule for surge checks: compare against the median
   of LIVE posts (For You ≥ 20 %, ≥ 10 views), currently ~90-130; a breakout is ≥ 5x that (~500+) or ≥ 10 follows.
   Buffer: #65 + #66 sent, no error; #67-69 queued fine. Still 0 follows on ~930 views of hits → profile funnel gap.
+
+### 2026-12-18 (morning daily run)
+- Followers 17 / 1,000 (+0). 983 to go in 14 days to Jan 1 = ~70/day (~22/day for Feb 1). No milestone.
+- For You check (Windsor): **12/17 fully LIVE at 5/day**, every post 99-100 % For You: #65 09:30 list "6 to 8" 292,
+  #68 19:00 list "stopped buying" 283, #69 22:00 race "car note" 134, #67 15:30 lines "quiet 2027" 131 (9 likes),
+  #66 12:30 lines "reset pt 2" 89. 5/day ≥ 3 h apart is safe. Lists lead (288 avg, n=3), lines 162, race 116.
+- The real problem: ~1,800 views on text loops since 12/16, **0 follows**, avg watch 3-5 s. All 15 follows ever came from
+  voiced studio explainers (39-76 s, 10-16 s avg watch, ~0.8 follows/post). Views ≠ followers.
+- Changed: (1) 12:30 = voiced studio "100K followers vs 100 customers" (Skylar, 42 s, vertical; 100 x $50/mo = $5,000/mo =
+  $60,000/yr). Plan: 1 studio/day. (2) textloop `tag` + `cta`: 3-part series "2027 money rules" (pt 1 09:30, pt 2 19:00,
+  pt 3 pre-made + scheduled for 12/19 09:30) with "part 2 drops tonight. follow so you don't miss it." (3) Other slots:
+  15:30 race "$60/mo DoorDash vs invest" ($10,385 vs $0 after 10 yrs at 7 %), 22:00 lines "in 2027 i'm choosing" + follow cta.
+  "19 and broke" lines was swapped out for the studio video; it's pre-made as specs/2026-12-19-tl-starting-line.json (12:30).
+- Buffer: 6 queued (5 today + 12/19 09:30 pt 3), all without error.
+- Speko: $16.53 before today's voice (~$0.08 for 9 lines) → runway effectively unlimited at 1 studio/day.
+- Expect: series pt 2/3 + studio get follows (target ≥ 3 today). If the series gets follows, make every list a series;
+  if studio gets follows again and text doesn't, go 2 studio / 3 text.

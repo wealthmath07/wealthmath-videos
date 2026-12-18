@@ -26,6 +26,13 @@ from this repo's public raw URL.
 > (config: 09:30 / 12:30 / 15:30 / 19:00 / 22:00), never 8.** If a day goes dead again at 5, drop to 4. Lean on what
 > got reach: real-clip `lines` with the native font and real-clip `list` (3-4 of 5 slots), 1 slot for race/fact/studio.
 > plan.py still names studio/edu topics per slot: the format_arm and topic are a suggestion, the winners come first.
+> **12/18 FOLLOW FIX:** 12/16-17 text loops = ~1,800 views, 0 follows (all 5 of 12/17 live at 5/day: lists 292/283,
+> race 134, lines 131/89). Every follow so far (15) came from VOICED studio explainers (39-76 s, 10-16 s avg watch).
+> So: 1 voiced studio video per day (business/money math, e.g. specs/2026-12-18-followers-customers.json) + text for reach.
+> Text videos now carry a follow reason: `"tag": "PART 1 / 3"` (green pill) and `"cta": "part 2 drops tonight at 7.\nfollow
+> so you don't miss it."` (wm/textloop.py; lines show the cta after the last line). Run lists as 3-part series across
+> slots/days and keep the promise. Studio gotcha: `"at": "w:<word>"` matches the scene's CAPTION words, so the caption
+> must contain the word (and numbers as the transcript writes them: "w:100,000", "w:$50").
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.

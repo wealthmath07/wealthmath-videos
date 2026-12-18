@@ -18,5 +18,6 @@
  "clip_start": 7.4,
  "filter": false,
  "font": "native",
- "stroke": 5
+ "stroke": 5,
+ "premade": true
 }
