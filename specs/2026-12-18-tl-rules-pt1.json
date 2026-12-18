@@ -1,0 +1,27 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 444,
+ "dur": 7.0,
+ "tag": "PART 1 / 3",
+ "title": "2027 money rules",
+ "items": [
+  "Save before you spend.",
+  "Never finance a want.",
+  "Check your account daily.",
+  "No phone on payment plans.",
+  "Cook 5 nights a week.",
+  "Pay yourself **first.**"
+ ],
+ "cta": "part 2 drops tonight at 7.\nfollow so you don't miss it.",
+ "caption": "2027 money rules, part 1 of 3. Part 2 tonight. Which one do you already follow? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #moneyrules",
+ "size": 46,
+ "left": 90,
+ "slot": "09:30",
+ "format_arm": "list",
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 2,
+ "filter": true,
+ "darken": 0.55
+}

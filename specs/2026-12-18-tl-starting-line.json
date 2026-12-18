@@ -1,0 +1,22 @@
+{
+ "style": "lines",
+ "bg": "clip",
+ "beat": "larp_phonk",
+ "seed": 451,
+ "lines": [
+  "19 and broke?",
+  "that's not a problem.",
+  "that's a starting line.",
+  "skills first.",
+  "**money follows.**"
+ ],
+ "cta": "follow for daily money motivation",
+ "caption": "Broke at 19 is a starting line, not a life sentence. Type YES if you're starting now 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #broke",
+ "slot": "12:30",
+ "format_arm": "lines",
+ "clip": "assets/bg/city-sunset-window.mp4",
+ "clip_start": 7.4,
+ "filter": false,
+ "font": "native",
+ "stroke": 5
+}

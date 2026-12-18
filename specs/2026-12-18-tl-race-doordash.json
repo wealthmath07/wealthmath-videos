@@ -1,0 +1,45 @@
+{
+ "style": "race",
+ "beat": "lux_trap",
+ "seed": 458,
+ "dur": 12.0,
+ "hold": 2.6,
+ "title": "Same **$60** a month.",
+ "steps": [
+  "YEAR 0",
+  "YEAR 2",
+  "YEAR 4",
+  "YEAR 6",
+  "YEAR 8",
+  "YEAR 10"
+ ],
+ "lanes": [
+  {
+   "label": "Cooks. Invests $60/mo.",
+   "values": [
+    0,
+    1541,
+    3313,
+    5350,
+    7692,
+    10385
+   ]
+  },
+  {
+   "label": "DoorDash once a week.",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "punch": "$10,385 vs $0. Same $60.",
+ "note": "Invested money only. Assumes ~7%/yr avg. Not guaranteed.",
+ "caption": "One DoorDash order a week is about $60 a month. Invested for 10 years that's ~$10K. Cook or DoorDash? 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #savingmoney",
+ "slot": "15:30",
+ "format_arm": "race"
+}

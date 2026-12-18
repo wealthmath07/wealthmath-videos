@@ -68,7 +68,20 @@ def draw_rows(d, rows, f, y, color, green_on=True, lh=1.22, stroke=0):
     return y
 
 
-def chrome(d, spec):
+def chrome(d, spec, show_cta=True):
+    # 12/18 follow fix: ~1,800 views on 12/16-17 hits, 0 follows. `tag` = series pill at the top ("RICH HABITS #1"),
+    # `cta` = one native-font line above the watermark ("part 2 tomorrow. follow so you don't miss it.").
+    if spec.get('tag'):
+        fp = ImageFont.truetype(F_BOLD, 38)
+        tw = d.textlength(spec['tag'], font=fp)
+        x0, y0 = (W - tw) / 2 - 28, spec.get('tag_y', 200)
+        d.rounded_rectangle([x0, y0, x0 + tw + 56, y0 + 70], radius=35, fill=GREEN)
+        d.text((x0 + 28, y0 + 12), spec['tag'], font=fp, fill=(0, 0, 0))
+    if spec.get('cta') and show_cta:
+        fc = ImageFont.truetype(F_NATIVE, 44)
+        for k, row in enumerate(spec['cta'].split('\n')):
+            d.text(((W - d.textlength(row, font=fc)) / 2, H - 470 + k * 58), row, font=fc, fill=WHITE,
+                   stroke_width=3, stroke_fill=(0, 0, 0))
     fw = ImageFont.truetype(F_REG, 30)
     t = '@wealthmath.daily'
     d.text(((W - d.textlength(t, font=fw)) / 2, H - 260), t, font=fw, fill=(90, 90, 90))
@@ -109,7 +122,7 @@ def frame_lines(spec, t, on):
         if lit or spec.get('show_upcoming'):   # Alfonso 12/14: hidden until its turn = suspense
             draw_rows(d, b, f, y, WHITE if lit else DIM, green_on=lit, stroke=stroke)
         y += len(b) * f.size * 1.22 + gap
-    chrome(d, spec)
+    chrome(d, spec, show_cta=t >= on[-1])
     return im
 
 

@@ -1,0 +1,22 @@
+{
+ "style": "lines",
+ "bg": "clip",
+ "beat": "larp_phonk",
+ "seed": 472,
+ "lines": [
+  "in 2027 i'm choosing:",
+  "discipline over motivation.",
+  "assets over outfits.",
+  "skills over excuses.",
+  "**savings over status.**"
+ ],
+ "cta": "follow if you're choosing it too",
+ "caption": "What are you choosing in 2027? Type YES if you're locked in 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #discipline",
+ "slot": "22:00",
+ "format_arm": "lines",
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 4,
+ "filter": false,
+ "font": "native",
+ "stroke": 4
+}

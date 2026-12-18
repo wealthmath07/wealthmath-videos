@@ -1,0 +1,28 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 479,
+ "dur": 7.0,
+ "premade": true,
+ "tag": "PART 3 / 3",
+ "title": "2027 money rules",
+ "items": [
+  "Grow income, not lifestyle.",
+  "Automate your savings.",
+  "Don't invest in hype.",
+  "Sell a skill before a product.",
+  "Quiet goals. Loud results.",
+  "Stay **consistent.**"
+ ],
+ "cta": "that's all 18. save this.\nfollow for daily money motivation.",
+ "caption": "2027 money rules, part 3 of 3. Save this one. Which rule changed your mind? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #moneyrules",
+ "size": 46,
+ "left": 90,
+ "slot": "09:30",
+ "format_arm": "list",
+ "clip": "assets/bg/highrise-night-view.mp4",
+ "clip_start": 4,
+ "filter": true,
+ "darken": 0.55
+}

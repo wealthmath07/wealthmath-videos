@@ -1,0 +1,27 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 465,
+ "dur": 7.0,
+ "tag": "PART 2 / 3",
+ "title": "2027 money rules",
+ "items": [
+  "Build 3 months of savings.",
+  "Invest every paycheck.",
+  "Learn a skill people pay for.",
+  "Buy used. Pay cash.",
+  "Don't spend to keep up.",
+  "Let it **compound.**"
+ ],
+ "cta": "part 3 tomorrow morning.\nfollow so you don't miss it.",
+ "caption": "2027 money rules, part 2 of 3. Part 3 tomorrow. Which one is hardest for you? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #moneyrules",
+ "size": 46,
+ "left": 90,
+ "slot": "19:00",
+ "format_arm": "list",
+ "clip": "assets/bg/city-sunset-window.mp4",
+ "clip_start": 9,
+ "filter": true,
+ "darken": 0.55
+}
