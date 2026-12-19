@@ -302,3 +302,11 @@ without Alfonso.
 - Speko $16.49 (~$0.04 used today for 9 lines + transcripts) → runway effectively unlimited at 1 studio/day.
 - Expect: series pt 3 + carousels each pull ≥ 1 follow. If carousels match the series (≥ 1 follow/post), give
   carousels 2 slots; if they're 0, keep 1 carousel test/day and lean on series lists + 1 studio.
+- 12/19 pm surge check: **no breakout, no surge made.** Followers 22 (Windsor cache, unchanged since morning), no
+  milestone (next 116). Live median (≥ 10 views, last 7 d) = 120; best recent = 305 (rules pt 2) → no ≥ 5x video, no
+  video with ≥ 10 follows. Today's 09:30 rules pt 3 = 178 views, 100 % For You, 0 follows so far (~4.5 h old).
+  **Buffer photo posts are broken:** the 12:30 notes carousel failed with "TikTok is currently experiencing issues with
+  publishing photo posts" (status.buffer.com). Fix: re-posted it as its slideshow MP4 at 15:30 (it's series part 1 and
+  promises part 2 tomorrow, so it beats the tier list), switched 19:00 money maxxing to its MP4, and dropped the
+  15:30 tier-list photo post (MP4 videos/2026-12-19-cr-first-paycheck-tier.mp4 is ready for any open slot).
+  12/20 19:00 "Part 2: first $10K plan" must go out as its MP4 too until Buffer clears the photo issue.

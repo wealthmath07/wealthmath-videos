@@ -45,6 +45,8 @@ from this repo's public raw URL.
 > 12/19 test: 12:30 notes "if you're 19 and broke", 15:30 tier list "first paycheck", 19:00 "money maxxing". **12/20
 > must post the promised "Part 2: the first $10K plan"** (notes carousel). If a photo post shows status error in
 > Buffer, re-post its `<slug>.mp4` slideshow at the next open slot. Judge on follows/post + saves vs text/studio.
+> **12/19 PM: Buffer→TikTok PHOTO posts FAIL** ("TikTok is currently experiencing issues with publishing photo posts").
+> Until a test post shows they work again, post every carousel as its slideshow `<slug>.mp4` (video asset), same caption.
 > **12/19 VERDICT: SERIES = FOLLOWS.** 12/18 series pt 1 + pt 2 (lists with "part X of 3" + follow cta) = 4 follows on
 > 586 views; all other text since 12/16 = 0. Every list / carousel is now part of a numbered series whose last slide or
 > line promises the next part with a day ("part 3 tomorrow"); always make and post that next part. Open promises:
