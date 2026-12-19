@@ -273,3 +273,13 @@ without Alfonso.
   the series/cta mechanic), #71 12:30 studio "100K followers vs 100 customers" 131 views at ~0.5 h, 5.4 s avg. Live median
   ~130 → no ≥ 5x video, no ≥ 10 follows. Buffer: #72 15:30 race, #73 19:00 pt 2, #74 22:00 lines, #75 12/19 09:30 pt 3
   all scheduled, no error. Note: Buffer API credits balance shows 0 (rate limit still fine, 146/150 left).
+
+### 2026-12-19 (live, Alfonso: "try these ideas" + a "20 viral carousel formats" video)
+- Built wm/carousel.py (TikTok photo carousels: notes app, sticky note, tier list, old vs new, do's & don'ts, myth vs
+  fact, maxxing, book page, minimal, cover, follow-CTA slides). Buffer accepts image URLs for TikTok (draft test OK).
+- Scheduled 3 carousels as the new `carousel` arm: 12:30 notes "if you're 19 and broke" (5 slides, promises part 2 =
+  "first $10K plan" on 12/20), 15:30 "first paycheck tier list" (5), 19:00 "money maxxing" (6; $50/mo x 40 yrs at 7 % =
+  $131,241, $24,000 put in). 09:30 = rules pt 3 (already queued); 22:00 left for the daily run's voiced studio video.
+- "19 and broke" lines video moved to 12/20 12:30 premade.
+- Why: text loops get views but 0-1 follows; carousels are saved/swiped and every one ends on a follow slide.
+- Expect: if photo posts publish fine and pull ≥ 1 follow each, carousels take 2 of 5 daily slots next to 1 studio.

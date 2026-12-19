@@ -33,6 +33,18 @@ from this repo's public raw URL.
 > so you don't miss it."` (wm/textloop.py; lines show the cta after the last line). Run lists as 3-part series across
 > slots/days and keep the promise. Studio gotcha: `"at": "w:<word>"` matches the scene's CAPTION words, so the caption
 > must contain the word (and numbers as the transcript writes them: "w:100,000", "w:$50").
+> **12/19 CAROUSELS (Alfonso sent "20 Viral Carousel Formats" and said "try these ideas"):** new `format_arm` **carousel** =
+> TikTok PHOTO posts (swipe slides), built with `python3 -I wm/carousel.py specs/<date>-cr-<slug>.json videos/<date>-cr-<slug>`
+> (+ `--preview work/<slug>.png`, Read it). Writes 01.jpg… (1080x1920) + a slideshow MP4 fallback. Buffer `create_post`
+> takes them as `assets: [{"image": {"url": <raw url of each jpg>, "metadata": {"altText": "..."}}}, ...]` (tested OK).
+> Slide kinds so far: notes (Notes app), sticky, tier, oldnew, dos, myth, maxxing, book, minimal, cover, follow. Rules:
+> slide 1 = the hook (it's the thumbnail), 4-6 slides, LAST slide = follow CTA (button + reason: "part 2 tomorrow").
+> Not built yet (good next tests): tweets-style card from @wealthmath.daily only (never fake a real person's tweet),
+> split screen, breaking news ("BREAKING: 19-year-old saves first $1,000"), hype vs value, diagram, visual listicle,
+> problem/solution, storytelling, 4-square. Never: podcast clips or photos of real people (not ours).
+> 12/19 test: 12:30 notes "if you're 19 and broke", 15:30 tier list "first paycheck", 19:00 "money maxxing". **12/20
+> must post the promised "Part 2: the first $10K plan"** (notes carousel). If a photo post shows status error in
+> Buffer, re-post its `<slug>.mp4` slideshow at the next open slot. Judge on follows/post + saves vs text/studio.
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.
