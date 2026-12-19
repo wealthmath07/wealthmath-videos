@@ -1,0 +1,61 @@
+{
+ "style": "carousel",
+ "format_arm": "carousel",
+ "beat": "slowed_dark",
+ "seed": 502,
+ "sec": 2.8,
+ "slot": "15:30",
+ "slides": [
+  {
+   "kind": "cover",
+   "text": "I ranked what you do with your **first paycheck.**",
+   "sub": "be honest. which tier are you?"
+  },
+  {
+   "kind": "tier",
+   "title": "First paycheck tier list",
+   "rows": {
+    "S": "Emergency fund: 1 month of bills",
+    "A": "Invest a little. Every paycheck.",
+    "B": "A skill you'll actually use",
+    "C": "Going out with friends",
+    "D": "Car payment to look rich",
+    "F": "Buy now, pay later"
+   }
+  },
+  {
+   "kind": "oldnew",
+   "title": "old me vs new me",
+   "old": [
+    "DoorDash 4x a week",
+    "new phone every year",
+    "\"I'll save next month\""
+   ],
+   "new": [
+    "cook + meal prep",
+    "same phone. $0 payment.",
+    "save **first.** spend the rest."
+   ]
+  },
+  {
+   "kind": "dos",
+   "title": "first paycheck do's & don'ts",
+   "donts": [
+    "finance a car to look rich",
+    "buy now, pay later",
+    "spend it before it hits"
+   ],
+   "dos": [
+    "save **20%** first",
+    "build 1 month of bills",
+    "invest a little every paycheck"
+   ]
+  },
+  {
+   "kind": "follow",
+   "text": "Which tier are **you?**",
+   "sub": "comment it. follow for the next list."
+  }
+ ],
+ "caption": "First paycheck tier list. Which tier are you? Comment S, A, B, C, D or F 👇 #wealthmath #motivation #moneymindset #getrich #tierlist #firstpaycheck"
+}

@@ -1,0 +1,49 @@
+{
+ "style": "carousel",
+ "format_arm": "carousel",
+ "beat": "slowed_dark",
+ "seed": 503,
+ "sec": 2.8,
+ "slot": "19:00",
+ "slides": [
+  {
+   "kind": "maxxing",
+   "kicker": "THE ART OF",
+   "title": "money maxxing",
+   "items": [
+    "Pay yourself first. Every paycheck.",
+    "One skill people will pay for.",
+    "No debt for things that lose value.",
+    "Invest boring. Index funds.",
+    "Raise income, not lifestyle."
+   ]
+  },
+  {
+   "kind": "myth",
+   "myth": "You need a lot of money to start investing.",
+   "fact": "$50 a month for 40 years at 7% is about **$131,000.**",
+   "note": "$24,000 put in. Assumes ~7%/yr avg. Not guaranteed."
+  },
+  {
+   "kind": "myth",
+   "myth": "A raise will fix your money.",
+   "fact": "Not if your spending gets a raise too. **Keep your lifestyle. Bank the raise.**"
+  },
+  {
+   "kind": "book",
+   "chapter": "CHAPTER ONE",
+   "title": "The Quiet Years",
+   "body": "Nobody claps for the years you spend building. You skip the party. You save the check. You learn the skill.\n\nThen one day it shows. And everyone calls it **luck.**",
+   "page": 19
+  },
+  {
+   "kind": "minimal",
+   "text": "the goal isn't to look rich.\nit's to **never be broke again.**"
+  },
+  {
+   "kind": "follow",
+   "text": "Save this.\nFollow for more **money maxxing.**"
+  }
+ ],
+ "caption": "Money maxxing in your 20s. Save this one. Which rule are you starting first? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #moneymaxxing #2027goals"
+}

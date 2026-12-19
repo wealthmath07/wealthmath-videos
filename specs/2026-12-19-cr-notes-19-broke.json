@@ -1,0 +1,55 @@
+{
+ "style": "carousel",
+ "format_arm": "carousel",
+ "beat": "slowed_dark",
+ "seed": 501,
+ "sec": 2.8,
+ "slot": "12:30",
+ "slides": [
+  {
+   "kind": "notes",
+   "title": "if you're 19 and broke, read this",
+   "lines": [
+    "- you're not behind. you're early.",
+    "- your first $1,000 is the hardest one",
+    "- skills > stuff",
+    "- nobody is coming to save you",
+    "",
+    "(it gets easier. keep swiping)"
+   ]
+  },
+  {
+   "kind": "notes",
+   "title": "the first $1,000:",
+   "lines": [
+    "- $20 a week = $1,040 in a year",
+    "- skip 1 takeout a week",
+    "- sell 1 thing you don't use",
+    "- put it where you can't see it",
+    "- don't touch it. ever."
+   ]
+  },
+  {
+   "kind": "notes",
+   "title": "then:",
+   "lines": [
+    "- learn 1 skill people pay for",
+    "- get 1 paying customer",
+    "- invest a little every paycheck",
+    "- don't upgrade your lifestyle yet",
+    "- tell nobody. **just build.**"
+   ]
+  },
+  {
+   "kind": "sticky",
+   "text": "nobody is coming. **start.**",
+   "tilt": -4
+  },
+  {
+   "kind": "follow",
+   "text": "Part 2: the first **$10K** plan.",
+   "sub": "drops tomorrow"
+  }
+ ],
+ "caption": "Notes I'd send my broke 19-year-old self. Part 2 tomorrow. Which line hit? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #notesapp"
+}
