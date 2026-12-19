@@ -283,3 +283,22 @@ without Alfonso.
 - "19 and broke" lines video moved to 12/20 12:30 premade.
 - Why: text loops get views but 0-1 follows; carousels are saved/swiped and every one ends on a follow slide.
 - Expect: if photo posts publish fine and pull ≥ 1 follow each, carousels take 2 of 5 daily slots next to 1 studio.
+
+### 2026-12-19 (morning daily run)
+- Followers **22** / 1,000 (+4 since 12/18 morning's 18; +5 over 12/17's 17). 978 to go in 13 days to Jan 1 = ~75/day
+  (~22/day for Feb 1). No milestone (next: 116).
+- For You check (Windsor, no cache): every 12/17-12/18 post is live, 95-100 % For You. Nothing held back.
+- **Where follows came from (12/18):** series pt 1 (09:30 list) 284 views, **2 follows**; series pt 2 (19:00 list)
+  302 views, **2 follows**; studio "100K followers vs 100 customers" 208 views, 1 follow; race DoorDash 91 / 0;
+  lines "choosing 2027" 120 / 0. Before the series (12/16-17) text had ~1,800 views and 0 follows. The "part X of 3 /
+  follow so you don't miss it" mechanic is the first thing that turns text reach into follows (4 follows / 2 posts).
+- Made today: 22:00 voiced studio "the flat tire test" (Skylar, 48 s, vertical, edu-serious): $400 on a card at 22 %
+  APR with $25/mo payments = 20 months, $477.80 paid; $20/week x 50 = $1,000 → $600 left after paying cash.
+  09:30 (series pt 3), 12:30/15:30/19:00 (carousels) were already queued.
+- Pre-made for 12/20 19:00: carousel "Part 2: the first $10K plan" (promised by today's 12:30 carousel), premade +
+  slot in the spec; its last slide promises Part 3 ("what to do with $10K") on 12/21. Keep the promise.
+- Changed: runbook now says every list/carousel is part of a numbered series with a dated next part (the follow driver).
+- No arm adoption (each format_arm < 12 unblocked posts ≥ 48 h).
+- Speko $16.49 (~$0.04 used today for 9 lines + transcripts) → runway effectively unlimited at 1 studio/day.
+- Expect: series pt 3 + carousels each pull ≥ 1 follow. If carousels match the series (≥ 1 follow/post), give
+  carousels 2 slots; if they're 0, keep 1 carousel test/day and lean on series lists + 1 studio.

@@ -45,6 +45,12 @@ from this repo's public raw URL.
 > 12/19 test: 12:30 notes "if you're 19 and broke", 15:30 tier list "first paycheck", 19:00 "money maxxing". **12/20
 > must post the promised "Part 2: the first $10K plan"** (notes carousel). If a photo post shows status error in
 > Buffer, re-post its `<slug>.mp4` slideshow at the next open slot. Judge on follows/post + saves vs text/studio.
+> **12/19 VERDICT: SERIES = FOLLOWS.** 12/18 series pt 1 + pt 2 (lists with "part X of 3" + follow cta) = 4 follows on
+> 586 views; all other text since 12/16 = 0. Every list / carousel is now part of a numbered series whose last slide or
+> line promises the next part with a day ("part 3 tomorrow"); always make and post that next part. Open promises:
+> 12/20 19:00 "Part 2: the first $10K plan" carousel (premade, specs/2026-12-20-cr-first-10k-plan.json) → it promises
+> 12/21 "Part 3: what to do with $10K" (make it in the 12/21 run: emergency fund first, then e.g. Roth IRA / index
+> funds basics, "Rules & limits apply. Not financial advice.").
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.

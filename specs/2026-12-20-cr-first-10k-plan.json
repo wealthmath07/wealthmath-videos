@@ -1,0 +1,59 @@
+{
+ "style": "carousel",
+ "format_arm": "carousel",
+ "premade": true,
+ "beat": "slowed_dark",
+ "seed": 512,
+ "sec": 2.8,
+ "slot": "19:00",
+ "slides": [
+  {
+   "kind": "notes",
+   "title": "part 2: the first $10K plan",
+   "lines": [
+    "- your first $1K was proof. $10K is a system.",
+    "- $200 a week = $10,400 in a year",
+    "- $100 a week = $10,400 in 2 years",
+    "- slower is fine. stopping isn't.",
+    "",
+    "(keep swiping)"
+   ],
+   "date": "December 20, 2026 at 7:41 AM"
+  },
+  {
+   "kind": "notes",
+   "title": "where the $200 comes from:",
+   "lines": [
+    "- save a set % of every paycheck",
+    "- 1 skill people pay for, a few hrs a week",
+    "- sell what you don't use",
+    "- cancel 2 subscriptions you forgot about",
+    "- every raise: half goes to the plan"
+   ],
+   "date": "December 20, 2026 at 7:41 AM"
+  },
+  {
+   "kind": "notes",
+   "title": "where it lives:",
+   "lines": [
+    "- not your checking account",
+    "- a high-yield savings account",
+    "- automatic transfer on payday",
+    "- check it once a month. that's it.",
+    "- **don't touch it.**"
+   ],
+   "date": "December 20, 2026 at 7:41 AM"
+  },
+  {
+   "kind": "sticky",
+   "text": "boring weeks build **$10K.**",
+   "tilt": 3
+  },
+  {
+   "kind": "follow",
+   "text": "Part 3: what to do with **$10K.**",
+   "sub": "drops tomorrow"
+  }
+ ],
+ "caption": "Part 2 of the broke-at-19 notes: the first $10K plan. Which one are you starting this week? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #notesapp"
+}
