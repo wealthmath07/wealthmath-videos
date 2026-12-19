@@ -1,0 +1,951 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "The flat tire test",
+ "topic": "the flat tire test (emergency fund math) | hook: One flat tire can expose a financial plan that's been pretending to work.",
+ "headline": "Your money plan vs **one** flat tire.",
+ "beat": "signature",
+ "seed": 507,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Same flat tire. One pays it in cash, one pays for 20 months. Which friend are you right now? 1 or 2 \ud83d\udc47 (Assumes 22% APR, $25/mo payments.) #wealthmath #motivation #moneymindset #getrich #emergencyfund #2027goals",
+ "scenes": [
+  {
+   "line": "One flat tire can expose a money plan that's been pretending to work.",
+   "caption": false,
+   "cold_open": true,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "One flat tire. **Two** outcomes.",
+     "x": 960,
+     "y": 180,
+     "size": 76,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tire",
+     "type": "pill",
+     "text": "FLAT TIRE",
+     "x": 960,
+     "y": 560,
+     "size": 26,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "Two friends. Same job. Same paycheck. Same flat tire. Only one of them shrugs it off.",
+   "caption": "Same job. Same paycheck. Same **flat tire.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tagL",
+     "type": "pill",
+     "text": "FRIEND 1",
+     "x": 560,
+     "y": 500,
+     "size": 22,
+     "at": "w:Same"
+    },
+    {
+     "id": "tagR",
+     "type": "pill",
+     "text": "FRIEND 2",
+     "x": 1360,
+     "y": 500,
+     "size": 22,
+     "at": "w:Same"
+    },
+    {
+     "id": "t2",
+     "type": "title",
+     "text": "SAME JOB \u2022 SAME PAYCHECK",
+     "x": 960,
+     "y": 240,
+     "size": 32,
+     "at": "w:job."
+    },
+    {
+     "id": "tire",
+     "type": "pill",
+     "text": "FLAT TIRE",
+     "x": 960,
+     "y": 560,
+     "size": 26,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "The new tire and the tow come to four hundred dollars.",
+   "caption": "New tire + tow = **$400.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 400,
+     "r": 420,
+     "i": 0.3
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tire",
+     "type": "pill",
+     "text": "TIRE + TOW",
+     "x": 960,
+     "y": 560,
+     "size": 26,
+     "at": 0
+    },
+    {
+     "id": "cost",
+     "type": "number",
+     "value": 400,
+     "from": 0,
+     "prefix": "$",
+     "x": 960,
+     "y": 330,
+     "size": 120,
+     "label": "THE BILL",
+     "at": "w:$400.",
+     "count_dur": 0.9
+    }
+   ]
+  },
+  {
+   "line": "Friend one has nothing saved. So it goes on a credit card at twenty two percent.",
+   "caption": "Friend 1 has **$0** saved. It goes on a card at **22%.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardL",
+     "type": "card",
+     "x": 560,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "FRIEND 1",
+     "x": 560,
+     "y": 200,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 0,
+     "from": 0,
+     "prefix": "$",
+     "x": 560,
+     "y": 330,
+     "size": 96,
+     "label": "SAVED",
+     "at": "w:$0"
+    },
+    {
+     "id": "apr",
+     "type": "pill",
+     "text": "CREDIT CARD \u2022 22% APR",
+     "x": 560,
+     "y": 470,
+     "size": 22,
+     "at": "w:card"
+    }
+   ]
+  },
+  {
+   "line": "Paying twenty five a month, that's twenty months of payments. Four hundred seventy eight dollars total.",
+   "caption": "$25 a month = **20 months.** **$478** total.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardL",
+     "type": "card",
+     "x": 560,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "FRIEND 1",
+     "x": 560,
+     "y": 200,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 20,
+     "from": 0,
+     "suffix": " MO",
+     "x": 560,
+     "y": 330,
+     "size": 96,
+     "label": "OF PAYMENTS",
+     "at": "w:20",
+     "count_dur": 1.2
+    },
+    {
+     "id": "tot",
+     "type": "pill",
+     "text": "$478 PAID FOR A $400 TIRE",
+     "x": 560,
+     "y": 470,
+     "size": 22,
+     "at": "w:$478"
+    }
+   ]
+  },
+  {
+   "line": "Friend two put twenty dollars a week aside. Fifty weeks later, she had a thousand dollars waiting.",
+   "caption": "Friend 2 saved **$20** a week. 50 weeks later: **$1,000.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardL",
+     "type": "card",
+     "x": 560,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "cardR",
+     "type": "card",
+     "x": 1360,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "FRIEND 1",
+     "x": 560,
+     "y": 200,
+     "size": 30,
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "FRIEND 2",
+     "x": 1360,
+     "y": 200,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "wk",
+     "type": "pill",
+     "text": "$20 / WEEK",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "at": "w:$20"
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 1000,
+     "from": 0,
+     "prefix": "$",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "label": "EMERGENCY FUND",
+     "at": "w:50",
+     "count_dur": 1.3
+    }
+   ]
+  },
+  {
+   "line": "She pays the four hundred in cash. Done today. Six hundred still left.",
+   "caption": "Paid in cash. **Done today.** $600 still left.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.1
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.2
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 500,
+     "r": 460,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardL",
+     "type": "card",
+     "x": 560,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "cardR",
+     "type": "card",
+     "x": 1360,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 150,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "FRIEND 2",
+     "x": 1360,
+     "y": 200,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "cash",
+     "type": "pill",
+     "text": "PAID IN CASH \u2022 DONE",
+     "x": 1360,
+     "y": 470,
+     "size": 22,
+     "at": "w:cash."
+    },
+    {
+     "id": "nR2",
+     "type": "number",
+     "value": 600,
+     "from": 1000,
+     "prefix": "$",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "label": "STILL LEFT",
+     "color": [
+      61,
+      220,
+      132
+     ],
+     "at": "w:$600",
+     "count_dur": 0.9
+    }
+   ]
+  },
+  {
+   "line": "Same flat tire. For one, it's a bad day. For the other, it's almost two years of bills.",
+   "caption": "One bad day. Or **20 months** of bills.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "pL",
+     "type": "pill",
+     "text": "20 MONTHS OF PAYMENTS",
+     "x": 560,
+     "y": 500,
+     "size": 22,
+     "at": "w:20"
+    },
+    {
+     "id": "pR",
+     "type": "pill",
+     "text": "ONE BAD DAY",
+     "x": 1360,
+     "y": 500,
+     "size": 22,
+     "at": "w:bad"
+    },
+    {
+     "id": "tire",
+     "type": "pill",
+     "text": "SAME FLAT TIRE",
+     "x": 960,
+     "y": 280,
+     "size": 26,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "Start with twenty a week. Build the fund before the tire pops. Follow for more money moves.",
+   "caption": "Build the fund **before** the tire pops.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 760,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1160,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Start with **$20** a week.",
+     "x": 960,
+     "y": 280,
+     "size": 80,
+     "box": [
+      61,
+      220,
+      132
+     ],
+     "at": 0.2
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 450,
+     "size": 24,
+     "at": "w:pops."
+    }
+   ]
+  }
+ ]
+}
