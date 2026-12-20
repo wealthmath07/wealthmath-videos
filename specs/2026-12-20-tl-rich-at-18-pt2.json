@@ -1,0 +1,27 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 602,
+ "dur": 7.0,
+ "tag": "PART 2 / 3",
+ "title": "how i'd get rich starting at 18",
+ "items": [
+  "Live like you're still broke.",
+  "Buy a used car with cash.",
+  "No credit card debt. Ever.",
+  "Save 20% of every check.",
+  "Skip the $200 nights out.",
+  "Build 3 months of **savings.**"
+ ],
+ "cta": "part 3 drops tomorrow morning.\nfollow so you don't miss it.",
+ "caption": "How I'd get rich starting at 18, part 2 of 3 (keeping it). Part 3 tomorrow morning. Which one is hardest for you? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #moneytips",
+ "size": 46,
+ "left": 90,
+ "slot": "15:30",
+ "format_arm": "list",
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 6,
+ "filter": true,
+ "darken": 0.55
+}

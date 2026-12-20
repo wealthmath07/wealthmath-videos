@@ -1,0 +1,27 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 601,
+ "dur": 7.0,
+ "tag": "PART 1 / 3",
+ "title": "how i'd get rich starting at 18",
+ "items": [
+  "Get a job. Any job. Now.",
+  "Learn one skill people pay for.",
+  "Ask for a raise every year.",
+  "Start a side hustle by 19.",
+  "Read 1 money book a month.",
+  "Stack the first **$1,000.**"
+ ],
+ "cta": "part 2 drops today at 3:30.\nfollow so you don't miss it.",
+ "caption": "How I'd get rich starting at 18, part 1 of 3 (earning). Part 2 at 3:30. Which one are you doing already? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #moneytips",
+ "size": 46,
+ "left": 90,
+ "slot": "09:30",
+ "format_arm": "list",
+ "clip": "assets/bg/highrise-night-view.mp4",
+ "clip_start": 2,
+ "filter": true,
+ "darken": 0.55
+}
