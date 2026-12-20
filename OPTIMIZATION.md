@@ -310,3 +310,23 @@ without Alfonso.
   promises part 2 tomorrow, so it beats the tier list), switched 19:00 money maxxing to its MP4, and dropped the
   15:30 tier-list photo post (MP4 videos/2026-12-19-cr-first-paycheck-tier.mp4 is ready for any open slot).
   12/20 19:00 "Part 2: first $10K plan" must go out as its MP4 too until Buffer clears the photo issue.
+
+### 2026-12-20 (morning daily run)
+- Followers **22** / 1,000 (+0 since 12/19 morning; Windsor cache). 978 to go in 12 days to Jan 1 = ~82/day
+  (~23/day for Feb 1). No milestone (next 116).
+- For You check: every 12/17-12/19 post live, 95-100 % For You. Nothing held back.
+- 12/19 results (all 0 follows): rules pt 3 (list) 250 views / 3.5 s; notes carousel pt 1 (slideshow MP4) 161 / 3.0 s;
+  money maxxing (slideshow) 161 / 3.2 s; studio "flat tire" 254 / **6.9 s avg, 14 likes** (best like rate this week).
+  Updated 12/18 too: series pt 1 284 / 2 fol, pt 2 306 / 2 fol, studio "100K followers" 223 / 1 fol.
+  Pattern: follows come from series parts 1-2 (an open promise) and voiced studio; a series FINALE and one-off
+  carousels convert 0. Carousel slideshows (no photo swipe) underperform lists (161 vs 284 avg).
+- Made today: new 3-part list series "how i'd get rich starting at 18": pt 1 09:30 (earning), pt 2 15:30 (keeping),
+  pt 3 premade + already scheduled 12/21 09:30 (growing). Premades posted: 12:30 lines "starting line", 19:00 carousel
+  "Part 2: first $10K plan" (MP4). 22:00 voiced studio "asset or another hoodie" (Skylar, 39 s, vertical):
+  $70 x 2 / month = $140/mo = $1,680/yr; $140/mo x 120 months at 7 %/yr (monthly comp.) = $24,232 vs $16,800 put in.
+- Changed: series parts 1 and 2 now go out the SAME day (09:30 + 15:30, like 12/18's 2 + 2 follows), finale the next
+  morning, so every day has two "part X, next part today/tomorrow" posts.
+- No arm adoption (format arms still < 12 unblocked posts each). Speko $16.38 (~$0.05 for today's 8 lines +
+  transcripts) → runway effectively unlimited.
+- Expect: ≥ 3 follows today (2 series parts + studio). If studio keeps 6-7 s avg watch but 0 follows, test a
+  studio video that is itself "part 1 of 2".

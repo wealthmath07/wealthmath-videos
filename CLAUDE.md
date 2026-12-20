@@ -53,6 +53,9 @@ from this repo's public raw URL.
 > 12/20 19:00 "Part 2: the first $10K plan" carousel (premade, specs/2026-12-20-cr-first-10k-plan.json) → it promises
 > 12/21 "Part 3: what to do with $10K" (make it in the 12/21 run: emergency fund first, then e.g. Roth IRA / index
 > funds basics, "Rules & limits apply. Not financial advice.").
+> **12/20 run:** new list series "how i'd get rich starting at 18" pt 1 + 2 posted 12/20; pt 3 is ALREADY made and
+> scheduled in Buffer for 12/21 09:30 (log row 85, don't make it again). Still open for 12/21: the carousel "Part 3: what to
+> do with $10K" (promised by 12/20 19:00). Pattern to keep: parts 1+2 the same day (09:30/15:30), finale next morning.
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.
