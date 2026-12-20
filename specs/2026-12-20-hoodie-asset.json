@@ -1,0 +1,817 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Asset or another hoodie",
+ "topic": "Somebody your age just bought their first rental property. You just bought another hoodie.",
+ "headline": "Same paycheck. **One** of them owns something.",
+ "beat": "signature",
+ "seed": 535,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "$140 a month on clothes vs $140 a month in an index fund. 10 years later it's ~$24K vs a full closet. Closet or asset? \ud83d\udc47 (Assumes ~7%/yr avg, not guaranteed. Not financial advice.) #wealthmath #motivation #moneymindset #getrich #financetok #personalfinance",
+ "slot": "22:00",
+ "format_arm": "studio",
+ "scenes": [
+  {
+   "line": "Somebody your age just bought an asset. You just bought another hoodie.",
+   "caption": false,
+   "cold_open": true,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Asset or **another** hoodie?",
+     "x": 960,
+     "y": 180,
+     "size": 76,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "pL",
+     "type": "pill",
+     "text": "ANOTHER HOODIE",
+     "x": 560,
+     "y": 500,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "pR",
+     "type": "pill",
+     "text": "AN ASSET",
+     "x": 1360,
+     "y": 500,
+     "size": 24,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "Same age. Same paycheck. And the gap after ten years is the part nobody checks.",
+   "caption": "Same age. Same paycheck. The gap is the part **nobody** checks.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "pL",
+     "type": "pill",
+     "text": "YOU",
+     "x": 560,
+     "y": 500,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "pR",
+     "type": "pill",
+     "text": "THEM",
+     "x": 1360,
+     "y": 500,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "t2",
+     "type": "title",
+     "text": "SAME AGE \u2022 SAME PAYCHECK",
+     "x": 960,
+     "y": 240,
+     "size": 32,
+     "at": "w:paycheck."
+    },
+    {
+     "id": "q",
+     "type": "pill",
+     "text": "THE GAP AFTER 10 YEARS = ?",
+     "x": 960,
+     "y": 360,
+     "size": 24,
+     "at": "w:gap"
+    }
+   ]
+  },
+  {
+   "line": "You drop seventy dollars on clothes, twice a month.",
+   "caption": "You drop **$70** on clothes. Twice a **month.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardL",
+     "type": "card",
+     "x": 560,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOU",
+     "x": 560,
+     "y": 200,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 70,
+     "from": 0,
+     "prefix": "$",
+     "x": 560,
+     "y": 330,
+     "size": 96,
+     "label": "PER HAUL",
+     "at": "w:clothes,"
+    },
+    {
+     "id": "p3",
+     "type": "pill",
+     "text": "x2 EVERY MONTH",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "at": "w:twice"
+    }
+   ]
+  },
+  {
+   "line": "That's one hundred forty a month. One thousand six hundred eighty a year, hanging in your closet.",
+   "caption": "$140 a month. **$1,680** a year, hanging in your **closet.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardL",
+     "type": "card",
+     "x": 560,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOU",
+     "x": 560,
+     "y": 200,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 1680,
+     "from": 70,
+     "prefix": "$",
+     "x": 560,
+     "y": 330,
+     "size": 96,
+     "label": "PER YEAR",
+     "at": 0.3,
+     "count_dur": 1.6
+    },
+    {
+     "id": "p4",
+     "type": "pill",
+     "text": "IN YOUR CLOSET",
+     "x": 560,
+     "y": 480,
+     "size": 22,
+     "at": "w:closet."
+    }
+   ]
+  },
+  {
+   "line": "They put the same one forty a month into an index fund instead.",
+   "caption": "They put the same $140 a month into an **index fund.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardR",
+     "type": "card",
+     "x": 1360,
+     "y": 470,
+     "w": 620,
+     "h": 640,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "THEM",
+     "x": 1360,
+     "y": 200,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 140,
+     "from": 0,
+     "prefix": "$",
+     "x": 1360,
+     "y": 330,
+     "size": 96,
+     "label": "PER MONTH",
+     "at": 0.3
+    },
+    {
+     "id": "p5",
+     "type": "pill",
+     "text": "INDEX FUND",
+     "x": 1360,
+     "y": 480,
+     "size": 22,
+     "at": "w:index"
+    }
+   ]
+  },
+  {
+   "line": "Ten years later, at about seven percent a year, that's around twenty four thousand dollars.",
+   "caption": "10 years at ~7% a year: about **$24,000.**",
+   "lights": [
+    {
+     "type": "glow",
+     "x": 1100,
+     "y": 520,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "type": "cone",
+     "x": 1560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "curve",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 380,
+     "x1": 1500,
+     "y": 800,
+     "h": 420,
+     "w": 3,
+     "draw_dur": 3.0,
+     "at": 0.2
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1560,
+     "y": 820,
+     "h": 180,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 24232,
+     "from": 140,
+     "prefix": "$",
+     "x": 820,
+     "y": 260,
+     "size": 110,
+     "label": "AFTER 10 YEARS",
+     "at": 0.3,
+     "count_dur": 3.0,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "note",
+     "type": "title",
+     "text": "ASSUMES ~7%/YR AVG. NOT GUARANTEED.",
+     "x": 820,
+     "y": 420,
+     "size": 22,
+     "at": "w:7%"
+    }
+   ]
+  },
+  {
+   "line": "They put in sixteen thousand eight hundred. Your closet put in the same, and it doesn't pay you back.",
+   "caption": "Both spent **$16,800.** Only one pays you **back.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "p7l",
+     "type": "pill",
+     "text": "CLOSET: $0 BACK",
+     "x": 560,
+     "y": 500,
+     "size": 24,
+     "at": "w:only"
+    },
+    {
+     "id": "p7r",
+     "type": "pill",
+     "text": "FUND: ~$24,232",
+     "x": 1360,
+     "y": 500,
+     "size": 24,
+     "at": 0.2
+    },
+    {
+     "id": "t7",
+     "type": "title",
+     "text": "SAME $16,800 IN",
+     "x": 960,
+     "y": 240,
+     "size": 34,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "line": "Buy the hoodie sometimes. Just buy the asset first. Follow for more money moves.",
+   "caption": "Buy the hoodie sometimes. Buy the asset **first.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 760,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1160,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Asset **first.**",
+     "x": 960,
+     "y": 280,
+     "size": 84,
+     "box": [
+      61,
+      220,
+      132
+     ],
+     "at": "w:asset"
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 450,
+     "size": 24,
+     "at": 3.4
+    }
+   ]
+  }
+ ]
+}
