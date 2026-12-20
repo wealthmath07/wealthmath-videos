@@ -330,3 +330,8 @@ without Alfonso.
   transcripts) → runway effectively unlimited.
 - Expect: ≥ 3 follows today (2 series parts + studio). If studio keeps 6-7 s avg watch but 0 follows, test a
   studio video that is itself "part 1 of 2".
+- 12/20 pm surge check: **no breakout, no surge made.** Followers 22 (+0 since morning), no milestone (next 116).
+  Live median (last 7 d, ≥ 10 views) ≈ 170; best = 306 (rules pt 2) → no ≥ 5x video, none with ≥ 10 follows.
+  Today so far: 09:30 rich-at-18 pt 1 = 153 views / 2.6 s, 12:30 lines "starting line" = 138 / 3.2 s, both ~99-100 %
+  For You, 0 follows yet. Buffer: 15:30 pt 2, 19:00 $10K plan (MP4), 22:00 studio hoodie, 12/21 09:30 pt 3 all
+  "scheduled", no error.
