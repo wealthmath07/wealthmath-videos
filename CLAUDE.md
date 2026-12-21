@@ -56,6 +56,13 @@ from this repo's public raw URL.
 > **12/20 run:** new list series "how i'd get rich starting at 18" pt 1 + 2 posted 12/20; pt 3 is ALREADY made and
 > scheduled in Buffer for 12/21 09:30 (log row 85, don't make it again). Still open for 12/21: the carousel "Part 3: what to
 > do with $10K" (promised by 12/20 19:00). Pattern to keep: parts 1+2 the same day (09:30/15:30), finale next morning.
+> **12/21 run:** carousel "Part 3: what to do with $10K" posted 15:30 (kept the promise); its last slide promises
+> **"Part 4: $10K to $100K" on 12/22** (make it in the 12/22 run as a notes carousel slideshow MP4; compute every number in
+> Python, ~7 %/yr assumption + "Not guaranteed. Not financial advice."). New list series "habits keeping you broke at 20":
+> pt 1 12:30 + pt 2 19:00 on 12/21, pt 3 (the fixes) ALREADY made + scheduled 12/22 09:30 (log row 90, don't remake).
+> **From 12/22: 2 voiced studio explainers per day** (e.g. 12:30 + 22:00; Skylar, 35-50 s). Why: all-time follows/post =
+> old voiced explainers 0.8 (n=20) > series lists 0.6 (n=8) > lines/race/carousel 0.0; followers flat at 22 for 3 days.
+> Day = series pt 1 (09:30) + pt 2 (19:00), 2 studio, 1 carousel/finale slot. ~$0.05 of Speko per studio video.
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.

@@ -335,3 +335,21 @@ without Alfonso.
   Today so far: 09:30 rich-at-18 pt 1 = 153 views / 2.6 s, 12:30 lines "starting line" = 138 / 3.2 s, both ~99-100 %
   For You, 0 follows yet. Buffer: 15:30 pt 2, 19:00 $10K plan (MP4), 22:00 studio hoodie, 12/21 09:30 pt 3 all
   "scheduled", no error.
+
+### 2026-12-21 (morning daily run, Monday)
+- Followers **22** / 1,000 (+0 since 12/19 per Windsor total; per-video data shows +1 on 12/20 from rich-at-18 pt 1).
+  978 to go in 11 days to Jan 1 = ~89/day (~24/day for Feb 1). Jan 1 is out of reach at ~1 follow/day. No milestone (next 116).
+- For You check: every 12/18-12/21 post live, 95-99 % For You. Nothing held back.
+- 12/20 results (Windsor): rich-at-18 pt 1 186 views / 2.9 s / **1 follow**; lines "starting line" 202 / 0; pt 2 129 / 0;
+  $10K plan carousel 148 / 0; studio "hoodie" 55 / 5.2 s (7 h old). 12/19 studio "flat tire" ended at 285 / 6.8 s / 0.
+  Metrics rows 68-84 updated from Windsor.
+- Report (>= 48 h, unblocked): follows/post = old voiced explainers 0.8 (n=20), list 0.6 (n=8), new studio 0.3 (n=3),
+  lines / race / carousel 0.0. Views: list 253, studio 188, carousel 166, lines 163, race 122. No arm at n >= 12 yet.
+- Made today: 12:30 series pt 1 "habits keeping you broke at 20" (spending), 15:30 carousel "Part 3: what to do with $10K"
+  (slideshow MP4; promises Part 4 "$10K to $100K" on 12/22), 19:00 series pt 2 (time + mindset), 22:00 voiced studio
+  "your boss makes more off your hour" (Skylar, 42.5 s, vertical; illustrative $20/hr wage vs $60/hr billed = $40 gap).
+  Pt 3 (the fixes) premade + scheduled 12/22 09:30. 09:30 today = rich-at-18 pt 3 (queued yesterday).
+- Changed: from 12/22, 2 voiced studio explainers/day instead of 1 (best follow rate all-time, ~$0.05 each); lines/race
+  paused (0 follows in 13 posts). Series pt 2 at 19:00 (12/18's 2+2 follows came at 09:30/19:00).
+- Speko $16.33 (today ~$0.05) -> runway effectively unlimited. Buffer API credits balance 0 (rate limit fine).
+- Expect: >= 2 follows today. If 2 studio/day doesn't lift follows by 12/24, test a voiced studio series ("part 1 of 2").
