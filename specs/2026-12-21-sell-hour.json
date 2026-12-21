@@ -1,0 +1,919 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "title": "Your boss makes more off your hour",
+ "topic": "why your boss makes more off your hour than you do (and why the one who sells wins) | hook: Your boss makes more off your hour than you do.",
+ "headline": "You get **$20.** The client pays $60.",
+ "beat": "signature",
+ "seed": 556,
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "caption": "Your boss isn't stealing your hour. They found the client and took the risk. Skill or selling: which are you learning first? 👇 #wealthmath #financetok #personalfinance #motivation #moneymindset #sidehustle",
+ "slot": "22:00",
+ "format_arm": "studio",
+ "scenes": [
+  {
+   "line": "Your boss makes more off your hour than you do. And it's not because they work harder.",
+   "caption": false,
+   "cold_open": true,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 520,
+     "r": 420,
+     "i": 0.25,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Who keeps **your** hour?",
+     "x": 960,
+     "y": 180,
+     "size": 78,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "pL",
+     "type": "pill",
+     "text": "YOUR HOUR",
+     "x": 560,
+     "y": 500,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1360,
+     "y": 560,
+     "r": 130,
+     "speed": 1.0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "Say you get paid twenty dollars an hour.",
+   "caption": "Say you get paid **$20** an hour.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardL",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOU",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 20,
+     "from": 0,
+     "prefix": "$",
+     "x": 560,
+     "y": 420,
+     "size": 96,
+     "label": "YOU GET / HOUR",
+     "at": "w:$20"
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1360,
+     "y": 560,
+     "r": 110,
+     "speed": 1.0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "The company bills the client sixty dollars for that same hour.",
+   "caption": "The company bills the client **$60** for that same hour.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cardL",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOU",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nL",
+     "type": "number",
+     "value": 20,
+     "from": 20,
+     "prefix": "$",
+     "x": 560,
+     "y": 420,
+     "size": 96,
+     "label": "YOU GET / HOUR",
+     "at": 0
+    },
+    {
+     "id": "cardR",
+     "type": "card",
+     "x": 1360,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tR",
+     "type": "title",
+     "text": "THE CLIENT",
+     "x": 1360,
+     "y": 310,
+     "size": 30,
+     "at": "w:client"
+    },
+    {
+     "id": "nR",
+     "type": "number",
+     "value": 60,
+     "from": 0,
+     "prefix": "$",
+     "x": 1360,
+     "y": 420,
+     "size": 96,
+     "label": "CLIENT PAYS / HOUR",
+     "at": "w:$60"
+    }
+   ]
+  },
+  {
+   "line": "That forty dollar gap pays for taxes, rent, tools, and slow weeks. What's left is profit.",
+   "caption": "That **$40** gap pays for taxes, rent, tools, slow weeks. What's left is **profit.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 560,
+     "r": 420,
+     "i": 0.2,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figL",
+     "type": "figure",
+     "kind": "bust",
+     "x": 420,
+     "y": 820,
+     "h": 160,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 1500,
+     "y": 820,
+     "h": 160,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "gap",
+     "type": "number",
+     "value": 40,
+     "from": 0,
+     "prefix": "$",
+     "x": 960,
+     "y": 230,
+     "size": 96,
+     "label": "THE GAP",
+     "at": "w:$40"
+    },
+    {
+     "id": "g1",
+     "type": "pill",
+     "text": "TAXES",
+     "x": 960,
+     "y": 370,
+     "size": 30,
+     "at": "w:taxes,"
+    },
+    {
+     "id": "g2",
+     "type": "pill",
+     "text": "RENT",
+     "x": 960,
+     "y": 450,
+     "size": 30,
+     "at": "w:rent,"
+    },
+    {
+     "id": "g3",
+     "type": "pill",
+     "text": "TOOLS",
+     "x": 960,
+     "y": 530,
+     "size": 30,
+     "at": "w:tools,"
+    },
+    {
+     "id": "g4",
+     "type": "pill",
+     "text": "SLOW WEEKS",
+     "x": 960,
+     "y": 610,
+     "size": 30,
+     "at": "w:slow"
+    },
+    {
+     "id": "g5",
+     "type": "pill",
+     "text": "PROFIT",
+     "x": 960,
+     "y": 690,
+     "size": 30,
+     "invert": true,
+     "at": "w:left"
+    }
+   ]
+  },
+  {
+   "line": "That's not a scam. It's the reward for taking the risk and finding the client.",
+   "caption": "That's not a scam. It's the reward for taking the **risk** and finding the **client.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "ns",
+     "type": "title",
+     "text": "NOT A SCAM",
+     "x": 960,
+     "y": 220,
+     "size": 34,
+     "at": "w:scam."
+    },
+    {
+     "id": "r1",
+     "type": "pill",
+     "text": "TAKES THE RISK",
+     "x": 700,
+     "y": 480,
+     "size": 24,
+     "at": "w:risk"
+    },
+    {
+     "id": "r2",
+     "type": "pill",
+     "text": "FINDS THE CLIENT",
+     "x": 1220,
+     "y": 480,
+     "size": 24,
+     "at": "w:finding"
+    }
+   ]
+  },
+  {
+   "line": "And that's the part school never teaches. The money follows whoever can sell.",
+   "caption": "The part school never teaches: money follows whoever can **sell.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 420,
+     "r": 520,
+     "i": 0.3,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "figR",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 90,
+     "at": 0
+    },
+    {
+     "id": "sch",
+     "type": "title",
+     "text": "WHAT SCHOOL SKIPS",
+     "x": 960,
+     "y": 170,
+     "size": 30,
+     "at": "w:school"
+    },
+    {
+     "id": "hero2",
+     "type": "hero",
+     "text": "Money follows **whoever sells.**",
+     "x": 960,
+     "y": 360,
+     "size": 76,
+     "at": "w:money"
+    }
+   ]
+  },
+  {
+   "line": "The smartest kid in class can still get out-earned by the kid who learned to sell.",
+   "caption": "The smartest kid in class can get out-earned by the kid who learned to **sell.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 700,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "cone",
+     "x": 1220,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cls",
+     "type": "card",
+     "x": 960,
+     "y": 560,
+     "w": 1400,
+     "h": 560,
+     "active": false,
+     "dashed": true,
+     "at": 0
+    },
+    {
+     "id": "ct",
+     "type": "title",
+     "text": "YOUR CLASS",
+     "x": 960,
+     "y": 240,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 440,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 700,
+     "y": 820,
+     "h": 170,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1220,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:sell.",
+       "dur": 0.6,
+       "state": "blue",
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1480,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "gpa",
+     "type": "pill",
+     "text": "4.0 GPA",
+     "x": 700,
+     "y": 560,
+     "size": 24,
+     "at": "w:smartest"
+    },
+    {
+     "id": "sel",
+     "type": "pill",
+     "text": "LEARNED TO SELL",
+     "x": 1220,
+     "y": 560,
+     "size": 24,
+     "at": "w:sell."
+    }
+   ]
+  },
+  {
+   "line": "You don't need a company to do it. One skill, one client, your own price.",
+   "caption": "You don't need a company. One skill. One client. Your own **price.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 520,
+     "r": 460,
+     "i": 0.25,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 90,
+     "at": 0
+    },
+    {
+     "id": "k1",
+     "type": "pill",
+     "text": "ONE SKILL",
+     "x": 560,
+     "y": 380,
+     "size": 24,
+     "at": "w:skill."
+    },
+    {
+     "id": "k2",
+     "type": "pill",
+     "text": "ONE CLIENT",
+     "x": 960,
+     "y": 300,
+     "size": 24,
+     "at": "w:client."
+    },
+    {
+     "id": "k3",
+     "type": "pill",
+     "text": "YOUR PRICE",
+     "x": 1360,
+     "y": 380,
+     "size": 24,
+     "invert": true,
+     "at": "w:price."
+    }
+   ]
+  },
+  {
+   "line": "Learn the skill. Then learn to sell it. Follow for more money moves.",
+   "caption": "Learn the skill. Then learn to **sell** it.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Learn to **sell** it.",
+     "x": 960,
+     "y": 280,
+     "size": 84,
+     "box": [
+      61,
+      220,
+      132
+     ],
+     "at": "w:sell"
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 450,
+     "size": 24,
+     "at": 3.0
+    }
+   ]
+  }
+ ]
+}
