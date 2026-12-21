@@ -353,3 +353,7 @@ without Alfonso.
   paused (0 follows in 13 posts). Series pt 2 at 19:00 (12/18's 2+2 follows came at 09:30/19:00).
 - Speko $16.33 (today ~$0.05) -> runway effectively unlimited. Buffer API credits balance 0 (rate limit fine).
 - Expect: >= 2 follows today. If 2 studio/day doesn't lift follows by 12/24, test a voiced studio series ("part 1 of 2").
+- 12/21 pm surge check: **no breakout, no surge made.** Followers 22 (+0), no milestone (next 116). Last-7-day median
+  ≈ 180 views; best 306 (rules pt 2, 2 follows) → nothing ≥ 5x or ≥ 10 follows. Today so far: rich-at-18 pt 3 (09:30)
+  122 views / 2.6 s, broke-habits pt 1 (12:30) 122 / 3.1 s (1 h old), both 100 % For You, 0 follows. Buffer: 15:30
+  $10K carousel, 19:00 pt 2, 22:00 studio "sell your hour", 12/22 09:30 pt 3 all "scheduled", no error.
