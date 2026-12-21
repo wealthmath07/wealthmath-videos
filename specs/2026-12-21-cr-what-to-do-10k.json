@@ -1,0 +1,64 @@
+{
+ "style": "carousel",
+ "format_arm": "carousel",
+ "beat": "slowed_dark",
+ "seed": 514,
+ "sec": 2.8,
+ "slot": "15:30",
+ "slides": [
+  {
+   "kind": "notes",
+   "title": "part 3: what to do with $10K",
+   "lines": [
+    "- you built $10K. don't blow it in a weekend.",
+    "- here's the order i'd use it in.",
+    "- step 1 is the boring one. do it anyway.",
+    "",
+    "(keep swiping)"
+   ],
+   "date": "December 21, 2026 at 7:41 AM"
+  },
+  {
+   "kind": "notes",
+   "title": "the order:",
+   "lines": [
+    "1. 3-6 months of bills in high-yield savings",
+    "2. job has a 401(k) match? take all of it",
+    "3. open a Roth IRA (needs earned income)",
+    "4. buy broad, low-fee index funds",
+    "5. automate it monthly. don't touch it."
+   ],
+   "date": "December 21, 2026 at 7:41 AM"
+  },
+  {
+   "kind": "dos",
+   "title": "$10K: do vs don't",
+   "donts": [
+    "down payment on a car note",
+    "one hyped coin",
+    "lending it for a friend's 'idea'"
+   ],
+   "dos": [
+    "emergency fund first",
+    "free 401(k) match",
+    "index funds, every month"
+   ]
+  },
+  {
+   "kind": "sticky",
+   "text": "$10K isn't the goal. **the system is.**",
+   "tilt": -3
+  },
+  {
+   "kind": "minimal",
+   "text": "Rules & limits apply.",
+   "sub": "Not financial advice. Investing has risk; returns aren't guaranteed."
+  },
+  {
+   "kind": "follow",
+   "text": "Part 4: $10K to **$100K.**",
+   "sub": "drops tomorrow"
+  }
+ ],
+ "caption": "Part 3 of the broke-at-19 notes: what to do with your first $10K. Which step are you on? Comment the number 👇 Rules & limits apply. Not financial advice. #wealthmath #motivation #moneymindset #getrich #2027goals #notesapp"
+}

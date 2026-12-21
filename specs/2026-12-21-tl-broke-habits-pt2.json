@@ -1,0 +1,27 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 612,
+ "dur": 7.0,
+ "tag": "PART 2 / 3",
+ "title": "habits keeping you broke at 20",
+ "items": [
+  "Scrolling 4 hours a day.",
+  "Waiting to feel motivated.",
+  "Learning nothing new.",
+  "Copying your friends' spending.",
+  "Quitting after one month.",
+  "Never asking for **more.**"
+ ],
+ "cta": "part 3 (the fixes) drops tomorrow.\nfollow so you don't miss it.",
+ "caption": "Habits keeping you broke at 20, part 2 of 3 (time + mindset). Part 3 tomorrow morning = the fixes. Which one is you? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #brokehabits",
+ "size": 46,
+ "left": 90,
+ "slot": "19:00",
+ "format_arm": "list",
+ "clip": "assets/bg/city-sunset-window.mp4",
+ "clip_start": 10.5,
+ "filter": true,
+ "darken": 0.55
+}

@@ -1,0 +1,28 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 613,
+ "dur": 7.0,
+ "tag": "PART 3 / 3",
+ "title": "habits keeping you broke at 20",
+ "items": [
+  "Pay yourself first. Every check.",
+  "Cancel what you don't use.",
+  "Cook 5 days, eat out 2.",
+  "One skill, 1 hour a day.",
+  "Ask for a raise every year.",
+  "Invest **every month.**"
+ ],
+ "cta": "that's the fix. save this.\nfollow for daily money motivation.",
+ "caption": "Habits keeping you broke at 20, part 3 of 3: the fixes. Save this. Which fix are you starting this week? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #brokehabits",
+ "size": 46,
+ "left": 90,
+ "slot": "09:30",
+ "format_arm": "list",
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 4,
+ "filter": true,
+ "darken": 0.55,
+ "premade": true
+}

@@ -1,0 +1,27 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 611,
+ "dur": 7.0,
+ "tag": "PART 1 / 3",
+ "title": "habits keeping you broke at 20",
+ "items": [
+  "Buying clothes to look rich.",
+  "Eating out 5 days a week.",
+  "Financing your phone.",
+  "Paying for apps you forgot.",
+  "Spending the raise first.",
+  "Saving last, not **first.**"
+ ],
+ "cta": "part 2 drops tonight at 7.\nfollow so you don't miss it.",
+ "caption": "Habits keeping you broke at 20, part 1 of 3 (spending). Part 2 tonight at 7. How many are you guilty of? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #brokehabits",
+ "size": 46,
+ "left": 90,
+ "slot": "12:30",
+ "format_arm": "list",
+ "clip": "assets/bg/highrise-night-view.mp4",
+ "clip_start": 4,
+ "filter": true,
+ "darken": 0.55
+}
