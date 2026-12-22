@@ -357,3 +357,22 @@ without Alfonso.
   ≈ 180 views; best 306 (rules pt 2, 2 follows) → nothing ≥ 5x or ≥ 10 follows. Today so far: rich-at-18 pt 3 (09:30)
   122 views / 2.6 s, broke-habits pt 1 (12:30) 122 / 3.1 s (1 h old), both 100 % For You, 0 follows. Buffer: 15:30
   $10K carousel, 19:00 pt 2, 22:00 studio "sell your hour", 12/22 09:30 pt 3 all "scheduled", no error.
+
+### 2026-12-22 (morning daily run)
+- Followers **24** / 1,000 (+2 since 12/21; Windsor per-video: +3 from the 12/21 22:00 studio "your boss makes more off
+  your hour"). 976 to go: ~98/day for Jan 1 (out of reach), ~25/day for Feb 1. No milestone (next 116).
+- For You check: every 12/19-12/22 post 98-100 % For You. Nothing held back.
+- **Signal:** studio "sell your hour" = 141 views, **7.8 s avg watch, 3 follows** in 7 h (best follow rate since 12/9).
+  Same day: text lists 219 / 149 / 26 views, carousel 104, all 0 follows. Report (>= 48 h): studio 1.0 follows/post (n=4),
+  list 0.5 (n=11), lines / carousel / race 0.0. Studio still n < 12, so no lock, but it's the clear leader on follows.
+- Made today: 12:30 studio "one skill, $1,000 a month" (follow-up on the selling theme, 38 s; illustrative $100 x 10 jobs,
+  labeled "example math, not a promise"), 15:30 carousel Part 4 "$10K to $100K" (promise kept; computed months to $100K at
+  ~7 %/yr: +$0 33 y, +$200 16 y, +$500 9.5 y, +$1,000 6 y; last slide promises **Part 5 "the $100K habits" on 12/23**),
+  19:00 new list series "my 2027 money rules" pt 1 (saving), 22:00 studio "the raise that disappears" (lifestyle creep,
+  42.5 s; $600/mo x 10 y at 7 % = $103,851). Premade + scheduled 12/23 09:30 pt 2 (earning). 09:30 today = broke-habits pt 3.
+- Changed: studio scripts now lean on the business/selling + "what to do with a raise" angle (the only topics with
+  follows since 12/18). Fixed a voice-accuracy risk: transcription heard "16 years" for "ten years", so the line was
+  re-voiced as "a decade" (always read the transcript text back against the line before rendering).
+- Speko $16.23 (last 3.5 days $0.26, ~$0.10 today) -> runway months. No money needed.
+- Expect: >= 3 follows today, mostly from the 2 studio videos. If the 12:30 and 22:00 studio both get >= 2 follows, go to
+  3 studio/day from 12/24 (replace the carousel slot after Part 5).

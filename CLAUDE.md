@@ -63,6 +63,14 @@ from this repo's public raw URL.
 > **From 12/22: 2 voiced studio explainers per day** (e.g. 12:30 + 22:00; Skylar, 35-50 s). Why: all-time follows/post =
 > old voiced explainers 0.8 (n=20) > series lists 0.6 (n=8) > lines/race/carousel 0.0; followers flat at 22 for 3 days.
 > Day = series pt 1 (09:30) + pt 2 (19:00), 2 studio, 1 carousel/finale slot. ~$0.05 of Speko per studio video.
+> **12/22 run:** studio "sell your hour" (12/21 22:00) = 3 follows on 141 views, 7.8 s avg watch: studio leads follows/post
+> (1.0, n=4). 12/22 posted Part 4 "$10K to $100K" (15:30); its last slide promises **Part 5 "the $100K habits" on 12/23**
+> (make it in the 12/23 run, notes carousel slideshow MP4, honest habits: automate, raise savings rate with each raise,
+> low-fee index funds, no lifestyle creep; "Not financial advice."). New list series "my 2027 money rules": pt 1 (saving)
+> 12/22 19:00, **pt 2 (earning) ALREADY made + scheduled 12/23 09:30 (log row 95, don't remake)**, pt 3 (investing) must be
+> made for 12/23 19:00 (pt 2 promises "tonight at 7"). 12/23 = pt 2 09:30, studio 12:30, Part 5 carousel 15:30, pt 3 19:00,
+> studio 22:00. Studio topics that converted: selling a skill / boss's margin; keep that angle. Read each transcript
+> back against the line (a "ten years" line was heard as "16 years": re-voice with unambiguous words).
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.
