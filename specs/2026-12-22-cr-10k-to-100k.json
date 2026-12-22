@@ -1,0 +1,64 @@
+{
+ "style": "carousel",
+ "format_arm": "carousel",
+ "beat": "slowed_dark",
+ "seed": 620,
+ "sec": 2.8,
+ "slot": "15:30",
+ "slides": [
+  {
+   "kind": "notes",
+   "title": "part 4: $10K to $100K",
+   "lines": [
+    "- the first $10K is the hardest one.",
+    "- after that, your money starts helping.",
+    "- here's how long the next $90K takes.",
+    "",
+    "(keep swiping)"
+   ],
+   "date": "December 22, 2026 at 7:12 AM"
+  },
+  {
+   "kind": "notes",
+   "title": "$10K invested + monthly adds:",
+   "lines": [
+    "- add $0/month = ~33 years",
+    "- add $200/month = ~16 years",
+    "- add $500/month = ~9.5 years",
+    "- add $1,000/month = ~6 years",
+    "(assumes ~7%/yr avg. not guaranteed.)"
+   ],
+   "date": "December 22, 2026 at 7:12 AM"
+  },
+  {
+   "kind": "sticky",
+   "text": "your monthly number beats your **starting number.**",
+   "tilt": -3
+  },
+  {
+   "kind": "dos",
+   "title": "raise your monthly number",
+   "donts": [
+    "spending every raise",
+    "a new car note",
+    "subscriptions you forgot"
+   ],
+   "dos": [
+    "raise goes straight to investing",
+    "one skill that pays more",
+    "auto-invest on payday"
+   ]
+  },
+  {
+   "kind": "minimal",
+   "text": "Not guaranteed.",
+   "sub": "Assumes ~7%/yr avg. Not financial advice."
+  },
+  {
+   "kind": "follow",
+   "text": "Part 5: the **$100K** habits.",
+   "sub": "drops tomorrow"
+  }
+ ],
+ "caption": "Part 4 of the broke-at-19 notes: $10K to $100K. The monthly number matters more than the start. Which row are you? Comment 0, 200, 500 or 1000 👇 Not guaranteed. Not financial advice. #wealthmath #motivation #moneymindset #getrich #2027goals #investing"
+}
