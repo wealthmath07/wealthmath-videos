@@ -1,0 +1,28 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 623,
+ "dur": 7.0,
+ "tag": "PART 2 / 3",
+ "title": "my 2027 money rules (earning)",
+ "items": [
+  "Learn 1 skill people pay for.",
+  "Land your first client by March.",
+  "Ask for a raise. Bring proof.",
+  "Charge for results, not hours.",
+  "Side income goes to investing.",
+  "Every yes, raise your **price.**"
+ ],
+ "cta": "part 3 (investing) drops tonight at 7.\nfollow so you don't miss it.",
+ "caption": "My 2027 money rules, part 2 of 3: earning. Part 3 (investing) tonight at 7. Which one are you doing first? Comment the number \ud83d\udc47 #wealthmath #motivation #moneymindset #getrich #2027goals #sidehustle",
+ "size": 46,
+ "left": 90,
+ "slot": "09:30",
+ "format_arm": "list",
+ "clip": "assets/bg/highrise-night-view.mp4",
+ "clip_start": 9,
+ "filter": true,
+ "darken": 0.55,
+ "premade": true
+}
