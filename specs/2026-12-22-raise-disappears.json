@@ -1,0 +1,1155 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "beat": "signature",
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "format_arm": "studio",
+ "title": "The raise that disappears",
+ "topic": "the raise that disappears (lifestyle creep math) | hook: Getting a raise won't make you richer if your lifestyle gets promoted too.",
+ "headline": "You got the raise. Where did it **go?**",
+ "seed": 598,
+ "slot": "22:00",
+ "caption": "A raise only makes you richer if your lifestyle doesn't get promoted too. Be honest: where did your last raise go? \ud83d\udc47 Assumes ~7%/yr, not guaranteed. Not financial advice. #wealthmath #financetok #personalfinance #lifestylecreep #moneymindset #motivation",
+ "scenes": [
+  {
+   "line": "Getting a raise won't make you richer if your lifestyle gets promoted too.",
+   "caption": false,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Your raise **disappears.**",
+     "x": 960,
+     "y": 180,
+     "size": 80,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "pr",
+     "type": "pill",
+     "text": "+ RAISE",
+     "x": 960,
+     "y": 540,
+     "size": 30,
+     "at": 0,
+     "invert": true
+    },
+    {
+     "id": "lp",
+     "type": "pill",
+     "text": "LIFESTYLE PROMOTED",
+     "x": 960,
+     "y": 450,
+     "size": 30,
+     "at": 2.6
+    }
+   ],
+   "cold_open": true
+  },
+  {
+   "line": "Say you go from forty thousand to fifty thousand a year.",
+   "caption": "Say you go from **$40,000** to **$50,000** a year.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 560,
+     "y": 520,
+     "w": 600,
+     "h": 560,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOUR SALARY",
+     "x": 560,
+     "y": 300,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "sal",
+     "type": "number",
+     "value": 50000,
+     "from": 40000,
+     "prefix": "$",
+     "x": 560,
+     "y": 410,
+     "size": 90,
+     "label": "PER YEAR",
+     "at": "w:$40000",
+     "count_at": 1.0,
+     "count_dur": 1.0
+    }
+   ]
+  },
+  {
+   "line": "After taxes, that's roughly six hundred more a month.",
+   "caption": "After taxes: roughly **$600** more a month.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "glow",
+     "x": 1340,
+     "y": 320,
+     "r": 380,
+     "i": 0.25,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 560,
+     "y": 520,
+     "w": 600,
+     "h": 560,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOUR SALARY",
+     "x": 560,
+     "y": 300,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "sal",
+     "type": "number",
+     "value": 50000,
+     "from": 50000,
+     "prefix": "$",
+     "x": 560,
+     "y": 410,
+     "size": 90,
+     "label": "PER YEAR",
+     "at": 0,
+     "count_dur": 0.01
+    },
+    {
+     "id": "left",
+     "type": "number",
+     "value": 600,
+     "from": 0,
+     "prefix": "$",
+     "x": 1340,
+     "y": 300,
+     "size": 110,
+     "label": "EXTRA PER MONTH (ROUGH)",
+     "at": "w:$600",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Then a nicer apartment. Two hundred fifty, gone.",
+   "caption": "Nicer apartment. **$250** gone.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 1340,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 560,
+     "y": 520,
+     "w": 600,
+     "h": 560,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOUR SALARY",
+     "x": 560,
+     "y": 300,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "sal",
+     "type": "number",
+     "value": 50000,
+     "from": 50000,
+     "prefix": "$",
+     "x": 560,
+     "y": 410,
+     "size": 90,
+     "label": "PER YEAR",
+     "at": 0,
+     "count_dur": 0.01
+    },
+    {
+     "id": "left",
+     "type": "number",
+     "value": 350,
+     "from": 600,
+     "prefix": "$",
+     "x": 1340,
+     "y": 300,
+     "size": 110,
+     "label": "EXTRA PER MONTH (ROUGH)",
+     "at": 0,
+     "color": [
+      61,
+      220,
+      132
+     ],
+     "count_at": 2.2
+    },
+    {
+     "id": "apt",
+     "type": "house",
+     "x": 1150,
+     "y": 800,
+     "w": 200,
+     "lit": 1.0,
+     "at": "w:apartment."
+    },
+    {
+     "id": "x1",
+     "type": "pill",
+     "text": "APARTMENT -$250",
+     "x": 1460,
+     "y": 520,
+     "size": 24,
+     "at": "w:apartment."
+    }
+   ]
+  },
+  {
+   "line": "A car upgrade. Two hundred more.",
+   "caption": "Car upgrade. **$200** more.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    },
+    {
+     "type": "cone",
+     "x": 1340,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 560,
+     "y": 520,
+     "w": 600,
+     "h": 560,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOUR SALARY",
+     "x": 560,
+     "y": 300,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "sal",
+     "type": "number",
+     "value": 50000,
+     "from": 50000,
+     "prefix": "$",
+     "x": 560,
+     "y": 410,
+     "size": 90,
+     "label": "PER YEAR",
+     "at": 0,
+     "count_dur": 0.01
+    },
+    {
+     "id": "left",
+     "type": "number",
+     "value": 150,
+     "from": 350,
+     "prefix": "$",
+     "x": 1340,
+     "y": 300,
+     "size": 110,
+     "label": "EXTRA PER MONTH (ROUGH)",
+     "at": 0,
+     "color": [
+      61,
+      220,
+      132
+     ],
+     "count_at": 1.3
+    },
+    {
+     "id": "apt",
+     "type": "house",
+     "x": 1120,
+     "y": 800,
+     "w": 170,
+     "lit": 0.6,
+     "at": 0
+    },
+    {
+     "id": "x1",
+     "type": "pill",
+     "text": "APARTMENT -$250",
+     "x": 1460,
+     "y": 450,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "x2",
+     "type": "pill",
+     "text": "CAR -$200",
+     "x": 1460,
+     "y": 530,
+     "size": 24,
+     "at": "w:car"
+    }
+   ]
+  },
+  {
+   "line": "Eating out more. There goes the last hundred and fifty.",
+   "caption": "Eating out more. There goes the last **$150.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "cone",
+     "x": 1340,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 560,
+     "y": 520,
+     "w": 600,
+     "h": 560,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tL",
+     "type": "title",
+     "text": "YOUR SALARY",
+     "x": 560,
+     "y": 300,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "sal",
+     "type": "number",
+     "value": 50000,
+     "from": 50000,
+     "prefix": "$",
+     "x": 560,
+     "y": 410,
+     "size": 90,
+     "label": "PER YEAR",
+     "at": 0,
+     "count_dur": 0.01
+    },
+    {
+     "id": "left",
+     "type": "number",
+     "value": 0,
+     "from": 150,
+     "prefix": "$",
+     "x": 1340,
+     "y": 300,
+     "size": 110,
+     "label": "EXTRA PER MONTH (ROUGH)",
+     "at": 0,
+     "count_at": 2.0
+    },
+    {
+     "id": "apt",
+     "type": "house",
+     "x": 1120,
+     "y": 800,
+     "w": 170,
+     "lit": 0.6,
+     "at": 0
+    },
+    {
+     "id": "x1",
+     "type": "pill",
+     "text": "APARTMENT -$250",
+     "x": 1460,
+     "y": 450,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "x2",
+     "type": "pill",
+     "text": "CAR -$200",
+     "x": 1460,
+     "y": 530,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "x3",
+     "type": "pill",
+     "text": "EATING OUT -$150",
+     "x": 1460,
+     "y": 610,
+     "size": 24,
+     "at": "w:eating"
+    }
+   ]
+  },
+  {
+   "line": "Raise gone. Same stress. Bigger bills.",
+   "caption": "Raise gone. Same stress. Bigger **bills.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.7
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "g1",
+     "type": "title",
+     "text": "RAISE: GONE",
+     "x": 960,
+     "y": 300,
+     "size": 34,
+     "at": "w:raise"
+    },
+    {
+     "id": "b1",
+     "type": "pill",
+     "text": "SAME STRESS",
+     "x": 760,
+     "y": 500,
+     "size": 24,
+     "at": "w:stress."
+    },
+    {
+     "id": "b2",
+     "type": "pill",
+     "text": "BIGGER BILLS",
+     "x": 1160,
+     "y": 500,
+     "size": 24,
+     "at": "w:bills."
+    }
+   ]
+  },
+  {
+   "line": "Here's the move almost nobody makes.",
+   "caption": "Here's the move almost nobody **makes.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 400,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "glow",
+     "x": 1500,
+     "y": 420,
+     "r": 420,
+     "i": 0.25,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 400,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:move",
+       "dur": 0.6,
+       "pose_r": 90
+      }
+     ]
+    },
+    {
+     "id": "route",
+     "type": "line",
+     "pts": [
+      [
+       520,
+       600
+      ],
+      [
+       1000,
+       600
+      ],
+      [
+       1000,
+       420
+      ],
+      [
+       1500,
+       420
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.55,
+     "at": "w:move",
+     "draw_dur": 1.2
+    },
+    {
+     "id": "flag",
+     "type": "flag",
+     "x": 1500,
+     "y": 420,
+     "label": "INVEST",
+     "at": "w:nobody"
+    }
+   ]
+  },
+  {
+   "line": "Keep living on your old paycheck. Send the raise straight to investing.",
+   "caption": "Live on the old paycheck. Send the raise straight to **investing.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 400,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 1500,
+     "y": 420,
+     "r": 420,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 400,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 90,
+     "at": 0
+    },
+    {
+     "id": "route",
+     "type": "line",
+     "pts": [
+      [
+       520,
+       600
+      ],
+      [
+       1000,
+       600
+      ],
+      [
+       1000,
+       420
+      ],
+      [
+       1500,
+       420
+      ]
+     ],
+     "dashed": true,
+     "w": 2,
+     "opacity": 0.55,
+     "at": 0
+    },
+    {
+     "id": "flag",
+     "type": "flag",
+     "x": 1500,
+     "y": 420,
+     "label": "INVEST",
+     "at": 0
+    },
+    {
+     "id": "old",
+     "type": "pill",
+     "text": "LIVE ON $40K",
+     "x": 400,
+     "y": 520,
+     "size": 24,
+     "at": "w:old"
+    },
+    {
+     "id": "trav",
+     "type": "line",
+     "pts": [
+      [
+       520,
+       600
+      ],
+      [
+       1000,
+       600
+      ],
+      [
+       1000,
+       420
+      ],
+      [
+       1500,
+       420
+      ]
+     ],
+     "w": 4,
+     "at": "w:send",
+     "draw_dur": 1.8
+    },
+    {
+     "id": "dot",
+     "type": "dot",
+     "x": 520,
+     "y": 600,
+     "r": 13,
+     "at": "w:send",
+     "keys": [
+      {
+       "at": "w:send",
+       "dur": 0.8,
+       "x": 1000
+      },
+      {
+       "at": "w:straight",
+       "dur": 1.0,
+       "x": 1000,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "pill",
+     "text": "+$600 / MONTH",
+     "x": 1250,
+     "y": 360,
+     "size": 24,
+     "at": "w:investing.",
+     "invert": true
+    }
+   ]
+  },
+  {
+   "line": "Six hundred a month for a decade, at seven percent, is about a hundred thousand dollars.",
+   "caption": "**$600** a month, 10 years, ~7% a year = about **$100,000.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 360,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cv",
+     "type": "curve",
+     "kind": "exp",
+     "x0": 360,
+     "x1": 1560,
+     "y": 800,
+     "h": 360,
+     "w": 4.5,
+     "at": 0.2,
+     "draw_dur": 2.4
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "value": 103851,
+     "from": 0,
+     "prefix": "$",
+     "x": 960,
+     "y": 250,
+     "size": 110,
+     "label": "AFTER 10 YEARS (ASSUMES ~7%/YR, NOT GUARANTEED)",
+     "at": "w:about",
+     "color": [
+      61,
+      220,
+      132
+     ],
+     "count_dur": 1.4
+    }
+   ]
+  },
+  {
+   "line": "Get the raise. Just don't let your lifestyle spend it. Follow for more money moves.",
+   "caption": "Get the raise. Don't let your lifestyle **spend it.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 480,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "hero2",
+     "type": "hero",
+     "text": "Promote your **savings.**",
+     "x": 960,
+     "y": 260,
+     "size": 84,
+     "at": 0.2,
+     "box": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 430,
+     "size": 24,
+     "at": "w:spend"
+    }
+   ]
+  }
+ ]
+}
