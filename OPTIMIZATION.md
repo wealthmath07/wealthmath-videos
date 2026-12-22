@@ -376,3 +376,8 @@ without Alfonso.
 - Speko $16.23 (last 3.5 days $0.26, ~$0.10 today) -> runway months. No money needed.
 - Expect: >= 3 follows today, mostly from the 2 studio videos. If the 12:30 and 22:00 studio both get >= 2 follows, go to
   3 studio/day from 12/24 (replace the carousel slot after Part 5).
+- 12/22 pm surge check: **no breakout, no surge made.** Followers 24 (+0 since morning), no milestone (next 116).
+  Last-7-day median (≥ 10 views) ≈ 189; best = 306 (rules pt 2) → nothing ≥ 5x, max follows on one video = 3 (sell your
+  hour). Today so far: broke-habits pt 3 (09:30) 196 views / 3.9 s, studio "one skill $1K" (12:30) 99 / 3.9 s (1 h old),
+  both 100 % For You, 0 follows yet. Broke-habits pt 2 (12/21 19:00) stuck at 38 views (100 % For You, low reach).
+  Buffer: 15:30 Part 4 carousel, 19:00 rules pt 1, 22:00 studio raise, 12/23 09:30 rules pt 2 all "scheduled", no error.
