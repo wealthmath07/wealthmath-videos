@@ -1,0 +1,1256 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "beat": "signature",
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "format_arm": "studio",
+ "title": "One skill, $1,000 a month",
+ "topic": "turning one skill into $1,000 a month | hook: You don't need a business to make $1,000 a month.",
+ "headline": "Nobody finds you. You have to **ask.**",
+ "seed": 584,
+ "slot": "12:30",
+ "caption": "You don't need a business. You need one skill and 10 people who say yes. What skill would you sell first? \ud83d\udc47 Example math, not a promise. #wealthmath #financetok #personalfinance #sidehustle #motivation #moneymindset",
+ "scenes": [
+  {
+   "line": "You don't need a business to make a thousand dollars a month. You need one skill and ten clients.",
+   "caption": false,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 420,
+     "r": 440,
+     "i": 0.2,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "One skill. **$1,000** a month.",
+     "x": 960,
+     "y": 180,
+     "size": 78,
+     "at": 0,
+     "box": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "ONE SKILL",
+     "x": 960,
+     "y": 560,
+     "size": 24,
+     "at": 0
+    }
+   ],
+   "cold_open": true
+  },
+  {
+   "line": "Pick something people already pay for.",
+   "caption": "Pick something people already **pay** for.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "ONE SKILL",
+     "x": 560,
+     "y": 560,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "menu",
+     "type": "card",
+     "x": 1320,
+     "y": 520,
+     "w": 560,
+     "h": 460,
+     "active": true,
+     "at": "w:pay"
+    },
+    {
+     "id": "mt",
+     "type": "title",
+     "text": "PEOPLE PAY FOR",
+     "x": 1320,
+     "y": 350,
+     "size": 30,
+     "at": "w:pay"
+    }
+   ]
+  },
+  {
+   "line": "Editing videos. Cleaning cars. Fixing resumes.",
+   "caption": "Editing videos. Cleaning cars. Fixing resumes.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "p1",
+     "type": "pill",
+     "text": "ONE SKILL",
+     "x": 560,
+     "y": 560,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "menu",
+     "type": "card",
+     "x": 1320,
+     "y": 520,
+     "w": 560,
+     "h": 460,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "mt",
+     "type": "title",
+     "text": "PEOPLE PAY FOR",
+     "x": 1320,
+     "y": 350,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "s1",
+     "type": "pill",
+     "text": "EDITING VIDEOS",
+     "x": 1320,
+     "y": 450,
+     "size": 24,
+     "at": "w:editing"
+    },
+    {
+     "id": "s2",
+     "type": "pill",
+     "text": "CLEANING CARS",
+     "x": 1320,
+     "y": 540,
+     "size": 24,
+     "at": "w:cleaning"
+    },
+    {
+     "id": "s3",
+     "type": "pill",
+     "text": "FIXING RESUMES",
+     "x": 1320,
+     "y": 630,
+     "size": 24,
+     "at": "w:fixing"
+    }
+   ]
+  },
+  {
+   "line": "Charge one hundred dollars a job.",
+   "caption": "Charge **$100** a job.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1320,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cL",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 560,
+     "h": 540,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 90,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:charge",
+       "dur": 0.6,
+       "pose_r": 90
+      }
+     ]
+    },
+    {
+     "id": "n100",
+     "type": "number",
+     "value": 100,
+     "from": 0,
+     "prefix": "$",
+     "x": 560,
+     "y": 400,
+     "size": 96,
+     "label": "PER JOB",
+     "at": "w:charge"
+    },
+    {
+     "id": "menu",
+     "type": "card",
+     "x": 1320,
+     "y": 520,
+     "w": 560,
+     "h": 460,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "mt",
+     "type": "title",
+     "text": "PEOPLE PAY FOR",
+     "x": 1320,
+     "y": 350,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "s1",
+     "type": "pill",
+     "text": "EDITING VIDEOS",
+     "x": 1320,
+     "y": 450,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "s2",
+     "type": "pill",
+     "text": "CLEANING CARS",
+     "x": 1320,
+     "y": 540,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "s3",
+     "type": "pill",
+     "text": "FIXING RESUMES",
+     "x": 1320,
+     "y": 630,
+     "size": 24,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "Ten jobs a month is a thousand dollars.",
+   "caption": "10 jobs a month = **$1,000.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 300,
+     "r": 420,
+     "i": 0.25,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 300,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.0,
+     "keys": [
+      {
+       "at": 0.5,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 447,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.12,
+     "keys": [
+      {
+       "at": 0.62,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 594,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.24,
+     "keys": [
+      {
+       "at": 0.74,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 741,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.36,
+     "keys": [
+      {
+       "at": 0.86,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "type": "figure",
+     "kind": "bust",
+     "x": 888,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.48,
+     "keys": [
+      {
+       "at": 0.98,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1035,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.6,
+     "keys": [
+      {
+       "at": 1.1,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1182,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.72,
+     "keys": [
+      {
+       "at": 1.22,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c7",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1329,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.84,
+     "keys": [
+      {
+       "at": 1.3399999999999999,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c8",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1476,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0.96,
+     "keys": [
+      {
+       "at": 1.46,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "c9",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1623,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 1.08,
+     "keys": [
+      {
+       "at": 1.58,
+       "dur": 0.4,
+       "state": "lit"
+      }
+     ]
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "value": 1000,
+     "from": 100,
+     "prefix": "$",
+     "x": 960,
+     "y": 330,
+     "size": 110,
+     "label": "A MONTH (EXAMPLE MATH, NOT A PROMISE)",
+     "at": "w:$1000",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ]
+  },
+  {
+   "line": "That's two or three jobs a week.",
+   "caption": "That's **2 or 3** jobs a week.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 300,
+     "y": 820,
+     "h": 130,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 447,
+     "y": 820,
+     "h": 130,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 594,
+     "y": 820,
+     "h": 130,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 741,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c4",
+     "type": "figure",
+     "kind": "bust",
+     "x": 888,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c5",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1035,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c6",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1182,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c7",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1329,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c8",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1476,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c9",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1623,
+     "y": 820,
+     "h": 130,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "value": 1000,
+     "from": 1000,
+     "prefix": "$",
+     "x": 960,
+     "y": 330,
+     "size": 110,
+     "label": "A MONTH (EXAMPLE MATH, NOT A PROMISE)",
+     "at": 0,
+     "color": [
+      61,
+      220,
+      132
+     ],
+     "count_dur": 0.01
+    },
+    {
+     "id": "wk",
+     "type": "pill",
+     "text": "2-3 JOBS A WEEK",
+     "x": 960,
+     "y": 520,
+     "size": 24,
+     "at": "w:week."
+    }
+   ]
+  },
+  {
+   "line": "Here's the catch. Nobody finds you. You have to ask.",
+   "caption": "Here's the catch: nobody finds you. You have to **ask.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:ask.",
+       "dur": 0.6,
+       "pose_r": 90
+      }
+     ]
+    },
+    {
+     "id": "nb",
+     "type": "pill",
+     "text": "NOBODY FINDS YOU",
+     "x": 960,
+     "y": 420,
+     "size": 24,
+     "at": "w:nobody"
+    },
+    {
+     "id": "ask",
+     "type": "pill",
+     "text": "YOU ASK",
+     "x": 960,
+     "y": 500,
+     "size": 24,
+     "at": "w:ask.",
+     "invert": true
+    }
+   ]
+  },
+  {
+   "line": "Message ten people. Most say no. One says yes.",
+   "caption": "Message 10 people. Most say no. One says **yes.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1220,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "glow",
+     "x": 1220,
+     "y": 560,
+     "r": 380,
+     "i": 0.25,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cls",
+     "type": "card",
+     "x": 960,
+     "y": 560,
+     "w": 1400,
+     "h": 560,
+     "active": false,
+     "at": 0,
+     "dashed": true
+    },
+    {
+     "id": "ct",
+     "type": "title",
+     "text": "10 MESSAGES",
+     "x": 960,
+     "y": 240,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "m0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 440,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "m1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 700,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "m2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "m3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1220,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:yes.",
+       "dur": 0.6,
+       "state": "blue",
+       "pose_r": 150
+      }
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1480,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "n0",
+     "type": "pill",
+     "text": "NO",
+     "x": 440,
+     "y": 560,
+     "size": 24,
+     "at": "w:no."
+    },
+    {
+     "id": "n1",
+     "type": "pill",
+     "text": "NO",
+     "x": 700,
+     "y": 560,
+     "size": 24,
+     "at": "w:no."
+    },
+    {
+     "id": "n2",
+     "type": "pill",
+     "text": "NO",
+     "x": 960,
+     "y": 560,
+     "size": 24,
+     "at": "w:no."
+    },
+    {
+     "id": "n4",
+     "type": "pill",
+     "text": "NO",
+     "x": 1480,
+     "y": 560,
+     "size": 24,
+     "at": "w:no."
+    },
+    {
+     "id": "yes",
+     "type": "pill",
+     "text": "YES",
+     "x": 1220,
+     "y": 560,
+     "size": 24,
+     "at": "w:yes.",
+     "invert": true
+    }
+   ]
+  },
+  {
+   "line": "That one yes teaches you more than a year of watching videos about it.",
+   "caption": "That one yes teaches you more than a year of **watching.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1080,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 1080,
+     "y": 480,
+     "r": 480,
+     "i": 0.2,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "scl",
+     "type": "scale",
+     "x": 1080,
+     "y": 820,
+     "s": 1.55,
+     "tilt": 0,
+     "left": "1 YES",
+     "right": "1 YEAR OF VIDEOS",
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:more",
+       "dur": 0.9,
+       "tilt": -0.8
+      }
+     ]
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 360,
+     "y": 820,
+     "h": 180,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "One skill. Ten clients. Your first thousand. Follow for more money moves.",
+   "caption": "One skill. 10 clients. Your first **$1,000.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 480,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "hero2",
+     "type": "hero",
+     "text": "Go get **10 yeses.**",
+     "x": 960,
+     "y": 260,
+     "size": 84,
+     "at": 0.2,
+     "box": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 430,
+     "size": 24,
+     "at": "w:first"
+    }
+   ]
+  }
+ ]
+}
