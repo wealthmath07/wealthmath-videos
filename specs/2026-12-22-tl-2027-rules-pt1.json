@@ -1,0 +1,27 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 622,
+ "dur": 7.0,
+ "tag": "PART 1 / 3",
+ "title": "my 2027 money rules (saving)",
+ "items": [
+  "No debt for stuff that shrinks.",
+  "$1,000 emergency fund by March.",
+  "Auto-save 10% every payday.",
+  "One no-spend week a month.",
+  "Audit every autopay.",
+  "Raises get saved, **not spent.**"
+ ],
+ "cta": "part 2 (earning) drops tomorrow 9:30am.\nfollow so you don't miss it.",
+ "caption": "My 2027 money rules, part 1 of 3: saving. Part 2 (earning) tomorrow morning. Which rule are you stealing? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #newyearnewme",
+ "size": 46,
+ "left": 90,
+ "slot": "19:00",
+ "format_arm": "list",
+ "clip": "assets/bg/city-sunset-window.mp4",
+ "clip_start": 9,
+ "filter": true,
+ "darken": 0.55
+}
