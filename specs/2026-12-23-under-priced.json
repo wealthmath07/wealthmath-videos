@@ -1,0 +1,834 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "beat": "signature",
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "format_arm": "studio",
+ "title": "You're not underpaid. You're under-priced.",
+ "seed": 619,
+ "slot": "12:30",
+ "topic": "pricing your skills (under-priced, not underpaid) | hook: You're not underpaid. You're underpriced.",
+ "headline": "Fewer clients. **Almost double** the money.",
+ "caption": "You're not underpaid. You're under-priced. If everyone says yes, your price is too low. What would you charge for your skill? Comment the number 👇 #wealthmath #financetok #personalfinance #motivation #sidehustle #moneymindset",
+ "scenes": [
+  {
+   "line": "You're not underpaid. You're underpriced. And one small number is keeping you broke.",
+   "caption": false,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 520,
+     "r": 460,
+     "i": 0.25,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "You're **under-priced.**",
+     "x": 960,
+     "y": 180,
+     "size": 78,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "pp",
+     "type": "pill",
+     "text": "YOUR PRICE",
+     "x": 560,
+     "y": 500,
+     "size": 24,
+     "at": 0
+    },
+    {
+     "id": "np",
+     "type": "number",
+     "value": 15,
+     "from": 15,
+     "prefix": "$",
+     "x": 1360,
+     "y": 560,
+     "size": 110,
+     "at": 0,
+     "label": "PER JOB"
+    }
+   ],
+   "cold_open": true
+  },
+  {
+   "line": "Say you edit videos for fifteen dollars each, and each one takes an hour.",
+   "caption": "Say you edit videos for **$15** each. One hour each.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cA",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tA",
+     "type": "title",
+     "text": "YOU",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "np",
+     "type": "number",
+     "value": 15,
+     "from": 0,
+     "prefix": "$",
+     "x": 560,
+     "y": 420,
+     "size": 96,
+     "at": "w:$15",
+     "label": "PER VIDEO"
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1360,
+     "y": 540,
+     "r": 120,
+     "speed": 1.0,
+     "at": "w:hour."
+    }
+   ]
+  },
+  {
+   "line": "Ten clients a month. That's one hundred fifty dollars, for ten hours of work.",
+   "caption": "10 clients a month. That's **$150** for 10 hours of work.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "grp",
+     "type": "card",
+     "x": 960,
+     "y": 560,
+     "w": 1400,
+     "h": 560,
+     "active": false,
+     "at": 0,
+     "dashed": true
+    },
+    {
+     "id": "gt",
+     "type": "title",
+     "text": "10 CLIENTS / MONTH",
+     "x": 960,
+     "y": 240,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 440,
+     "y": 820,
+     "h": 160,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 700,
+     "y": 820,
+     "h": 160,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 160,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1220,
+     "y": 820,
+     "h": 160,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c4",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1480,
+     "y": 820,
+     "h": 160,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tot",
+     "type": "number",
+     "value": 150,
+     "from": 0,
+     "prefix": "$",
+     "x": 960,
+     "y": 400,
+     "size": 96,
+     "at": "w:$150",
+     "label": "FOR 10 HOURS"
+    }
+   ]
+  },
+  {
+   "line": "Now raise your price to forty dollars. Three clients say no. Seven say yes.",
+   "caption": "Now raise it to **$40.** 3 clients say no. 7 say yes.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.5
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cA",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "cB",
+     "type": "card",
+     "x": 1360,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "tA",
+     "type": "title",
+     "text": "SAID NO",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": "w:no."
+    },
+    {
+     "id": "nNo",
+     "type": "number",
+     "value": 3,
+     "from": 3,
+     "prefix": "",
+     "x": 560,
+     "y": 440,
+     "size": 96,
+     "at": "w:no.",
+     "label": "CLIENTS"
+    },
+    {
+     "id": "tB",
+     "type": "title",
+     "text": "SAID YES",
+     "x": 1360,
+     "y": 310,
+     "size": 30,
+     "at": "w:yes."
+    },
+    {
+     "id": "nYes",
+     "type": "number",
+     "value": 7,
+     "from": 7,
+     "prefix": "",
+     "x": 1360,
+     "y": 440,
+     "size": 96,
+     "at": "w:yes.",
+     "label": "CLIENTS"
+    },
+    {
+     "id": "p40",
+     "type": "pill",
+     "text": "NEW PRICE: $40",
+     "x": 960,
+     "y": 180,
+     "size": 24,
+     "at": "w:$40.",
+     "invert": true
+    },
+    {
+     "id": "lo",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "hi",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "Seven times forty is two hundred eighty dollars, in seven hours instead of ten.",
+   "caption": "7 × $40 = **$280**, in 7 hours instead of 10.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 520,
+     "r": 460,
+     "i": 0.3,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cA",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "cB",
+     "type": "card",
+     "x": 1360,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "tA",
+     "type": "title",
+     "text": "$15 PRICE",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nOld",
+     "type": "number",
+     "value": 150,
+     "from": 150,
+     "prefix": "$",
+     "x": 560,
+     "y": 440,
+     "size": 96,
+     "at": 0,
+     "label": "10 HOURS"
+    },
+    {
+     "id": "tB",
+     "type": "title",
+     "text": "$40 PRICE",
+     "x": 1360,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nNew",
+     "type": "number",
+     "value": 280,
+     "from": 0,
+     "prefix": "$",
+     "x": 1360,
+     "y": 440,
+     "size": 96,
+     "at": "w:$280,",
+     "label": "7 HOURS",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "ex",
+     "type": "title",
+     "text": "EXAMPLE MATH, NOT A PROMISE",
+     "x": 960,
+     "y": 190,
+     "size": 22,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Almost double the money, and three hours back to find better clients.",
+   "caption": "Almost **double** the money. And 3 hours back to find better clients.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "sc",
+     "type": "scale",
+     "x": 960,
+     "y": 780,
+     "s": 1.2,
+     "tilt": 0,
+     "left": "$150",
+     "right": "$280",
+     "at": 0,
+     "keys": [
+      {
+       "at": "w:double",
+       "dur": 1.0,
+       "tilt": 0.6
+      }
+     ]
+    },
+    {
+     "id": "hrs",
+     "type": "pill",
+     "text": "+3 HOURS BACK",
+     "x": 960,
+     "y": 200,
+     "size": 24,
+     "at": "w:3"
+    },
+    {
+     "id": "nOld",
+     "type": "number",
+     "value": 150,
+     "from": 150,
+     "prefix": "$",
+     "x": 620,
+     "y": 430,
+     "size": 80,
+     "label": "10 HOURS",
+     "at": 0
+    },
+    {
+     "id": "nNew",
+     "type": "number",
+     "value": 280,
+     "from": 280,
+     "prefix": "$",
+     "x": 1300,
+     "y": 430,
+     "size": 80,
+     "label": "7 HOURS",
+     "color": [
+      61,
+      220,
+      132
+     ],
+     "at": 0
+    }
+   ]
+  },
+  {
+   "line": "If everyone says yes, your price is too low.",
+   "caption": "If everyone says **yes**, your price is too low.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 420,
+     "r": 520,
+     "i": 0.3,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 90,
+     "at": 0
+    },
+    {
+     "id": "h2",
+     "type": "hero",
+     "text": "Everyone says yes? **Too low.**",
+     "x": 960,
+     "y": 330,
+     "size": 76,
+     "at": "w:yes,"
+    }
+   ]
+  },
+  {
+   "line": "Raise it a little with every new client. Follow for more money moves.",
+   "caption": "Raise it a little with every new **client.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "h3",
+     "type": "hero",
+     "text": "Raise your **price.**",
+     "x": 960,
+     "y": 260,
+     "size": 84,
+     "at": "w:raise",
+     "box": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 430,
+     "size": 24,
+     "at": 3.0
+    }
+   ]
+  }
+ ]
+}

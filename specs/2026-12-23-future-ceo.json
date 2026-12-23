@@ -1,0 +1,644 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "beat": "signature",
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "format_arm": "studio",
+ "title": "Future CEO. Zero tasks done.",
+ "seed": 640,
+ "slot": "22:00",
+ "topic": "Bro calls himself a future CEO but hasn't finished a single task this week.",
+ "headline": "Nobody pays for **started.**",
+ "caption": "Nobody pays for started. They pay for done. What's the one thing you're finishing this week? Comment it 👇 #wealthmath #financetok #personalfinance #motivation #sidehustle #discipline",
+ "scenes": [
+  {
+   "line": "Bro calls himself a future CEO, but he hasn't finished a single task this week.",
+   "caption": false,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 520,
+     "r": 460,
+     "i": 0.2,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Future CEO. **0** tasks done.",
+     "x": 960,
+     "y": 180,
+     "size": 78,
+     "at": 0
+    },
+    {
+     "id": "ceo",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "prop": "crown"
+    },
+    {
+     "id": "tag",
+     "type": "pill",
+     "text": "FUTURE CEO",
+     "x": 960,
+     "y": 470,
+     "size": 24,
+     "at": 0
+    }
+   ],
+   "cold_open": true
+  },
+  {
+   "line": "Five ideas started. A logo, a channel, a clothing brand, an app, a podcast.",
+   "caption": "5 ideas started. A logo, a channel, a clothing brand, an app, a podcast.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "ceo",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 180,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "prop": "crown"
+    },
+    {
+     "id": "i1",
+     "type": "pill",
+     "text": "LOGO",
+     "x": 520,
+     "y": 300,
+     "size": 24,
+     "at": "w:logo,"
+    },
+    {
+     "id": "i2",
+     "type": "pill",
+     "text": "CHANNEL",
+     "x": 760,
+     "y": 220,
+     "size": 24,
+     "at": "w:channel,"
+    },
+    {
+     "id": "i3",
+     "type": "pill",
+     "text": "CLOTHING BRAND",
+     "x": 1160,
+     "y": 220,
+     "size": 24,
+     "at": "w:clothing"
+    },
+    {
+     "id": "i4",
+     "type": "pill",
+     "text": "APP",
+     "x": 1400,
+     "y": 300,
+     "size": 24,
+     "at": "w:app,"
+    },
+    {
+     "id": "i5",
+     "type": "pill",
+     "text": "PODCAST",
+     "x": 960,
+     "y": 380,
+     "size": 24,
+     "at": "w:podcast."
+    }
+   ]
+  },
+  {
+   "line": "Total money made: zero dollars. Because nobody pays for started.",
+   "caption": "Total money made: **$0.** Because nobody pays for started.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "ceo",
+     "type": "figure",
+     "kind": "suit",
+     "x": 960,
+     "y": 820,
+     "h": 180,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "prop": "crown"
+    },
+    {
+     "id": "z",
+     "type": "number",
+     "value": 0,
+     "from": 0,
+     "prefix": "$",
+     "x": 960,
+     "y": 300,
+     "size": 110,
+     "at": "w:$0.",
+     "label": "MONEY MADE"
+    },
+    {
+     "id": "st",
+     "type": "pill",
+     "text": "STARTED ≠ PAID",
+     "x": 960,
+     "y": 470,
+     "size": 24,
+     "at": "w:started."
+    }
+   ]
+  },
+  {
+   "line": "Meanwhile, his quiet friend finished one boring thing: a resume for a neighbor, for fifty dollars.",
+   "caption": "Meanwhile, his quiet friend finished one boring thing: a resume for a neighbor, for **$50.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cA",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": false,
+     "at": 0
+    },
+    {
+     "id": "cB",
+     "type": "card",
+     "x": 1360,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0
+    },
+    {
+     "id": "ceo",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "prop": "crown"
+    },
+    {
+     "id": "tA",
+     "type": "title",
+     "text": "FUTURE CEO",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nA",
+     "type": "number",
+     "value": 0,
+     "from": 0,
+     "prefix": "$",
+     "x": 560,
+     "y": 430,
+     "size": 96,
+     "at": 0,
+     "label": "FINISHED"
+    },
+    {
+     "id": "fr",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:friend"
+    },
+    {
+     "id": "tB",
+     "type": "title",
+     "text": "QUIET FRIEND",
+     "x": 1360,
+     "y": 310,
+     "size": 30,
+     "at": "w:friend"
+    },
+    {
+     "id": "rs",
+     "type": "pill",
+     "text": "1 RESUME",
+     "x": 1360,
+     "y": 560,
+     "size": 24,
+     "at": "w:resume"
+    },
+    {
+     "id": "nB",
+     "type": "number",
+     "value": 50,
+     "from": 0,
+     "prefix": "$",
+     "x": 1360,
+     "y": 430,
+     "size": 96,
+     "at": "w:$50.",
+     "label": "FINISHED",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Then he did it again. And again. Ten finished jobs is five hundred dollars.",
+   "caption": "Then again. And again. 10 finished jobs = **$500.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1160,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 1160,
+     "y": 500,
+     "r": 460,
+     "i": 0.3,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cv",
+     "type": "curve",
+     "kind": "steps_up",
+     "x0": 360,
+     "x1": 1500,
+     "y": 800,
+     "h": 420,
+     "w": 3,
+     "draw_dur": 2.5,
+     "at": "w:again."
+    },
+    {
+     "id": "fr",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1560,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "nB",
+     "type": "number",
+     "value": 500,
+     "from": 50,
+     "prefix": "$",
+     "x": 760,
+     "y": 260,
+     "size": 96,
+     "at": "w:$500.",
+     "label": "10 FINISHED JOBS",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "ex",
+     "type": "title",
+     "text": "EXAMPLE MATH, NOT A PROMISE",
+     "x": 960,
+     "y": 860,
+     "size": 22,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Clients don't pay for ideas. They pay for done.",
+   "caption": "Clients don't pay for ideas. They pay for **done.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.9
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 420,
+     "r": 520,
+     "i": 0.3,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "fr",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 90,
+     "at": 0
+    },
+    {
+     "id": "h2",
+     "type": "hero",
+     "text": "They pay for **done.**",
+     "x": 960,
+     "y": 330,
+     "size": 84,
+     "at": "w:pay"
+    }
+   ]
+  },
+  {
+   "line": "So pick one small thing people pay for, and finish it this week. Follow for more money moves.",
+   "caption": "Pick one small thing people pay for. **Finish** it this week.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "me",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "h3",
+     "type": "hero",
+     "text": "Finish **one** thing.",
+     "x": 960,
+     "y": 260,
+     "size": 84,
+     "at": "w:finish",
+     "box": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 430,
+     "size": 24,
+     "at": 4.0
+    }
+   ]
+  }
+ ]
+}
