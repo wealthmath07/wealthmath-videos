@@ -399,3 +399,8 @@ without Alfonso.
   Studio angle stays business/selling/pricing/finishing (all 6 converting studios are on it).
 - Speko $16.14 (last 3.5 days $0.29, ~$0.08/day) -> runway ~200 days. No money needed.
 - Expect: >= 3 follows today from the 2 studios. If 3 studio/day holds >= 1 follow/post through 12/27, lock studio (n >= 12).
+- 12/23 pm surge check: **no breakout, no surge made.** Followers 28 (+1 since morning), no milestone (next 116).
+  Last-7-day median ≈ 176 views (n=32); best 287 (rich-at-18 pt 3) → nothing ≥ 5x, max follows on one video = 3.
+  Today so far: rules pt 2 (09:30) 131 views / 0 follows, studio "under-priced" (12:30) 97 / 1 follow (1 h old), both
+  97-100 % For You. Buffer: 15:30 Part 5 carousel, 19:00 rules pt 3, 22:00 studio future-CEO, 12/24 09:30 before-2027
+  pt 1 all "scheduled", no error.
