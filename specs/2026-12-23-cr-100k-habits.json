@@ -1,0 +1,77 @@
+{
+ "style": "carousel",
+ "format_arm": "carousel",
+ "beat": "slowed_dark",
+ "seed": 626,
+ "sec": 2.8,
+ "slot": "15:30",
+ "slides": [
+  {
+   "kind": "notes",
+   "title": "part 5: the $100K habits",
+   "lines": [
+    "- $100K isn't one big move.",
+    "- it's 4 boring habits, done for years.",
+    "- most people quit habit #2.",
+    "",
+    "(keep swiping)"
+   ],
+   "date": "December 23, 2026 at 7:05 AM"
+  },
+  {
+   "kind": "notes",
+   "title": "the 4 habits:",
+   "lines": [
+    "1. automate it. money moves on payday.",
+    "2. every raise, invest a bit more.",
+    "3. low-fee index funds. no stock tips.",
+    "4. no lifestyle creep. same car, more freedom.",
+    "",
+    "habit #2 is the one that changes the math."
+   ],
+   "date": "December 23, 2026 at 7:05 AM"
+  },
+  {
+   "kind": "notes",
+   "title": "habit #2, in numbers:",
+   "lines": [
+    "- $300/month for 10 years = ~$52K",
+    "- $300, +$50/month more each year = ~$86K",
+    "- same start. +$34K from small raises.",
+    "",
+    "(assumes ~7%/yr avg. not guaranteed.)"
+   ],
+   "date": "December 23, 2026 at 7:05 AM"
+  },
+  {
+   "kind": "sticky",
+   "text": "a 1% fee on $100K over 30 years can cost you **~$187K.**",
+   "tilt": 2
+  },
+  {
+   "kind": "dos",
+   "title": "the $100K habits",
+   "donts": [
+    "upgrading with every raise",
+    "high-fee funds you never checked",
+    "investing only when you remember"
+   ],
+   "dos": [
+    "auto-invest on payday",
+    "raise your monthly number yearly",
+    "keep fees low, keep it boring"
+   ]
+  },
+  {
+   "kind": "minimal",
+   "text": "Not guaranteed.",
+   "sub": "Assumes ~7%/yr avg (6% with a 1% fee). Not financial advice."
+  },
+  {
+   "kind": "follow",
+   "text": "Part 6: **$100K** to $1M.",
+   "sub": "drops tomorrow"
+  }
+ ],
+ "caption": "Part 5 of the broke-at-19 notes: the $100K habits. Habit #2 is the one most people skip. Which habit do you already have? Comment 1, 2, 3 or 4 👇 Not guaranteed. Not financial advice. #wealthmath #motivation #moneymindset #getrich #2027goals #investing"
+}

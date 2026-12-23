@@ -1,0 +1,28 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 633,
+ "dur": 7.0,
+ "tag": "PART 3 / 3",
+ "title": "my 2027 money rules (investing)",
+ "items": [
+  "Invest on payday, automatically.",
+  "Low-fee index funds. Boring.",
+  "Open a Roth IRA if eligible.",
+  "Never sell in a panic.",
+  "No crypto tips from group chats.",
+  "Check it yearly, **not daily.**"
+ ],
+ "cta": "new series starts tomorrow 9:30am.\nfollow so you don't miss it.",
+ "note": "Rules & limits apply. Not financial advice.",
+ "caption": "My 2027 money rules, part 3 of 3: investing. That's the full plan: save it. Which part are you starting with, 1, 2 or 3? \ud83d\udc47 Rules & limits apply. Not financial advice. #wealthmath #motivation #moneymindset #getrich #2027goals #investing",
+ "size": 46,
+ "left": 90,
+ "slot": "19:00",
+ "format_arm": "list",
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 4,
+ "filter": true,
+ "darken": 0.55
+}
