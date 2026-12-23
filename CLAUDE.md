@@ -71,6 +71,12 @@ from this repo's public raw URL.
 > made for 12/23 19:00 (pt 2 promises "tonight at 7"). 12/23 = pt 2 09:30, studio 12:30, Part 5 carousel 15:30, pt 3 19:00,
 > studio 22:00. Studio topics that converted: selling a skill / boss's margin; keep that angle. Read each transcript
 > back against the line (a "ten years" line was heard as "16 years": re-voice with unambiguous words).
+> **12/23 run:** studio = 1.2 follows/post (n=6) vs list 0.4, carousel 0 → **from 12/25: 3 voiced studio/day** (12:30, 15:30,
+> 22:00) + series pt 1 09:30 / pt 2 19:00. Open promises: **12/24 15:30 carousel "Part 6: $100K to $1M"** (last of the notes series,
+> compute every number in Python, ~7 %/yr, "Not guaranteed. Not financial advice."; last slide: follow CTA, no new part) and
+> **12/24 19:00 list "money moves before 2027" pt 2 (your January plan)**; pt 1 ALREADY made + scheduled 12/24 09:30 (log row 100).
+> Pt 3 (the 2027 system) = 12/25 09:30. 12/24: studio at 12:30 + 22:00. Studio topics that converted: selling a skill, boss's
+> margin, one skill $1K, raise/lifestyle creep; 12/23 added pricing ("under-priced") + finishing ("future CEO").
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.

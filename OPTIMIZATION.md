@@ -381,3 +381,21 @@ without Alfonso.
   hour). Today so far: broke-habits pt 3 (09:30) 196 views / 3.9 s, studio "one skill $1K" (12:30) 99 / 3.9 s (1 h old),
   both 100 % For You, 0 follows yet. Broke-habits pt 2 (12/21 19:00) stuck at 38 views (100 % For You, low reach).
   Buffer: 15:30 Part 4 carousel, 19:00 rules pt 1, 22:00 studio raise, 12/23 09:30 rules pt 2 all "scheduled", no error.
+
+### 2026-12-23 (morning daily run)
+- Followers **27** / 1,000 (+3 since 12/22). 973 to go: ~108/day for Jan 1 (out of reach), ~25/day for Feb 1. No milestone (next 116).
+- For You check: every 12/19-12/23 post 95-99 % For You. Nothing held back.
+- **Studio keeps winning follows:** sell-your-hour 210 views / 8.0 s / 3 follows, skill-$1K 163 / 5.1 s / 2, raise 123 / 6.6 s / 1
+  (7 h old). Text since 12/21: rules pt 2 (12/19) 2, rich-at-18 pt 1 1, everything else 0. Report (>= 48 h, unblocked):
+  **studio 1.2 follows/post (n=6)**, list 0.4 (n=13), carousel / lines / race 0.0 (n=5 / 5 / 3). Views: list 227 > studio 180.
+  Still n < 12 for a formal lock, but the follow gap is 3x.
+- Made today: 12:30 studio "you're under-priced" (pricing your skills, 38.5 s; example math 10 x $15 = $150 / 10 h vs 7 x $40 =
+  $280 / 7 h), 15:30 carousel Part 5 "the $100K habits" (MP4; $300/mo 10 y = ~$52K vs +$50/mo each year = ~$86K; 1 % fee on
+  $100K over 30 y = ~$187K; last slide promises **Part 6 "$100K to $1M" on 12/24**), 19:00 list "2027 money rules" pt 3
+  (investing, finale), 22:00 studio "future CEO, 0 tasks done" (finish what people pay for, 37.5 s; 10 x $50 = $500).
+  Premade + scheduled 12/24 09:30 new series "money moves before 2027" pt 1 (this week); pt 2 (January plan) promised 12/24 19:00.
+- Changed: plan.py's per-slot format_arm overridden (as allowed) to 2 studio + carousel finale + series. Decision for 12/25+:
+  **3 studio/day** (Part 6 on 12/24 ends the carousel series; its slot becomes studio), series pt 1/pt 2 keep 09:30/19:00.
+  Studio angle stays business/selling/pricing/finishing (all 6 converting studios are on it).
+- Speko $16.14 (last 3.5 days $0.29, ~$0.08/day) -> runway ~200 days. No money needed.
+- Expect: >= 3 follows today from the 2 studios. If 3 studio/day holds >= 1 follow/post through 12/27, lock studio (n >= 12).
