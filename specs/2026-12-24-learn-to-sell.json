@@ -1,0 +1,858 @@
+{
+ "aspect": "16:9",
+ "style": "studio",
+ "beat": "signature",
+ "music_volume": 0.55,
+ "gap": 0.3,
+ "captions": {
+  "style": "bold"
+ },
+ "format_arm": "studio",
+ "title": "The smartest kid vs the kid who learns to sell",
+ "seed": 654,
+ "slot": "12:30",
+ "topic": "The smartest person in your class can still get out-earned by the person who learns to sell.",
+ "headline": "Less talent. **8x** the money.",
+ "caption": "The smartest kid in class can get out-earned by the kid who learns to sell. Being good gets you ready. Selling gets you paid. Would you rather be the best or the one who asks? Comment BEST or ASK 👇 #wealthmath #financetok #personalfinance #motivation #sidehustle #moneymindset",
+ "scenes": [
+  {
+   "line": "The smartest kid in your class can get out-earned by the kid who learns to sell. And it's not about grades.",
+   "caption": false,
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.1
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.6
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 520,
+     "r": 460,
+     "i": 0.25,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "hero",
+     "type": "hero",
+     "text": "Smart **isn't** enough.",
+     "x": 960,
+     "y": 180,
+     "size": 78,
+     "at": 0
+    },
+    {
+     "id": "smart",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "prop": "cap"
+    },
+    {
+     "id": "seller",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "pA",
+     "type": "pill",
+     "text": "STRAIGHT A'S",
+     "x": 560,
+     "y": 480,
+     "size": 24,
+     "at": 0,
+     "invert": false
+    },
+    {
+     "id": "pB",
+     "type": "pill",
+     "text": "LEARNED TO SELL",
+     "x": 1360,
+     "y": 480,
+     "size": 24,
+     "at": 0,
+     "invert": false
+    }
+   ],
+   "cold_open": true
+  },
+  {
+   "line": "Say you're great at design. A logo takes you two hours.",
+   "caption": "Say you're great at **design.** A logo takes you 2 hours.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cA",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0,
+     "dashed": false
+    },
+    {
+     "id": "smart",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "prop": "cap"
+    },
+    {
+     "id": "tA",
+     "type": "title",
+     "text": "YOU",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "clk",
+     "type": "clock",
+     "x": 1360,
+     "y": 520,
+     "r": 120,
+     "speed": 1.0,
+     "at": "w:2"
+    }
+   ]
+  },
+  {
+   "line": "But you wait for clients to find you. One client this month. Fifty dollars.",
+   "caption": "But you wait for clients to find you. 1 client. **$50.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cA",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0,
+     "dashed": false
+    },
+    {
+     "id": "smart",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 200,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "prop": "cap"
+    },
+    {
+     "id": "tA",
+     "type": "title",
+     "text": "WAITING...",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nA",
+     "type": "number",
+     "value": 50,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "",
+     "x": 1360,
+     "y": 520,
+     "size": 96,
+     "at": "w:$50.",
+     "label": "THIS MONTH"
+    }
+   ]
+  },
+  {
+   "line": "Your friend is an okay designer. But every day, she messages five local businesses.",
+   "caption": "Your friend is an okay designer. But every day, she messages **5** businesses.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.35
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 520,
+     "r": 460,
+     "i": 0.25,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cA",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": false,
+     "at": 0,
+     "dashed": false
+    },
+    {
+     "id": "smart",
+     "type": "figure",
+     "kind": "suit",
+     "x": 560,
+     "y": 820,
+     "h": 170,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0,
+     "prop": "cap"
+    },
+    {
+     "id": "cB",
+     "type": "card",
+     "x": 1360,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0,
+     "dashed": false
+    },
+    {
+     "id": "seller",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "tB",
+     "type": "title",
+     "text": "YOUR FRIEND",
+     "x": 1360,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "msg",
+     "type": "pill",
+     "text": "5 MESSAGES / DAY",
+     "x": 1360,
+     "y": 420,
+     "size": 24,
+     "at": "w:5",
+     "invert": true
+    }
+   ]
+  },
+  {
+   "line": "Most say no. But two a week say yes. That's eight clients a month.",
+   "caption": "Most say no. But 2 a week say yes. That's **8** clients a month.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "grp",
+     "type": "card",
+     "x": 960,
+     "y": 560,
+     "w": 1400,
+     "h": 560,
+     "active": false,
+     "at": 0,
+     "dashed": true
+    },
+    {
+     "id": "gt",
+     "type": "title",
+     "text": "8 CLIENTS / MONTH",
+     "x": 960,
+     "y": 240,
+     "size": 30,
+     "at": "w:8"
+    },
+    {
+     "id": "c0",
+     "type": "figure",
+     "kind": "bust",
+     "x": 400,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c1",
+     "type": "figure",
+     "kind": "bust",
+     "x": 560,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c2",
+     "type": "figure",
+     "kind": "bust",
+     "x": 720,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c3",
+     "type": "figure",
+     "kind": "bust",
+     "x": 880,
+     "y": 820,
+     "h": 150,
+     "state": "dim",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": 0
+    },
+    {
+     "id": "c4",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1040,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:yes."
+    },
+    {
+     "id": "c5",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1200,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:yes."
+    },
+    {
+     "id": "c6",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1360,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:8"
+    },
+    {
+     "id": "c7",
+     "type": "figure",
+     "kind": "bust",
+     "x": 1520,
+     "y": 820,
+     "h": 150,
+     "state": "lit",
+     "pose_l": 10,
+     "pose_r": 10,
+     "at": "w:8"
+    },
+    {
+     "id": "nC",
+     "type": "number",
+     "value": 8,
+     "from": 0,
+     "prefix": "",
+     "suffix": "",
+     "x": 960,
+     "y": 420,
+     "size": 96,
+     "at": "w:8",
+     "label": "CLIENTS"
+    }
+   ]
+  },
+  {
+   "line": "Eight times fifty is four hundred dollars. Less talent, eight times the money.",
+   "caption": "8 × $50 = **$400.** Less talent, 8 times the money.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 560,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.4
+    },
+    {
+     "type": "cone",
+     "x": 1360,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.15
+    },
+    {
+     "type": "glow",
+     "x": 1360,
+     "y": 520,
+     "r": 460,
+     "i": 0.3,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "cA",
+     "type": "card",
+     "x": 560,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": false,
+     "at": 0,
+     "dashed": false
+    },
+    {
+     "id": "cB",
+     "type": "card",
+     "x": 1360,
+     "y": 540,
+     "w": 620,
+     "h": 540,
+     "active": true,
+     "at": 0,
+     "dashed": false
+    },
+    {
+     "id": "tA",
+     "type": "title",
+     "text": "WAITED",
+     "x": 560,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nA",
+     "type": "number",
+     "value": 50,
+     "from": 50,
+     "prefix": "$",
+     "suffix": "",
+     "x": 560,
+     "y": 440,
+     "size": 96,
+     "at": 0,
+     "label": "1 CLIENT"
+    },
+    {
+     "id": "tB",
+     "type": "title",
+     "text": "ASKED",
+     "x": 1360,
+     "y": 310,
+     "size": 30,
+     "at": 0
+    },
+    {
+     "id": "nB",
+     "type": "number",
+     "value": 400,
+     "from": 0,
+     "prefix": "$",
+     "suffix": "",
+     "x": 1360,
+     "y": 440,
+     "size": 96,
+     "at": "w:$400.",
+     "label": "8 CLIENTS",
+     "color": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "ex",
+     "type": "title",
+     "text": "EXAMPLE MATH, NOT A PROMISE",
+     "x": 960,
+     "y": 190,
+     "size": 22,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "line": "Being good gets you ready. Selling gets you paid.",
+   "caption": "Being good gets you ready. Selling gets you **paid.**",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 0.95
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 420,
+     "r": 520,
+     "i": 0.3,
+     "color": [
+      60,
+      140,
+      255
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "seller",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 90,
+     "at": 0
+    },
+    {
+     "id": "h2",
+     "type": "hero",
+     "text": "Selling gets you **paid.**",
+     "x": 960,
+     "y": 330,
+     "size": 76,
+     "at": "w:Selling"
+    }
+   ]
+  },
+  {
+   "line": "So send five messages this week. Follow for more money moves.",
+   "caption": "So send **5** messages this week.",
+   "lights": [
+    {
+     "type": "cone",
+     "x": 960,
+     "w0": 120,
+     "w1": 360,
+     "y1": 820,
+     "i": 1.0
+    },
+    {
+     "type": "glow",
+     "x": 960,
+     "y": 500,
+     "r": 520,
+     "i": 0.35,
+     "color": [
+      61,
+      220,
+      132
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "id": "floor",
+     "type": "line",
+     "pts": [
+      [
+       180,
+       820
+      ],
+      [
+       1740,
+       820
+      ]
+     ],
+     "dashed": true,
+     "w": 1.6,
+     "opacity": 0.3,
+     "at": 0
+    },
+    {
+     "id": "seller",
+     "type": "figure",
+     "kind": "bust",
+     "x": 960,
+     "y": 820,
+     "h": 200,
+     "state": "blue",
+     "pose_l": 10,
+     "pose_r": 150,
+     "at": 0
+    },
+    {
+     "id": "h3",
+     "type": "hero",
+     "text": "Send **5** messages.",
+     "x": 960,
+     "y": 260,
+     "size": 84,
+     "at": "w:send",
+     "box": [
+      61,
+      220,
+      132
+     ]
+    },
+    {
+     "id": "fol",
+     "type": "pill",
+     "text": "FOLLOW FOR MORE MONEY MOVES",
+     "x": 960,
+     "y": 430,
+     "size": 24,
+     "at": 2.6,
+     "invert": false
+    }
+   ]
+  }
+ ]
+}
