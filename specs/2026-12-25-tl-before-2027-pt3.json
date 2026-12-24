@@ -1,0 +1,28 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 675,
+ "dur": 7.0,
+ "tag": "PART 3 / 3",
+ "title": "money moves before 2027 (the 2027 system)",
+ "items": [
+  "Payday: save + invest first.",
+  "Weekly: 15-minute money check.",
+  "Monthly: raise auto-save by $10.",
+  "Every raise: invest half of it.",
+  "Every quarter: learn 1 skill.",
+  "Repeat. **That's the system.**"
+ ],
+ "cta": "new series starts tonight at 7.\nfollow so you don't miss it.",
+ "caption": "Money moves before 2027, part 3 of 3: the 2027 system. That's the whole plan: save it. Which step is hardest for you? Comment the number 👇 Merry Christmas. #wealthmath #motivation #moneymindset #getrich #2027goals #newyearnewme",
+ "size": 46,
+ "left": 90,
+ "slot": "09:30",
+ "format_arm": "list",
+ "clip": "assets/bg/coast-city-night.mp4",
+ "clip_start": 9,
+ "filter": true,
+ "darken": 0.55,
+ "premade": true
+}

@@ -1,0 +1,27 @@
+{
+ "style": "list",
+ "bg": "clip",
+ "beat": "slowed_dark",
+ "seed": 668,
+ "dur": 7.0,
+ "tag": "PART 2 / 3",
+ "title": "money moves before 2027 (your january plan)",
+ "items": [
+  "Pick 1 money goal. Write it.",
+  "Pay yourself first on payday.",
+  "Build a $500 starter fund.",
+  "Track spending for 30 days.",
+  "Ask for 1 raise or 1 new client.",
+  "Make it all **automatic.**"
+ ],
+ "cta": "part 3 drops tomorrow at 9:30am.\nfollow so you don't miss it.",
+ "caption": "Money moves before 2027, part 2 of 3: your January plan. Part 3 (the 2027 system) tomorrow at 9:30am. Which one are you starting with? Comment the number 👇 #wealthmath #motivation #moneymindset #getrich #2027goals #newyearnewme",
+ "size": 46,
+ "left": 90,
+ "slot": "19:00",
+ "format_arm": "list",
+ "clip": "assets/bg/city-sunset-window.mp4",
+ "clip_start": 10,
+ "filter": true,
+ "darken": 0.55
+}
