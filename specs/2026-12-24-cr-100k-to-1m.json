@@ -1,0 +1,78 @@
+{
+ "style": "carousel",
+ "format_arm": "carousel",
+ "beat": "slowed_dark",
+ "seed": 661,
+ "sec": 2.8,
+ "slot": "15:30",
+ "slides": [
+  {
+   "kind": "notes",
+   "title": "part 6: $100K to $1M",
+   "lines": [
+    "- the first $100K is the hard part.",
+    "- after that, the money starts doing more of the work.",
+    "- here's the math. (last part)",
+    "",
+    "(keep swiping)"
+   ],
+   "date": "December 24, 2026 at 7:05 AM"
+  },
+  {
+   "kind": "notes",
+   "title": "$100K, if you never add a dollar:",
+   "lines": [
+    "- 10 years = ~$197K",
+    "- 20 years = ~$387K",
+    "- 30 years = ~$761K",
+    "- ~34 years = $1M",
+    "",
+    "(assumes ~7%/yr avg. not guaranteed.)"
+   ],
+   "date": "December 24, 2026 at 7:05 AM"
+  },
+  {
+   "kind": "notes",
+   "title": "$100K + keep investing monthly:",
+   "lines": [
+    "- +$0/month: ~34 years to $1M",
+    "- +$500/month: ~26 years",
+    "- +$1,000/month: ~21 years",
+    "- +$2,000/month: ~16 years",
+    "",
+    "the monthly number cuts years, not weeks."
+   ],
+   "date": "December 24, 2026 at 7:05 AM"
+  },
+  {
+   "kind": "sticky",
+   "text": "at ~7%, money doubles about every **10 years.**",
+   "tilt": -2
+  },
+  {
+   "kind": "dos",
+   "title": "$100K to $1M",
+   "donts": [
+    "selling when the market drops",
+    "stopping your monthly invest",
+    "chasing hot tips to go faster"
+   ],
+   "dos": [
+    "keep investing every month",
+    "stay in low-fee index funds",
+    "give it time. years, not weeks."
+   ]
+  },
+  {
+   "kind": "minimal",
+   "text": "Not guaranteed.",
+   "sub": "Assumes ~7%/yr avg. Not financial advice."
+  },
+  {
+   "kind": "follow",
+   "text": "That's the **full** plan.",
+   "sub": "follow for the next series"
+  }
+ ],
+ "caption": "Part 6 of the broke-at-19 notes, the finale: $100K to $1M. The first $100K is the hard part. Save this. Which monthly number are you aiming for? Comment it 👇 Assumes ~7%/yr avg. Not guaranteed. Not financial advice. #wealthmath #motivation #moneymindset #getrich #2027goals #investing"
+}
