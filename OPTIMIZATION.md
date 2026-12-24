@@ -422,3 +422,8 @@ without Alfonso.
 - Speko $16.05 (last 3.5 days $0.33, ~$0.10/day) -> runway months. No money needed.
 - Expect: >= 3 follows from the 2 studios. Christmas day reach may dip; judge 12/24-12/25 against 12/23, not the week.
 - Cleanup: removed 12/14 MP4s.
+- 12/24 pm surge check: **no breakout, no surge made.** Followers 31 (Windsor cache, +0 since morning), no milestone (next 116).
+  Last-3-day max 269 views (broke-habits pt 3), max follows on one video = 3 (sell your hour) → nothing ≥ 5x the ~150 median.
+  Today so far: before-2027 pt 1 (09:30) 141 views / 4.6 s / 0 follows, studio "smart isn't enough" (12:30) 82 / 2.7 s / 0
+  (~1 h old); both 99-100 % For You. Buffer: 15:30 Part 6 carousel, 19:00 before-2027 pt 2, 22:00 studio Christmas gift,
+  12/25 09:30 pt 3 all "scheduled", no error.
