@@ -77,6 +77,11 @@ from this repo's public raw URL.
 > **12/24 19:00 list "money moves before 2027" pt 2 (your January plan)**; pt 1 ALREADY made + scheduled 12/24 09:30 (log row 100).
 > Pt 3 (the 2027 system) = 12/25 09:30. 12/24: studio at 12:30 + 22:00. Studio topics that converted: selling a skill, boss's
 > margin, one skill $1K, raise/lifestyle creep; 12/23 added pricing ("under-priced") + finishing ("future CEO").
+> **12/24 run:** Part 6 "$100K to $1M" posted 15:30 (notes carousel series COMPLETE, no open carousel promise). "money moves
+> before 2027" pt 2 posted 19:00; **pt 3 ALREADY made + scheduled 12/25 09:30 (log row 105, don't remake)**; its cta says
+> "new series starts tonight at 7" -> **12/25 run: make a NEW list series pt 1 for 19:00** (pt 2 next day 09:30 or 19:00, say
+> which in its cta). 12/25 = pt 3 09:30, studio 12:30, studio 15:30, new series pt 1 19:00, studio 22:00. 12/24 22:00 studio =
+> timely test (Christmas gift money); compare its follows with the selling-angle studios.
 > **NICHE = GET-RICH MOTIVATION (Alfonso, 12/14 late: "I want this account more to be motivation to get rich, same idea,
 > just motivation to be rich").** Same short text formats, but the WORDS are wealth motivation for 16-25 year olds:
 > ambition, discipline, building, 2027, escaping broke habits, with a real money lesson underneath when it fits.

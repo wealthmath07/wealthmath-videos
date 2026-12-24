@@ -404,3 +404,21 @@ without Alfonso.
   Today so far: rules pt 2 (09:30) 131 views / 0 follows, studio "under-priced" (12:30) 97 / 1 follow (1 h old), both
   97-100 % For You. Buffer: 15:30 Part 5 carousel, 19:00 rules pt 3, 22:00 studio future-CEO, 12/24 09:30 before-2027
   pt 1 all "scheduled", no error.
+
+### 2026-12-24 (morning daily run)
+- Followers **31** / 1,000 (+3 since the 12/23 pm check at 28). 969 to go: ~121/day for Jan 1 (out of reach), ~25/day for Feb 1. No milestone (next 116).
+- For You check: every 12/21-12/24 post 95-100 % For You. Nothing held back.
+- Metrics (Windsor, rows 83-99): studio under-priced 131 views / 2 follows, Part 5 carousel 173 / 1, rules pt 2 167 / 1,
+  rules pt 3 162 / 0, future-CEO 121 / 3.0 s / 0 (7 h old). Report (>= 48 h, unblocked): **studio 1.1 follows/post (n=8)**,
+  list 0.4 (n=15), carousel 0.2 (n=6), lines / race 0.0. Views: list 221 > studio 171 ≈ carousel 168. Studio still leads follows ~3x.
+- Made today: 12:30 studio "smart isn't enough" (learn to sell: 1 client x $50 vs 8 x $50 = $400, labeled example math,
+  38.6 s), 15:30 carousel **Part 6 "$100K to $1M"** (finale, promise kept; ~7 %/yr monthly: $100K -> $197K / $387K / $761K at
+  10/20/30 y, $1M at ~34 y; +$500 / +$1,000 / +$2,000 a month -> 26 / 21.4 / 16.2 y; last slide = follow CTA, no new part),
+  19:00 list "money moves before 2027" pt 2 (January plan), 22:00 studio "your $100 Christmas gift" (timely test: $100 x 1.07^45
+  = $2,100; 45 yearly gifts = $30,575). Premade + scheduled **12/25 09:30 pt 3 (the 2027 system)**; its cta promises
+  **"new series starts tonight at 7"** -> 12/25 run must make a new list series pt 1 for 19:00.
+- Changed: nothing structural (3 studio/day from 12/25 already decided). Testing a TIMELY studio topic (Christmas money) vs the
+  business/selling angle. The broke-at-19 notes carousel series is complete (6 parts); its slot becomes the 3rd studio.
+- Speko $16.05 (last 3.5 days $0.33, ~$0.10/day) -> runway months. No money needed.
+- Expect: >= 3 follows from the 2 studios. Christmas day reach may dip; judge 12/24-12/25 against 12/23, not the week.
+- Cleanup: removed 12/14 MP4s.
